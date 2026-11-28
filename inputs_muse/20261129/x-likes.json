@@ -1,0 +1,22 @@
+{
+  "date": "20261129",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "start": "2026-11-28T08:00:00+09:00",
+    "end": "2026-11-29T08:00:00+09:00"
+  },
+  "source": "x-likes",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "オープンソースCAD「SolidCraft」、0.51を公開——Python／AIエージェントからMCP経由で駆動可能に、STLを実CADへ変換",
+      "summary": "オープンソースのパラメトリック3D CAD「SolidCraft」の0.51が公開された（開発者本人の発表ポスト、2026年11月28日。一次情報はGitHubリリース）。Pythonパッケージ経由で「uvx solidcraft mcp」とし、Pythonや任意のAIエージェントからMCPでモデリングを駆動できるようになった。STLメッシュを編集可能な実CADに変換するConvert Mesh、大規模STEPアセンブリのメモリ使用量約30％削減、再構築の高速化と新しいスタジオライティングも含む。いいね経由で捕捉。",
+      "url": "https://github.com/tangency-labs/solidcraft/releases",
+      "source": "SolidCraft（GitHubリリース）",
+      "topic": "建設×AI",
+      "collected_at": "2026-11-29T08:04:21+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/bherbruckx/status/2126425130448335155"
+    }
+  ]
+}
