@@ -1,0 +1,87 @@
+{
+  "date": "2026/11/29",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-11-28T08:00:00+09:00",
+    "to": "2026-11-29T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 4,
+  "items": [
+    {
+      "topic": "建設×AI",
+      "headline": "ノブシテック、ビルメンテナンス業向けAI活用サービス「ビルメンNEXT」提供開始",
+      "summary": "ビルメン会社と共同開発したAIサービスで、チャットでLLMに依頼すると社内メール・スケジュール・作業記録と連携し事務作業を現場で完結できる。点検スケジュール/人員管理・メーター検針アプリを備え、スマホでの現場完結を可能にする。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000001.000194954.html",
+      "source": "PR TIMES（株式会社ノブシテック）",
+      "published_at": "2026-11-28T14:17:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "建設DX",
+        "ビルメンテナンス",
+        "AIエージェント",
+        "LLM",
+        "施工管理"
+      ],
+      "collected_at": "2026-11-29T08:26:23+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "MipMap Link 1.4、Cesium製Gaussian Splatting GLBタイル取り込みでスプラット地形追従に対応",
+      "summary": "ドローン経路計画アプリMipMap Linkの1.4で、Cesium形式のGaussian Splatting GLBタイルをインポートしスプラット地形を飛行計画の参照に利用可能に。Patrol Wayline経路、特定DJI機体対応、ウェイポイント番号表示・可変仮想速度の飛行シミュレーションも追加。一次情報は製品公式ではなくRadiance Fields記事のため未確認扱い。",
+      "url": "https://radiancefields.com/mipmap-link-1-4-uses-gaussian-splats-for-terrain-following",
+      "source": "Radiance Fields",
+      "published_at": "2026-11-28T00:00:00+09:00",
+      "unconfirmed": true,
+      "status": "ga",
+      "tags": [
+        "3DGS",
+        "Gaussian Splatting",
+        "ドローン",
+        "経路計画",
+        "Cesium",
+        "地形",
+        "date-only"
+      ],
+      "collected_at": "2026-11-29T08:26:23+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "GitHub Copilot CLI v1.0.118-2（プレリリース）公開",
+      "summary": "Copilot CLIのプレリリース。Ctrl+R検索でヒットした後にUp/Downキーでプロンプト履歴を移動する際、隠れた候補が適用されない不具合を修正。指定のCopilot Changelogではなくgithub/copilot-cliのReleases由来のため未確認扱い。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "source": "GitHub（github/copilot-cli Releases）",
+      "published_at": "2026-11-28T09:57:00+09:00",
+      "unconfirmed": true,
+      "status": "other",
+      "tags": [
+        "copilot-cli",
+        "bugfix",
+        "pre-release",
+        "borderline",
+        "secondary"
+      ],
+      "collected_at": "2026-11-29T08:26:23+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "GitHub Copilot CLI v1.0.118-1（プレリリース）公開",
+      "summary": "Copilot CLIのプレリリース。enable/disableコマンドを同時実行した際に、異なるMCPサーバーへの変更が保持されない不具合を修正。指定のCopilot Changelogではなくgithub/copilot-cliのReleases由来のため未確認扱い。",
+      "url": "https://github.com/github/copilot-cli/releases",
+      "source": "GitHub（github/copilot-cli Releases）",
+      "published_at": "2026-11-28T08:01:00+09:00",
+      "unconfirmed": true,
+      "status": "other",
+      "tags": [
+        "copilot-cli",
+        "bugfix",
+        "mcp",
+        "pre-release",
+        "borderline",
+        "secondary"
+      ],
+      "collected_at": "2026-11-29T08:26:23+09:00"
+    }
+  ]
+}
