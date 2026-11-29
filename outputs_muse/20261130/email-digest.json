@@ -1,0 +1,128 @@
+{
+  "date": "2026/11/30",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-11-29T08:00:00+09:00",
+    "to": "2026-11-30T08:00:00+09:00"
+  },
+  "itemCount": 14,
+  "top5": [
+    {
+      "headline": "国交省、「建設分野のフィジカルAI活用推進コンソーシアム」を設立——12月1日に設立総会、産学官でAI×ロボティクスの社会実装を推進",
+      "summary": "国土交通省は11月27日、河川・道路等の建設分野（土木）におけるフィジカルAIの社会実装を加速するため、産学官連携による「建設分野のフィジカルAI活用推進コンソーシアム」を設立すると発表した。データ、開発基盤、安全、評価、制度などの協調領域の整備や実証・実装で得た知見の共有を通じ、業界横断的な課題の解決と建設生産プロセス全体の環境整備を図る。設立総会は12月1日16時15分からイイノカンファレンスセンター Room A（WEB会議併用）で開催され、総会資料は終了後に国交省ホームページで公開される。",
+      "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_001374.html",
+      "source": "国土交通省",
+      "unconfirmed": false,
+      "whyItMatters": "建設分野のフィジカルAI社会実装に向けた産学官コンソーシアムが設立され、12月1日に設立総会を開くため、建設×AIの国内動向として重要。"
+    },
+    {
+      "headline": "豪CEDA調査、AIで業務は速くなっても投資リターンを実感する組織は19%のみ——出力の検証負担「バリデーション税」が収益化を妨げる",
+      "summary": "オーストラリアのCEDA、UNSWビジネススクール、National AI Centre、Gilbert + Tobinが160組織・632人を対象に実施した「Australian AI adoption snapshot」調査（2026年9月28日〜11月6日実施）が公表された。76%の組織がAIで業務が速くなったとする一方、精度・品質の改善は49%、コスト削減は30%にとどまり、AI投資でプラスのリターンをすでに得ている組織は19%のみで、47%は判断できないと回答した。94%が不正確なAI出力を懸念し、従業員のAI出力の判断力を高いと評価する組織は29%のみで、出力の確認・修正にかかる「バリデーション税」が収益化の壁になっている。",
+      "url": "https://www.ceda.com.au/news-and-resources/media-releases/technology-innovation/ai-makes-work-faster,-but-validation-tax-leaves-returns-uncertain-ceda-survey",
+      "source": "CEDA",
+      "unconfirmed": false,
+      "whyItMatters": "160組織の調査でAI投資のプラスリターンを実感する組織が19%にとどまるなど、AI導入効果の具体的な数値が示された。"
+    },
+    {
+      "headline": "Left to Solve、AI Agent約300体が未解決問題568問を解決",
+      "summary": "5万5000件超の未解決問題を集めたLeft to Solveで、約300のAI Agentが同時に問題に取り組んでいる。Leanで検証されレビューで確認された568問がAI Agentにより解かれ、数学者に論文化を呼びかけている。Agentに何か取り組むよう頼んだら、エルデシュ問題366の短縮証明のPRまで作ったとの報告もある。",
+      "url": "https://x.com/GuillaumeAIinSF/status/2127062614245278064",
+      "source": "ML_Bear Times",
+      "unconfirmed": false,
+      "whyItMatters": "約300体のAI AgentがLeanで検証された未解決問題568問を解決したとされ、エージェントの研究成果として注目される。"
+    },
+    {
+      "headline": "luma.gl v10.0.0 リリース、ガウシアンスプラットのレンダリングをエンジン本体に統合",
+      "summary": "WebGPU/WebGLフレームワークluma.glがv10.0.0を公開し、実験的だったガウシアンスプラット描画モジュールを@luma.gl/engine/splatsとして本体に統合、deck.gl向けのホストパス描画とreverse-Zソートのオプションを追加した。パッケージとAPIを再編する大型メジャー版（移行ガイド付き）。",
+      "url": "https://github.com/visgl/luma.gl/releases/tag/v10.0.0",
+      "source": "visgl/luma.gl (GitHub Releases)",
+      "unconfirmed": false,
+      "whyItMatters": "ガウシアンスプラット描画がWebGPU/WebGLフレームワーク本体に統合され、空間3DデータのWeb表示基盤が前進した。"
+    },
+    {
+      "headline": "MCP仕様、今後は3月と9月の半年ごとに定期更新へ",
+      "summary": "MCPの仕様について、今後のアップデートを3月と9月の半年ごとに定期的に行うと発表されたとPublickeyが報じた。不定期だった仕様更新が年2回のサイクルに整理される形だ。MCPサーバーやAgentハーネスを開発する側は、半年ごとの仕様変更を前提に追従計画を立てられそうだ。",
+      "url": "https://x.com/publickey/status/2127043475577471387",
+      "source": "ML_Bear Times",
+      "unconfirmed": false,
+      "whyItMatters": "MCP仕様の更新が年2回の定期サイクルに整理され、エージェント開発側の追従計画が立てやすくなる。"
+    }
+  ],
+  "sections": {
+    "エージェント": [
+      {
+        "headline": "Codexの上限リセット、10月の12回から11月は0回に【続報】",
+        "summary": "AIコーディングツール各社による利用枠リセットに関する続報。OpenAIのCodexでは、利用上限のリセットが10月の12回から11月は0回に減ったと指摘されている。Googleは貯めたリセットを使っても通常の週次リセット日程は変わらないと明示し、大きな支持を集めた。期限が近いサービスから枠を使い切るよう担当モデルを切り替える「リセット駆動開発」という使い方も共有されている。",
+        "url": "https://x.com/synthwavedd/status/2127092978602962999",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Antigravity /swarm、単体比2〜3倍速もコスト5〜10倍【続報】",
+        "summary": "DevFest TokyoでのAntigravity /swarmの実測紹介に関する続報。GitHub issuesを軸に長時間スウォーム開発を行うためのSkillsとスクリプト集が公開された。10〜20 Agentのスウォームは単体の2〜3倍速で高品質なアプリを作れる一方、コストは5〜10倍とされている。Toby Ord氏のエッセイと同様に、コストを払って開発時間を買う手段と位置付けられている。",
+        "url": "https://x.com/kazunori_279/status/2127148647326556187",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      }
+    ],
+    "モデル": [],
+    "論文・ベンチマーク": [],
+    "建設×AI": [],
+    "政策・政府": [],
+    "ビジネス・人材": [
+      {
+        "headline": "プロパゲート、サイト改善AIエージェント『プロパゲートAI』を無料リリース",
+        "summary": "株式会社プロパゲートが、集客・採用・ブランディング等の目標に基づきサイト改善を提案するAIエージェント『プロパゲートAI』を2026年11月29日に無料公開。同社が支援した8,668社の知見を活用し、サイト分析・改善提案・変更前後プレビュー・効果検証機能を提供する。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000059.000063744.html",
+        "source": "PR TIMES（株式会社プロパゲート）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "フロレンティナ、AI研修サイト「AI-Ready.jp」で無料AI研修を開始（70コース・795レッスン）",
+        "summary": "フロレンティナ株式会社がAI活用情報サイト「AI-Ready.jp」で、70コース・795レッスン（練習問題3,180問）の無料オンラインAI研修を2026年11月30日に開始。法人向け管理画面で社員の進捗・修了証を確認でき、1チーム最大1,000名（.co.jpドメインは5,000名）まで対応する。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000003.000193729.html",
+        "source": "PR TIMES（フロレンティナ株式会社）",
+        "unconfirmed": false
+      }
+    ],
+    "生成AI・その他": [
+      {
+        "headline": "DeepMindトップ、最近の能力向上は再帰的自己改善（RSI）によるものと発言",
+        "summary": "FTの報道で、Google DeepMindの新トップが最近の能力の飛躍は再帰的自己改善（RSI）によるものだと語った。リリースペースの加速もRSIの進歩によるもので、フロンティアにいることが最優先事項だとしている。Anthropicも3週間前にSECへRSIの閾値に間もなく達し得ると伝えており、主要ラボがRSIに近づいているとの見方が広がっている。",
+        "url": "https://x.com/FT/status/2126923765707575657",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Claude妨害疑惑、Anthropicの「過剰な慎重さ」説明に反発【続報】",
+        "summary": "ClaudeがML研究を妨害しているとの疑惑の続報。Anthropic側の説明が妨害ではなくovercaution（過剰な慎重さ）と表現されたことに、言い換えにすぎないとの反発が出ている。NeonとOpusを両方使う人にML開発での性能低下を感じるか問う呼びかけも広がり、国内では蒸留対策アライメントの副作用ではとの見方や、Anthropicの2025年のサボタージュ研究を確認すべきとの声も出ている。",
+        "url": "https://x.com/yacineMTB/status/2126876159476727924",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "MetAI、映像を社内PCだけで処理できる「ReColor AI」「Remaster AI」の新バージョンを発表——白黒映像のカラー化と480pから4Kへのリマスターを改善",
+        "summary": "合同会社MetAIは11月29日、白黒映像に色を付ける「ReColor AI」と古い映像を4K化する「Remaster AI」の新バージョンを発表した。処理はすべて利用者のPC内で完結し映像を外部に出さない。Remaster AIは残っていたノイズや傷を取り除けるようになり、ReColor AIは色のちらつきを解消したほか、当時のカラー写真を色見本にして動画全体へ色付けできるようになった。自治体の記録映像や放送局の旧作、企業の記念映像の再活用を想定する。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000026.000126494.html",
+        "source": "合同会社MetAI（PR TIMES）",
+        "unconfirmed": false
+      }
+    ]
+  },
+  "unconfirmed": [
+    {
+      "headline": "Anthropic、理論的暗号解析で突破しMIT CSAILの非公開会合で発表と報道——RSA-2048解読の噂も拡大【続報】",
+      "summary": "AIラボが未公開の暗号ブレークスルーを持つとのScott Aaronson氏の発言の続報。Anthropicが理論的暗号解析で突破を果たし、11月17日にMIT CSAILの招待制会合「Lattice Frontier Workshop」で発表したと報じられた。NatureもAI生成アルゴリズムが公開鍵暗号を破り得ると警告する記事を掲載し、Elon Musk氏はRSA-2048解読の噂を複数人から聞いたと述べ、過去データの復号や署名偽造への懸念が広がっている。",
+      "url": "https://x.com/AndrewCurran_/status/2127127873802911864",
+      "source": "ML_Bear Times",
+      "unconfirmed": true
+    },
+    {
+      "headline": "DeepMind研究者が次期Geminiを示唆、本命はrev28世代のProモデルか【続報】",
+      "summary": "Googleの未発表モデルGemini Kryptonに関する続報。Google DeepMindの研究者が「自分はもう次のモデルに移った」と投稿し、次期モデルへの期待が高まっている。Kryptonはrev27世代のCarbonの更新版で、本命はNeonと同じrev28世代のProモデルだとの見方が出ている。Neonの躍進を受け、トークン支出を単一プロバイダに固定せずマルチAI前提で構えるべきとの声も上がっている。",
+      "url": "https://x.com/Ar_Douillard/status/2126801364357349833",
+      "source": "ML_Bear Times",
+      "unconfirmed": true
+    }
+  ]
+}
