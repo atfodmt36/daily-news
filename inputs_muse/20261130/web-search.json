@@ -1,0 +1,24 @@
+{
+  "date": "2026/11/30",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-11-29T08:00:00+09:00",
+    "to": "2026-11-30T08:00:00+09:00"
+  },
+  "source": "web-search",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "MetAI、映像を社内PCだけで処理できる「ReColor AI」「Remaster AI」の新バージョンを発表——白黒映像のカラー化と480pから4Kへのリマスターを改善",
+      "summary": "合同会社MetAIは11月29日、白黒映像に色を付ける「ReColor AI」と古い映像を4K化する「Remaster AI」の新バージョンを発表した。処理はすべて利用者のPC内で完結し映像を外部に出さない。Remaster AIは残っていたノイズや傷を取り除けるようになり、ReColor AIは色のちらつきを解消したほか、当時のカラー写真を色見本にして動画全体へ色付けできるようになった。自治体の記録映像や放送局の旧作、企業の記念映像の再活用を想定する。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000026.000126494.html",
+      "source": "合同会社MetAI（PR TIMES）",
+      "topic": "映像生成・動画AI",
+      "collected_at": "2026-11-29T13:13:38+09:00",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "queued_at": "2026-11-29T13:13:38+09:00"
+    }
+  ]
+}
