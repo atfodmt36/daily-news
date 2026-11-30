@@ -1,0 +1,142 @@
+{
+  "date": "2026/12/01",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-11-30T08:00:00+09:00",
+    "to": "2026-12-01T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 13,
+  "items": [
+    {
+      "headline": "イビデン、AI向け基板で岐阜に約2兆円の4棟新設計画",
+      "summary": "ICパッケージ基板大手のイビデンが、AIチップ需要に対応するため2030年以降に岐阜県で4棟の新工場を建設し、総額約2兆円を見込む計画を示した。事実上のNVIDIA向けとされる大野事業場への追加投資も開示された。保守的な日本メーカーの大型増強は、顧客が2030年以降の需要を示した表れとされ、TPUやTrainium、CoPoS向け基板需要への備えとの見方も出ている。",
+      "url": "https://x.com/jukan05/status/2127271209138352194",
+      "source": "ML_Bear Times",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/jukan05/status/2127271209138352194"
+    },
+    {
+      "headline": "Googleアカウント停止騒動、Pichai氏がAntigravity無関係と説明",
+      "summary": "Antigravity利用が原因と噂されたGoogleアカウント停止について、Sundar Pichai氏が自ら説明した。停止は自動のアカウントセキュリティシグナルによるもので、Antigravity利用は原因ではなかったという。Googleも停止の運用について公式に解説し、この領域全体の改善を検討中としており、CEO自ら対応した点にも注目が集まっている。",
+      "url": "https://x.com/sundarpichai/status/2127253022636130380",
+      "source": "ML_Bear Times",
+      "topic": "生成AI・その他",
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/sundarpichai/status/2127253022636130380"
+    },
+    {
+      "headline": "Gemini 4 Neon、嘘をつかないと信頼集める一方テンション過多との声【続報】",
+      "summary": "Gemini 4 Neonの使用感に関する続報。他モデルは嘘をつくがNeonは信頼でき、指示を実行したか聞き返す必要がないとの声が支持を集めている。一方で「YES!!!」のように回答が過剰に興奮気味だとの指摘も出ている。支給クレジットを消費してまで使い続けるほどの中毒性を語る声もあり、評価の高さがうかがえる。",
+      "url": "https://x.com/yacineMTB/status/2127183044511400308",
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/yacineMTB/status/2127183044511400308"
+    },
+    {
+      "headline": "LLMによるRSA解読の噂、Moxie氏は懐疑的【続報】",
+      "summary": "フロンティアAIラボがRSA-2048を破ったとの噂に関する続報。Signal創設者のMoxie Marlinspike氏は、最近の数学分野での進展や様々な噂を踏まえても、LLMがRSAを破ったなら驚くとの見解を示し、懐疑的な立場を取った。一方で念のためRSAのSSH鍵をEd25519へ替え、TLS 1.3でECDSA証明書を優先するなどの備えも共有されている。",
+      "url": "https://x.com/moxie/status/2127124315019903338",
+      "source": "ML_Bear Times",
+      "topic": "AIセキュリティ",
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "unconfirmed": true,
+      "x_url": "https://x.com/moxie/status/2127124315019903338"
+    },
+    {
+      "headline": "Anthropic、韓国GSの1.2GWデータセンター入居を協議と報道【未確認】",
+      "summary": "Anthropicが韓国GS Groupが開発するアジア最大級のデータセンターへの入居を協議していると韓国メディアが報じた。施設は2029年に1.2GW、その後2.4GWへ倍増する計画とされる。同社の11月ARRが予想を上回っているとの噂も重なり、設備投資の加速や次期モデルへの期待が出ている。一次確認が取れていないため未確認として扱う。",
+      "url": "https://x.com/jukan05/status/2127300505143763248",
+      "source": "ML_Bear Times",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "unconfirmed": true,
+      "x_url": "https://x.com/jukan05/status/2127300505143763248"
+    },
+    {
+      "headline": "GPT-6.2 Astra、怠惰との批判と撮影地特定22/24正解【続報】",
+      "summary": "GPT-6.2 AstraとSolの公開後の評価に関する続報。Astraは重要な数学・物理の問題を解く一方、素朴なAgentループでは大きく後れを取るとの指摘があり、計算資源を節約するために意図的に怠惰にされたのではないかとの批判も上がっている。別の検証では、写真から撮影地を特定する自作ベンチマークで24問中22問に正解したと報告された。",
+      "url": "https://x.com/bindureddy/status/2127240823934718121",
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/bindureddy/status/2127240823934718121"
+    },
+    {
+      "headline": "Axiom、ERHの条件付き証明などLean形式化2件を公開",
+      "summary": "Axiomが2つの数学的成果をLeanで証明し、リポジトリを公開した。総実体とCM体に対する拡張リーマン予想と、Weil予想を用いた一般化Ramanujan–Petersson予想への新たな道筋で、いずれもApache 2.0。ただしERHの証明は引用した3つの定理を公理として入れた条件付きのもので、解説動画やブログは今後公開予定としている。",
+      "url": "https://x.com/axiommathai/status/2127116318730235913",
+      "source": "ML_Bear Times",
+      "topic": "論文・研究",
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/axiommathai/status/2127116318730235913"
+    },
+    {
+      "headline": "China Telecomの言語モデルXing4、Ascend 910C向けに層削減の設計",
+      "summary": "China TelecomがHuawei Ascend 910Cの特性に合わせた大規模言語モデルXing4を開発したと紹介された。強い行列演算器と弱いHBMに合わせて、レイヤー数を減らしFFNを太くする設計を採っている。中国モデルがフロンティアから後退したのは計算資源の問題でモデル設計ではないとの見方もあり、ハード制約に合わせた設計が潮流になりそうだ。",
+      "url": "https://x.com/paurooteri/status/2127164966520402113",
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/paurooteri/status/2127164966520402113"
+    },
+    {
+      "headline": "Google ColabのGPU枯渇、UltraでもA100やH100が取れず",
+      "summary": "Google ColabでGPUインスタンスが取れない状況が報告されている。Google AI Ultra契約者でもG4（RTX6000 Pro）、A100 80GB、H100のいずれも30分間ほぼ1分おきの確認で確保できなかったという。優先権のあるUltraでこの状況ならPro利用者はさらに厳しいとみられ、Colabで実験する人は計画に注意が必要だ。",
+      "url": "https://x.com/_ryu15_/status/2127189650074972415",
+      "source": "ML_Bear Times",
+      "topic": "生成AI・その他",
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/_ryu15_/status/2127189650074972415"
+    },
+    {
+      "headline": "MS論文、LLM審査員は長いリストや形式的な口調に騙される",
+      "summary": "Microsoftの新しい論文が、LLMを評価者に使う際のバイアスを報告した。人間が却下した回答でも、長いリストや形式的な口調に書き換えるとLLM審査員はそちらを支持しがちだという。評価や学習でLLM-as-a-judgeを使うチームは、人間の好みと乖離する点を考慮したバイアス検証が必要になる。",
+      "url": "https://x.com/rohanpaul_ai/status/2127251277658882215",
+      "source": "ML_Bear Times",
+      "topic": "論文・ベンチマーク",
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/rohanpaul_ai/status/2127251277658882215"
+    },
+    {
+      "headline": "AIでユーザー役を演じるテスト、モデル変更で合格率が十数pt変動",
+      "summary": "AIにユーザー役を演じさせ何百回も会話させてアプリをテストする手法の信頼性の問題が紹介された。ユーザー役のモデルを替えるだけで、合格率が十数ポイント動くことがあるという。AIアプリの評価をシミュレーションに頼る開発者にとって、解決策を考える記事として参考になる。",
+      "url": "https://x.com/ai_database/status/2127175785190498733",
+      "source": "ML_Bear Times",
+      "topic": "評価",
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ai_database/status/2127175785190498733"
+    },
+    {
+      "headline": "Redis Context Gateway、Agentのツール定義肥大化に対処",
+      "summary": "RedisがAI向け機能群Redis Irisの一つとしてContext Gatewayを紹介した。Agentは1つのツールしか要らない質問でも、毎回のモデル呼び出しで数百KBのツール定義を受け取ることがあり、このオーバーヘッドはAgentループ全体で繰り返される。必要なツールに絞る仕組みとして注目される。",
+      "url": "https://x.com/_avichawla/status/2127310036338934033",
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/_avichawla/status/2127310036338934033"
+    },
+    {
+      "headline": "独自ハーネスを捨てpstackに全乗り、週178 PRとほぼ倍増",
+      "summary": "独自の開発ハーネスをすべて捨ててpstackに全面移行した結果が共有された。移行後の週のマージPR数は178件で、前々週のほぼ倍になったという。主にコードベース改善のリファクタリングが中心で、機能開発での効果は今後としつつも快適だと評価している。",
+      "url": "https://x.com/techtalkjp/status/2127275340397715619",
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/techtalkjp/status/2127275340397715619"
+    }
+  ]
+}
