@@ -1,0 +1,718 @@
+{
+  "date": "2026/12/01",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-11-30T08:00:00+09:00",
+    "to": "2026-12-01T08:00:00+09:00"
+  },
+  "itemCount": 43,
+  "items": [
+    {
+      "headline": "Microsoftが「What's New in Microsoft Copilot | November 2026」月次まとめを公開",
+      "summary": "Copilotアプリ内でのOfficeファイル作成・編集、Notebooks+から進化したCopilot Workspaces、複数AIモデルを並行利用するCopilot Cowork、PowerPointのBrand Kit強化、Teams通話のインテリジェント委任、管理者向けのInsights Agent(エージェント導入状況を自然言語で分析)やLearning Agentなど、11月の新機能を総括。",
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395",
+      "otherUrls": [
+        "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+      ],
+      "source": "Microsoft Copilot Blog (Microsoft Tech Community)",
+      "topic": "Microsoft 365 Copilot",
+      "section": "エージェント",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-01T08:27:40+09:00",
+      "published_at": "2026-11-30T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Claude Sonnet 4.5 を提供終了し、Opus 4.8 の Fast モードも廃止（API）",
+      "summary": "モデルID `claude-sonnet-4-5-20250929` と `claude-sonnet-4-5` がリタイアされ該当APIリクエストはエラーを返すようになった（Sonnet 5.5への移行を推奨）。あわせてOpus 4.8の`speed:\"fast\"`指定も廃止され（Opus自体はspeedを外せば継続利用可、fast継続にはOpus 5.5へ移行が必要）、fastを使うManaged Agentsは設定更新が必要。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "otherUrls": [],
+      "source": "platform.claude.com",
+      "topic": "Claude",
+      "section": "モデル",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-01T08:27:40+09:00",
+      "published_at": "2026-11-30T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Claude Code v2.1.333 リリース（REVIEW.md対応・エージェント個別停止・Mod API拡張）",
+      "summary": "`/code-review`がローカルレビューでroot REVIEW.mdに従えるようになり、ワークフロー実行中に1つのサブエージェントだけを停止可能に。Mod/Plugin APIを大幅拡張（`$.model.stream`/`$.session.load`/`$.http.stream`等）し、Artifactのアセットアップロード上限を20→32 MiBに拡大、Linuxのメモリ肥大化やHTTP MCPサーバのハング等を修正。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "otherUrls": [
+        "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
+      ],
+      "source": "github.com/anthropics/claude-code",
+      "topic": "Claude Code",
+      "section": "エージェント",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-01T08:27:40+09:00",
+      "published_at": "2026-11-30T22:30:49+00:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "OpenAI、超知能の賢さに段階的な上限を設ける2原則を提案——AIの制御を人間に残す共有安全基準の出発点",
+      "summary": "OpenAIとSam Altman氏が、超知能が人間に比べてどこまで賢くなれるかに上限を設けるべきだと提案した。上限は安全対策への信頼と人間の能力向上に応じて段階的に引き上げるという。人間が未来の主導権を保つための共有AI安全基準の出発点として掲げられたが、政府の役割や強制力には触れていないと指摘されている。",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "otherUrls": [
+        "https://x.com/sama/status/2127475421830852976"
+      ],
+      "source": "openai.com/news",
+      "topic": "ChatGPT",
+      "section": "政策・政府",
+      "collectedFrom": [
+        "claude-code",
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-01T08:27:40+09:00",
+      "published_at": "2026-11-30T09:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Netomi、OpenAIの最先端モデルでエンタープライズ向けエージェンティックWebを実現",
+      "summary": "NetomiのAgentic Digital Experience StudioがOpenAIの最先端モデルを活用し、各顧客の探索に合わせてブランドのデジタル体験を動的に形成する事例を公開。企業向けエージェント活用のカスタマーストーリー。",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "otherUrls": [],
+      "source": "openai.com/news",
+      "topic": "ChatGPT",
+      "section": "エージェント",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-01T08:27:40+09:00",
+      "published_at": "2026-11-30T17:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "ETOILE、自社開発の経理AI等で月約50時間の業務削減を実現と発表",
+      "summary": "株式会社ETOILEは自社開発AIアプリ導入で月約50時間を削減。経理AIでは請求書・支払通知書の作成を1件平均20分から5分へ短縮（月約40件で約10時間削減）、転職支援KPIアプリでチーム全体で1日約2時間削減とする。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000012.000183129.html",
+      "otherUrls": [],
+      "source": "株式会社ETOILE (PR TIMES)",
+      "topic": "AIビジネス",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-01T08:27:40+09:00",
+      "published_at": "2026-11-30T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Intentia、メーカー・卸売業向けAIエージェントで受注処理時間を平均77%削減と発表",
+      "summary": "Intentia株式会社はFAX注文の自動化と営業支援を行う生成AI製品『Intentia AI』を発表。先行導入2社で導入1か月後に受注処理時間が平均77%減、営業事務作業が1人あたり週8時間減とする。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000004.000191692.html",
+      "otherUrls": [],
+      "source": "Intentia株式会社 (PR TIMES)",
+      "topic": "AIビジネス",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-01T08:27:40+09:00",
+      "published_at": "2026-11-30T08:50:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "リバスタ、「Buildee 電子KY」にAIで危険予知の内容と対策を自動生成する新機能（β版）",
+      "summary": "建設現場施工管理サービス「Buildee 電子KY」に、当日の作業内容や現場状況からAIが複数の危険ポイントと対策候補を提示する新機能のβ版を開発したと発表。電子KY機能は試行開始から約半年で契約企業が50社に達したとされる。",
+      "url": "https://built.itmedia.co.jp/bt/articles/2611/30/news062.html",
+      "otherUrls": [],
+      "source": "BUILT（ITmedia）／リバスタ",
+      "topic": "建設×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-01T08:27:40+09:00",
+      "published_at": "2026-11-30T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "コアコンセプト・テクノロジー、BIM×Salesforce×AIで施主要望の反映漏れを設計段階からチェック",
+      "summary": "Salesforce「Agentforce」で議事録から施主要望を抽出・判定可能形式に変換し、建物の3D設計データ（可視化はOrizuru 3D）と自動照合してOK/NGを3Dモデル上に表示、修正タスクを自動生成する仕組みを発表（約5分のデモ動画を公開）。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000025.000177686.html",
+      "otherUrls": [],
+      "source": "PR TIMES／コアコンセプト・テクノロジー",
+      "topic": "建設×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-01T08:27:40+09:00",
+      "published_at": "2026-11-30T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "コンクルーAI、図面からAIが数量を拾う「コンクルーAI 図面積算」をJAPAN BUILD TOKYO 2026で初公開",
+      "summary": "JAPAN BUILD TOKYO 2026「第6回建設DX展」に出展し、図面からAIが自動で数量を拾う積算機能「コンクルーAI 図面積算」を初公開すると発表。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000019.000171982.html",
+      "otherUrls": [],
+      "source": "PR TIMES／コンクルーAI",
+      "topic": "建設×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-01T08:27:40+09:00",
+      "published_at": "2026-11-30T00:00:00+09:00",
+      "unconfirmed": true,
+      "alreadySentInEarlierEmail": true
+    },
+    {
+      "headline": "Tencent、プロ向け3Dアセット生成モデル「Hy3D 3.6」を発表",
+      "summary": "ジオメトリ・テクスチャ・マテリアルを3Dアセットから直接学習するネイティブ3D生成モデル「Hy3D 3.6」を発表。高ポリゴン形状とPBRテクスチャ生成を強化し、Tencent Cloud TokenHub経由のAPIで提供（Hy3Dファミリーは累計653万ダウンロード、本バージョンはAPI提供でオープンウェイトではない）。",
+      "url": "https://www.prnewswire.com/news-releases/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation-302952420.html",
+      "otherUrls": [],
+      "source": "PR Newswire／Tencent",
+      "topic": "3Dモデル×AI",
+      "section": "モデル",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-01T08:27:40+09:00",
+      "published_at": "2026-11-30T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "GitHub CopilotでClaude Opus 4.8 (fast)を廃止（deprecated）",
+      "summary": "2026年11月30日付でClaude Opus 4.8 (fast)がCopilot Chat・インライン編集・ask/agentモード・コード補完など全Copilot機能から廃止され、モデルピッカーから削除された。Anthropicの当該モデルのアクセス終了に伴うもので、代替として最新のClaude Opusモデルが推奨される。",
+      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "otherUrls": [
+        "https://github.blog/changelog/label/copilot/feed/"
+      ],
+      "source": "GitHub Changelog",
+      "topic": "GitHub Copilot",
+      "section": "エージェント",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-01T08:27:40+09:00",
+      "published_at": "2026-11-30T21:12:27+00:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "イビデン、AI向け基板で岐阜に約2兆円の4棟新設計画",
+      "summary": "ICパッケージ基板大手のイビデンが、AIチップ需要に対応するため2030年以降に岐阜県で4棟の新工場を建設し、総額約2兆円を見込む計画を示した。事実上のNVIDIA向けとされる大野事業場への追加投資も開示された。保守的な日本メーカーの大型増強は、顧客が2030年以降の需要を示した表れとされ、TPUやTrainium、CoPoS向け基板需要への備えとの見方も出ている。",
+      "url": "https://x.com/jukan05/status/2127271209138352194",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "ビジネス・人材",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Googleアカウント停止騒動、Pichai氏がAntigravity無関係と説明",
+      "summary": "Antigravity利用が原因と噂されたGoogleアカウント停止について、Sundar Pichai氏が自ら説明した。停止は自動のアカウントセキュリティシグナルによるもので、Antigravity利用は原因ではなかったという。Googleも停止の運用について公式に解説し、この領域全体の改善を検討中としており、CEO自ら対応した点にも注目が集まっている。",
+      "url": "https://x.com/sundarpichai/status/2127253022636130380",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "生成AI・その他",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Gemini 4 Neon、嘘をつかないと信頼集める一方テンション過多との声【続報】",
+      "summary": "Gemini 4 Neonの使用感に関する続報。他モデルは嘘をつくがNeonは信頼でき、指示を実行したか聞き返す必要がないとの声が支持を集めている。一方で「YES!!!」のように回答が過剰に興奮気味だとの指摘も出ている。支給クレジットを消費してまで使い続けるほどの中毒性を語る声もあり、評価の高さがうかがえる。",
+      "url": "https://x.com/yacineMTB/status/2127183044511400308",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "LLMによるRSA解読の噂、Moxie氏は懐疑的【続報】",
+      "summary": "フロンティアAIラボがRSA-2048を破ったとの噂に関する続報。Signal創設者のMoxie Marlinspike氏は、最近の数学分野での進展や様々な噂を踏まえても、LLMがRSAを破ったなら驚くとの見解を示し、懐疑的な立場を取った。一方で念のためRSAのSSH鍵をEd25519へ替え、TLS 1.3でECDSA証明書を優先するなどの備えも共有されている。",
+      "url": "https://x.com/moxie/status/2127124315019903338",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "AIセキュリティ",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "published_at": "",
+      "unconfirmed": true,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Anthropic、韓国GSの1.2GWデータセンター入居を協議と報道【未確認】",
+      "summary": "Anthropicが韓国GS Groupが開発するアジア最大級のデータセンターへの入居を協議していると韓国メディアが報じた。施設は2029年に1.2GW、その後2.4GWへ倍増する計画とされる。同社の11月ARRが予想を上回っているとの噂も重なり、設備投資の加速や次期モデルへの期待が出ている。一次確認が取れていないため未確認として扱う。",
+      "url": "https://x.com/jukan05/status/2127300505143763248",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "ビジネス・人材",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "published_at": "",
+      "unconfirmed": true,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "GPT-6.2 Astra、怠惰との批判と撮影地特定22/24正解【続報】",
+      "summary": "GPT-6.2 AstraとSolの公開後の評価に関する続報。Astraは重要な数学・物理の問題を解く一方、素朴なAgentループでは大きく後れを取るとの指摘があり、計算資源を節約するために意図的に怠惰にされたのではないかとの批判も上がっている。別の検証では、写真から撮影地を特定する自作ベンチマークで24問中22問に正解したと報告された。",
+      "url": "https://x.com/bindureddy/status/2127240823934718121",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Axiom、ERHの条件付き証明などLean形式化2件を公開",
+      "summary": "Axiomが2つの数学的成果をLeanで証明し、リポジトリを公開した。総実体とCM体に対する拡張リーマン予想と、Weil予想を用いた一般化Ramanujan–Petersson予想への新たな道筋で、いずれもApache 2.0。ただしERHの証明は引用した3つの定理を公理として入れた条件付きのもので、解説動画やブログは今後公開予定としている。",
+      "url": "https://x.com/axiommathai/status/2127116318730235913",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "論文・研究",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "China Telecomの言語モデルXing4、Ascend 910C向けに層削減の設計",
+      "summary": "China TelecomがHuawei Ascend 910Cの特性に合わせた大規模言語モデルXing4を開発したと紹介された。強い行列演算器と弱いHBMに合わせて、レイヤー数を減らしFFNを太くする設計を採っている。中国モデルがフロンティアから後退したのは計算資源の問題でモデル設計ではないとの見方もあり、ハード制約に合わせた設計が潮流になりそうだ。",
+      "url": "https://x.com/paurooteri/status/2127164966520402113",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Google ColabのGPU枯渇、UltraでもA100やH100が取れず",
+      "summary": "Google ColabでGPUインスタンスが取れない状況が報告されている。Google AI Ultra契約者でもG4（RTX6000 Pro）、A100 80GB、H100のいずれも30分間ほぼ1分おきの確認で確保できなかったという。優先権のあるUltraでこの状況ならPro利用者はさらに厳しいとみられ、Colabで実験する人は計画に注意が必要だ。",
+      "url": "https://x.com/_ryu15_/status/2127189650074972415",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "生成AI・その他",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "MS論文、LLM審査員は長いリストや形式的な口調に騙される",
+      "summary": "Microsoftの新しい論文が、LLMを評価者に使う際のバイアスを報告した。人間が却下した回答でも、長いリストや形式的な口調に書き換えるとLLM審査員はそちらを支持しがちだという。評価や学習でLLM-as-a-judgeを使うチームは、人間の好みと乖離する点を考慮したバイアス検証が必要になる。",
+      "url": "https://x.com/rohanpaul_ai/status/2127251277658882215",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "論文・ベンチマーク",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "AIでユーザー役を演じるテスト、モデル変更で合格率が十数pt変動",
+      "summary": "AIにユーザー役を演じさせ何百回も会話させてアプリをテストする手法の信頼性の問題が紹介された。ユーザー役のモデルを替えるだけで、合格率が十数ポイント動くことがあるという。AIアプリの評価をシミュレーションに頼る開発者にとって、解決策を考える記事として参考になる。",
+      "url": "https://x.com/ai_database/status/2127175785190498733",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "評価",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Redis Context Gateway、Agentのツール定義肥大化に対処",
+      "summary": "RedisがAI向け機能群Redis Irisの一つとしてContext Gatewayを紹介した。Agentは1つのツールしか要らない質問でも、毎回のモデル呼び出しで数百KBのツール定義を受け取ることがあり、このオーバーヘッドはAgentループ全体で繰り返される。必要なツールに絞る仕組みとして注目される。",
+      "url": "https://x.com/_avichawla/status/2127310036338934033",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "独自ハーネスを捨てpstackに全乗り、週178 PRとほぼ倍増",
+      "summary": "独自の開発ハーネスをすべて捨ててpstackに全面移行した結果が共有された。移行後の週のマージPR数は178件で、前々週のほぼ倍になったという。主にコードベース改善のリファクタリングが中心で、機能開発での効果は今後としつつも快適だと評価している。",
+      "url": "https://x.com/techtalkjp/status/2127275340397715619",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-11-30T19:33:55+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Anthropic、次期モデルの事前学習を6週間以上延期し安全性優先を表明",
+      "summary": "AnthropicのDario Amodei氏が、次期フロンティアモデルの事前学習開始を少なくとも6週間延期し、11月予定から1月へずらしたと明らかにした。モデル重みのセキュリティとアライメント向上が目的。同時公開のエッセイでは再帰的自己改善への速度制限や政府による開発停止権限を含むAI法制の5原則を提案し、1000人超の研究者から安全性の誓約を弱めているとの批判声明も出ている。",
+      "url": "https://x.com/DarioAmodei/status/2127395811915145423",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "政府・政策",
+      "section": "政策・政府",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Anthropicの暗号論文、格子への量子アルゴリズムと判明か【続報・未確認】",
+      "summary": "Anthropicの暗号解析突破に関する続報。事前に公開された論文題のハッシュが「整数格子と小ランクのモジュール格子への準多項式量子アルゴリズム」という題と一致したとの指摘が複数出た。ReutersもAnthropicが耐量子暗号の安全性に関する発表を計画していると報道。対象はML-KEMやML-DSAが使う格子だが、実用上の影響はないとの見方がある一方、耐量子を謳う暗号資産への打撃を懸念する声もある。",
+      "url": "https://x.com/kimmonismus/status/2127407449070002565",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "AIセキュリティ",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "published_at": "",
+      "unconfirmed": true,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Google、OpenRouter支出額でAnthropic超え、Gemini 4 Neonが牽引【続報】",
+      "summary": "OpenRouterで2026年に入り初めてGoogleモデルへの支出額がAnthropicを上回り、支出総額でもトップになった。Gemini 4 Neonは公開12日で週間利用が524%増の3.15Tトークンに達し、ソフトウェア実装用途で2位に入っている。お試し利用が多いとの見方もある一方、Anthropic優位という集団思考を見直すべきとの声も出ている。",
+      "url": "https://x.com/OpenRouter/status/2127441848339988867",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Grok Build正式移行、ゼロからの書き直しで3〜10倍高速化【続報】",
+      "summary": "Cursorが最新版で正式にGrok Buildへ移行した。ゼロからの書き直しで3〜10倍高速化しメモリ使用量も減ったという。チャットやモデルは引き継がれ、大規模作業向けのProjectsが加わり、APIもGrok APIに改名された。一方でGrokブランドはエンタープライズ向きでないと疑問視する声も出ている。",
+      "url": "https://x.com/build/status/2127470300136964424",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "AWS、AIネイティブなQuick Docs/Sheets/Slidesを発表",
+      "summary": "AWSがAgent型AIワークスペースAWS Quickに、AI搭載の生産性アプリ群Quick Docs、Quick Sheets、Quick Slidesを追加した。人間とAI Agentが共同作業する前提で設計され、Agentが能動的に文書を更新できる。MicrosoftとGoogleの新たな競合として注目されている。",
+      "url": "https://x.com/publickey/status/2127415306440392901",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "生成AI・その他",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Belfort、暗号化したまま推論するLLM「Bel-0」を公開",
+      "summary": "ベルギーのスタートアップBelfortが、初のエンドツーエンド暗号化LLMとするBel-0の研究プレビューを公開した。プロンプトは端末上で暗号化され、モデルが処理する間もプロンプトと回答は暗号化されたままになる。運営者でもデータを読めない暗号化はAIプライバシーの最上位段階だとして、本格的な取り組みを評価する声が出ている。",
+      "url": "https://x.com/laurensdp/status/2127403163921899857",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Lightsage公開、コーディングAgentが開発ツール上で44%失敗と判明",
+      "summary": "Lightsageが、開発者ツール上でコーディングAgentがどこで失敗するかを可視化するサービスを公開した。71,746回の実行を検証したところ44%が失敗しており、詰まる箇所と具体的な修正案を提示する。次のユーザーは人間ではないとして、Agentに使われる前提での信頼性監視が重要になるとの評価が出ている。",
+      "url": "https://x.com/jun_liang_sf/status/2127447568242147655",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Agent Swarmの4要素を解説、並列Agentでテスト時計算を拡張",
+      "summary": "Agent Swarmとサブエージェントの違いを解説する投稿が関連論文とともに共有された。Swarmは1つの目標に並列で取り組み、コーディネータ、隔離ワーカー、共有掲示板、独立した検証者で構成されるとする。論文はテスト時計算が並列Agentでよりスケールすると主張し、蟻の痕跡協調に着想を得たAlike Labsも資金調達している。",
+      "url": "https://x.com/_philschmid/status/2127436989637251123",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "NVIDIA先端GPUの複数年レンタル価格が数週間で30〜40%下落【続報】",
+      "summary": "The Informationによると、NVIDIAの最先端サーバーチップの複数年契約レンタル価格が数週間で30〜40%下落した。推論プロバイダ幹部は、下落が続けばハードウェア購入で多額の借入をしたクラウド事業者を圧迫し得ると証言。需要は無尽蔵との前提が揺らぐ一方、NeocloudがGPU入手に顧客リスト提出を求められる実態も報じられている。",
+      "url": "https://x.com/theinformation/status/2127470252443234349",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "ビジネス・人材",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Gemini APIリファレンスもAI Studioに集約、llms.txt対応【続報】",
+      "summary": "Gemini APIドキュメントのGoogle AI Studioへの統合に関する続報。ガイドに加え完全なAPIリファレンスとOpenAPI仕様もAI Studioに集約され、全ドキュメントが一か所にまとまった。全ページでllms.txtと.md形式が提供され、Agentからのアクセスには自動でMarkdownを返してトークンコストを抑える。コーディングAgentに最新仕様を読ませる開発者にとって使い勝手の良い構成になっている。",
+      "url": "https://x.com/GoogleAIStudio/status/2127481942493037009",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "生成AI・その他",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Kaggle、1プロンプトで3Dレースゲームを作らせるモデル比較企画",
+      "summary": "Kaggleが、フロンティアモデルに単一プロンプトだけで3Dレースゲームを作らせる比較企画を公開した。Swarmの多用やレンダリングライブラリなしでゼロショット生成させ、2つのゲームを並べて走らせて優劣を判定する。車の物理挙動などが評価観点に挙げられ、ユーザー投票型でモデルのコード生成力を比べられる。",
+      "url": "https://x.com/kaggle/status/2127524801614954666",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "評価",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Alibaba Qwenチーム、音声判断モデル「Qwen-Audio-Jev」のコードと重みを公開【未確認】",
+      "summary": "AlibabaのQwenAudioチームが11月29日、音声を聞いてテキスト生成ではなく選択・真偽確率・スコアを1パスで返す音声判断モデル「Qwen-Audio-Jev」のコード、デモ、重みを公開したと複数メディアが報じた。BaseはQwen3.5-35B-A3B基盤、TinyはQwen3.5-0.8B基盤で160msストリーミングに対応し、MMAU 79.23、VoxCeleb1-O 94.20をうたう。コードはMITライセンスだが、重みは個人名義のHugging Faceアカウントで配布され商用利用不可のライセンスと報じられており、公式アカウントでの確認が取れていないため未確認として扱う。",
+      "url": "https://www.aiaffairs.com/technology/alibaba-qwen-audio-jev-code-weights-release/",
+      "otherUrls": [],
+      "source": "AI Affairs（Pandaily報道）",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "section": "モデル",
+      "collectedFrom": [
+        "web-search"
+      ],
+      "collected_at": "2026-11-30T17:16:30+09:00",
+      "published_at": "",
+      "unconfirmed": true,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Foonz調査、AI問い合わせ対応は約8割が業務に定着も「連携の断絶」が課題",
+      "summary": "Foonzが2026年11月30日、AI問い合わせ対応システムを導入・運用する企業の担当者・責任者を対象とした調査結果を発表した。約8割が業務フローに「定着している」と回答し、AIの役割は一次受付・振り分けが48.5％で最多、効果は有人オペレーターの負担軽減46.8％が首位。一方で47.6％が「AIで完結できない問い合わせが多く有人対応の負担が残っている」を課題に挙げ、AIから有人への転送時に履歴・顧客情報が共有されないケースが27.8％に上るなど、連携の断絶が浮き彫りになった。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000028.000069749.html",
+      "otherUrls": [],
+      "source": "Foonz株式会社（PR TIMES）",
+      "topic": "ビジネス・人材",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "web-search"
+      ],
+      "collected_at": "2026-12-01T03:12:28+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Mistral、画像・動画・多言語テキストを単一埋め込み空間に統合するオープンウェイトモデル「Clipstral」を公開",
+      "summary": "Mistral AIは11月30日、画像・動画・多言語テキストを一つの共有埋め込み空間に変換する1.24Bパラメータのオープンウェイトモデル「Mistral Multimodal Embed（Clipstral）」を公開した。最大4B級のオープンウェイトモデル中で最強の画像・動画検索性能をうたい、重みと推論コード、技術レポートをHugging FaceでApache 2.0公開。単一のH100/H200 GPUでオンプレミスやVPC内でも動作する。",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "otherUrls": [
+        "https://x.com/MistralAI/status/2127405079850271079"
+      ],
+      "source": "Mistral AI",
+      "topic": "モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-01T07:20:35+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Claude Projects、TeamとEnterpriseプランでベータ提供開始（並列スレッド実行・関連APIも対応）",
+      "summary": "Anthropicは11月30日、再設計されたClaude ProjectsをTeamとEnterpriseプランでベータ提供開始した。大きな仕事を渡すとClaudeが作業をスレッドに分割して並列実行し、進捗を一か所で確認できる。組織のOwnerが設定で有効化する形で、Teamでは12月9日から順次デフォルト有効化される。",
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "otherUrls": [
+        "https://x.com/claudeai/status/2127510153205608636",
+        "https://support.claude.com/en/articles/12138966-release-notes"
+      ],
+      "source": "Anthropic",
+      "topic": "生成AI・その他",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "x",
+        "claude-code"
+      ],
+      "collected_at": "2026-12-01T07:20:35+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Claude Securityプラグイン、GitHub ActionとしてPRの脆弱性レビューに対応",
+      "summary": "Anthropicは11月30日、Claude Code向けClaude SecurityプラグインをGitHub Actionとして実行できるようにしたと発表した。プルリクエストの脆弱性をレビューし、コミット可能な修正案を提示、マージをブロックすることもできる。スキャナ所見のトリアージや攻撃面の削減にも対応する。",
+      "url": "https://code.claude.com/docs/en/claude-security",
+      "otherUrls": [
+        "https://x.com/ClaudeDevs/status/2127487260300079139"
+      ],
+      "source": "Anthropic（Claude Developers）",
+      "topic": "生成AI・その他",
+      "section": "エージェント",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-01T07:20:35+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "DeepSeek、数学推論モデル「DeepSeek-Math-V2」をオープン公開",
+      "summary": "DeepSeekは11月27日、数学証明に特化したオープンウェイトモデル「DeepSeek-Math-V2」をApache 2.0で公開した。DeepSeek-V3.2-Exp-Baseを基盤とする685B級モデルで、LLM検証器が証明の正しさを採点する自己検証型の学習を採用。テスト時計算を拡大した条件でIMO 2025で金メダル水準（6問中5問）、Putnam 2024で118/120点を記録したとしている。重みと論文はHugging FaceとGitHubで公開されている。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-Math-V2",
+      "otherUrls": [
+        "https://x.com/Z3nlyte/status/2127195562445242846"
+      ],
+      "source": "Hugging Face（DeepSeek公式モデルカード）",
+      "topic": "モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-11-30T11:26:49+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "KLab、AI生成の縦型ショートアニメ制作・配信事業に参入",
+      "summary": "KLabは11月30日、AI生成による縦型ショートアニメの制作・配信事業への参入を発表した。第1作「魔法泥棒ラン」のトレーラー動画もあわせて公開した。ゲーム会社がAI動画生成を本業のコンテンツ制作・配信事業として打ち出す動きとなる。",
+      "url": "https://x.com/KLab_pr/status/2127183327916445701",
+      "otherUrls": [],
+      "source": "KLab",
+      "topic": "映像生成・動画AI",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-11-30T11:26:49+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    }
+  ]
+}
