@@ -6,7 +6,7 @@
     "to": "2026-12-01T08:00:00+09:00"
   },
   "source": "mail-4ml",
-  "itemCount": 13,
+  "itemCount": 25,
   "items": [
     {
       "headline": "イビデン、AI向け基板で岐阜に約2兆円の4棟新設計画",
@@ -137,6 +137,126 @@
       "collected_at": "2026-11-30T19:33:55+09:00",
       "unconfirmed": false,
       "x_url": "https://x.com/techtalkjp/status/2127275340397715619"
+    },
+    {
+      "headline": "Anthropic、次期モデルの事前学習を6週間以上延期し安全性優先を表明",
+      "summary": "AnthropicのDario Amodei氏が、次期フロンティアモデルの事前学習開始を少なくとも6週間延期し、11月予定から1月へずらしたと明らかにした。モデル重みのセキュリティとアライメント向上が目的。同時公開のエッセイでは再帰的自己改善への速度制限や政府による開発停止権限を含むAI法制の5原則を提案し、1000人超の研究者から安全性の誓約を弱めているとの批判声明も出ている。",
+      "url": "https://x.com/DarioAmodei/status/2127395811915145423",
+      "source": "ML_Bear Times",
+      "topic": "政府・政策",
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/DarioAmodei/status/2127395811915145423"
+    },
+    {
+      "headline": "OpenAIとAltman氏、超知能の賢さに段階的な上限を設ける2原則を提案",
+      "summary": "OpenAIとSam Altman氏が、超知能が人間に比べてどこまで賢くなれるかに上限を設けるべきだと提案した。上限は安全対策への信頼と人間の能力向上に応じて段階的に引き上げるという。Anthropicの提案から数時間後の発表で、人間が未来の主導権を保つための2原則を掲げたが、政府の役割や強制力には触れていないと指摘されている。公式投稿がwatchでseen_only扱いだったため、Altman氏本人の投稿を原文として収録。",
+      "url": "https://x.com/sama/status/2127475421830852976",
+      "source": "ML_Bear Times",
+      "topic": "政府・政策",
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/sama/status/2127475421830852976"
+    },
+    {
+      "headline": "Anthropicの暗号論文、格子への量子アルゴリズムと判明か【続報・未確認】",
+      "summary": "Anthropicの暗号解析突破に関する続報。事前に公開された論文題のハッシュが「整数格子と小ランクのモジュール格子への準多項式量子アルゴリズム」という題と一致したとの指摘が複数出た。ReutersもAnthropicが耐量子暗号の安全性に関する発表を計画していると報道。対象はML-KEMやML-DSAが使う格子だが、実用上の影響はないとの見方がある一方、耐量子を謳う暗号資産への打撃を懸念する声もある。",
+      "url": "https://x.com/kimmonismus/status/2127407449070002565",
+      "source": "ML_Bear Times",
+      "topic": "AIセキュリティ",
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "unconfirmed": true,
+      "x_url": "https://x.com/kimmonismus/status/2127407449070002565"
+    },
+    {
+      "headline": "Google、OpenRouter支出額でAnthropic超え、Gemini 4 Neonが牽引【続報】",
+      "summary": "OpenRouterで2026年に入り初めてGoogleモデルへの支出額がAnthropicを上回り、支出総額でもトップになった。Gemini 4 Neonは公開12日で週間利用が524%増の3.15Tトークンに達し、ソフトウェア実装用途で2位に入っている。お試し利用が多いとの見方もある一方、Anthropic優位という集団思考を見直すべきとの声も出ている。",
+      "url": "https://x.com/OpenRouter/status/2127441848339988867",
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/OpenRouter/status/2127441848339988867"
+    },
+    {
+      "headline": "Grok Build正式移行、ゼロからの書き直しで3〜10倍高速化【続報】",
+      "summary": "Cursorが最新版で正式にGrok Buildへ移行した。ゼロからの書き直しで3〜10倍高速化しメモリ使用量も減ったという。チャットやモデルは引き継がれ、大規模作業向けのProjectsが加わり、APIもGrok APIに改名された。一方でGrokブランドはエンタープライズ向きでないと疑問視する声も出ている。",
+      "url": "https://x.com/build/status/2127470300136964424",
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/build/status/2127470300136964424"
+    },
+    {
+      "headline": "AWS、AIネイティブなQuick Docs/Sheets/Slidesを発表",
+      "summary": "AWSがAgent型AIワークスペースAWS Quickに、AI搭載の生産性アプリ群Quick Docs、Quick Sheets、Quick Slidesを追加した。人間とAI Agentが共同作業する前提で設計され、Agentが能動的に文書を更新できる。MicrosoftとGoogleの新たな競合として注目されている。",
+      "url": "https://x.com/publickey/status/2127415306440392901",
+      "source": "ML_Bear Times",
+      "topic": "生成AI・その他",
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/publickey/status/2127415306440392901"
+    },
+    {
+      "headline": "Belfort、暗号化したまま推論するLLM「Bel-0」を公開",
+      "summary": "ベルギーのスタートアップBelfortが、初のエンドツーエンド暗号化LLMとするBel-0の研究プレビューを公開した。プロンプトは端末上で暗号化され、モデルが処理する間もプロンプトと回答は暗号化されたままになる。運営者でもデータを読めない暗号化はAIプライバシーの最上位段階だとして、本格的な取り組みを評価する声が出ている。",
+      "url": "https://x.com/laurensdp/status/2127403163921899857",
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/laurensdp/status/2127403163921899857"
+    },
+    {
+      "headline": "Lightsage公開、コーディングAgentが開発ツール上で44%失敗と判明",
+      "summary": "Lightsageが、開発者ツール上でコーディングAgentがどこで失敗するかを可視化するサービスを公開した。71,746回の実行を検証したところ44%が失敗しており、詰まる箇所と具体的な修正案を提示する。次のユーザーは人間ではないとして、Agentに使われる前提での信頼性監視が重要になるとの評価が出ている。",
+      "url": "https://x.com/jun_liang_sf/status/2127447568242147655",
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/jun_liang_sf/status/2127447568242147655"
+    },
+    {
+      "headline": "Agent Swarmの4要素を解説、並列Agentでテスト時計算を拡張",
+      "summary": "Agent Swarmとサブエージェントの違いを解説する投稿が関連論文とともに共有された。Swarmは1つの目標に並列で取り組み、コーディネータ、隔離ワーカー、共有掲示板、独立した検証者で構成されるとする。論文はテスト時計算が並列Agentでよりスケールすると主張し、蟻の痕跡協調に着想を得たAlike Labsも資金調達している。",
+      "url": "https://x.com/_philschmid/status/2127436989637251123",
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/_philschmid/status/2127436989637251123"
+    },
+    {
+      "headline": "NVIDIA先端GPUの複数年レンタル価格が数週間で30〜40%下落【続報】",
+      "summary": "The Informationによると、NVIDIAの最先端サーバーチップの複数年契約レンタル価格が数週間で30〜40%下落した。推論プロバイダ幹部は、下落が続けばハードウェア購入で多額の借入をしたクラウド事業者を圧迫し得ると証言。需要は無尽蔵との前提が揺らぐ一方、NeocloudがGPU入手に顧客リスト提出を求められる実態も報じられている。",
+      "url": "https://x.com/theinformation/status/2127470252443234349",
+      "source": "ML_Bear Times",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/theinformation/status/2127470252443234349"
+    },
+    {
+      "headline": "Gemini APIリファレンスもAI Studioに集約、llms.txt対応【続報】",
+      "summary": "Gemini APIドキュメントのGoogle AI Studioへの統合に関する続報。ガイドに加え完全なAPIリファレンスとOpenAPI仕様もAI Studioに集約され、全ドキュメントが一か所にまとまった。全ページでllms.txtと.md形式が提供され、Agentからのアクセスには自動でMarkdownを返してトークンコストを抑える。コーディングAgentに最新仕様を読ませる開発者にとって使い勝手の良い構成になっている。",
+      "url": "https://x.com/GoogleAIStudio/status/2127481942493037009",
+      "source": "ML_Bear Times",
+      "topic": "生成AI・その他",
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/GoogleAIStudio/status/2127481942493037009"
+    },
+    {
+      "headline": "Kaggle、1プロンプトで3Dレースゲームを作らせるモデル比較企画",
+      "summary": "Kaggleが、フロンティアモデルに単一プロンプトだけで3Dレースゲームを作らせる比較企画を公開した。Swarmの多用やレンダリングライブラリなしでゼロショット生成させ、2つのゲームを並べて走らせて優劣を判定する。車の物理挙動などが評価観点に挙げられ、ユーザー投票型でモデルのコード生成力を比べられる。",
+      "url": "https://x.com/kaggle/status/2127524801614954666",
+      "source": "ML_Bear Times",
+      "topic": "評価",
+      "collected_at": "2026-12-01T07:34:31+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/kaggle/status/2127524801614954666"
     }
   ]
 }
