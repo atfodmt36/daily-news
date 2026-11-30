@@ -6,8 +6,38 @@
     "to": "2026-12-01T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 2,
+  "itemCount": 5,
   "items": [
+    {
+      "headline": "Mistral、画像・動画・多言語テキストを単一埋め込み空間に統合するオープンウェイトモデル「Clipstral」を公開",
+      "summary": "Mistral AIは11月30日、画像・動画・多言語テキストを一つの共有埋め込み空間に変換する1.24Bパラメータのオープンウェイトモデル「Mistral Multimodal Embed（Clipstral）」を公開した。最大4B級のオープンウェイトモデル中で最強の画像・動画検索性能をうたい、重みと推論コード、技術レポートをHugging FaceでApache 2.0公開。単一のH100/H200 GPUでオンプレミスやVPC内でも動作する。",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "source": "Mistral AI",
+      "topic": "モデル",
+      "collected_at": "2026-12-01T07:20:35+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/MistralAI/status/2127405079850271079"
+    },
+    {
+      "headline": "Claude Projects、TeamとEnterpriseプランでベータ提供開始（並列スレッド実行）",
+      "summary": "Anthropicは11月30日、再設計されたClaude ProjectsをTeamとEnterpriseプランでベータ提供開始した。大きな仕事を渡すとClaudeが作業をスレッドに分割して並列実行し、進捗を一か所で確認できる。組織のOwnerが設定で有効化する形で、Teamでは12月9日から順次デフォルト有効化される。",
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "source": "Anthropic",
+      "topic": "生成AI・その他",
+      "collected_at": "2026-12-01T07:20:35+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/claudeai/status/2127510153205608636"
+    },
+    {
+      "headline": "Claude Securityプラグイン、GitHub ActionとしてPRの脆弱性レビューに対応",
+      "summary": "Anthropicは11月30日、Claude Code向けClaude SecurityプラグインをGitHub Actionとして実行できるようにしたと発表した。プルリクエストの脆弱性をレビューし、コミット可能な修正案を提示、マージをブロックすることもできる。スキャナ所見のトリアージや攻撃面の削減にも対応する。",
+      "url": "https://code.claude.com/docs/en/claude-security",
+      "source": "Anthropic（Claude Developers）",
+      "topic": "生成AI・その他",
+      "collected_at": "2026-12-01T07:20:35+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ClaudeDevs/status/2127487260300079139"
+    },
     {
       "headline": "DeepSeek、数学推論モデル「DeepSeek-Math-V2」をオープン公開",
       "summary": "DeepSeekは11月27日、数学証明に特化したオープンウェイトモデル「DeepSeek-Math-V2」をApache 2.0で公開した。DeepSeek-V3.2-Exp-Baseを基盤とする685B級モデルで、LLM検証器が証明の正しさを採点する自己検証型の学習を採用。テスト時計算を拡大した条件でIMO 2025で金メダル水準（6問中5問）、Putnam 2024で118/120点を記録したとしている。重みと論文はHugging FaceとGitHubで公開されている。",
