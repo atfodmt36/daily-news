@@ -1,0 +1,24 @@
+{
+  "date": "2026/12/01",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-11-30T08:00:00+09:00",
+    "to": "2026-12-01T08:00:00+09:00"
+  },
+  "source": "web-search",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "Alibaba Qwenチーム、音声判断モデル「Qwen-Audio-Jev」のコードと重みを公開【未確認】",
+      "summary": "AlibabaのQwenAudioチームが11月29日、音声を聞いてテキスト生成ではなく選択・真偽確率・スコアを1パスで返す音声判断モデル「Qwen-Audio-Jev」のコード、デモ、重みを公開したと複数メディアが報じた。BaseはQwen3.5-35B-A3B基盤、TinyはQwen3.5-0.8B基盤で160msストリーミングに対応し、MMAU 79.23、VoxCeleb1-O 94.20をうたう。コードはMITライセンスだが、重みは個人名義のHugging Faceアカウントで配布され商用利用不可のライセンスと報じられており、公式アカウントでの確認が取れていないため未確認として扱う。",
+      "url": "https://www.aiaffairs.com/technology/alibaba-qwen-audio-jev-code-weights-release/",
+      "source": "AI Affairs（Pandaily報道）",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "collected_at": "2026-11-30T17:16:30+09:00",
+      "unconfirmed": true,
+      "via": "web-search",
+      "breaking": false,
+      "queued_at": "2026-11-30T17:16:30+09:00"
+    }
+  ]
+}
