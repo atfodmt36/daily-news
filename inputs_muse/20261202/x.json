@@ -1,0 +1,22 @@
+{
+  "date": "2026/12/02",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-01T08:00:00+09:00",
+    "to": "2026-12-02T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "Codex Cloud、VM内のブラウザとデスクトップを操作可能に——SSH・OIDC・Tailscale対応も拡充",
+      "summary": "OpenAIは11月30日、Codex CloudのエージェントがクラウドVM内のブラウザとデスクトップを操作し、機能の構築・テストやバグ再現ができるようになったと発表した。アプリはプライベートなプレビューリンクで試したり、SSHでVMに接続したりできる。DevDay 2026以降の更新として、SSH接続、OIDCによる短命クレデンシャル、Tailscale経由のTCP接続、GitHub Enterprise Cloud／GitLab対応などもまとめられた。Plus／Pro／Businessで利用できる。",
+      "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
+      "source": "OpenAI Developers",
+      "topic": "Claude／Codex",
+      "collected_at": "2026-12-01T09:21:19+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/OpenAIDevs/status/2127535412822659537"
+    }
+  ]
+}
