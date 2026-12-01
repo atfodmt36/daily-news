@@ -1,30 +1,39 @@
 {
-  "date": "2026/12/02",
-  "timezone": "Asia/Tokyo",
-  "window": {
-    "from": "2026-12-01T08:00:00+09:00",
-    "to": "2026-12-02T08:00:00+09:00"
+ "date": "2026/12/02",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-01T08:00:00+09:00",
+  "to": "2026-12-02T08:00:00+09:00"
+ },
+ "source": "web-search",
+ "itemCount": 3,
+ "items": [
+  {
+   "headline": "NZ政府調査、企業のAI導入率は52％・約6割が生産性向上を報告——ただし核心業務への組み込みは約3分の1にとどまる",
+   "summary": "ニュージーランド革新・雇用省（MBIE）のBusiness Operations Survey 2026（従業員6人以上の企業約1万社が回答）によると、AIをすでに導入した企業は52％、導入予定が18％。導入企業の68％が意思決定に必要な情報へのアクセス改善などの業務上の効果を、約6割が労働生産性の向上を報告した。一方で、導入企業のほぼ3分の2はAIを核心業務の外にとどめており、導入は会話型インターフェースやテキスト・音声分析など低摩擦の用途（56％）が中心だった。",
+   "url": "https://istart.co.nz/news/ai-is-working-now-comes-the-hard-part/",
+   "source": "NZ MBIE (via iStart)",
+   "topic": "ビジネス・人材",
+   "collected_at": "2026-12-01T23:47:16+09:00",
+   "unconfirmed": false
   },
-  "source": "web-search",
-  "itemCount": 2,
-  "items": [
-    {
-      "headline": "コニカミノルタ調査、欧州企業の78%が文書業務にAIを導入・導入中",
-      "summary": "コニカミノルタが欧州10カ国のIT意思決定者1,089人を対象にした「AI Survey 2026」を公表した。文書関連プロセス・コンテンツ作成へのAI導入（導入済み・導入中）は78%で、データ分析・BIの77%、セキュリティの71%が続いた。AIで文書から情報を特定・抽出している組織は86%に達する一方、既存ITシステムやワークフローとの統合が最大の障壁（39%）となった。",
-      "url": "https://industryanalysts.com/konica-minolta-survey-european-firms-ai-documents/",
-      "source": "Konica Minolta",
-      "topic": "ビジネス・人材",
-      "collected_at": "2026-12-01T11:14:16+09:00",
-      "unconfirmed": false
-    },
-    {
-      "headline": "Ninja Code調査、エンジニアの61.7%が生成AIで確認・修正込みでも作業時間短縮・74.5%が品質向上を実感",
-      "summary": "ラグザスが運営するNinja Codeがエンジニア100人を対象に実施した調査（2026年11月20日実施、12月1日発表）によると、直近4週間に生成AIを仕事で使った94人のうち、指示・レビュー・テスト・修正を含む実作業時間が減ったのは61.7%（増えたのは18.1%）、成果物の品質が良くなったと感じた人は74.5%だった。頻繁に使った作業は要件定義・仕様の整理が55.0%で最多となり、コード実装・改修の45.0%を上回った。",
-      "url": "https://news.infoseek.co.jp/article/prtimes_000000464_000072123/",
-      "source": "PR TIMES（ラグザス／Ninja Code）",
-      "topic": "ビジネス・人材",
-      "collected_at": "2026-12-01T15:13:53+09:00",
-      "unconfirmed": false
-    }
-  ]
+  {
+   "headline": "コニカミノルタ調査、欧州企業の78%が文書業務にAIを導入・導入中",
+   "summary": "コニカミノルタが欧州10カ国のIT意思決定者1,089人を対象にした「AI Survey 2026」を公表した。文書関連プロセス・コンテンツ作成へのAI導入（導入済み・導入中）は78%で、データ分析・BIの77%、セキュリティの71%が続いた。AIで文書から情報を特定・抽出している組織は86%に達する一方、既存ITシステムやワークフローとの統合が最大の障壁（39%）となった。",
+   "url": "https://industryanalysts.com/konica-minolta-survey-european-firms-ai-documents/",
+   "source": "Konica Minolta",
+   "topic": "ビジネス・人材",
+   "collected_at": "2026-12-01T11:14:16+09:00",
+   "unconfirmed": false
+  },
+  {
+   "headline": "Ninja Code調査、エンジニアの61.7%が生成AIで確認・修正込みでも作業時間短縮・74.5%が品質向上を実感",
+   "summary": "ラグザスが運営するNinja Codeがエンジニア100人を対象に実施した調査（2026年11月20日実施、12月1日発表）によると、直近4週間に生成AIを仕事で使った94人のうち、指示・レビュー・テスト・修正を含む実作業時間が減ったのは61.7%（増えたのは18.1%）、成果物の品質が良くなったと感じた人は74.5%だった。頻繁に使った作業は要件定義・仕様の整理が55.0%で最多となり、コード実装・改修の45.0%を上回った。",
+   "url": "https://news.infoseek.co.jp/article/prtimes_000000464_000072123/",
+   "source": "PR TIMES（ラグザス／Ninja Code）",
+   "topic": "ビジネス・人材",
+   "collected_at": "2026-12-01T15:13:53+09:00",
+   "unconfirmed": false
+  }
+ ]
 }

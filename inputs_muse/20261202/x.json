@@ -1,52 +1,62 @@
 {
-  "date": "2026/12/02",
-  "timezone": "Asia/Tokyo",
-  "window": {
-    "from": "2026-12-01T08:00:00+09:00",
-    "to": "2026-12-02T08:00:00+09:00"
+ "date": "2026/12/02",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-01T08:00:00+09:00",
+  "to": "2026-12-02T08:00:00+09:00"
+ },
+ "source": "x",
+ "itemCount": 5,
+ "items": [
+  {
+   "headline": "NVIDIA、オープンモデル群「Nemotron 4」を発表——先行するSuperは2027年初頭、3.5 Decisionは12月中旬、CodonFM 5Bは即日公開",
+   "summary": "NVIDIAは12月1日、GTC Washington, D.C.でオープンモデル群を発表した。新しいNemotron 4ファミリーの先行モデル「Nemotron 4 Super」はコーディング・数学・多言語ベンチマークで最大5倍のトークンスループットを掲げ、2027年初頭に公開予定（UltraとLightningが続く）。8Bの意思決定モデル「Nemotron 3.5 Decision」は12月中旬、生物学モデルCodonFM 5Bは即日オープン公開。あわせてMicrosoft等と構築したモデルリスク評価枠組み「Model Risk Bench」も発表した。スループット等の数値はNVIDIAの主張で、第三者検証はこれから。",
+   "url": "https://www.stockwatch.com/News/Item/U-z9887519-U!NVDA-20261201/U/NVDA",
+   "source": "NVIDIA",
+   "topic": "モデル",
+   "collected_at": "2026-12-01T23:47:16+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/TheParameterAI/status/2127740823756517575"
   },
-  "source": "x",
-  "itemCount": 4,
-  "items": [
-    {
-      "headline": "Codex Cloud、VM内のブラウザとデスクトップを操作可能に——SSH・OIDC・Tailscale対応も拡充",
-      "summary": "OpenAIは11月30日、Codex CloudのエージェントがクラウドVM内のブラウザとデスクトップを操作し、機能の構築・テストやバグ再現ができるようになったと発表した。アプリはプライベートなプレビューリンクで試したり、SSHでVMに接続したりできる。DevDay 2026以降の更新として、SSH接続、OIDCによる短命クレデンシャル、Tailscale経由のTCP接続、GitHub Enterprise Cloud／GitLab対応などもまとめられた。Plus／Pro／Businessで利用できる。",
-      "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
-      "source": "OpenAI Developers",
-      "topic": "Claude／Codex",
-      "collected_at": "2026-12-01T09:21:19+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/OpenAIDevs/status/2127535412822659537"
-    },
-    {
-      "headline": "StepFun、旗艦モデル「Step 5」を正式公開——Artificial Analysis指数40、タスク当たりコスト36％減",
-      "summary": "StepFunは12月1日、エージェント業務向け旗艦モデル「Step 5」を正式公開した（ステルス名「HungerG」の正体）。600BパラメータのスパースMoE（活性27B）、100万トークンコンテキストで、Artificial AnalysisのIntelligence IndexはPreviewの29から40へ上昇。タスク当たりの出力トークンは53％減り、加重平均コストは36％減の$2.53。API価格は入力$1／出力$2.70（100万トークン当たり）でPreviewと同額。現時点ではAPIのみで、重みの公開は今後の予定。",
-      "url": "https://stepfun.com/step-5",
-      "source": "StepFun",
-      "topic": "モデル",
-      "collected_at": "2026-12-01T21:18:00+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/jamzxy/status/2127682706100404502"
-    },
-    {
-      "headline": "Ai2、小型オープンモデル群「Olmicro」を公開——重み・学習データ・コードと中間チェックポイント1,707件を全公開",
-      "summary": "Allen Institute for AI（Ai2）は11月30日、275M〜2.7Bの小型ベースモデル5種「Olmicro」を公開した。Gated DeltaNetとフルアテンションのハイブリッド構成で、重みだけでなく学習データ・学習コード・評価結果と1,707件の中間チェックポイントまで公開する完全オープンなリリース。最大の2.7Bは、SmolLM3 3Bの半分以下の学習トークン量（5.27兆対11.2兆）でOlmoBaseEval平均56.5とほぼ同等（56.7）に達した。評価はAi2自身の枠組みが中心で、第三者による追試はこれから。",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "source": "Ai2 (Allen Institute for AI)",
-      "topic": "モデル",
-      "collected_at": "2026-12-01T21:18:00+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/superdoccimo/status/2127577819182194849"
-    },
-    {
-      "headline": "Google、検索履歴を残したまま生成AI学習への利用を拒否できる新設定を発表",
-      "summary": "Googleは11月30日、Search Services Historyをオンにしたままでも、今後の検索・マップ・ショッピングの利用記録を生成AIモデルの学習に使わせないよう選べる新しい設定を公式ブログで発表した。履歴を丸ごとオフにしなくても学習利用だけを止められるようになる。今後数か月かけて全世界に順次展開する。",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "source": "Google",
-      "topic": "生成AI・その他",
-      "collected_at": "2026-12-01T21:18:00+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/gaganghotra_/status/2127699527851499906"
-    }
-  ]
+  {
+   "headline": "Codex Cloud、VM内のブラウザとデスクトップを操作可能に——SSH・OIDC・Tailscale対応も拡充",
+   "summary": "OpenAIは11月30日、Codex CloudのエージェントがクラウドVM内のブラウザとデスクトップを操作し、機能の構築・テストやバグ再現ができるようになったと発表した。アプリはプライベートなプレビューリンクで試したり、SSHでVMに接続したりできる。DevDay 2026以降の更新として、SSH接続、OIDCによる短命クレデンシャル、Tailscale経由のTCP接続、GitHub Enterprise Cloud／GitLab対応などもまとめられた。Plus／Pro／Businessで利用できる。",
+   "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
+   "source": "OpenAI Developers",
+   "topic": "Claude／Codex",
+   "collected_at": "2026-12-01T09:21:19+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/OpenAIDevs/status/2127535412822659537"
+  },
+  {
+   "headline": "StepFun、旗艦モデル「Step 5」を正式公開——Artificial Analysis指数40、タスク当たりコスト36％減",
+   "summary": "StepFunは12月1日、エージェント業務向け旗艦モデル「Step 5」を正式公開した（ステルス名「HungerG」の正体）。600BパラメータのスパースMoE（活性27B）、100万トークンコンテキストで、Artificial AnalysisのIntelligence IndexはPreviewの29から40へ上昇。タスク当たりの出力トークンは53％減り、加重平均コストは36％減の$2.53。API価格は入力$1／出力$2.70（100万トークン当たり）でPreviewと同額。現時点ではAPIのみで、重みの公開は今後の予定。",
+   "url": "https://stepfun.com/step-5",
+   "source": "StepFun",
+   "topic": "モデル",
+   "collected_at": "2026-12-01T21:18:00+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/jamzxy/status/2127682706100404502"
+  },
+  {
+   "headline": "Ai2、小型オープンモデル群「Olmicro」を公開——重み・学習データ・コードと中間チェックポイント1,707件を全公開",
+   "summary": "Allen Institute for AI（Ai2）は11月30日、275M〜2.7Bの小型ベースモデル5種「Olmicro」を公開した。Gated DeltaNetとフルアテンションのハイブリッド構成で、重みだけでなく学習データ・学習コード・評価結果と1,707件の中間チェックポイントまで公開する完全オープンなリリース。最大の2.7Bは、SmolLM3 3Bの半分以下の学習トークン量（5.27兆対11.2兆）でOlmoBaseEval平均56.5とほぼ同等（56.7）に達した。評価はAi2自身の枠組みが中心で、第三者による追試はこれから。",
+   "url": "https://huggingface.co/blog/allenai/olmicro",
+   "source": "Ai2 (Allen Institute for AI)",
+   "topic": "モデル",
+   "collected_at": "2026-12-01T21:18:00+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/superdoccimo/status/2127577819182194849"
+  },
+  {
+   "headline": "Google、検索履歴を残したまま生成AI学習への利用を拒否できる新設定を発表",
+   "summary": "Googleは11月30日、Search Services Historyをオンにしたままでも、今後の検索・マップ・ショッピングの利用記録を生成AIモデルの学習に使わせないよう選べる新しい設定を公式ブログで発表した。履歴を丸ごとオフにしなくても学習利用だけを止められるようになる。今後数か月かけて全世界に順次展開する。",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "source": "Google",
+   "topic": "生成AI・その他",
+   "collected_at": "2026-12-01T21:18:00+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/gaganghotra_/status/2127699527851499906"
+  }
+ ]
 }
