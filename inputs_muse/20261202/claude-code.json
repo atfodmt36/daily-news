@@ -1,0 +1,411 @@
+{
+  "date": "2026/12/02",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-01T08:00:00+09:00",
+    "to": "2026-12-02T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 25,
+  "items": [
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Microsoft 365 Copilotデスクトップアプリの内蔵ブラウザーに「新しいタブ」機能を追加",
+      "summary": "内蔵ブラウザーが有効な組織向けに、アドレスバーからWebサイトや検索を直接入力できる「新しいタブ」を追加。2026年12月中旬から全世界展開を開始し2027年1月初旬に完了予定。",
+      "url": "https://mc.merill.net/message/MC1574669",
+      "source": "Microsoft 365 メッセージセンター（公開アーカイブ mc.merill.net）",
+      "published_at": "2026-12-01T01:10:10+00:00",
+      "unconfirmed": true,
+      "status": "announced",
+      "tags": [
+        "secondary"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/microsoft-365/roadmap?id=581782"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Microsoft 365 Copilot：応答コピー時の引用（citation）の有無を切替可能に",
+      "summary": "Copilotの応答をコピーする際、引用を含めるかどうかをユーザーが切り替え可能に。既定ではコピー内容に引用が含まれる。GA予定は2026年12月。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581795",
+      "source": "Microsoft 365 ロードマップ",
+      "published_at": "2026-11-30T23:56:15+00:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "borderline"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Microsoft 365 Copilot：拡張プロンプトカテゴリで利用状況分析を強化",
+      "summary": "Copilot Chatのプロンプトを13カテゴリ・41サブカテゴリに分類し、Copilot Dashboardの従来の4カテゴリ分類を置き換えてきめ細かい利用状況分析を提供。GA予定は2026年12月。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581736",
+      "source": "Microsoft 365 ロードマップ",
+      "published_at": "2026-11-30T23:56:15+00:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "borderline"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Microsoft Teams：会議の録画・ノートが会議の秘密度ラベルを継承しCopilot応答にも反映",
+      "summary": "管理者が有効化すると、ラベル付き会議のMP4録画とLoopノートが会議と同じ秘密度ラベルを自動継承。文字起こしに基づくCopilotおよびエージェントの応答も会議の秘密度を反映する。GA予定は2027年1月。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582254",
+      "source": "Microsoft 365 ロードマップ",
+      "published_at": "2026-11-30T23:56:15+00:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "borderline"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude Managed AgentsがAmazon Bedrockでベータ提供開始",
+      "summary": "AnthropicがClaude Managed AgentsをAmazon Bedrock上でベータ提供開始。運用・課金はAWSが行い、アクセス制御はAWS IAMで管理する。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "source": "Claude Platform リリースノート",
+      "published_at": "2026-12-01T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "date-only",
+        "borderline"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "ClaudeがApple Watchに対応（全プラン・音声会話対応）",
+      "summary": "ClaudeアプリがApple WatchでFreeからEnterpriseまで全ティアで利用可能になり、音声会話機能を含む。Enterprise組織では既定で無効。",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "source": "Claude アプリ リリースノート",
+      "published_at": "2026-12-01T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "borderline"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Monthly Recap（設定内Reflectページ）にClaude利用時間の推計を追加",
+      "summary": "設定内のReflectページ（Monthly Recap）に、2026年11月22日以降の日についてClaudeとの利用時間の推計が表示されるようになった。",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "source": "Claude アプリ リリースノート",
+      "published_at": "2026-12-01T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "borderline"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "Claude Code",
+      "headline": "Claude Code v2.1.334：/modelの検索ボックス、Arm版Windowsデスクトップ、フォルダ単位REVIEW.md、キャッシュ料金キー追加など",
+      "summary": "モデルが25件超のとき/modelに名前・モデルID検索ボックスを追加、Windows Arm機で/desktop・claude --desktopに対応、/code-reviewがフォルダ単位のREVIEW.mdに対応、modelPricingにcacheWrite5m/1h・Haiku 5.5のlongPrompt追加、claude gateway --check configで未起動検証、などMCP・権限まわりを含む多数の改善を含む。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "source": "GitHub（anthropics/claude-code Releases）",
+      "published_at": "2026-12-01T22:12:28+00:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "related_urls": [
+        "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAIとAWSがre:Invent 2026でパートナーシップを拡大",
+      "summary": "対象顧客に最大2,500万ドルのOpenAI負担クラウドクレジットを提供し、Amazon Bedrock上でDaybreak Red経由のGPT-6 Cyber、Daybreak Blue経由のGPT-6 Sol/Lunaを利用可能に。両社は顧客環境内でForward Deployed Engineeringを共同運用する。",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI News",
+      "published_at": "2026-12-01T16:30:00+00:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "related_urls": [
+        "https://www.securities.io/aws-and-openai-expand-partnership-with-up-to-25-million-in-credits/"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "gemini-2.5-proを非推奨化、リクエストはgemini-3.8-flashへ自動ルーティング",
+      "summary": "2026年12月1日より、gemini-2.5-pro宛てのAPIリクエストはgemini-3.8-flashへ自動ルーティングされ新モデルの料金で課金される。関数呼び出しやthinking levelなど破壊的変更があるため移行確認が必要。",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "source": "Gemini API changelog",
+      "published_at": "2026-12-01T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "deprecated",
+      "tags": [
+        "date-only"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "gemini-2.5-flashを非推奨化、リクエストはgemini-3.5-flash-liteへ自動ルーティング",
+      "summary": "2026年12月1日より、gemini-2.5-flash宛てのリクエストはgemini-3.5-flash-liteへリダイレクトされ新モデルのレートで課金される。関数呼び出しやパラメータ更新を含む移行対応が必要。",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "source": "Gemini API changelog",
+      "published_at": "2026-12-01T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "deprecated",
+      "tags": [
+        "date-only"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Gemini 4 Carbon/Argonが標準料金へ移行（導入価格終了）",
+      "summary": "導入価格は2026年11月30日で終了し、12月1日より標準の有償レート（入力100万トークンあたり$4.00、出力$20.00、キャッシュ入力$0.20）を適用。Batch・Flex・Priorityの各ティアでも相応の調整あり。",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "source": "Gemini API changelog",
+      "published_at": "2026-12-01T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "日立ソリューションズ、建設業向けAIエージェント活用ソリューションに文書作成支援機能を追加し12月2日販売開始",
+      "summary": "施工計画書や検査書類など建設文書の作成を支援する新機能を追加。複数資料（PDF・写真）から情報抽出してドラフト生成、自然言語での対話修正や証跡確認に対応し、12月2日から販売開始（特許出願中）。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000412.000053429.html",
+      "source": "日立ソリューションズ（PR TIMES）",
+      "published_at": "2026-12-01T11:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "建設DX",
+        "AIエージェント"
+      ],
+      "related_urls": [
+        "https://dempa-digital.com/article/732423"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "ウッドステーション／アーキロイド、図面PDFから住宅一棟を積算する「建築知能 住宅積算AI」正式版を提供開始",
+      "summary": "画像解析AIが木造住宅（在来軸組・2階建てまで）の図面PDFを読み、80種類以上の数量を根拠付きで拾い29工種の明細を3〜5分で生成。登録で1回無料、月額10,000円（税別）で月50回。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000008.000061789.html",
+      "source": "アーキロイド／ウッドステーション（PR TIMES）",
+      "published_at": "2026-12-01T12:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "建築",
+        "積算"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "WellAgent、中小建設（土木）会社向け「AI実装支援」を5社限定の特別価格で提供",
+      "summary": "技術担当が現場に入り材料費・待ち時間等を手がかりに改善業務を選定するFDE型DX支援。契約締結順5社限定で「業務整理・改善計画」を2ヶ月・60万円（通常90万円、税込）で提供。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000003.000191765.html",
+      "source": "WellAgent（PR TIMES）",
+      "published_at": "2026-12-01T08:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "土木",
+        "建設DX"
+      ],
+      "related_urls": [
+        "https://ascii.jp/elem/000/004/438/4438854/"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "竹中工務店とDATAFLUCT、東京本店でAIエージェントによるビル管理業務効率化を実証",
+      "summary": "DATAFLUCTの「Airlake Copilot Agents」を竹中のビルOS・分析基盤に接続し検証。約35,000点のセンサーデータを解析し月次エネルギーレポート作成を約8時間→約5分に短縮、未使用の会議室予約約578件（約10%）の自動キャンセル余地も検出。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000379.000046062.html",
+      "source": "DATAFLUCT／竹中工務店（PR TIMES）",
+      "published_at": "2026-12-01T12:13:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "建築",
+        "ビル管理",
+        "実証"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "ビーイング、土木積算システム『Gaia』にAI搭載の新製品『Gaia Accel』を2027年2月発売予定と発表",
+      "summary": "AIが設計書を解析して積算条件を自動選択する「AIによる全自動積算」を搭載した土木積算システムの新製品。2027年2月発売予定として12月1日に発表、公共土木の積算作業効率化が狙い。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000003.000194250.html",
+      "source": "ビーイング（PR TIMES）",
+      "published_at": "2026-12-01T11:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "土木",
+        "積算",
+        "新製品予告"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "PlayCanvas、Gaussian Splattingエディタ「SuperSplat」v3.10.0を公開",
+      "summary": "WebGPUベースの無料3DGSエディタSuperSplatのv3.10.0がリリース。SH4（4次球面調和）対応、選択マーカー表示やツールバーのUI改善、各出力ごとの専用レンダラー導入などを含む。",
+      "url": "https://github.com/playcanvas/supersplat/releases/tag/v3.10.0",
+      "source": "PlayCanvas／GitHub Releases",
+      "published_at": "2026-12-01T18:12:25+00:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "3DGS",
+        "Gaussian Splatting",
+        "open-source"
+      ],
+      "related_urls": [
+        "https://radiancefields.com/platforms/supersplat"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "PeopleX、AIカスタマーサクセス領域に参入——「AI Customer Support」「AI After-Sales」を2027年1月提供へ",
+      "summary": "24時間365日対応の問い合わせ対応AI「PeopleX AI Customer Support」と、購入後の関係深化・アップセルを担う「PeopleX AI After-Sales」の2製品を2027年1月に提供開始すると発表。事業責任者にCS領域約10年の中島大志氏を任命。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000330.000139786.html",
+      "source": "PeopleX（PR TIMES）",
+      "published_at": "2026-12-01T09:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "業務×AI",
+        "カスタマーサポート",
+        "営業"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "ポピンズシッター、カスタマーサポートにAI「AIに聞く」機能を導入し満足度が向上",
+      "summary": "独自ナレッジプールから24時間365日即時回答するAIヘルプ機能を導入。回答スピードへの満足度が7.1%向上、フォローアップ対応の満足度が8.3%向上したとする（自社調査）。会員・非会員ともWeb・アプリから利用可能。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000002.000193467.html",
+      "source": "ポピンズシッター（PR TIMES）",
+      "published_at": "2026-12-01T09:10:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "業務×AI",
+        "カスタマーサポート",
+        "導入事例"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "ASUENE CAREER、採用業務を代行するAI RPO（採用代行）を提供開始",
+      "summary": "専門コンサルタントが独自AIを活用して採用計画〜ソーシング・選考・内定・入社・成果分析までを代行する「AI RPO」を提供開始。建設・エネルギー業界のGX／サステナ人材が対象。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000796.000058538.html",
+      "source": "アスエネ（PR TIMES）",
+      "published_at": "2026-12-01T10:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "業務×AI",
+        "人事",
+        "採用"
+      ],
+      "related_urls": [
+        "https://asuene.com/career/ai-rpo"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "taiziii「AI活用と組織の判断に関する実態調査」——判断理由の文書化を見直しまで継続は32.4%",
+      "summary": "有効回答170件（2026年9月1〜4日実施）で、判断理由等の文書化のうち見直しまで続けているのは32.4%、取り組みは続くが更新停止が40.0%。見直しが止まった110件では「人によって内容が食い違いまとめられない」が30.0%で最多。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000069.000163598.html",
+      "source": "taiziii（PR TIMES）",
+      "published_at": "2026-12-01T10:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "AIビジネス全般",
+        "実態調査",
+        "効果測定"
+      ],
+      "related_urls": [
+        "https://prtimes.jp/main/html/rd/p/000000067.000163598.html"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "taiziii調査——経営層のAI方針に予算・体制・定期確認まで伴うのは25.9%",
+      "summary": "同じ実態調査（有効回答170件、2026年9月1〜4日実施）で、経営層のAI方針に予算・体制・定期的な確認まで伴うとの回答は25.9%、「方針に加え予算または体制など一部の実行が伴う」が50.6%で最多。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000067.000163598.html",
+      "source": "taiziii（PR TIMES）",
+      "published_at": "2026-12-01T14:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "AIビジネス全般",
+        "実態調査",
+        "AIガバナンス"
+      ],
+      "related_urls": [
+        "https://prtimes.jp/main/html/rd/p/000000069.000163598.html"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Weegent、JAPAN AIの営業AIエージェント「JAPAN AI SALES」導入事例を公開——本提案化率30%以上",
+      "summary": "アウトバウンド支援の事例として、本提案につながった率30%以上、有効商談率36〜38%、契約コール数の約1.5倍を実行と報告。ベンダー自社による事例紹介のため参考扱い。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000013.000166525.html",
+      "source": "Weegent（PR TIMES）",
+      "published_at": "2026-12-01T16:13:00+09:00",
+      "unconfirmed": true,
+      "status": "other",
+      "tags": [
+        "業務×AI",
+        "営業",
+        "導入事例"
+      ],
+      "related_urls": [
+        "https://ascii.jp/elem/000/004/456/4456936/"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "GitHub Copilot：組織向けモデルターゲティングルール（プレビュー）の提供終了",
+      "summary": "Copilot Business／Enterprise向けの組織単位のモデルターゲティングルールのプレビューが2027年1月12日に終了。既存ルールは組織レベルのモデル設定へ自動移行され、ユーザーのモデル利用が途切れないよう引き継がれる。",
+      "url": "https://github.blog/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-01T22:10:45+00:00",
+      "unconfirmed": false,
+      "status": "deprecated",
+      "tags": [
+        "deprecation",
+        "preview"
+      ],
+      "collected_at": "2026-12-02T08:28:26+09:00"
+    }
+  ]
+}
