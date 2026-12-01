@@ -1,0 +1,474 @@
+{
+  "date": "2026/12/02",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-01T08:00:00+09:00",
+    "to": "2026-12-02T08:00:00+09:00"
+  },
+  "itemCount": 63,
+  "top5": [
+    {
+      "headline": "Amazon、オープンウェイトのフロンティアモデル「Ergo」を一般提供開始——1.1兆パラメータMoE（活性55B）、Bedrockで入力$1／出力$3 per 100万トークン",
+      "summary": "Amazonは12月1日、AWS re:Inventで自社開発のオープンウェイトモデル「Ergo」を発表した。1.1兆パラメータのMoE（トークンあたり活性は55B）で、コーディングとエージェント型ワークフロー向け。重みはHugging Faceで公開され、Amazon Bedrockでは一般提供開始、Trainium3上で400トークン/秒超、入力100万トークンあたり$1・出力$3。高速版Turbo（Trainium3SR併用で2,200トークン/秒）は限定プレビュー。あわせて推論チップTrainium3SRと、エージェントの行動範囲を定める新サービスAWS Greenlight（プレビュー）も発表された。ベンチマーク優位の主張はAmazon自身の評価が中心で、第三者検証はこれから。",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "source": "AWS (Amazon)",
+      "unconfirmed": false,
+      "whyItMatters": "1.1兆パラメータのオープンウェイト・フロンティアモデルがBedrockで一般提供開始となり、価格と速度でエージェント用途の選択肢が広がる。"
+    },
+    {
+      "headline": "StepFun、旗艦モデル「Step 5」を正式公開——Artificial Analysis指数40、タスク当たりコスト36％減",
+      "summary": "StepFunは12月1日、エージェント業務向け旗艦モデル「Step 5」を正式公開した（ステルス名「HungerG」の正体）。600BパラメータのスパースMoE（活性27B）、100万トークンコンテキストで、Artificial AnalysisのIntelligence IndexはPreviewの29から40へ上昇。タスク当たりの出力トークンは53％減り、加重平均コストは36％減の$2.53。API価格は入力$1／出力$2.70（100万トークン当たり）でPreviewと同額。現時点ではAPIのみで、重みの公開は今後の予定。",
+      "url": "https://stepfun.com/step-5",
+      "source": "StepFun",
+      "unconfirmed": false,
+      "whyItMatters": "中国StepFunの旗艦モデルがコスト36％減で正式公開され、フロンティア競争の価格圧力が一段強まった。"
+    },
+    {
+      "headline": "Codex Cloud、VM内のブラウザとデスクトップを操作可能に——SSH・OIDC・Tailscale対応も拡充",
+      "summary": "OpenAIは11月30日、Codex CloudのエージェントがクラウドVM内のブラウザとデスクトップを操作し、機能の構築・テストやバグ再現ができるようになったと発表した。アプリはプライベートなプレビューリンクで試したり、SSHでVMに接続したりできる。DevDay 2026以降の更新として、SSH接続、OIDCによる短命クレデンシャル、Tailscale経由のTCP接続、GitHub Enterprise Cloud／GitLab対応などもまとめられた。Plus／Pro／Businessで利用できる。",
+      "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
+      "source": "ML_Bear Times",
+      "unconfirmed": false,
+      "whyItMatters": "Codex CloudのエージェントがVM内のブラウザとデスクトップを直接操作できるようになり、構築・テスト・バグ再現まで担える範囲が広がった。"
+    },
+    {
+      "headline": "英国AISIの最難関サイバー演習「Zero Energy」をGPT-6.2 Astraが全12回制覇——最速5時間強・約50ドル、NCSCが「攻撃能力の段階的変化」と警告",
+      "summary": "英国のAI Security Institute（AISI）が12月1日に結果を公表したサイバー演習「Zero Energy」は、意図的な侵入経路を仕込んでいない堅牢な模擬企業ネットワークを攻略する最難関課題で、構築に専門家チームが5か月を要した。OpenAIのGPT-6.2 Astraは12回中12回成功し、最速は5時間余り・トークン費用約50ドル（中央値は15.4時間・7,310万トークン・約168ドル）、GPT-6 Astraも11回成功した一方、前世代GPT-5.6 Solは全敗だった。国家サイバーセキュリティセンター（NCSC）は公式ブログで「攻撃的サイバー能力の大きな段階的変化」と位置づけ、パッチ適用の迅速化などを呼びかけた。なお試験はモデルのサイバー防御ガードレールを無効化した条件で実施されており、通常利用時の挙動を示すものではない。",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "source": "英国NCSC／AI Security Institute",
+      "unconfirmed": false,
+      "whyItMatters": "最難関の模擬ネットワーク演習を全12回制覇し、NCSCが攻撃能力の段階的変化と警告した評価結果で、安全対策の前提が変わり得る。"
+    },
+    {
+      "headline": "Sakana AI、企業向けAPI基盤「Sakana API Platform」を正式提供、日立と富士ソフトが先行採用",
+      "summary": "Sakana AIがエンタープライズ向けにSakana API Platformの正式提供を開始した。FuguとNamazuのAPIをチーム、ワークスペース、利用量で一元管理でき、日立製作所と富士ソフトが先行採用している。LLM単体よりも既存システムと連携するエコシステム構築が重要になっているとの見方も出ている。",
+      "url": "https://x.com/SakanaAILabs/status/2127584963998711869",
+      "source": "ML_Bear Times",
+      "unconfirmed": false,
+      "whyItMatters": "国産のSakana AIが企業向けAPI基盤を正式提供し、日立と富士ソフトの先行採用まで伴う国内の実務導入事例になった。"
+    }
+  ],
+  "sections": {
+    "エージェント": [
+      {
+        "headline": "Microsoft 365 Copilot：応答コピー時の引用（citation）の有無を切替可能に",
+        "summary": "Copilotの応答をコピーする際、引用を含めるかどうかをユーザーが切り替え可能に。既定ではコピー内容に引用が含まれる。GA予定は2026年12月。",
+        "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581795",
+        "source": "Microsoft 365 ロードマップ",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Microsoft 365 Copilot：拡張プロンプトカテゴリで利用状況分析を強化",
+        "summary": "Copilot Chatのプロンプトを13カテゴリ・41サブカテゴリに分類し、Copilot Dashboardの従来の4カテゴリ分類を置き換えてきめ細かい利用状況分析を提供。GA予定は2026年12月。",
+        "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581736",
+        "source": "Microsoft 365 ロードマップ",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Microsoft Teams：会議の録画・ノートが会議の秘密度ラベルを継承しCopilot応答にも反映",
+        "summary": "管理者が有効化すると、ラベル付き会議のMP4録画とLoopノートが会議と同じ秘密度ラベルを自動継承。文字起こしに基づくCopilotおよびエージェントの応答も会議の秘密度を反映する。GA予定は2027年1月。",
+        "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582254",
+        "source": "Microsoft 365 ロードマップ",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Claude Managed AgentsがAmazon Bedrockでベータ提供開始",
+        "summary": "AnthropicがClaude Managed AgentsをAmazon Bedrock上でベータ提供開始。運用・課金はAWSが行い、アクセス制御はAWS IAMで管理する。",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview",
+        "source": "Claude Platform リリースノート",
+        "unconfirmed": false
+      },
+      {
+        "headline": "ClaudeがApple Watchに対応し、Monthly Recapに利用時間の推計も追加",
+        "summary": "ClaudeアプリがApple WatchでFreeからEnterpriseまで全ティアで利用可能になり、音声会話機能を含む（Enterprise組織では既定で無効）。あわせて設定内のReflectページ（Monthly Recap）に、2026年11月22日以降の日についてClaudeとの利用時間の推計が表示されるようになった。",
+        "url": "https://support.claude.com/en/articles/12138966-release-notes",
+        "source": "Claude アプリ リリースノート",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Claude Code v2.1.334：/modelの検索ボックス、Arm版Windowsデスクトップ、フォルダ単位REVIEW.md、キャッシュ料金キー追加など",
+        "summary": "モデルが25件超のとき/modelに名前・モデルID検索ボックスを追加、Windows Arm機で/desktop・claude --desktopに対応、/code-reviewがフォルダ単位のREVIEW.mdに対応、modelPricingにcacheWrite5m/1h・Haiku 5.5のlongPrompt追加、claude gateway --check configで未起動検証、などMCP・権限まわりを含む多数の改善を含む。",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+        "source": "GitHub（anthropics/claude-code Releases）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "OpenAIとAWSがre:Invent 2026でパートナーシップを拡大",
+        "summary": "対象顧客に最大2,500万ドルのOpenAI負担クラウドクレジットを提供し、Amazon Bedrock上でDaybreak Red経由のGPT-6 Cyber、Daybreak Blue経由のGPT-6 Sol/Lunaを利用可能に。両社は顧客環境内でForward Deployed Engineeringを共同運用する。",
+        "url": "https://openai.com/index/openai-aws-reinvent-2026",
+        "source": "OpenAI News",
+        "unconfirmed": false
+      },
+      {
+        "headline": "GitHub Copilot：組織向けモデルターゲティングルール（プレビュー）の提供終了",
+        "summary": "Copilot Business／Enterprise向けの組織単位のモデルターゲティングルールのプレビューが2027年1月12日に終了。既存ルールは組織レベルのモデル設定へ自動移行され、ユーザーのモデル利用が途切れないよう引き継がれる。",
+        "url": "https://github.blog/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+        "source": "GitHub Changelog",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Antigravity、Gemini 3.8 FlashとArgonを撤去し利用枠を再リセット【続報】",
+        "summary": "GoogleのAntigravityでGemini 3.8 FlashとGemini 4 Argonがモデル選択欄から外れ、Neonなど人気モデルに計算資源を集約する。Varun Mohan氏はあわせて全ユーザーのGemini利用枠を再びリセットしたと発表した。規約改定に合わせたリセットとみられ、複数ツールを併用する開発者から歓迎の声が上がっている。",
+        "url": "https://x.com/_mohansolo/status/2127648858826223888",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Antigravity規約改定、公式ハーネス経由ならagyを他Agentから呼び出し可能に【続報】",
+        "summary": "GoogleがAntigravityの利用規約を更新し、無改変の公式ハーネス経由ならagy -pなどで他のAgentから呼び出せると明確化した。規約違反があった場合でもGoogleアカウント自体はBANしないことも明記された。実装をNeon、レビューを別モデルに任せるなど、ClaudeやCodexと組み合わせた運用を再開する動きが出ている。",
+        "url": "https://x.com/_mohansolo/status/2127598572006744189",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "AWS、Leanで論理検証するデバッグ手法「Project C2」を発表",
+        "summary": "AWSが数学的に厳密なデバッグを行えるProject C2を発表したとPublickeyが報じた。AI Agentに仕様とコードからLeanコードを生成させ、論理的に検証する仕組み。AI生成コードの正しさを形式検証で担保するアプローチとして、開発現場での実用性が注目される。",
+        "url": "https://x.com/publickey/status/2127647388865376528",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "AWSとAnthropic、Claudeを顧客データセンター内で初めて提供へ——AI FactoriesとBedrock経由、Nitro v7の分離が前提",
+        "summary": "AWSとAnthropicは12月1日、AWS re:Inventで、企業が自社データセンター内でClaudeを初めて実行できる提供形態を発表した。AWSが設備を設置・運用するAI FactoriesとAmazon Bedrockを通じて提供され、新しいNitro v7ハードウェアがプロンプト・出力・アップロードファイルをAWSとモデル提供者の双方から分離することが、Anthropicがオンプレミス提供に応じた理由の一つとされる。あわせてClaude Managed Agents for Amazon Bedrockも発表された。TechCrunchの現地報道ほか複数報道で確認。オーナーのいいねが端緒。",
+        "url": "https://www.aiaffairs.com/corporate/aws-anthropic-claude-customer-data-centres-ai-factories/",
+        "source": "AI Affairs（TechCrunch報道）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Claude、ログインだけでコネクタへ自動接続する「Claude発行」認証がTeam／Enterpriseで一般提供開始",
+        "summary": "Anthropicの開発者アカウントClaudeDevsは12月1日、Claudeを信頼できる発行者（trusted issuer）としてプラグイン／コネクタへ自動接続する仕組みが、TeamおよびEnterpriseプランで一般提供になったと発表した。11月にベータとして始まったClaude発行型のエンタープライズ管理認証で、組織にIdPやSSOがなくても、従業員はClaudeへのログインだけで対応ツールに自動接続できる。ツール提供側は自社サービスに発行者としての対応を追加する必要がある。",
+        "url": "https://x.com/ClaudeDevs/status/2127839008151736748",
+        "source": "Anthropic (ClaudeDevs)",
+        "unconfirmed": false
+      }
+    ],
+    "モデル": [
+      {
+        "headline": "Gemini API、2.5 Pro／2.5 Flashを非推奨化し後継へ自動ルーティング——Gemini 4 Carbon／Argonは標準料金へ移行",
+        "summary": "2026年12月1日より、gemini-2.5-pro宛てのAPIリクエストはgemini-3.8-flashへ、gemini-2.5-flash宛てはgemini-3.5-flash-liteへ自動ルーティングされ、新モデルの料金で課金される（関数呼び出しやthinking levelなど破壊的変更があるため移行確認が必要）。またGemini 4 Carbon／Argonの導入価格は11月30日で終了し、12月1日より標準の有償レート（入力100万トークンあたり$4.00、出力$20.00、キャッシュ入力$0.20）が適用される。メール経由でもGemini 2.5 Flashの廃止とArgonの価格改定が報じられた。",
+        "url": "https://ai.google.dev/gemini-api/docs/changelog",
+        "source": "Gemini API changelog",
+        "unconfirmed": false
+      },
+      {
+        "headline": "日本語事前学習データセットClimbLab-JaとClimbMix-Jaを公開",
+        "summary": "日本語LLMの事前学習データセットClimbLab-JaとClimbMix-Jaが公開された。Labは361Bトークンでスタンフォード大発Marinの事前学習に採用され、Mixは115Bトークンで既存の3倍以上のデータ効率（BPB）をうたう。スーパーコンピュータで費用をかけて作られたもので、日本語LLM開発者から高く評価されている。",
+        "url": "https://x.com/HayashiKantaAI/status/2127356731751895215",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "SpaceXSIとTesla SI、画面操作モデルGroktimusを公開",
+        "summary": "SpaceXSIとTesla SIが共同開発したリアルタイムのコンピュータ操作モデルGroktimusを公開した。リアルタイムの映像ピクセルを入力に、マウスとキーボード操作をエンドツーエンドで直接出力する。ライブ配信でDiablo IVの新シーズンをプレイしており、低遅延が求められるゲームでの動作が驚きを集めている。",
+        "url": "https://x.com/TeslaSI/status/2127839462671720813",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "IBM、文書変換モデル「Granite Docling V2」をオープン公開——2Bと500Mの2サイズ、DocLang出力で文書解析ベンチ最高精度を主張",
+        "summary": "IBMは12月1日、ページ画像を構造化文書へ一括変換するオープンな視覚言語モデル「Granite Docling V2」（2B／500M）を公開した。要素の種類・位置・読み順を保持するDocLang形式で出力し、10ベンチマーク・2万ページ超の評価で2Bが95.8、500Mが94.0（H100で18.5ページ/秒）と自社評価で最高精度を主張する。Apache 2.0でHugging Faceに公開され、あわせてGranite Vision 5.0 4BとGranite Embedding 748M Vision R2も公開された。IBM Researchの公式ブログで確認。オーナーのいいねが端緒。",
+        "url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+        "source": "IBM Research",
+        "unconfirmed": false
+      },
+      {
+        "headline": "ByteDance、音声合成モデル「Seed TTS 3.0」を発表——台本内タグ80種超で演技指示、1,000超の音声と100超の言語に対応",
+        "summary": "ByteDanceの海外向け事業BytePlusは12月1日、テキスト読み上げモデル「Seed TTS 3.0」を発表した。台本の中に80種超の制御タグを直接書いて読み方を指示でき、自分の声の再現や1,000超の既製音声に対応し、対応言語は100超、中国語の方言17種を含む。中国では火山引擎が同日にDoubao音声合成モデルとして発表し、JimengやCapCut等に搭載、APIも公開された（100万文字あたり20ドル）。BytePlus公式発表ポストで確認。オーナーのいいねが端緒。",
+        "url": "https://x.com/BytePlusGlobal/status/2127736393896227082",
+        "source": "BytePlus（ByteDance公式X）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "ByteDance、音響生成モデル「Seed Audio 1.5」を公開——動画リファレンスで対話・効果音・音楽を生成、最長6分・トラック分離対応",
+        "summary": "ByteDance Seedは11月30日、音響生成モデル「Seed Audio 1.5」を公開した。テキスト・音声に加えて動画をリファレンスにでき、口の動きや物体の接触、場面転換に合わせて対話・効果音・音楽を生成する。出力は話者や音の種類ごとに別トラックへ分離でき、1回の生成は従来の2分から最長6分へ拡大、30言語超の動画吹き替えにも対応する。DreaminaやCapCutで利用でき、開発者向けはBytePlus経由。ByteDance Seed公式ブログの内容を複数報道で確認。オーナーのいいねが端緒。",
+        "url": "https://technode.com/2026/12/01/bytedance-launches-seed-audio-1-5-with-video-references-and-separate-audio-tracks/",
+        "source": "TechNode（ByteDance Seed発表）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "NVIDIA、オープンモデル群「Nemotron 4」を発表——先行するSuperは2027年初頭、3.5 Decisionは12月中旬、CodonFM 5Bは即日公開",
+        "summary": "NVIDIAは12月1日、GTC Washington, D.C.でオープンモデル群を発表した。新しいNemotron 4ファミリーの先行モデル「Nemotron 4 Super」はコーディング・数学・多言語ベンチマークで最大5倍のトークンスループットを掲げ、2027年初頭に公開予定（UltraとLightningが続く）。8Bの意思決定モデル「Nemotron 3.5 Decision」は12月中旬、生物学モデルCodonFM 5Bは即日オープン公開。あわせてMicrosoft等と構築したモデルリスク評価枠組み「Model Risk Bench」も発表した。スループット等の数値はNVIDIAの主張で、第三者検証はこれから。",
+        "url": "https://www.stockwatch.com/News/Item/U-z9887519-U!NVDA-20261201/U/NVDA",
+        "source": "NVIDIA",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Ai2、小型オープンモデル群「Olmicro」を公開——重み・学習データ・コードと中間チェックポイント1,707件を全公開",
+        "summary": "Allen Institute for AI（Ai2）は11月30日、275M〜2.7Bの小型ベースモデル5種「Olmicro」を公開した。Gated DeltaNetとフルアテンションのハイブリッド構成で、重みだけでなく学習データ・学習コード・評価結果と1,707件の中間チェックポイントまで公開する完全オープンなリリース。最大の2.7Bは、SmolLM3 3Bの半分以下の学習トークン量（5.27兆対11.2兆）でOlmoBaseEval平均56.5とほぼ同等（56.7）に達した。評価はAi2自身の枠組みが中心で、第三者による追試はこれから。",
+        "url": "https://huggingface.co/blog/allenai/olmicro",
+        "source": "Ai2 (Allen Institute for AI)",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Google DeepMind、細胞の治療応答を予測するオープンモデル「CellGemma」を公開——単一GPUで仮想スクリーニング、Apache 2.0",
+        "summary": "Google DeepMindは12月1日、薬剤・遺伝子編集などの候補治療に対してヒト細胞がどう応答するかを予測する基盤モデル「CellGemma」を公式ブログで発表した。Gemma 4 E4Bアーキテクチャ（実効約4.5Bパラメータ）で、昨年の27BモデルCell2Sentence-Scaleの6分の1のサイズながら単一のワークステーションGPUで動作する。5億6,400万件超の細胞状態で学習し、約2万遺伝子×1万5,000小分子薬で100万件超の仮想シミュレーションを実施。重みはApache 2.0でHugging Faceに公開され、ColabとAI Studioでも試せる。研究用途限定で、臨床判断への利用は対象外。",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+        "source": "Google DeepMind",
+        "unconfirmed": false
+      }
+    ],
+    "論文・ベンチマーク": [
+      {
+        "headline": "Anthropicが格子暗号の理論論文群を正式公開、OpenAIは社内で暗号試行を制限と報道【続報】",
+        "summary": "Anthropicが、未公開のClaudeモデルで得た格子暗号に関する理論論文群を正式に公開した。ML-KEMやML-DSAの基盤問題の一部を既存手法より速く解くが量子コンピュータが必要で実用上の影響はないと説明する。一方The Informationは、OpenAIのMark Chen氏が11月に格子暗号を含む暗号問題をモデルで個人的に解かないよう社員に指示したと報じた。今朝未確認として伝えた続報が公式発表で裏付けられた形。",
+        "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "OpenAIのテンソル論文、AIによる初の新理論構築かと評価集まる",
+        "summary": "OpenAIのテンソルに関する論文が、AIが数学の既知の範囲外で理論を構築した初の例ではないかと注目されている。80ページ超でテンソルが潜在的な幾何構造を生む枠組みを構築し、後続論文がその枠組みを応用している。Hugging FaceのThomas Wolf氏は、予想の証明ではなく新たな問いを立てた点で、AIは問いを立てられないとの自説への反例になり得るとした。",
+        "url": "https://x.com/Thom_Wolf/status/2127591628366053807",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "VLAクレーンゲームコンペ、ABEJAチームが優勝【続報】",
+        "summary": "VLAを使ったKaggleコミュニティコンペ「クレーンゲームコンペ」（Data Science Osaka Autumn 2026）が終了し、ABEJAのチームが優勝した。優勝チームは他の上位チームと異なる独自のアプローチを取り、1回の試行で複数キャッチを実現したという。参加者による振り返り記事も公開されている。",
+        "url": "https://x.com/nejumi_dqx/status/2127601353669394733",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "投資銀行業務ベンチATLAS-Finance公開、最良のフロンティアAgentでも成功率14%",
+        "summary": "Handshake AIが、投資銀行の長期的な案件業務を測るベンチマークATLAS-Financeを公開した。実際の業務アプリ上の100タスクで構成され、20の分析手法と9業界を扱い、各環境に平均1,360通の固有メールが含まれる。最良のフロンティアAgentでも成功率は14%にとどまり、AIの経済的価値が未証明に感じられる理由を示すものとして紹介されている。",
+        "url": "https://x.com/joinHandshakeAI/status/2127492921092116611",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Kaggle、1プロンプトで3D FPSを作らせるFPS Arenaを公開【続報】",
+        "summary": "Kaggleが、単一プロンプトで3D FPSゲームを作らせて比べるFPS Arenaを公開した。3Dレースゲームに続くモデル比較企画で、ユーザーが2つのゲームを実際に遊び比べ、どちらが優れているかを投票する形式。現在のリーダーボードは1位GPT-6.2 Astra、2位Claude Opus 5.5、3位Gemini 4 Carbon。",
+        "url": "https://x.com/kaggle/status/2127810142729273374",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Artificial Analysis、モデル安全性の複合指標「Safety Index」を公開——有害リクエストへの拒否とジェイルブレイク耐性を統合評価",
+        "summary": "Artificial Analysisは12月1日、モデルが有害なリクエストをどれだけ拒否し、一般的な敵対的攻撃にどれだけ耐えるかを測る独立指標「Safety Index」を公開した。Scale AIのFORTRESS-AA、MetaのCyberSecEval-AA、ReflectionのIris Safety-AA、UCLAのOR-Bench-AAと自社のAA-Safety-Adversarialの5評価を統合し、無害な依頼への過剰拒否もあわせて評価する。初回結果ではClaude Fable 5.2が首位でAnthropicとGoogleのモデルが上位5位を占め、敵対的手法によりオープンウェイトモデルは拒否率が平均9.8ポイント低下した一方、プロプライエタリモデルは0.3ポイント上昇した。",
+        "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index",
+        "source": "Artificial Analysis",
+        "unconfirmed": false
+      }
+    ],
+    "建設×AI": [
+      {
+        "headline": "日立ソリューションズ、建設業向けAIエージェント活用ソリューションに文書作成支援機能を追加し12月2日販売開始",
+        "summary": "施工計画書や検査書類など建設文書の作成を支援する新機能を追加。複数資料（PDF・写真）から情報抽出してドラフト生成、自然言語での対話修正や証跡確認に対応し、12月2日から販売開始（特許出願中）。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000412.000053429.html",
+        "source": "日立ソリューションズ（PR TIMES）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "ウッドステーション／アーキロイド、図面PDFから住宅一棟を積算する「建築知能 住宅積算AI」正式版を提供開始",
+        "summary": "画像解析AIが木造住宅（在来軸組・2階建てまで）の図面PDFを読み、80種類以上の数量を根拠付きで拾い29工種の明細を3〜5分で生成。登録で1回無料、月額10,000円（税別）で月50回。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000008.000061789.html",
+        "source": "アーキロイド／ウッドステーション（PR TIMES）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "WellAgent、中小建設（土木）会社向け「AI実装支援」を5社限定の特別価格で提供",
+        "summary": "技術担当が現場に入り材料費・待ち時間等を手がかりに改善業務を選定するFDE型DX支援。契約締結順5社限定で「業務整理・改善計画」を2ヶ月・60万円（通常90万円、税込）で提供。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000003.000191765.html",
+        "source": "WellAgent（PR TIMES）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "竹中工務店とDATAFLUCT、東京本店でAIエージェントによるビル管理業務効率化を実証",
+        "summary": "DATAFLUCTの「Airlake Copilot Agents」を竹中のビルOS・分析基盤に接続し検証。約35,000点のセンサーデータを解析し月次エネルギーレポート作成を約8時間→約5分に短縮、未使用の会議室予約約578件（約10%）の自動キャンセル余地も検出。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000379.000046062.html",
+        "source": "DATAFLUCT／竹中工務店（PR TIMES）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "ビーイング、土木積算システム『Gaia』にAI搭載の新製品『Gaia Accel』を2027年2月発売予定と発表",
+        "summary": "AIが設計書を解析して積算条件を自動選択する「AIによる全自動積算」を搭載した土木積算システムの新製品。2027年2月発売予定として12月1日に発表、公共土木の積算作業効率化が狙い。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000003.000194250.html",
+        "source": "ビーイング（PR TIMES）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "PlayCanvas、Gaussian Splattingエディタ「SuperSplat」v3.10.0を公開",
+        "summary": "WebGPUベースの無料3DGSエディタSuperSplatのv3.10.0がリリース。SH4（4次球面調和）対応、選択マーカー表示やツールバーのUI改善、各出力ごとの専用レンダラー導入などを含む。",
+        "url": "https://github.com/playcanvas/supersplat/releases/tag/v3.10.0",
+        "source": "PlayCanvas／GitHub Releases",
+        "unconfirmed": false
+      },
+      {
+        "headline": "KENCOPA、設計図から数量を自動で拾う「Kencopa積算AIエージェント」の正式提供を開始——作業時間を約9割削減と実測",
+        "summary": "建設特化AIのKENCOPAは11月24日付のプレスリリース（11月30日配信）で、設計図をAIが読み取り積算に必要な数量を自動で拾い出す「Kencopa積算AIエージェント」の正式提供開始を発表した。数量拾いは20人日から2人日へ、集計・チェック込みでも25人日から4人日へと作業時間を約9割削減し（同社実測）、躯体数量では手拾いとの一致率95%を確認したという。建築・土木・電気設備・機械設備の4領域に対応し、同社の工程AIエージェントと連携すると図面から積算・工程まで一気通貫で自動化できる。オーナーのいいねが端緒。",
+        "url": "https://x.com/KencopaInc/status/2127272627761025113",
+        "source": "KENCOPA（公式X／PR TIMESプレスリリース）",
+        "unconfirmed": false
+      }
+    ],
+    "政策・政府": [],
+    "ビジネス・人材": [
+      {
+        "headline": "PeopleX、AIカスタマーサクセス領域に参入——「AI Customer Support」「AI After-Sales」を2027年1月提供へ",
+        "summary": "24時間365日対応の問い合わせ対応AI「PeopleX AI Customer Support」と、購入後の関係深化・アップセルを担う「PeopleX AI After-Sales」の2製品を2027年1月に提供開始すると発表。事業責任者にCS領域約10年の中島大志氏を任命。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000330.000139786.html",
+        "source": "PeopleX（PR TIMES）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "ポピンズシッター、カスタマーサポートにAI「AIに聞く」機能を導入し満足度が向上",
+        "summary": "独自ナレッジプールから24時間365日即時回答するAIヘルプ機能を導入。回答スピードへの満足度が7.1%向上、フォローアップ対応の満足度が8.3%向上したとする（自社調査）。会員・非会員ともWeb・アプリから利用可能。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000002.000193467.html",
+        "source": "ポピンズシッター（PR TIMES）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "ASUENE CAREER、採用業務を代行するAI RPO（採用代行）を提供開始",
+        "summary": "専門コンサルタントが独自AIを活用して採用計画〜ソーシング・選考・内定・入社・成果分析までを代行する「AI RPO」を提供開始。建設・エネルギー業界のGX／サステナ人材が対象。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000796.000058538.html",
+        "source": "アスエネ（PR TIMES）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "taiziii「AI活用と組織の判断に関する実態調査」——判断理由の文書化を見直しまで継続は32.4%",
+        "summary": "有効回答170件（2026年9月1〜4日実施）で、判断理由等の文書化のうち見直しまで続けているのは32.4%、取り組みは続くが更新停止が40.0%。見直しが止まった110件では「人によって内容が食い違いまとめられない」が30.0%で最多。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000069.000163598.html",
+        "source": "taiziii（PR TIMES）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "taiziii調査——経営層のAI方針に予算・体制・定期確認まで伴うのは25.9%",
+        "summary": "同じ実態調査（有効回答170件、2026年9月1〜4日実施）で、経営層のAI方針に予算・体制・定期的な確認まで伴うとの回答は25.9%、「方針に加え予算または体制など一部の実行が伴う」が50.6%で最多。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000067.000163598.html",
+        "source": "taiziii（PR TIMES）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "OpenAI、1.25兆ドル評価での200億ドル調達に苦戦とFT報道【続報】",
+        "summary": "FTによると、OpenAIは当初の評価額1.4兆ドル・調達目標300億ドルを引き下げた後も資金調達ラウンドを完了できずにいる。11月上旬に1.25兆ドルで110億ドルの第1弾を完了したものの、目標の200億ドルにはまだ届いていない。両社の投資家は「AnthropicのIPOの最大の敗者はOpenAI」と語り、資金燃焼の加速がIPOを難しくし得るとの報道も出ている。",
+        "url": "https://x.com/FT/status/2127715968726024689",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "NZ政府調査、企業のAI導入率は52％・約6割が生産性向上を報告——ただし核心業務への組み込みは約3分の1にとどまる",
+        "summary": "ニュージーランド革新・雇用省（MBIE）のBusiness Operations Survey 2026（従業員6人以上の企業約1万社が回答）によると、AIをすでに導入した企業は52％、導入予定が18％。導入企業の68％が意思決定に必要な情報へのアクセス改善などの業務上の効果を、約6割が労働生産性の向上を報告した。一方で、導入企業のほぼ3分の2はAIを核心業務の外にとどめており、導入は会話型インターフェースやテキスト・音声分析など低摩擦の用途（56％）が中心だった。",
+        "url": "https://istart.co.nz/news/ai-is-working-now-comes-the-hard-part/",
+        "source": "NZ MBIE (via iStart)",
+        "unconfirmed": false
+      },
+      {
+        "headline": "コニカミノルタ調査、欧州企業の78%が文書業務にAIを導入・導入中",
+        "summary": "コニカミノルタが欧州10カ国のIT意思決定者1,089人を対象にした「AI Survey 2026」を公表した。文書関連プロセス・コンテンツ作成へのAI導入（導入済み・導入中）は78%で、データ分析・BIの77%、セキュリティの71%が続いた。AIで文書から情報を特定・抽出している組織は86%に達する一方、既存ITシステムやワークフローとの統合が最大の障壁（39%）となった。",
+        "url": "https://industryanalysts.com/konica-minolta-survey-european-firms-ai-documents/",
+        "source": "Konica Minolta",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Ninja Code調査、エンジニアの61.7%が生成AIで確認・修正込みでも作業時間短縮・74.5%が品質向上を実感",
+        "summary": "ラグザスが運営するNinja Codeがエンジニア100人を対象に実施した調査（2026年11月20日実施、12月1日発表）によると、直近4週間に生成AIを仕事で使った94人のうち、指示・レビュー・テスト・修正を含む実作業時間が減ったのは61.7%（増えたのは18.1%）、成果物の品質が良くなったと感じた人は74.5%だった。頻繁に使った作業は要件定義・仕様の整理が55.0%で最多となり、コード実装・改修の45.0%を上回った。",
+        "url": "https://news.infoseek.co.jp/article/prtimes_000000464_000072123/",
+        "source": "PR TIMES（ラグザス／Ninja Code）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Hostinger調査、AIを使う小規模事業者の65％が採用を見送り・延期——週3時間以上の節約が60％、人より先にAIへ相談が32％",
+        "summary": "ホスティング大手Hostingerが12月1日に公開した調査（AIを使う米国の小規模事業者500人）によると、仕事が滞ったときに人より先にAIへ頼る事業者は32％で、正社員へ先に頼る13％を上回った。65％がAIのために採用を見送るか延期した経験があり（最も多いのはグラフィックデザイナー22％、マーケ／SNS担当21％）、20％は初回採用そのものをAIで代替した。60％が出力を確認したうえでも週3時間以上を節約し、30％は月500ドル以上の人件費相当を浮かせたと回答。一方で31％はAIの出力を大幅に修正した経験があり、14％は顧客に誤情報を渡したことがあるとした。AI利用者に限った調査で、未利用者との比較ではない点に注意。",
+        "url": "https://www.hostinger.com/blog/small-business-ai-hiring-survey/",
+        "source": "Hostinger",
+        "unconfirmed": false
+      },
+      {
+        "headline": "KPMG米労働者調査、AIを週に複数回使う人が3分の2超・毎日利用は40％——一方「自動化がキャリア機会を生む」は72.6％から57.5％へ低下",
+        "summary": "KPMGが12月1日に発表した最新のAmerican Worker Surveyによると、米国の労働者の3分の2超がAIを週に複数回利用し、40％は毎日使っている。一方で、自動化が新たなキャリア機会を生むと考える割合は前年の72.6％から57.5％へ15.1ポイント低下し、採用ではAIスキルが有利との認識も76.5％から63.6％へ下がった。AIの使い方に関する管理職からの説明・支援も68.8％から55.5％へ低下する一方、72％がスキル向上のための追加研修を望んでおり、KPMGはAIスキルと将来の機会のつながりを明確にする人材育成の必要性を指摘している。",
+        "url": "https://kpmg.com/us/en/media/news/kpmg-american-worker-survey-2026.html",
+        "source": "KPMG",
+        "unconfirmed": false
+      },
+      {
+        "headline": "SAPジャパン、基幹業務向け標準AIエージェントと「Joule Work」「Joule Studio」の一般提供を開始——アシスタント40種・エージェント300種",
+        "summary": "SAPジャパンは12月1日、企業の基幹業務を支援する標準AIエージェントの一般提供を順次開始したと発表した。SAPとパートナーが開発したAIアシスタント40種類とAIエージェント300種類を、財務・調達・人事・サプライチェーンなどの業務プロセス向けに展開する。あわせて、AIエージェント利用のUX「Joule Work」と、企業独自のエージェントを開発・拡張する基盤「Joule Studio」も一般提供を段階的に開始し、表形式データ向けの新AIモデル「SAP-RPT-2.0」も発表した。",
+        "url": "https://www.nikkei.com/article/DGXZRSP716035_R01C26A2000000/",
+        "source": "SAPジャパン（日本経済新聞プレスリリース）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "中国51job調査、企業の過半数が来年のAI投資増額を計画——ただし約7割は活用が「浅瀬」にとどまる",
+        "summary": "中国の求人大手51job（前程无忧）が発表した「2026企業AI応用概況調査」（有効回答604件、民営企業が6割超）によると、AIを全く使っていない企業は5.13％にとどまり、23.18％が一部部門で常態化している一方、業務プロセスや企業戦略に組み込めた企業は約3割で、約7割は活用が浅い段階にある。得られたリターンは効率向上が56.37％で中心、経営の高度化21.13％、革新成長10.07％にとどまり、12.43％は投入と成果が見合わないと回答。それでも来年AI投資を増やす計画の企業は過半数（大幅増13.41％＋適度な増40.89％）で、減らすと答えたのは1.16％のみだった。",
+        "url": "https://finance.biggo.com/news/47dce1c1-cfaf-462e-bddc-526fd9dae6c7",
+        "source": "51job（前程无忧）",
+        "unconfirmed": false
+      }
+    ],
+    "生成AI・その他": [
+      {
+        "headline": "NVIDIAとCerebras、分離型推論で複数年の戦略的提携",
+        "summary": "NVIDIAとCerebrasがエージェント推論を高速化する複数年の戦略的提携を発表した。NVIDIAのDynamoとGB300 NVL72でプレフィルを、CerebrasのCS-3で超高速なトークン生成（デコード）を担う構成。既存GB300の長寿命化やSRAM系デコーダーの台頭を予想する声のほか、AMDとの関係が背景との見方も出ている。",
+        "url": "https://x.com/cerebras/status/2127704654545121465",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "NVIDIAとSpaceX、宇宙DC向け基盤Kyber Galaxyを発表【続報】",
+        "summary": "NVIDIAがSpaceXと共同設計した軌道上データセンター向け計算基盤Kyber Galaxyを正式に発表した。Vera Rubin NVL72を宇宙向けに再設計したもので、SpaceXのAI衛星網Starmindに使われる。SpaceXは年間190億ドル分のチップを宇宙へ打ち上げる計画とされ、放熱や採算の限界を検証する記事も出ている。",
+        "url": "https://x.com/nvidianewsroom/status/2127706594309980434",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Meta、AI端末Muse Charmを299ドルで発売【続報】",
+        "summary": "Connect 2026で披露されたMetaのAIデバイスMuse Charmが299ドルで発売され、Museアプリ経由で購入できるようになった（EUでは未発売）。約2インチのOLEDと両面カメラを備え、1週間試したMark Gurman氏は料理注文や散髪予約、メール処理などをこなしたと報告し、1年ほどでスマホ作業の多くを代替し得るとの見方を示した。",
+        "url": "https://x.com/markgurman/status/2127817958038949948",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "White Circleの事後学習コンペHALO、計算資源を500万ドルに拡大【続報】",
+        "summary": "White Circleが主催する事後学習コンペHALOで、参加者向けの計算資源を当初の150万ドルから500万ドルへ、賞金を40万ドルへ拡大した。OpenAIやGoogle DeepMindに加えMetaやNVIDIAなど14社が協賛し、約3,000人が22トラックで競う。OSSのHaloを使えば手元のGPUなしでHugging Faceのモデルを学習でき、遅れての登録も受け付けている。",
+        "url": "https://x.com/whitecircle/status/2127807359707762888",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Tacit、口の動きだけでAIに入力する無音発話ヘッドホンを発表",
+        "summary": "Tacitがステルスを脱し、無音の口パクでAIを操作するヘッドホンを9,350万ドルの調達とともに発表した。内蔵の無線センサーが唇・舌・顎の動きを読み取り、テキストやAIへのプロンプト、合成音声に変換する。声の速さとタイピングのプライバシーを両立する新たな入力手段として注目されている。",
+        "url": "https://x.com/tbenst/status/2127779433050501417",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "AWS、SRAMのみのデコード用チップTrainium3 SRを投入",
+        "summary": "AWSがSRAMだけで構成したデコード特化の推論アクセラレータTrainium3 SRを発表した。チップあたり4GB、スレッドあたり32GBのSRAMを持ち、既存のTrainium3ラックに組み込める設計で既にAWS内で稼働している。Jeff Bezos氏は次世代のTrainium4がTrainium3比で10倍の計算性能になる見込みとも述べた。",
+        "url": "https://x.com/BenBajarin/status/2127823481358426376",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Hugging Face、State of Open Source AIを公開、公開モデル300万超",
+        "summary": "Hugging Faceが半年ごとのレポートState of Open Source AIの最新版を公開した。Hub上の公開モデルは300万を超え、ロボットのデータ共有が大きく伸びている点が注目されている。Qwen3.8-27Bは公開1か月で13,000超のいいねを集め、Hub史上の新記録になったとAlibabaが報告している。",
+        "url": "https://x.com/ClementDelangue/status/2127775213890744673",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Google、検索履歴を残したまま生成AI学習への利用を拒否できる新設定を発表",
+        "summary": "Googleは11月30日、Search Services Historyをオンにしたままでも、今後の検索・マップ・ショッピングの利用記録を生成AIモデルの学習に使わせないよう選べる新しい設定を公式ブログで発表した。履歴を丸ごとオフにしなくても学習利用だけを止められるようになる。今後数か月かけて全世界に順次展開する。",
+        "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+        "source": "Google",
+        "unconfirmed": false
+      }
+    ]
+  },
+  "unconfirmed": [
+    {
+      "headline": "Microsoft 365 Copilotデスクトップアプリの内蔵ブラウザーに「新しいタブ」機能を追加",
+      "summary": "内蔵ブラウザーが有効な組織向けに、アドレスバーからWebサイトや検索を直接入力できる「新しいタブ」を追加。2026年12月中旬から全世界展開を開始し2027年1月初旬に完了予定。",
+      "url": "https://mc.merill.net/message/MC1574669",
+      "source": "Microsoft 365 メッセージセンター（公開アーカイブ mc.merill.net）",
+      "unconfirmed": true
+    },
+    {
+      "headline": "Weegent、JAPAN AIの営業AIエージェント「JAPAN AI SALES」導入事例を公開——本提案化率30%以上",
+      "summary": "アウトバウンド支援の事例として、本提案につながった率30%以上、有効商談率36〜38%、契約コール数の約1.5倍を実行と報告。ベンダー自社による事例紹介のため参考扱い。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000013.000166525.html",
+      "source": "Weegent（PR TIMES）",
+      "unconfirmed": true
+    }
+  ]
+}
