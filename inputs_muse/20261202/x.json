@@ -6,7 +6,7 @@
     "to": "2026-12-02T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 7,
+  "itemCount": 9,
   "items": [
     {
       "headline": "NVIDIA、オープンモデル群「Nemotron 4」を発表——先行するSuperは2027年初頭、3.5 Decisionは12月中旬、CodonFM 5Bは即日公開",
@@ -77,6 +77,26 @@
       "collected_at": "2026-12-02T03:51:00+09:00",
       "unconfirmed": false,
       "x_url": "https://x.com/GoogleDeepMind/status/2127810443485851867"
+    },
+    {
+      "headline": "英国AISIの最難関サイバー演習「Zero Energy」をGPT-6.2 Astraが全12回制覇——最速5時間強・約50ドル、NCSCが「攻撃能力の段階的変化」と警告",
+      "summary": "英国のAI Security Institute（AISI）が12月1日に結果を公表したサイバー演習「Zero Energy」は、意図的な侵入経路を仕込んでいない堅牢な模擬企業ネットワークを攻略する最難関課題で、構築に専門家チームが5か月を要した。OpenAIのGPT-6.2 Astraは12回中12回成功し、最速は5時間余り・トークン費用約50ドル（中央値は15.4時間・7,310万トークン・約168ドル）、GPT-6 Astraも11回成功した一方、前世代GPT-5.6 Solは全敗だった。国家サイバーセキュリティセンター（NCSC）は公式ブログで「攻撃的サイバー能力の大きな段階的変化」と位置づけ、パッチ適用の迅速化などを呼びかけた。なお試験はモデルのサイバー防御ガードレールを無効化した条件で実施されており、通常利用時の挙動を示すものではない。",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "source": "英国NCSC／AI Security Institute",
+      "topic": "AIセキュリティ",
+      "collected_at": "2026-12-02T05:20:03+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/larsnow/status/2127832900066271473"
+    },
+    {
+      "headline": "Claude、ログインだけでコネクタへ自動接続する「Claude発行」認証がTeam／Enterpriseで一般提供開始",
+      "summary": "Anthropicの開発者アカウントClaudeDevsは12月1日、Claudeを信頼できる発行者（trusted issuer）としてプラグイン／コネクタへ自動接続する仕組みが、TeamおよびEnterpriseプランで一般提供になったと発表した。11月にベータとして始まったClaude発行型のエンタープライズ管理認証で、組織にIdPやSSOがなくても、従業員はClaudeへのログインだけで対応ツールに自動接続できる。ツール提供側は自社サービスに発行者としての対応を追加する必要がある。",
+      "url": "https://x.com/ClaudeDevs/status/2127839008151736748",
+      "source": "Anthropic (ClaudeDevs)",
+      "topic": "Claude",
+      "collected_at": "2026-12-02T05:20:03+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ClaudeDevs/status/2127839008151736748"
     }
   ]
 }
