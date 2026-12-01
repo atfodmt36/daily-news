@@ -6,7 +6,7 @@
     "to": "2026-12-02T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 9,
+  "itemCount": 10,
   "items": [
     {
       "headline": "NVIDIA、オープンモデル群「Nemotron 4」を発表——先行するSuperは2027年初頭、3.5 Decisionは12月中旬、CodonFM 5Bは即日公開",
@@ -97,6 +97,19 @@
       "collected_at": "2026-12-02T05:20:03+09:00",
       "unconfirmed": false,
       "x_url": "https://x.com/ClaudeDevs/status/2127839008151736748"
+    },
+    {
+      "headline": "Artificial Analysis、モデル安全性の複合指標「Safety Index」を公開——有害リクエストへの拒否とジェイルブレイク耐性を統合評価",
+      "summary": "Artificial Analysisは12月1日、モデルが有害なリクエストをどれだけ拒否し、一般的な敵対的攻撃にどれだけ耐えるかを測る独立指標「Safety Index」を公開した。Scale AIのFORTRESS-AA、MetaのCyberSecEval-AA、ReflectionのIris Safety-AA、UCLAのOR-Bench-AAと自社のAA-Safety-Adversarialの5評価を統合し、無害な依頼への過剰拒否もあわせて評価する。初回結果ではClaude Fable 5.2が首位でAnthropicとGoogleのモデルが上位5位を占め、敵対的手法によりオープンウェイトモデルは拒否率が平均9.8ポイント低下した一方、プロプライエタリモデルは0.3ポイント上昇した。",
+      "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index",
+      "source": "Artificial Analysis",
+      "topic": "AIセキュリティ",
+      "collected_at": "2026-12-02T07:57:42+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ArtificialAnlys/status/2127706704251171029",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-02T07:57:42+09:00"
     }
   ]
 }
