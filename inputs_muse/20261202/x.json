@@ -1,62 +1,82 @@
 {
- "date": "2026/12/02",
- "timezone": "Asia/Tokyo",
- "window": {
-  "from": "2026-12-01T08:00:00+09:00",
-  "to": "2026-12-02T08:00:00+09:00"
- },
- "source": "x",
- "itemCount": 5,
- "items": [
-  {
-   "headline": "NVIDIA、オープンモデル群「Nemotron 4」を発表——先行するSuperは2027年初頭、3.5 Decisionは12月中旬、CodonFM 5Bは即日公開",
-   "summary": "NVIDIAは12月1日、GTC Washington, D.C.でオープンモデル群を発表した。新しいNemotron 4ファミリーの先行モデル「Nemotron 4 Super」はコーディング・数学・多言語ベンチマークで最大5倍のトークンスループットを掲げ、2027年初頭に公開予定（UltraとLightningが続く）。8Bの意思決定モデル「Nemotron 3.5 Decision」は12月中旬、生物学モデルCodonFM 5Bは即日オープン公開。あわせてMicrosoft等と構築したモデルリスク評価枠組み「Model Risk Bench」も発表した。スループット等の数値はNVIDIAの主張で、第三者検証はこれから。",
-   "url": "https://www.stockwatch.com/News/Item/U-z9887519-U!NVDA-20261201/U/NVDA",
-   "source": "NVIDIA",
-   "topic": "モデル",
-   "collected_at": "2026-12-01T23:47:16+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/TheParameterAI/status/2127740823756517575"
+  "date": "2026/12/02",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-01T08:00:00+09:00",
+    "to": "2026-12-02T08:00:00+09:00"
   },
-  {
-   "headline": "Codex Cloud、VM内のブラウザとデスクトップを操作可能に——SSH・OIDC・Tailscale対応も拡充",
-   "summary": "OpenAIは11月30日、Codex CloudのエージェントがクラウドVM内のブラウザとデスクトップを操作し、機能の構築・テストやバグ再現ができるようになったと発表した。アプリはプライベートなプレビューリンクで試したり、SSHでVMに接続したりできる。DevDay 2026以降の更新として、SSH接続、OIDCによる短命クレデンシャル、Tailscale経由のTCP接続、GitHub Enterprise Cloud／GitLab対応などもまとめられた。Plus／Pro／Businessで利用できる。",
-   "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
-   "source": "OpenAI Developers",
-   "topic": "Claude／Codex",
-   "collected_at": "2026-12-01T09:21:19+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/OpenAIDevs/status/2127535412822659537"
-  },
-  {
-   "headline": "StepFun、旗艦モデル「Step 5」を正式公開——Artificial Analysis指数40、タスク当たりコスト36％減",
-   "summary": "StepFunは12月1日、エージェント業務向け旗艦モデル「Step 5」を正式公開した（ステルス名「HungerG」の正体）。600BパラメータのスパースMoE（活性27B）、100万トークンコンテキストで、Artificial AnalysisのIntelligence IndexはPreviewの29から40へ上昇。タスク当たりの出力トークンは53％減り、加重平均コストは36％減の$2.53。API価格は入力$1／出力$2.70（100万トークン当たり）でPreviewと同額。現時点ではAPIのみで、重みの公開は今後の予定。",
-   "url": "https://stepfun.com/step-5",
-   "source": "StepFun",
-   "topic": "モデル",
-   "collected_at": "2026-12-01T21:18:00+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/jamzxy/status/2127682706100404502"
-  },
-  {
-   "headline": "Ai2、小型オープンモデル群「Olmicro」を公開——重み・学習データ・コードと中間チェックポイント1,707件を全公開",
-   "summary": "Allen Institute for AI（Ai2）は11月30日、275M〜2.7Bの小型ベースモデル5種「Olmicro」を公開した。Gated DeltaNetとフルアテンションのハイブリッド構成で、重みだけでなく学習データ・学習コード・評価結果と1,707件の中間チェックポイントまで公開する完全オープンなリリース。最大の2.7Bは、SmolLM3 3Bの半分以下の学習トークン量（5.27兆対11.2兆）でOlmoBaseEval平均56.5とほぼ同等（56.7）に達した。評価はAi2自身の枠組みが中心で、第三者による追試はこれから。",
-   "url": "https://huggingface.co/blog/allenai/olmicro",
-   "source": "Ai2 (Allen Institute for AI)",
-   "topic": "モデル",
-   "collected_at": "2026-12-01T21:18:00+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/superdoccimo/status/2127577819182194849"
-  },
-  {
-   "headline": "Google、検索履歴を残したまま生成AI学習への利用を拒否できる新設定を発表",
-   "summary": "Googleは11月30日、Search Services Historyをオンにしたままでも、今後の検索・マップ・ショッピングの利用記録を生成AIモデルの学習に使わせないよう選べる新しい設定を公式ブログで発表した。履歴を丸ごとオフにしなくても学習利用だけを止められるようになる。今後数か月かけて全世界に順次展開する。",
-   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-   "source": "Google",
-   "topic": "生成AI・その他",
-   "collected_at": "2026-12-01T21:18:00+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/gaganghotra_/status/2127699527851499906"
-  }
- ]
+  "source": "x",
+  "itemCount": 7,
+  "items": [
+    {
+      "headline": "NVIDIA、オープンモデル群「Nemotron 4」を発表——先行するSuperは2027年初頭、3.5 Decisionは12月中旬、CodonFM 5Bは即日公開",
+      "summary": "NVIDIAは12月1日、GTC Washington, D.C.でオープンモデル群を発表した。新しいNemotron 4ファミリーの先行モデル「Nemotron 4 Super」はコーディング・数学・多言語ベンチマークで最大5倍のトークンスループットを掲げ、2027年初頭に公開予定（UltraとLightningが続く）。8Bの意思決定モデル「Nemotron 3.5 Decision」は12月中旬、生物学モデルCodonFM 5Bは即日オープン公開。あわせてMicrosoft等と構築したモデルリスク評価枠組み「Model Risk Bench」も発表した。スループット等の数値はNVIDIAの主張で、第三者検証はこれから。",
+      "url": "https://www.stockwatch.com/News/Item/U-z9887519-U!NVDA-20261201/U/NVDA",
+      "source": "NVIDIA",
+      "topic": "モデル",
+      "collected_at": "2026-12-01T23:47:16+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/TheParameterAI/status/2127740823756517575"
+    },
+    {
+      "headline": "Codex Cloud、VM内のブラウザとデスクトップを操作可能に——SSH・OIDC・Tailscale対応も拡充",
+      "summary": "OpenAIは11月30日、Codex CloudのエージェントがクラウドVM内のブラウザとデスクトップを操作し、機能の構築・テストやバグ再現ができるようになったと発表した。アプリはプライベートなプレビューリンクで試したり、SSHでVMに接続したりできる。DevDay 2026以降の更新として、SSH接続、OIDCによる短命クレデンシャル、Tailscale経由のTCP接続、GitHub Enterprise Cloud／GitLab対応などもまとめられた。Plus／Pro／Businessで利用できる。",
+      "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
+      "source": "OpenAI Developers",
+      "topic": "Claude／Codex",
+      "collected_at": "2026-12-01T09:21:19+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/OpenAIDevs/status/2127535412822659537"
+    },
+    {
+      "headline": "StepFun、旗艦モデル「Step 5」を正式公開——Artificial Analysis指数40、タスク当たりコスト36％減",
+      "summary": "StepFunは12月1日、エージェント業務向け旗艦モデル「Step 5」を正式公開した（ステルス名「HungerG」の正体）。600BパラメータのスパースMoE（活性27B）、100万トークンコンテキストで、Artificial AnalysisのIntelligence IndexはPreviewの29から40へ上昇。タスク当たりの出力トークンは53％減り、加重平均コストは36％減の$2.53。API価格は入力$1／出力$2.70（100万トークン当たり）でPreviewと同額。現時点ではAPIのみで、重みの公開は今後の予定。",
+      "url": "https://stepfun.com/step-5",
+      "source": "StepFun",
+      "topic": "モデル",
+      "collected_at": "2026-12-01T21:18:00+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/jamzxy/status/2127682706100404502"
+    },
+    {
+      "headline": "Ai2、小型オープンモデル群「Olmicro」を公開——重み・学習データ・コードと中間チェックポイント1,707件を全公開",
+      "summary": "Allen Institute for AI（Ai2）は11月30日、275M〜2.7Bの小型ベースモデル5種「Olmicro」を公開した。Gated DeltaNetとフルアテンションのハイブリッド構成で、重みだけでなく学習データ・学習コード・評価結果と1,707件の中間チェックポイントまで公開する完全オープンなリリース。最大の2.7Bは、SmolLM3 3Bの半分以下の学習トークン量（5.27兆対11.2兆）でOlmoBaseEval平均56.5とほぼ同等（56.7）に達した。評価はAi2自身の枠組みが中心で、第三者による追試はこれから。",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Ai2 (Allen Institute for AI)",
+      "topic": "モデル",
+      "collected_at": "2026-12-01T21:18:00+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/superdoccimo/status/2127577819182194849"
+    },
+    {
+      "headline": "Google、検索履歴を残したまま生成AI学習への利用を拒否できる新設定を発表",
+      "summary": "Googleは11月30日、Search Services Historyをオンにしたままでも、今後の検索・マップ・ショッピングの利用記録を生成AIモデルの学習に使わせないよう選べる新しい設定を公式ブログで発表した。履歴を丸ごとオフにしなくても学習利用だけを止められるようになる。今後数か月かけて全世界に順次展開する。",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google",
+      "topic": "生成AI・その他",
+      "collected_at": "2026-12-01T21:18:00+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/gaganghotra_/status/2127699527851499906"
+    },
+    {
+      "headline": "Amazon、オープンウェイトのフロンティアモデル「Ergo」を一般提供開始——1.1兆パラメータMoE（活性55B）、Bedrockで入力$1／出力$3 per 100万トークン",
+      "summary": "Amazonは12月1日、AWS re:Inventで自社開発のオープンウェイトモデル「Ergo」を発表した。1.1兆パラメータのMoE（トークンあたり活性は55B）で、コーディングとエージェント型ワークフロー向け。重みはHugging Faceで公開され、Amazon Bedrockでは一般提供開始、Trainium3上で400トークン/秒超、入力100万トークンあたり$1・出力$3。高速版Turbo（Trainium3SR併用で2,200トークン/秒）は限定プレビュー。あわせて推論チップTrainium3SRと、エージェントの行動範囲を定める新サービスAWS Greenlight（プレビュー）も発表された。ベンチマーク優位の主張はAmazon自身の評価が中心で、第三者検証はこれから。",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "source": "AWS (Amazon)",
+      "topic": "モデル",
+      "collected_at": "2026-12-02T03:51:00+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/WIRED/status/2127819859870220434"
+    },
+    {
+      "headline": "Google DeepMind、細胞の治療応答を予測するオープンモデル「CellGemma」を公開——単一GPUで仮想スクリーニング、Apache 2.0",
+      "summary": "Google DeepMindは12月1日、薬剤・遺伝子編集などの候補治療に対してヒト細胞がどう応答するかを予測する基盤モデル「CellGemma」を公式ブログで発表した。Gemma 4 E4Bアーキテクチャ（実効約4.5Bパラメータ）で、昨年の27BモデルCell2Sentence-Scaleの6分の1のサイズながら単一のワークステーションGPUで動作する。5億6,400万件超の細胞状態で学習し、約2万遺伝子×1万5,000小分子薬で100万件超の仮想シミュレーションを実施。重みはApache 2.0でHugging Faceに公開され、ColabとAI Studioでも試せる。研究用途限定で、臨床判断への利用は対象外。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "source": "Google DeepMind",
+      "topic": "モデル",
+      "collected_at": "2026-12-02T03:51:00+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/GoogleDeepMind/status/2127810443485851867"
+    }
+  ]
 }
