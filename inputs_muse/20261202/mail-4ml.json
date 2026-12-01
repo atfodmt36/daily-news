@@ -6,7 +6,7 @@
     "to": "2026-12-02T08:00:00+09:00"
   },
   "source": "mail-4ml",
-  "itemCount": 13,
+  "itemCount": 28,
   "items": [
     {
       "headline": "Anthropicが格子暗号の理論論文群を正式公開、OpenAIは社内で暗号試行を制限と報道【続報】",
@@ -137,6 +137,156 @@
       "collected_at": "2026-12-01T19:34:05+09:00",
       "unconfirmed": false,
       "x_url": "https://x.com/kazunori_279/status/2127515459075625414"
+    },
+    {
+      "headline": "Amazon、総1.1Tパラメータのオープンウェイトモデル「Ergo」を公開",
+      "summary": "Amazonが自社開発のオープンウェイトモデルErgoを公開し、Jeff Bezos氏自ら発表した。総1.1T・アクティブ55BのMoE推論モデルで、開発やAgent向けに最適化され、自社ハードウェアやBedrockで商用利用できる。オープンモデルのベンチで1〜2位との評価がある一方、日本語が弱く出力の揺れが大きいとの国内検証報告も出ている。",
+      "url": "https://x.com/JeffBezos/status/2127828099622695164",
+      "source": "ML_Bear Times",
+      "topic": "新モデル",
+      "collected_at": "2026-12-02T07:35:07+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/JeffBezos/status/2127828099622695164"
+    },
+    {
+      "headline": "NVIDIAとCerebras、分離型推論で複数年の戦略的提携",
+      "summary": "NVIDIAとCerebrasがエージェント推論を高速化する複数年の戦略的提携を発表した。NVIDIAのDynamoとGB300 NVL72でプレフィルを、CerebrasのCS-3で超高速なトークン生成（デコード）を担う構成。既存GB300の長寿命化やSRAM系デコーダーの台頭を予想する声のほか、AMDとの関係が背景との見方も出ている。",
+      "url": "https://x.com/cerebras/status/2127704654545121465",
+      "source": "ML_Bear Times",
+      "topic": "推論インフラ",
+      "collected_at": "2026-12-02T07:35:07+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/cerebras/status/2127704654545121465"
+    },
+    {
+      "headline": "NVIDIAとSpaceX、宇宙DC向け基盤Kyber Galaxyを発表【続報】",
+      "summary": "NVIDIAがSpaceXと共同設計した軌道上データセンター向け計算基盤Kyber Galaxyを正式に発表した。Vera Rubin NVL72を宇宙向けに再設計したもので、SpaceXのAI衛星網Starmindに使われる。SpaceXは年間190億ドル分のチップを宇宙へ打ち上げる計画とされ、放熱や採算の限界を検証する記事も出ている。",
+      "url": "https://x.com/nvidianewsroom/status/2127706594309980434",
+      "source": "ML_Bear Times",
+      "topic": "推論インフラ",
+      "collected_at": "2026-12-02T07:35:07+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/nvidianewsroom/status/2127706594309980434"
+    },
+    {
+      "headline": "Meta、AI端末Muse Charmを299ドルで発売【続報】",
+      "summary": "Connect 2026で披露されたMetaのAIデバイスMuse Charmが299ドルで発売され、Museアプリ経由で購入できるようになった（EUでは未発売）。約2インチのOLEDと両面カメラを備え、1週間試したMark Gurman氏は料理注文や散髪予約、メール処理などをこなしたと報告し、1年ほどでスマホ作業の多くを代替し得るとの見方を示した。",
+      "url": "https://x.com/markgurman/status/2127817958038949948",
+      "source": "ML_Bear Times",
+      "topic": "生成AI・その他",
+      "collected_at": "2026-12-02T07:35:07+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/markgurman/status/2127817958038949948"
+    },
+    {
+      "headline": "Gemini 2.5 Flashも廃止、Argonは価格改定でNeon移行を推奨【続報】",
+      "summary": "Gemini APIで2.5 Proに加えて2.5 Flashも正式に非推奨となり、12月1日から自動リダイレクトされる。Gemini 4 CarbonとArgonの導入価格も同日で終了し、GoogleのPatrick Loeber氏はArgonからCarbonかNeonへの移行を勧めている。移行先候補のNeonはOpenRouterで公開以来トークンの77%がソフトウェア用途という。",
+      "url": "https://x.com/patloeber/status/2127789662219407577",
+      "source": "ML_Bear Times",
+      "topic": "新モデル",
+      "collected_at": "2026-12-02T07:35:07+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/patloeber/status/2127789662219407577"
+    },
+    {
+      "headline": "OpenAI、1.25兆ドル評価での200億ドル調達に苦戦とFT報道【続報】",
+      "summary": "FTによると、OpenAIは当初の評価額1.4兆ドル・調達目標300億ドルを引き下げた後も資金調達ラウンドを完了できずにいる。11月上旬に1.25兆ドルで110億ドルの第1弾を完了したものの、目標の200億ドルにはまだ届いていない。両社の投資家は「AnthropicのIPOの最大の敗者はOpenAI」と語り、資金燃焼の加速がIPOを難しくし得るとの報道も出ている。",
+      "url": "https://x.com/FT/status/2127715968726024689",
+      "source": "ML_Bear Times",
+      "topic": "AIビジネス",
+      "collected_at": "2026-12-02T07:35:07+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/FT/status/2127715968726024689"
+    },
+    {
+      "headline": "White Circleの事後学習コンペHALO、計算資源を500万ドルに拡大【続報】",
+      "summary": "White Circleが主催する事後学習コンペHALOで、参加者向けの計算資源を当初の150万ドルから500万ドルへ、賞金を40万ドルへ拡大した。OpenAIやGoogle DeepMindに加えMetaやNVIDIAなど14社が協賛し、約3,000人が22トラックで競う。OSSのHaloを使えば手元のGPUなしでHugging Faceのモデルを学習でき、遅れての登録も受け付けている。",
+      "url": "https://x.com/whitecircle/status/2127807359707762888",
+      "source": "ML_Bear Times",
+      "topic": "生成AI・その他",
+      "collected_at": "2026-12-02T07:35:07+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/whitecircle/status/2127807359707762888"
+    },
+    {
+      "headline": "Tacit、口の動きだけでAIに入力する無音発話ヘッドホンを発表",
+      "summary": "Tacitがステルスを脱し、無音の口パクでAIを操作するヘッドホンを9,350万ドルの調達とともに発表した。内蔵の無線センサーが唇・舌・顎の動きを読み取り、テキストやAIへのプロンプト、合成音声に変換する。声の速さとタイピングのプライバシーを両立する新たな入力手段として注目されている。",
+      "url": "https://x.com/tbenst/status/2127779433050501417",
+      "source": "ML_Bear Times",
+      "topic": "生成AI・その他",
+      "collected_at": "2026-12-02T07:35:07+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/tbenst/status/2127779433050501417"
+    },
+    {
+      "headline": "AWS、SRAMのみのデコード用チップTrainium3 SRを投入",
+      "summary": "AWSがSRAMだけで構成したデコード特化の推論アクセラレータTrainium3 SRを発表した。チップあたり4GB、スレッドあたり32GBのSRAMを持ち、既存のTrainium3ラックに組み込める設計で既にAWS内で稼働している。Jeff Bezos氏は次世代のTrainium4がTrainium3比で10倍の計算性能になる見込みとも述べた。",
+      "url": "https://x.com/BenBajarin/status/2127823481358426376",
+      "source": "ML_Bear Times",
+      "topic": "推論インフラ",
+      "collected_at": "2026-12-02T07:35:07+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/BenBajarin/status/2127823481358426376"
+    },
+    {
+      "headline": "GPT-6.2 Astra、英AISIの最難関サイバー演習を突破",
+      "summary": "英AISIの最難関サイバーレンジZero Energyを、GPT-6 AstraとGPT-6.2 Astraの2モデルが解いたと発表された。既存手法を当てはめるのではなく、仮説を立てて検証しツールを自作する研究的な取り組み方を見せたとし、AISIはこうした振る舞いを初めて観測したという。FTはサイバー能力の大きな前進と報じた。",
+      "url": "https://x.com/AISecurityInst/status/2127795033344819297",
+      "source": "ML_Bear Times",
+      "topic": "AIセキュリティ",
+      "collected_at": "2026-12-02T07:35:07+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/AISecurityInst/status/2127795033344819297"
+    },
+    {
+      "headline": "Hugging Face、State of Open Source AIを公開、公開モデル300万超",
+      "summary": "Hugging Faceが半年ごとのレポートState of Open Source AIの最新版を公開した。Hub上の公開モデルは300万を超え、ロボットのデータ共有が大きく伸びている点が注目されている。Qwen3.8-27Bは公開1か月で13,000超のいいねを集め、Hub史上の新記録になったとAlibabaが報告している。",
+      "url": "https://x.com/ClementDelangue/status/2127775213890744673",
+      "source": "ML_Bear Times",
+      "topic": "オープンソース",
+      "collected_at": "2026-12-02T07:35:07+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ClementDelangue/status/2127775213890744673"
+    },
+    {
+      "headline": "SpaceXSIとTesla SI、画面操作モデルGroktimusを公開",
+      "summary": "SpaceXSIとTesla SIが共同開発したリアルタイムのコンピュータ操作モデルGroktimusを公開した。リアルタイムの映像ピクセルを入力に、マウスとキーボード操作をエンドツーエンドで直接出力する。ライブ配信でDiablo IVの新シーズンをプレイしており、低遅延が求められるゲームでの動作が驚きを集めている。",
+      "url": "https://x.com/TeslaSI/status/2127839462671720813",
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "collected_at": "2026-12-02T07:35:07+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/TeslaSI/status/2127839462671720813"
+    },
+    {
+      "headline": "Google、細胞の薬剤反応を予測するCellGemmaを公開",
+      "summary": "Googleが、ヒト細胞が薬剤にどう反応するかを予測する生物学特化モデルCellGemmaを発表した。Gemma 4 E4Bベースで、約2万の遺伝子と1.5万の低分子にわたり100万回超のシミュレーションを実施している。Apache 2.0のオープンウェイトで研究者に提供され、がん治療薬の探索加速が期待されている。",
+      "url": "https://x.com/sundarpichai/status/2127810568619012413",
+      "source": "ML_Bear Times",
+      "topic": "新モデル",
+      "collected_at": "2026-12-02T07:35:07+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/sundarpichai/status/2127810568619012413"
+    },
+    {
+      "headline": "AWS、Claudeを顧客のデータセンター内で提供へ【続報】",
+      "summary": "AWSがAnthropicのClaudeを顧客自身のデータセンター内で動かせるようにすると発表した。フルマネージドのAI Factoriesの選択肢として、AWSが現地でインフラの設置・運用・保守を担う。オンプレ提供はオープンウェイトの持続的な強みにならないとの指摘もあり、2026年の参入は予想より早いとの声が出ている。",
+      "url": "https://x.com/wallstengine/status/2127773256380039445",
+      "source": "ML_Bear Times",
+      "topic": "Claude／Codex",
+      "collected_at": "2026-12-02T07:35:07+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/wallstengine/status/2127773256380039445"
+    },
+    {
+      "headline": "Kaggle、1プロンプトで3D FPSを作らせるFPS Arenaを公開【続報】",
+      "summary": "Kaggleが、単一プロンプトで3D FPSゲームを作らせて比べるFPS Arenaを公開した。3Dレースゲームに続くモデル比較企画で、ユーザーが2つのゲームを実際に遊び比べ、どちらが優れているかを投票する形式。現在のリーダーボードは1位GPT-6.2 Astra、2位Claude Opus 5.5、3位Gemini 4 Carbon。",
+      "url": "https://x.com/kaggle/status/2127810142729273374",
+      "source": "ML_Bear Times",
+      "topic": "評価・ベンチマーク",
+      "collected_at": "2026-12-02T07:35:07+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/kaggle/status/2127810142729273374"
     }
   ]
 }
