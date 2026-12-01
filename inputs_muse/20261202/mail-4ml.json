@@ -1,0 +1,142 @@
+{
+  "date": "2026/12/02",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-01T08:00:00+09:00",
+    "to": "2026-12-02T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 13,
+  "items": [
+    {
+      "headline": "Anthropicが格子暗号の理論論文群を正式公開、OpenAIは社内で暗号試行を制限と報道【続報】",
+      "summary": "Anthropicが、未公開のClaudeモデルで得た格子暗号に関する理論論文群を正式に公開した。ML-KEMやML-DSAの基盤問題の一部を既存手法より速く解くが量子コンピュータが必要で実用上の影響はないと説明する。一方The Informationは、OpenAIのMark Chen氏が11月に格子暗号を含む暗号問題をモデルで個人的に解かないよう社員に指示したと報じた。今朝未確認として伝えた続報が公式発表で裏付けられた形。",
+      "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+      "source": "ML_Bear Times",
+      "topic": "AIセキュリティ",
+      "collected_at": "2026-12-01T19:34:05+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/AnthropicAI/status/2127538548119339339"
+    },
+    {
+      "headline": "Antigravity、Gemini 3.8 FlashとArgonを撤去し利用枠を再リセット【続報】",
+      "summary": "GoogleのAntigravityでGemini 3.8 FlashとGemini 4 Argonがモデル選択欄から外れ、Neonなど人気モデルに計算資源を集約する。Varun Mohan氏はあわせて全ユーザーのGemini利用枠を再びリセットしたと発表した。規約改定に合わせたリセットとみられ、複数ツールを併用する開発者から歓迎の声が上がっている。",
+      "url": "https://x.com/_mohansolo/status/2127648858826223888",
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "collected_at": "2026-12-01T19:34:05+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/_mohansolo/status/2127648858826223888"
+    },
+    {
+      "headline": "Antigravity規約改定、公式ハーネス経由ならagyを他Agentから呼び出し可能に【続報】",
+      "summary": "GoogleがAntigravityの利用規約を更新し、無改変の公式ハーネス経由ならagy -pなどで他のAgentから呼び出せると明確化した。規約違反があった場合でもGoogleアカウント自体はBANしないことも明記された。実装をNeon、レビューを別モデルに任せるなど、ClaudeやCodexと組み合わせた運用を再開する動きが出ている。",
+      "url": "https://x.com/_mohansolo/status/2127598572006744189",
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "collected_at": "2026-12-01T19:34:05+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/_mohansolo/status/2127598572006744189"
+    },
+    {
+      "headline": "Codex Cloudがブラウザとデスクトップを操作可能に",
+      "summary": "OpenAIが、Codex Cloud上でCodexがブラウザとデスクトップを使えるようにした。機能の実装やテスト、バグ再現に使え、プライベートプレビューのリンクやSSH接続でアプリを直接試せる。Tibo氏はセットアップしたチームの生産性が高いとし、翌日のグローバルリセットも予告している。",
+      "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
+      "source": "ML_Bear Times",
+      "topic": "Claude／Codex",
+      "collected_at": "2026-12-01T19:34:05+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/OpenAIDevs/status/2127535412822659537"
+    },
+    {
+      "headline": "OpenAIのテンソル論文、AIによる初の新理論構築かと評価集まる",
+      "summary": "OpenAIのテンソルに関する論文が、AIが数学の既知の範囲外で理論を構築した初の例ではないかと注目されている。80ページ超でテンソルが潜在的な幾何構造を生む枠組みを構築し、後続論文がその枠組みを応用している。Hugging FaceのThomas Wolf氏は、予想の証明ではなく新たな問いを立てた点で、AIは問いを立てられないとの自説への反例になり得るとした。",
+      "url": "https://x.com/Thom_Wolf/status/2127591628366053807",
+      "source": "ML_Bear Times",
+      "topic": "論文・研究",
+      "collected_at": "2026-12-01T19:34:05+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Thom_Wolf/status/2127591628366053807"
+    },
+    {
+      "headline": "VLAクレーンゲームコンペ、ABEJAチームが優勝【続報】",
+      "summary": "VLAを使ったKaggleコミュニティコンペ「クレーンゲームコンペ」（Data Science Osaka Autumn 2026）が終了し、ABEJAのチームが優勝した。優勝チームは他の上位チームと異なる独自のアプローチを取り、1回の試行で複数キャッチを実現したという。参加者による振り返り記事も公開されている。",
+      "url": "https://x.com/nejumi_dqx/status/2127601353669394733",
+      "source": "ML_Bear Times",
+      "topic": "評価",
+      "collected_at": "2026-12-01T19:34:05+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/nejumi_dqx/status/2127601353669394733"
+    },
+    {
+      "headline": "Sakana AI、企業向けAPI基盤「Sakana API Platform」を正式提供、日立と富士ソフトが先行採用",
+      "summary": "Sakana AIがエンタープライズ向けにSakana API Platformの正式提供を開始した。FuguとNamazuのAPIをチーム、ワークスペース、利用量で一元管理でき、日立製作所と富士ソフトが先行採用している。LLM単体よりも既存システムと連携するエコシステム構築が重要になっているとの見方も出ている。",
+      "url": "https://x.com/SakanaAILabs/status/2127584963998711869",
+      "source": "ML_Bear Times",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-01T19:34:05+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/SakanaAILabs/status/2127584963998711869"
+    },
+    {
+      "headline": "wheel variants解説公開、uv add torchでGPUに合うPyTorchビルドを自動導入へ",
+      "summary": "AstralのCharlie Marsh氏らが、Pythonパッケージ管理者向けにwheel variantsの解説記事を公開した。提案中の標準で、従来のwheel tagで表せなかったSMやCUDAバージョンを扱い、uv add torchを実行するだけで設定なしにGPUに合った適切なPyTorchビルドを入手できるようになる。GPU環境ごとのtorchインストールの手間がなくなるとして開発者から歓迎の声が上がっている。",
+      "url": "https://x.com/charliermarsh/status/2127527245216403925",
+      "source": "ML_Bear Times",
+      "topic": "生成AI・その他",
+      "collected_at": "2026-12-01T19:34:05+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/charliermarsh/status/2127527245216403925"
+    },
+    {
+      "headline": "投資銀行業務ベンチATLAS-Finance公開、最良のフロンティアAgentでも成功率14%",
+      "summary": "Handshake AIが、投資銀行の長期的な案件業務を測るベンチマークATLAS-Financeを公開した。実際の業務アプリ上の100タスクで構成され、20の分析手法と9業界を扱い、各環境に平均1,360通の固有メールが含まれる。最良のフロンティアAgentでも成功率は14%にとどまり、AIの経済的価値が未証明に感じられる理由を示すものとして紹介されている。",
+      "url": "https://x.com/joinHandshakeAI/status/2127492921092116611",
+      "source": "ML_Bear Times",
+      "topic": "論文・ベンチマーク",
+      "collected_at": "2026-12-01T19:34:05+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/joinHandshakeAI/status/2127492921092116611"
+    },
+    {
+      "headline": "AWS、Leanで論理検証するデバッグ手法「Project C2」を発表",
+      "summary": "AWSが数学的に厳密なデバッグを行えるProject C2を発表したとPublickeyが報じた。AI Agentに仕様とコードからLeanコードを生成させ、論理的に検証する仕組み。AI生成コードの正しさを形式検証で担保するアプローチとして、開発現場での実用性が注目される。",
+      "url": "https://x.com/publickey/status/2127647388865376528",
+      "source": "ML_Bear Times",
+      "topic": "Claude／Codex",
+      "collected_at": "2026-12-01T19:34:05+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/publickey/status/2127647388865376528"
+    },
+    {
+      "headline": "日本語事前学習データセットClimbLab-JaとClimbMix-Jaを公開",
+      "summary": "日本語LLMの事前学習データセットClimbLab-JaとClimbMix-Jaが公開された。Labは361Bトークンでスタンフォード大発Marinの事前学習に採用され、Mixは115Bトークンで既存の3倍以上のデータ効率（BPB）をうたう。スーパーコンピュータで費用をかけて作られたもので、日本語LLM開発者から高く評価されている。",
+      "url": "https://x.com/HayashiKantaAI/status/2127356731751895215",
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "collected_at": "2026-12-01T19:34:05+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/HayashiKantaAI/status/2127356731751895215"
+    },
+    {
+      "headline": "pstackの仕組みを解説する記事が公開、経理や法務の業務スキル作りにも応用",
+      "summary": "開発ハーネスpstackの仕組みを解説する記事が公開され注目を集めている。ソフトウェア開発だけでなく、業務用スキルを作る際の型としても応用できるとの視点で書かれている。経理・財務・法務・請求を扱うリポジトリで/pstack:automate-meを試す実践例も共有されている。",
+      "url": "https://x.com/techtalkjp/status/2127532968705228985",
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "collected_at": "2026-12-01T19:34:05+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/techtalkjp/status/2127532968705228985"
+    },
+    {
+      "headline": "Google、RAG前処理を自動化するAgent Retrievalの新機能「Managed ingestion」を解説",
+      "summary": "GoogleがAgent Retrievalの新機能Managed ingestionを解説する記事をDevelopers Blogで公開した。文書パースやチャンク分割、文字起こし、埋め込み、ベクトルDB格納までの前処理を丸ごと自動化する。AlphabetのIR資料を題材にした例も紹介されており、RAG構築の手間を減らしたい開発者の参考になる。",
+      "url": "https://x.com/kazunori_279/status/2127515459075625414",
+      "source": "ML_Bear Times",
+      "topic": "生成AI・その他",
+      "collected_at": "2026-12-01T19:34:05+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/kazunori_279/status/2127515459075625414"
+    }
+  ]
+}
