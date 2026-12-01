@@ -1,0 +1,62 @@
+{
+  "date": "20261202",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "start": "2026-12-01T08:00:00+09:00",
+    "end": "2026-12-02T08:00:00+09:00"
+  },
+  "source": "x-likes",
+  "itemCount": 5,
+  "items": [
+    {
+      "headline": "IBM、文書変換モデル「Granite Docling V2」をオープン公開——2Bと500Mの2サイズ、DocLang出力で文書解析ベンチ最高精度を主張",
+      "summary": "IBMは12月1日、ページ画像を構造化文書へ一括変換するオープンな視覚言語モデル「Granite Docling V2」（2B／500M）を公開した。要素の種類・位置・読み順を保持するDocLang形式で出力し、10ベンチマーク・2万ページ超の評価で2Bが95.8、500Mが94.0（H100で18.5ページ/秒）と自社評価で最高精度を主張する。Apache 2.0でHugging Faceに公開され、あわせてGranite Vision 5.0 4BとGranite Embedding 748M Vision R2も公開された。IBM Researchの公式ブログで確認。オーナーのいいねが端緒。",
+      "url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+      "source": "IBM Research",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "x_url": "https://x.com/AsNassar/status/2127466757279396168",
+      "collected_at": "2026-12-02T08:07:36+09:00"
+    },
+    {
+      "headline": "AWSとAnthropic、Claudeを顧客データセンター内で初めて提供へ——AI FactoriesとBedrock経由、Nitro v7の分離が前提",
+      "summary": "AWSとAnthropicは12月1日、AWS re:Inventで、企業が自社データセンター内でClaudeを初めて実行できる提供形態を発表した。AWSが設備を設置・運用するAI FactoriesとAmazon Bedrockを通じて提供され、新しいNitro v7ハードウェアがプロンプト・出力・アップロードファイルをAWSとモデル提供者の双方から分離することが、Anthropicがオンプレミス提供に応じた理由の一つとされる。あわせてClaude Managed Agents for Amazon Bedrockも発表された。TechCrunchの現地報道ほか複数報道で確認。オーナーのいいねが端緒。",
+      "url": "https://www.aiaffairs.com/corporate/aws-anthropic-claude-customer-data-centres-ai-factories/",
+      "source": "AI Affairs（TechCrunch報道）",
+      "topic": "Claude／Codex",
+      "unconfirmed": false,
+      "x_url": "https://x.com/wallstengine/status/2127773256380039445",
+      "collected_at": "2026-12-02T08:07:36+09:00"
+    },
+    {
+      "headline": "ByteDance、音声合成モデル「Seed TTS 3.0」を発表——台本内タグ80種超で演技指示、1,000超の音声と100超の言語に対応",
+      "summary": "ByteDanceの海外向け事業BytePlusは12月1日、テキスト読み上げモデル「Seed TTS 3.0」を発表した。台本の中に80種超の制御タグを直接書いて読み方を指示でき、自分の声の再現や1,000超の既製音声に対応し、対応言語は100超、中国語の方言17種を含む。中国では火山引擎が同日にDoubao音声合成モデルとして発表し、JimengやCapCut等に搭載、APIも公開された（100万文字あたり20ドル）。BytePlus公式発表ポストで確認。オーナーのいいねが端緒。",
+      "url": "https://x.com/BytePlusGlobal/status/2127736393896227082",
+      "source": "BytePlus（ByteDance公式X）",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/BytePlusGlobal/status/2127736393896227082",
+      "collected_at": "2026-12-02T08:07:36+09:00"
+    },
+    {
+      "headline": "ByteDance、音響生成モデル「Seed Audio 1.5」を公開——動画リファレンスで対話・効果音・音楽を生成、最長6分・トラック分離対応",
+      "summary": "ByteDance Seedは11月30日、音響生成モデル「Seed Audio 1.5」を公開した。テキスト・音声に加えて動画をリファレンスにでき、口の動きや物体の接触、場面転換に合わせて対話・効果音・音楽を生成する。出力は話者や音の種類ごとに別トラックへ分離でき、1回の生成は従来の2分から最長6分へ拡大、30言語超の動画吹き替えにも対応する。DreaminaやCapCutで利用でき、開発者向けはBytePlus経由。ByteDance Seed公式ブログの内容を複数報道で確認。オーナーのいいねが端緒。",
+      "url": "https://technode.com/2026/12/01/bytedance-launches-seed-audio-1-5-with-video-references-and-separate-audio-tracks/",
+      "source": "TechNode（ByteDance Seed発表）",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/BytePlusGlobal/status/2127297773590712359",
+      "collected_at": "2026-12-02T08:07:36+09:00"
+    },
+    {
+      "headline": "KENCOPA、設計図から数量を自動で拾う「Kencopa積算AIエージェント」の正式提供を開始——作業時間を約9割削減と実測",
+      "summary": "建設特化AIのKENCOPAは11月24日付のプレスリリース（11月30日配信）で、設計図をAIが読み取り積算に必要な数量を自動で拾い出す「Kencopa積算AIエージェント」の正式提供開始を発表した。数量拾いは20人日から2人日へ、集計・チェック込みでも25人日から4人日へと作業時間を約9割削減し（同社実測）、躯体数量では手拾いとの一致率95%を確認したという。建築・土木・電気設備・機械設備の4領域に対応し、同社の工程AIエージェントと連携すると図面から積算・工程まで一気通貫で自動化できる。オーナーのいいねが端緒。",
+      "url": "https://x.com/KencopaInc/status/2127272627761025113",
+      "source": "KENCOPA（公式X／PR TIMESプレスリリース）",
+      "topic": "建設×AI",
+      "unconfirmed": false,
+      "x_url": "https://x.com/KencopaInc/status/2127272627761025113",
+      "collected_at": "2026-12-02T08:07:36+09:00"
+    }
+  ]
+}
