@@ -6,7 +6,7 @@
     "to": "2026-12-03T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 6,
+  "itemCount": 7,
   "items": [
     {
       "headline": "Databricks、コーディングベンチに「もう一度やらせる」評価法を提案——SWE-bench Liveで首位が逆転、GPT-6 Solが51.9％でSonnet 5を上回る",
@@ -78,6 +78,19 @@
       "breaking": false,
       "collected_at": "2026-12-02T23:39:43+09:00",
       "queued_at": "2026-12-02T23:39:43+09:00"
+    },
+    {
+      "headline": "OpenAI、常駐型エージェント「Dots」をChatGPT Plusへ全世界展開——欧州（EEA・英国・スイス）にも拡大",
+      "summary": "OpenAIは12月2日、常駐型エージェント「Dots」をChatGPT Plus（月20ドル）で全世界に展開し、対象地域を欧州経済領域（EEA）、英国、スイスにも広げたと発表した。Plus、Pro、Business Standard／Premiumに含まれ、Enterpriseではデフォルトで有効化される。Plus向けは段階的に展開され、Enterpriseは2027年1月13日まで追加料金なしで試用でき、課金は1月14日から始まる。OpenAI開発者アカウントも欧州提供の開始を確認した。",
+      "url": "https://x.com/OpenAIDevs/status/2128148538475552819",
+      "source": "OpenAI Developers（X公式）／9to5Macほか",
+      "topic": "エージェント",
+      "unconfirmed": false,
+      "x_url": "https://x.com/OpenAIDevs/status/2128148538475552819",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-03T01:14:25+09:00",
+      "queued_at": "2026-12-03T01:14:25+09:00"
     }
   ]
 }
