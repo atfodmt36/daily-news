@@ -6,7 +6,7 @@
     "to": "2026-12-03T08:00:00+09:00"
   },
   "source": "web-search",
-  "itemCount": 3,
+  "itemCount": 4,
   "items": [
     {
       "headline": "破産したCharacter.AI、2,100万超の米アカウントの会話データを含む資産競売へ——匿名入札者が1,000万ドル、42州の司法長官が異議",
@@ -38,6 +38,18 @@
       "breaking": false,
       "collected_at": "2026-12-03T03:22:26+09:00",
       "queued_at": "2026-12-03T03:22:26+09:00"
+    },
+    {
+      "headline": "英BCC／BDO調査、企業の72%がAIを利用——利用企業の67%が時間削減を実感、週5時間以上は29%",
+      "summary": "英国商工会議所（BCC）とBDOが12月2日に発表した1,300社超への調査によると、AIを利用する企業は72%に達し（2024年は25%）、利用企業の67%がすでにスタッフの時間削減を実感、29%は週5時間以上の削減とした。45%がAIによって初めて可能になった大きな取り組みを始めており、今後3年で生産性が上がると見る利用企業は81%。一方で業務への組み込みまで進んだ企業は約2割にとどまり、両者は共同政策提言で全国的なAIスキル枠組みの整備を政府に求めた。",
+      "url": "https://www.bdo.co.uk/en-gb/news/2026/bdo-and-the-bcc-partner-to-accelerate-ai-adoption-for-uk-businesses",
+      "source": "英国商工会議所（BCC）／BDO",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-03T07:21:34+09:00",
+      "queued_at": "2026-12-03T07:21:34+09:00"
     }
   ]
 }
