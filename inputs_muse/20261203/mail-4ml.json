@@ -1,0 +1,132 @@
+{
+  "date": "2026/12/03",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-02T08:00:00+09:00",
+    "to": "2026-12-03T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 12,
+  "items": [
+    {
+      "headline": "OpenAI、GPT-6.2 Cyberを発表、AWSクレジット最大2,500万ドル【続報】",
+      "summary": "OpenAIがサイバーセキュリティ特化の新モデルGPT-6.2 Cyberを発表した。前例のないサイバー能力とトークン効率の改善を掲げ、早期アクセスはOpenAI API・Codex・Amazon Bedrock経由で提供される。あわせてAWSとの提携を拡大し、重要インフラなど対象分野のサイバー用途向けに最大2,500万ドルのAWSクレジットを提供する。",
+      "url": "https://x.com/OpenAI/status/2127922309256388620",
+      "source": "ML_Bear Times",
+      "topic": "AIセキュリティ",
+      "collected_at": "2026-12-02T19:33:53+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/OpenAI/status/2127922309256388620"
+    },
+    {
+      "headline": "Amazon Ergo、Artificial Analysis指数38で米国オープンモデル首位【続報】",
+      "summary": "AmazonのオープンウェイトモデルErgoがArtificial Analysis Intelligence Indexで38を記録し、米国のオープンウェイトモデルで7ポイント差の首位に立った。総パラメータ1.1T（アクティブ55B）。SGLangがDay 0対応し、Vera Rubin NVL72でGB300 NVL72比最大10倍のスループットを示したとの初期結果も出ている。",
+      "url": "https://x.com/ArtificialAnlys/status/2127880592868229498",
+      "source": "ML_Bear Times",
+      "topic": "新モデル",
+      "collected_at": "2026-12-02T19:33:53+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ArtificialAnlys/status/2127880592868229498"
+    },
+    {
+      "headline": "Anthropic、Apple Watch版Claudeアプリを公開",
+      "summary": "AnthropicがApple Watch向けのClaudeアプリを初めて公開した。音声モードを中心に新しい会話の開始や最近のチャットの再開ができ、設定後はiPhoneなしでWi-Fiやセルラー接続で使える。watchOS 26以降に対応し、無料プランでも利用できる。",
+      "url": "https://x.com/RobertJBye/status/2127960837868634450",
+      "source": "ML_Bear Times",
+      "topic": "Claude",
+      "collected_at": "2026-12-02T19:33:53+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/RobertJBye/status/2127960837868634450"
+    },
+    {
+      "headline": "Codexのグローバルリセットが完了、翌日も再リセットへ【続報】",
+      "summary": "OpenAIのTibo氏が、予告していたCodex全ユーザーの利用枠リセットの反映が完了したと報告した。さらに翌日も具体的な時刻は定めずEODまでに再び利用枠をリセットすると予告している。連日のリセットを歓迎する声の一方、使い切る側の体力が限界との声も上がっている。",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572",
+      "source": "ML_Bear Times",
+      "topic": "Codex",
+      "collected_at": "2026-12-02T19:33:53+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/thsottiaux/status/2127987172976529572"
+    },
+    {
+      "headline": "Sakana AI、初のモバイルアプリをiOS・Androidで公開【続報】",
+      "summary": "Sakana AIが同社初のモバイルアプリをiOSとAndroid向けに公開した。日本・米国を含む複数の国・地域で無料で使える。FuguやNamazuのモデルとHTMLアーティファクトに対応し、今後はSawaraにも対応予定。hardmaru氏はv1と位置付け、今後の機能追加を予告している。",
+      "url": "https://x.com/SakanaAILabs/status/2127928209354445249",
+      "source": "ML_Bear Times",
+      "topic": "新モデル",
+      "collected_at": "2026-12-02T19:33:53+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/SakanaAILabs/status/2127928209354445249"
+    },
+    {
+      "headline": "Claude Code、1Mモデルの自動圧縮を約400Kに変更",
+      "summary": "Claude Codeで、多くの1Mコンテキストモデルの自動圧縮が約400Kで実行されるデフォルトが展開中となった。-pやSDK実行も対象で、長時間セッションの利用量節約が狙い。1Mの窓を維持したい場合は/autocompact 1mの実行か/configで設定できる。自動圧縮が実行されると会話全体が要約に置き換わる点に注意が呼びかけられている。",
+      "url": "https://x.com/lydiahallie/status/2127937350835806672",
+      "source": "ML_Bear Times",
+      "topic": "Claude Code",
+      "collected_at": "2026-12-02T19:33:53+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/lydiahallie/status/2127937350835806672"
+    },
+    {
+      "headline": "NVIDIA、コーディングAgent向けNemotron 4 Superを発表",
+      "summary": "NVIDIAがGTC Washington D.C.で、コーディングと企業Agent向けのNemotron 4 Superを発表した。2027年初頭の提供予定で、5倍高速化とNemotron Coalition由来のサイバーセキュリティ等のドメイン知識を備えるとされる。数日から数週間動く長時間Agentを支えるとし、Nemotron 3.5 Decisionやオープンモデル評価のModel Risk Benchもあわせて発表された。",
+      "url": "https://x.com/NVIDIAAI/status/2127873158245998930",
+      "source": "ML_Bear Times",
+      "topic": "新モデル",
+      "collected_at": "2026-12-02T19:33:53+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/NVIDIAAI/status/2127873158245998930"
+    },
+    {
+      "headline": "Prior Labs、表データ基盤モデルTabPFN-4を公開、3.5比100倍高速",
+      "summary": "Prior Labsが表データ向け基盤モデルの新版TabPFN-4をリリースした。TabPFN-3.5比で100倍高速とされ、推論時間は行数に対して2乗未満のオーダーでしか増えないとしている。初期の検証ではデータによってLightGBMと勝敗が分かれ、速度ではLightGBMが上回ったとの報告も共有されている。",
+      "url": "https://x.com/FrankRHutter/status/2127774383083004314",
+      "source": "ML_Bear Times",
+      "topic": "新モデル",
+      "collected_at": "2026-12-02T19:33:53+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/FrankRHutter/status/2127774383083004314"
+    },
+    {
+      "headline": "DeepSeek、Huawei Ascend 950DT向け推論コードをオープンソース化",
+      "summary": "DeepSeekが12月1日、Huawei Ascend 950DT向けの本番級推論エンジンと演算子層をオープンソース化した。コア演算子、通信とメモリ管理、推論フローとタスクスケジューリングなどを体系的に最適化したとし、中国製シリコンの実用性に関する大きな更新と受け止められている。長タスク・キャッシュヒット97%超などの条件下で1枚あたり収益がGB300の約37%との分析もある。",
+      "url": "https://x.com/Compute_King/status/2127924122676302104",
+      "source": "ML_Bear Times",
+      "topic": "推論・インフラ",
+      "collected_at": "2026-12-02T19:33:53+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Compute_King/status/2127924122676302104"
+    },
+    {
+      "headline": "非同期RLVRで推論側サンプラーを学習対象にする新手法が提案",
+      "summary": "RLVRでは最終目標が推論モデルなので、サンプラーこそ学習対象にすべきとする新論文が出た。トレーナー側に不完全なlogprobを写すのではなく、順伝播を変えてサンプラーの方策勾配を計算する手法で、Nathan Lambert氏はScore Centeringやrouter replayに代わる非常に良いアイデアと評価している。",
+      "url": "https://x.com/mnoukhov/status/2127879971565666335",
+      "source": "ML_Bear Times",
+      "topic": "研究・論文",
+      "collected_at": "2026-12-02T19:33:53+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/mnoukhov/status/2127879971565666335"
+    },
+    {
+      "headline": "LLM任せの評価で生データを見ないのはアンチパターンとの指摘",
+      "summary": "評価や分析をLLMに任せて生データを一切確認しないことの危うさが話題になっている。LLMの出力結果と人手評価が大きく食い違うことはよくあると指摘され、評価結果を人手で確認しないことは強いアンチパターンだとして改めて注意が呼びかけられている。",
+      "url": "https://x.com/mr_bay_area/status/2127974881468072135",
+      "source": "ML_Bear Times",
+      "topic": "評価・ベンチマーク",
+      "collected_at": "2026-12-02T19:33:53+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/mr_bay_area/status/2127974881468072135"
+    },
+    {
+      "headline": "Algomatic、会議の文字起こしと話者分離モデルをローカルで比較検証",
+      "summary": "Algomaticが、AI Agentに渡す会議コンテキストの質を上げる仕組みを解説した技術ブログを公開した。話者分離と文字起こしをローカルで行う構成で、文字起こし5つと話者分離4つのモデルを比較検証している。会議データをAgentの入力に使いたい開発者にとってモデル選定の参考になる内容。",
+      "url": "https://x.com/AlgomaticJp/status/2128028185958998484",
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "collected_at": "2026-12-02T19:33:53+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/AlgomaticJp/status/2128028185958998484"
+    }
+  ]
+}
