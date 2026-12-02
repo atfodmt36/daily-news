@@ -1,0 +1,42 @@
+{
+  "date": "20261203",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "start": "2026-12-02T08:00:00+09:00",
+    "end": "2026-12-03T08:00:00+09:00"
+  },
+  "source": "x-likes",
+  "itemCount": 3,
+  "items": [
+    {
+      "headline": "Subquadratic、4Mトークン推論モデル「SubQ Savant」を一般提供開始——Sonnet比20倍安価、RULER 92.6%を主張",
+      "summary": "Subquadraticは12月2日、サブ二次（subquadratic）アーキテクチャの推論モデル「SubQ Savant」の一般提供を開始した（Business Wire発表）。4MトークンのコンテキストでRULER 92.6%、AA-LCR 84.5%、LongBench V2 68%を記録し、価格は入力100万トークンあたり0.10ドル／出力0.50ドルでSonnet比約20倍安価と主張する。自社プラットフォーム、AWS SageMaker JumpStart、Basetenで利用でき、Vercel AI Gatewayにも「SubQ Savant 1.4」として追加された。オーナーのいいねが端緒。",
+      "url": "https://www.businesswire.com/news/home/20261202242554/en/Subquadratic-Releases-SubQ-Savant-Bringing-4-Million-Token-Reasoning-to-Enterprise-AI-at-Practical-Cost",
+      "source": "Business Wire（Subquadratic発表）",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "x_url": "https://x.com/alex_whedon/status/2128158992551587996",
+      "collected_at": "2026-12-03T08:01:57+09:00"
+    },
+    {
+      "headline": "ジンベイ、検図・積算・作図を支援する図面AI「ジンベイ GenDrawer」を提供開始",
+      "summary": "ジンベイ株式会社は12月2日、検図・積算・作図を支援する図面AI「ジンベイ GenDrawer」の提供開始を発表した（PR TIMES）。図面を読み取り誤りや食い違い、改訂での変更箇所を洗い出す検図AI、図面から数量を拾い積算を検算する積算AI、PDF・紙図面をCADデータ化や3Dモデル化する作図AIの3機能で構成され、指摘ごとに図面上の位置と根拠を示し、確度の低い箇所は「要確認」として理由を提示する。自社の図面1〜3組で試せる「無料図面診断」も受け付けている。オーナーのいいねが端緒。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000161.000143568.html",
+      "source": "PR TIMES（ジンベイ発表）",
+      "topic": "建設×AI",
+      "unconfirmed": false,
+      "x_url": "https://x.com/PRTIMES_STUP/status/2127955184555065696",
+      "collected_at": "2026-12-03T08:01:57+09:00"
+    },
+    {
+      "headline": "衛星画像をCPUで4倍に超解像化するQGISプラグインが公開——ONNX化・蒸留・量子化で元の12倍速",
+      "summary": "開発者のYuji Kobayashi氏は12月2日、WorldView-2などの50cm解像度の衛星画像をCPU環境で4倍に超解像化するQGISプラグインを公開した。ONNX化・蒸留・量子化により元のCPU版の12倍速となり、3指標すべてで85%以上の精度をクリアしたという。処理時間の都合で対象は選択範囲に制限される。コードはGitHubで公開されている。オーナーのいいねが端緒。",
+      "url": "https://x.com/lehua555/status/2128124734923846029",
+      "source": "Yuji Kobayashi（開発者公式X）",
+      "topic": "建設×AI",
+      "unconfirmed": false,
+      "x_url": "https://x.com/lehua555/status/2128124734923846029",
+      "collected_at": "2026-12-03T08:01:57+09:00"
+    }
+  ]
+}
