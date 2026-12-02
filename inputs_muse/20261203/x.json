@@ -1,0 +1,22 @@
+{
+  "date": "2026/12/03",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-02T08:00:00+09:00",
+    "to": "2026-12-03T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "Databricks、コーディングベンチに「もう一度やらせる」評価法を提案——SWE-bench Liveで首位が逆転、GPT-6 Solが51.9％でSonnet 5を上回る",
+      "summary": "Databricksは11月30日、コーディングエージェントのベンチマークで失敗時に「通過したチェック数」だけを伝えて最大5回まで再挑戦させる評価プロトコル「Try Again」を発表した。SWE-bench Live（97課題）では初回でSonnet 5がGPT-6 Solを約10ポイント上回ったが、5回目ではSolが51.9％対47.4％で逆転した。自社ベンチDatabricks Bench V2（100課題）では6モデル全てが7〜17ポイント伸び、5回目には全モデルが95〜97％に収束した。通過率が50％以上伸びる場合もあり、1回だけのスコアでは実務の反復ワークフローでの優劣を測れないとしている。",
+      "url": "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
+      "source": "Databricks",
+      "topic": "評価",
+      "collected_at": "2026-12-02T09:17:27+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/genoneai/status/2127890382453367257"
+    }
+  ]
+}

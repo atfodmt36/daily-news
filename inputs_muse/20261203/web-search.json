@@ -1,0 +1,22 @@
+{
+  "date": "2026/12/03",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-02T08:00:00+09:00",
+    "to": "2026-12-03T08:00:00+09:00"
+  },
+  "source": "web-search",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "破産したCharacter.AI、2,100万超の米アカウントの会話データを含む資産競売へ——匿名入札者が1,000万ドル、42州の司法長官が異議",
+      "summary": "TechCrunchは12月1日、経営破産したチャットボット企業Character.AIが、2,100万超の米アカウントの会話履歴、IPアドレス、位置メタデータ、一部アカウントの内部リスクスコアを含む資産を競売にかけていると報じた。開示された唯一の入札者は匿名のSmirks and Pangs Acquisition LLCで、提示額は1,000万ドル（不成立時の解約料35万ドル）。うち約210万アカウントは未成年登録とされ、42州の司法長官連合が売却に異議を申し立てている。売却審問は当初の日程から12月7〜8日に延期された。",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "source": "TechCrunch",
+      "topic": "AIセキュリティ",
+      "collected_at": "2026-12-02T09:17:27+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/lunkertw/status/2127901639399104568"
+    }
+  ]
+}
