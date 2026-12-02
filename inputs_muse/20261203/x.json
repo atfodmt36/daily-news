@@ -6,7 +6,7 @@
     "to": "2026-12-03T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 11,
+  "itemCount": 14,
   "items": [
     {
       "headline": "Databricks、コーディングベンチに「もう一度やらせる」評価法を提案——SWE-bench Liveで首位が逆転、GPT-6 Solが51.9％でSonnet 5を上回る",
@@ -137,6 +137,39 @@
       "collected_at": "2026-12-03T05:14:47+09:00",
       "unconfirmed": false,
       "x_url": "https://x.com/GeminiApp/status/2128202754875441383"
+    },
+    {
+      "headline": "OpenAIとSalesforce、「ChatGPTforce」を発表——ChatGPT内でCRM業務とdotsエージェントが連携",
+      "summary": "SalesforceとOpenAIは12月2日、提携拡大「ChatGPTforce」を発表した。強化されたSalesforceプラグイン（提供開始、MCPサーバー接続、営業・マーケティング・収益業務向けスキル）によりChatGPT内で案件確認や会議準備、キャンペーン作成ができ、先行型エージェントdotsが24時間体制で顧客対応を支援する。TableauプラグインとMuleSoft MCP Bridgeも提供開始。Salesforceは全開発者・ナレッジワーカーへChatGPT EnterpriseとCodexを展開し、OpenAIのDaybreakにも参加する。Salesforce公式発表で確認した。",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/?bc=OTH",
+      "source": "Salesforce",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-03T07:09:00+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/OpenAI/status/2128235894683648028"
+    },
+    {
+      "headline": "Anthropic、Claude利用者約2,000人の調査——ウェルビーイングと結びつくのは利用量より「意図的な使い方」",
+      "summary": "Anthropicは12月2日、Claude利用者約2,000人を対象とした観察研究（約600人は6か月後に追跡）を公表した。生活満足度は一般と同程度で、Claude.aiの利用量（時間・会話数・利用期間）はウェルビーイング指標とほぼ無関係だった一方、AIを意図的に使う人ほど能力感・自己理解・関係性・生活満足度が高かった。6か月で能力感は平均4.21→4.12とわずかに低下し、18〜24歳では0.27ポイント低下した。Anthropic公式リサーチで確認した。",
+      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "source": "Anthropic",
+      "topic": "Claude",
+      "collected_at": "2026-12-03T07:09:00+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/AnthropicAI/status/2128191064435802542"
+    },
+    {
+      "headline": "Ai2、視覚Webエージェント「MolmoWeb 2」を公開——4B／9B／27Bの重みと学習データをオープン提供",
+      "summary": "Ai2は12月2日、画面を見てブラウザを操作する視覚WebエージェントMolmoWeb 2を発表した。Qwen3.5を基盤とする4B・9B・27Bの3サイズで、モデル重み、学習データ、技術報告、データ生成パイプライン、学習コード、評価ハーネスを公開した。27Bは強化学習後にOnline-Mind2Webで75.3%を記録し、長い手順のタスク（Odysseys）の完全達成率は46.0%。WebVoyagerでは94.2%だった。",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Ai2（Hugging Face Blog）",
+      "topic": "エージェント",
+      "unconfirmed": false,
+      "x_url": "https://x.com/superdoccimo/status/2128201009252180336",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-03T07:21:34+09:00",
+      "queued_at": "2026-12-03T07:21:34+09:00"
     }
   ]
 }
