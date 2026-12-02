@@ -6,7 +6,7 @@
     "to": "2026-12-03T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 5,
+  "itemCount": 6,
   "items": [
     {
       "headline": "Databricks、コーディングベンチに「もう一度やらせる」評価法を提案——SWE-bench Liveで首位が逆転、GPT-6 Solが51.9％でSonnet 5を上回る",
@@ -65,6 +65,19 @@
       "x_url": "https://x.com/raxus_official/status/2127939427595079920",
       "via": "x",
       "breaking": false
+    },
+    {
+      "headline": "竹中工務店とDATAFLUCT、AIエージェントによるビル管理業務の効率化を実証——月次レポート作成が月約8時間から約5分に",
+      "summary": "竹中工務店とDATAFLUCTは12月1日、竹中工務店東京本店で、ビルOS「ビルコミ」の計測データ約3万5千点をDATAFLUCTのAIエージェント「Airlake Copilot Agents」で分析する実証の結果を発表した。月次エネルギーレポートの作成では担当者の作業時間が月約8時間から約5分に短縮。会議室の利用状況把握でも、自動で取り消された予約が利用された会議の約1割にあたる578件あることなど、運用見直しの材料を確認した。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000379.000046062.html",
+      "source": "DATAFLUCT／竹中工務店（PR TIMES）",
+      "topic": "建設×AI",
+      "unconfirmed": false,
+      "x_url": "https://x.com/mentorang_net/status/2127963383337230372",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-02T23:39:43+09:00",
+      "queued_at": "2026-12-02T23:39:43+09:00"
     }
   ]
 }
