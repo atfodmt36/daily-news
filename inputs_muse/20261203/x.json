@@ -6,7 +6,7 @@
     "to": "2026-12-03T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 1,
+  "itemCount": 5,
   "items": [
     {
       "headline": "Databricks、コーディングベンチに「もう一度やらせる」評価法を提案——SWE-bench Liveで首位が逆転、GPT-6 Solが51.9％でSonnet 5を上回る",
@@ -17,6 +17,54 @@
       "collected_at": "2026-12-02T09:17:27+09:00",
       "unconfirmed": false,
       "x_url": "https://x.com/genoneai/status/2127890382453367257"
+    },
+    {
+      "headline": "OpenAI、サイバー特化モデル「GPT-6.2 Cyber」を発表——AWSと提携拡大、対象顧客へ最大2,500万ドルのAWSクレジット",
+      "summary": "OpenAIは12月1日（AWS re:Invent）、サイバーセキュリティ特化の新モデルGPT-6.2 Cyberを発表した。従来のCyber系より性能を高めトークン効率も改善し、早期アクセスはOpenAI API・Codex・Amazon Bedrock経由で提供される。あわせてAWSとの提携を拡大し、基幹サービス分野の対象顧客に1社あたり最大5万ドル・総額最大2,500万ドルのAWSクレジットを提供するほか、AWS ContinuumとDaybreakの連携や両社の共同エンジニアリング支援も発表した。",
+      "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+      "source": "Amazon / OpenAI",
+      "topic": "AIセキュリティ",
+      "collected_at": "2026-12-02T11:23:26+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/OpenAI/status/2127922309256388620",
+      "via": "x",
+      "breaking": false
+    },
+    {
+      "headline": "Sakana AI、同社初のモバイルアプリ「Sakana AIアプリ」を公開——iOS・Android向けに無料配信開始",
+      "summary": "Sakana AIは12月2日、同社初のモバイルアプリ「Sakana AIアプリ」（iOS・Android）の配信開始を発表した。日本・米国を含む複数の国・地域で無料で利用できる。詳細は公式ブログで案内されている。",
+      "url": "https://sakana.ai/sakana-ai-app/",
+      "source": "Sakana AI",
+      "topic": "モデル",
+      "collected_at": "2026-12-02T11:23:26+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/SakanaAILabs/status/2127928209354445249",
+      "via": "x",
+      "breaking": false
+    },
+    {
+      "headline": "Kling AI、AI動画生成プラットフォームで初めてDolby Visionを統合——完成動画にワンクリックでHDR適用",
+      "summary": "Kling AIは12月1日、AI動画制作ワークフローにDolby Visionを統合したと発表した。AI動画生成プラットフォームへのDolby Vision搭載は初めてで、クリエイターは完成した動画にワンクリックでHDRの明るさ・黒の深み・豊かな色を適用できる。有料プラン（Premier／Ultra+／Team）向けに提供される。",
+      "url": "https://www.channelnewsasia.com/media-release/kling-ai-integrates-dolby-vision-ai-video-creation-6596886",
+      "source": "Kling AI / Media OutReach",
+      "topic": "映像生成・動画AI",
+      "collected_at": "2026-12-02T11:23:26+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/AIMANIA_tech/status/2127900553682547162",
+      "via": "x",
+      "breaking": false
+    },
+    {
+      "headline": "HUGAN調査、新卒採用予定人数が増減した担当者の63.9％が「生成AIの普及」を理由に——重視点が変わったのは59.3％",
+      "summary": "ラグザスの人材紹介エージェントHUGANが新卒採用の計画・選考に関わる91人を対象に実施した調査（2026年11月18〜19日）によると、勤務先の新卒採用予定人数がここ3〜5年で増減したと答えた36人のうち63.9％が、その理由の一つに生成AIの普及を挙げた。採用で重視する点が変わった人は全体の59.3％で、理由は「AIで作られたような似た回答が増え学生の違いを見極めにくい」が53.7％で最多。選考フローの最大の変更として23.1％が「提出物について本人に説明してもらう手順の追加」を選んだ。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000461.000072123.html",
+      "source": "ラグザス／HUGAN（PR TIMES）",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-02T11:23:26+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/raxus_official/status/2127939427595079920",
+      "via": "x",
+      "breaking": false
     }
   ]
 }
