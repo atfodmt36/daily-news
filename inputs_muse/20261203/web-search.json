@@ -6,7 +6,7 @@
     "to": "2026-12-03T08:00:00+09:00"
   },
   "source": "web-search",
-  "itemCount": 2,
+  "itemCount": 3,
   "items": [
     {
       "headline": "破産したCharacter.AI、2,100万超の米アカウントの会話データを含む資産競売へ——匿名入札者が1,000万ドル、42州の司法長官が異議",
@@ -26,6 +26,18 @@
       "topic": "ビジネス・人材",
       "unconfirmed": false,
       "url": "https://news.infoseek.co.jp/article/prtimes_000000008_000136236/"
+    },
+    {
+      "headline": "Wrike調査、AIで節約した時間の34%が生成物の確認・修正に消える——そのまま使える出力は48%止まり",
+      "summary": "Wrikeが12月2日に発表した「AI Performance Index 2026」（米・仏・独・日の経営層700人への調査）によると、リーダーの見積もりではAIの出力のうち大きな手直しなしに使えるのは48%にとどまり、AIで節約した時間の推定34%が出力の確認・チェック・修正に充てられている。システムやデータとAIを統合している組織では、そのまま使える割合が57%に上がった。",
+      "url": "https://jen.jiji.com/bw-news/20261202403224/",
+      "source": "Wrike（Business Wire）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-03T03:22:26+09:00",
+      "queued_at": "2026-12-03T03:22:26+09:00"
     }
   ]
 }

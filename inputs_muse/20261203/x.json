@@ -6,7 +6,7 @@
     "to": "2026-12-03T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 7,
+  "itemCount": 9,
   "items": [
     {
       "headline": "Databricks、コーディングベンチに「もう一度やらせる」評価法を提案——SWE-bench Liveで首位が逆転、GPT-6 Solが51.9％でSonnet 5を上回る",
@@ -91,6 +91,32 @@
       "breaking": false,
       "collected_at": "2026-12-03T01:14:25+09:00",
       "queued_at": "2026-12-03T01:14:25+09:00"
+    },
+    {
+      "headline": "Google、リアルタイム音声モデル「Gemini 4 Live」と翻訳モデル「Gemini 4 Live Translate」を公開",
+      "summary": "Googleは12月2日、ネイティブ音声モデルGemini 4 LiveとGemini 4 Live Translateを発表した。4 Liveは初回音声までの時間をGemini 3.8 Live比で3倍以上短縮して0.39秒とし、高thinkingレベルではτ-Voice 2.0で79.6%を記録。Live Translateは70超の言語で翻訳開始時間を約半分（3.20秒→1.83秒）に短縮した。両モデルはGoogle AI StudioとGemini Live APIで提供を開始し、Geminiアプリ、Search、Google Translate、Meetへ順次展開する。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "source": "Google",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "x_url": "https://x.com/GoogleAI/status/2128176360392663172",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-03T03:22:26+09:00",
+      "queued_at": "2026-12-03T03:22:26+09:00"
+    },
+    {
+      "headline": "Fish Audio、音声合成モデル「S3 Pro」を公開——発音堅牢性ベンチマークで95.8%と首位",
+      "summary": "Fish Audioは12月2日、フラッグシップ音声合成モデルS3 Proを公開した。Artificial AnalysisのPronunciation Robustnessベンチマークで95.8%（前世代S2.1 Proは88.1%）と首位に立ち、コードやメールアドレスなど正確な読み上げが要る文字列の正答率は79.4%から91.1%に向上。API価格は100万UTF-8バイトあたり15ドルで前世代と同額。",
+      "url": "https://www.unite.ai/fish-audio-launches-s3-pro-to-improve-voice-agent-pronunciation/",
+      "source": "Fish Audio／Artificial Analysis",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ArtificialAnlys/status/2128172393478898103",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-03T03:22:26+09:00",
+      "queued_at": "2026-12-03T03:22:26+09:00"
     }
   ]
 }
