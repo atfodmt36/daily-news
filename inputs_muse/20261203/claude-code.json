@@ -1,0 +1,373 @@
+{
+  "date": "2026/12/03",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-02T08:00:00+09:00",
+    "to": "2026-12-03T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 19,
+  "items": [
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "AI生成・編集テキストの来歴(プロビナンス)表示機能を追加",
+      "summary": "Officeアプリ上でAI生成・AI編集되されたテキストの透明性を高める来歴表示機能を導入。2026年11月中旬にCurrent Channelで展開開始し、2026年12月までに全世界で完了予定。管理者・ユーザー側の対応は不要。対象はMicrosoft 365 CopilotおよびPower Platform Copilot。",
+      "url": "https://mc.merill.net/message/MC1575972",
+      "source": "Microsoft 365 Message Center (MC1575972)",
+      "published_at": "2026-12-02T01:06:53+00:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "security",
+        "provenance",
+        "transparency",
+        "secondary"
+      ],
+      "collected_at": "2026-12-03T03:17:43+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilotライセンス割当時のウェルカムメール無効化オプションを廃止",
+      "summary": "2027年1月初旬より、Microsoft 365管理センターでのCopilotライセンス割当時にウェルカムメール送信をオプトアウトできなくなる。受信者にはCopilot機能紹介の情報メールが最大2通届く。対象は管理センターのライセンス割当フローのみ。",
+      "url": "https://mc.merill.net/message/MC1575964",
+      "source": "Microsoft 365 Message Center (MC1575964)",
+      "published_at": "2026-12-02T00:54:12+00:00",
+      "unconfirmed": false,
+      "status": "policy",
+      "tags": [
+        "admin",
+        "licensing",
+        "secondary"
+      ],
+      "collected_at": "2026-12-03T03:17:43+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot Voiceに希望言語の設定機能を追加",
+      "summary": "Copilot Voiceでユーザーが音声会話の希望言語を選択でき、自然な発話理解の精度向上に利用される。2026年12月初旬から下旬にかけて全世界で展開。管理者の対応は不要。",
+      "url": "https://mc.merill.net/message/MC1575962",
+      "source": "Microsoft 365 Message Center (MC1575962)",
+      "published_at": "2026-12-02T00:52:43+00:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "feature",
+        "voice",
+        "language",
+        "secondary"
+      ],
+      "collected_at": "2026-12-03T03:17:43+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Anthropic、汎用バグオラクルなしでロジックバグを発見する研究を公開",
+      "summary": "Frontier Red Teamが、LLMによるエージェント的コードレビューなど単純な手法が最良の結果を出し、専用ツールや人手の誘導なしに近年のLLMがロジックバグを特定できることを示した研究を発表。",
+      "url": "https://www.anthropic.com/research/finding-logic-bugs",
+      "source": "Anthropic Research",
+      "published_at": "2026-12-02T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "research",
+        "security",
+        "date-only",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://www.anthropic.com/research"
+      ],
+      "collected_at": "2026-12-03T03:17:43+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Anthropic、Claudeユーザー約2,000人のウェルビーイングとAI利用に関する研究を公開",
+      "summary": "Societal Impactsチームが約2,000人のClaudeユーザーを調査。利用量よりもAIへの向き合い方のほうがウェルビーイングと密接に関連する傾向が見られたと報告。",
+      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "source": "Anthropic Research",
+      "published_at": "2026-12-02T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "research",
+        "societal-impacts",
+        "date-only",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://www.anthropic.com/research"
+      ],
+      "collected_at": "2026-12-03T03:17:43+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI、ChatGPTのエージェント機能「dots」をPlusプランで全世界に展開",
+      "summary": "エージェント機能「dots」を月額20ドルのChatGPT Plusで全世界に拡大し、Plus/Pro/Business Standard/Business Premiumで利用可能、Enterpriseではデフォルト有効化。従来の高額プラン中心から価格を引き下げ。米国のPlus/ProユーザーはChatGPT Wallet経由でdot支援の購入を承認可能。",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI News",
+      "published_at": "2026-12-02T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "borderline",
+        "pricing",
+        "availability"
+      ],
+      "related_urls": [
+        "https://openai.com/news/rss.xml"
+      ],
+      "collected_at": "2026-12-03T03:17:43+09:00"
+    },
+    {
+      "topic": "Codex",
+      "headline": "Codex CLI 0.173.0 リリース",
+      "summary": "ステータスラインの配置オプション(左/中央/右/均等)追加、MCP接続の既定共有化、同期フック onFailure=\"block\" による実行ブロック、管理設定でのデーモン更新無効化などを含む計86件のPRを反映。TUIスタイルガイドも追加。",
+      "url": "https://learn.chatgpt.com/docs/changelog",
+      "source": "ChatGPT & Codex changelog",
+      "published_at": "2026-12-02T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "borderline",
+        "release"
+      ],
+      "related_urls": [
+        "https://github.com/openai/codex/releases.atom"
+      ],
+      "collected_at": "2026-12-03T03:17:43+09:00"
+    },
+    {
+      "topic": "日本政府・行政",
+      "headline": "古川デジタル大臣会見、AI法改正へ高性能AIの法規制を盛り込む提言案を報告",
+      "summary": "デジタル庁が古川大臣記者会見要旨を公表。AI戦略専門調査会の作業部会が、一定の性能・国内利用規模を超える高性能AIについて重大な危害防止の観点から法律で規制すべきとする提言案を取りまとめたことを明らかにした。",
+      "url": "https://www.digital.go.jp/speech/minister-261201-01",
+      "source": "デジタル庁",
+      "published_at": "2026-12-02T15:00:00+09:00",
+      "unconfirmed": false,
+      "status": "policy",
+      "tags": [
+        "AI法",
+        "規制",
+        "デジタル庁",
+        "大臣会見"
+      ],
+      "related_urls": [
+        "https://www.digital.go.jp/rss/news.xml"
+      ],
+      "collected_at": "2026-12-03T03:17:43+09:00"
+    },
+    {
+      "topic": "日本政府・行政",
+      "headline": "総務省、「ルーラル地域のAIトランスフォーメーション推進に関する実証事業」を開始",
+      "summary": "総務省が、AI等の最新デジタル技術の地域創生への利活用を推進する実践的取組を目的として、「ルーラル地域のAIトランスフォーメーション推進に関する実証事業」を開始すると公表した。",
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001319.html",
+      "source": "総務省",
+      "published_at": "2026-12-02T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "AI",
+        "地域創生",
+        "実証事業",
+        "date-only"
+      ],
+      "related_urls": [
+        "https://www.soumu.go.jp/main_content/001103671.pdf"
+      ],
+      "collected_at": "2026-12-03T03:17:43+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Gemini 4 Live、Live APIで提供開始",
+      "summary": "高速対話と深い推論を統合した「gemini-4-live」をGemini Live APIで公開。2,000超のプリセット音声、Tier 3向けカスタム音声複製、Proactive Video、セッション中の指示更新に対応し、トークン課金はGemini 3.8 Live同等で有料枠のレート上限を引き上げ。",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "source": "Gemini API changelog",
+      "published_at": "2026-12-02T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "borderline",
+        "model",
+        "api",
+        "live-api"
+      ],
+      "collected_at": "2026-12-03T03:17:43+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Gemini 4 Live Translate、70言語超のリアルタイム音声翻訳で提供開始",
+      "summary": "「gemini-4-live-translate」を公開し、70以上の言語でリアルタイム音声間翻訳に対応。初回待機時間を従来版比で約半分(2秒未満開始)に短縮し、既定で即時音声複製、拡張音声ライブラリも任意利用可能。",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "source": "Gemini API changelog",
+      "published_at": "2026-12-02T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "borderline",
+        "model",
+        "api",
+        "translation"
+      ],
+      "collected_at": "2026-12-03T03:17:43+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "西松建設、フィジカルAI搭載ヒト型ロボでの建機操作実証を開始",
+      "summary": "西松建設はドーナッツロボティクスと協業し、フィジカルAIを搭載したヒューマノイドでバックホー(油圧ショベル)を操作する実証を開始すると発表した。災害復旧など危険を伴う現場での活用も視野に、2027年末をめどに実証成果を示す考え。ニュース媒体のみが情報源のため未確認。",
+      "url": "https://www.nikkei.com/article/DGXZQOUC024LE0S6A201C2000000/",
+      "source": "日本経済新聞",
+      "published_at": "2026-12-02T15:00:00+09:00",
+      "unconfirmed": true,
+      "status": "announced",
+      "tags": [
+        "フィジカルAI",
+        "ヒューマノイド",
+        "建機自動化",
+        "ゼネコン",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://www.kensetsunews.com/sokuho/1317463"
+      ],
+      "collected_at": "2026-12-03T03:17:43+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "シーラHD、設計・建設現場でのAI活用による業務標準化の取り組みを公表",
+      "summary": "シーラホールディングスが設計・BIM・管理業務を重点領域にAIを導入し、ツールの内製と業務手順の標準化を進める取り組みを自社プレスリリースで公表した。将来的にはBIMデータを活用したロボット施工による人手不足対応も視野に入れる。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000190.000143674.html",
+      "source": "シーラホールディングス(PR TIMES)",
+      "published_at": "2026-12-02T17:20:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "生成AI",
+        "BIM",
+        "設計",
+        "業務標準化",
+        "borderline"
+      ],
+      "collected_at": "2026-12-03T03:17:43+09:00"
+    },
+    {
+      "topic": "3Dモデル×AI",
+      "headline": "Neural4D、Direct3D-V3とMIKUの2本がSIGGRAPH Asia 2026技術論文に採択と発表",
+      "summary": "Neural4D(N4D)は、CEOのFeihu Zhang共著の2論文がSIGGRAPH Asia 2026の技術論文プログラムに採択されたと発表した。Direct3D-V3は2D画像から薄い構造も保持して3Dメッシュを生成する潜在空間不要の拡散トランスフォーマ、MIKUは異なる照明下でリライト可能なPBRマテリアルを生成する手法。",
+      "url": "https://www.einpresswire.com/article/960007699/neural4d-s-ai-3d-generation-capabilities-advance-backed-by-two-papers-accepted-for-siggraph-asia-2026",
+      "source": "EIN Presswire (Neural4D)",
+      "published_at": "2026-12-02T22:45:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "text-to-3D",
+        "image-to-3D",
+        "PBR",
+        "SIGGRAPH-Asia-2026",
+        "diffusion"
+      ],
+      "related_urls": [
+        "https://www.neural4d.com/"
+      ],
+      "collected_at": "2026-12-03T03:17:43+09:00"
+    },
+    {
+      "topic": "国産モデル",
+      "headline": "Sakana AI、自社モデル搭載の公式スマホアプリ「Sakana AIアプリ」を無料公開",
+      "summary": "Sakana AIは12月2日、対話型AI「Sakana Chat」をスマホで利用できる公式アプリをiOS/Android向けに日本など8カ国・地域で無料公開した。同社モデル「Sakana Fugu」「Sakana Namazu」や今後発表予定の「Sakana Sawara」を搭載予定とする。",
+      "url": "https://sakana.ai/sakana-ai-app/",
+      "source": "Sakana AI",
+      "published_at": "2026-12-02T15:42:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "Sakana-AI",
+        "アプリ",
+        "Sakana-Chat",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://ai.watch.impress.co.jp/docs/news/2161241.html"
+      ],
+      "collected_at": "2026-12-03T03:17:43+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "弁護士ドットコム、リーガルAI「Legora」と戦略的パートナーシップを締結",
+      "summary": "弁護士ドットコムは12月2日、世界80超の市場で2,800以上の法律事務所・企業法務部門(法律専門家15万人超)が使うLegoraと提携。統合型法務AI「LegalBrainエージェント」とLegoraをMCPで連携し、日本法と海外法の調査を一つの業務環境で行えるようにする(提供は2027年前半予定)。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000621.000044347.html",
+      "source": "弁護士ドットコム(PR TIMES)",
+      "published_at": "2026-12-02T13:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "法務",
+        "業務×AI",
+        "提携",
+        "リーガルテック"
+      ],
+      "related_urls": [
+        "https://www.nikkei.com/article/DGXZQOUC021ES0S6A201C2000000/"
+      ],
+      "collected_at": "2026-12-03T03:17:43+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "リーガルAIのMOLTONと野村綜合法律事務所、法務DD×生成AIで戦略的アライアンス開始",
+      "summary": "MOLTONは12月2日、リーガルAIプラットフォーム「クラウドリーガル」の法務DDツールを野村綜合法律事務所が活用する戦略的提携を発表。M&A案件の開示資料分析・リスク抽出・論点整理をAIで支援し、AIエンジニア兼弁護士が導入・運用をサポートする。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000087.000126939.html",
+      "source": "MOLTON(PR TIMES)",
+      "published_at": "2026-12-02T10:30:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "法務",
+        "業務×AI",
+        "導入事例",
+        "M&A"
+      ],
+      "collected_at": "2026-12-03T03:17:43+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "taiziii調査、AI活用の推進組織「いる」93.5%も現場支援は39.0%にとどまる",
+      "summary": "taiziiiは12月2日、従業員300名以上で業務にAIを利用する課長クラス以上170名(有効回答)への調査結果を公表。AI活用の推進組織・担当者が「いる」は93.5%だが、そのうち現場の活用に具体的支援を受けられているとの回答は39.0%で、ルール整備・注意喚起中心(48.4%)が目立つ。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000074.000163598.html",
+      "source": "taiziii(PR TIMES)",
+      "published_at": "2026-12-02T10:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "調査",
+        "AI組織導入",
+        "ガバナンス",
+        "効果測定"
+      ],
+      "related_urls": [
+        "https://www.zaikei.co.jp/releases/3745627/"
+      ],
+      "collected_at": "2026-12-03T03:17:43+09:00"
+    },
+    {
+      "topic": "Gemini CLI",
+      "headline": "Gemini CLI 安定版 v0.72.0 がリリース",
+      "summary": "ネストした.gitignoreの否定パターン処理やWindowsのホーム相対パス展開、セッション再開ロジックを改善。a2a-serverでベアラートークン認証と入力検証を強制するセキュリティ強化も含む。",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
+      "source": "GitHub Releases (google-gemini/gemini-cli)",
+      "published_at": "2026-12-02T05:40:47+00:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "gemini-cli",
+        "release",
+        "security"
+      ],
+      "related_urls": [
+        "https://github.com/google-gemini/gemini-cli/releases.atom"
+      ],
+      "collected_at": "2026-12-03T03:17:43+09:00"
+    }
+  ]
+}
