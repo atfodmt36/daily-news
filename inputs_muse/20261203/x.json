@@ -6,7 +6,7 @@
     "to": "2026-12-03T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 9,
+  "itemCount": 11,
   "items": [
     {
       "headline": "Databricks、コーディングベンチに「もう一度やらせる」評価法を提案——SWE-bench Liveで首位が逆転、GPT-6 Solが51.9％でSonnet 5を上回る",
@@ -117,6 +117,26 @@
       "breaking": false,
       "collected_at": "2026-12-03T03:22:26+09:00",
       "queued_at": "2026-12-03T03:22:26+09:00"
+    },
+    {
+      "headline": "米ONCD・NSA・CISA、AIの暗号研究成果は「差し迫った広範な脅威ではない」と共同声明——耐量子暗号への移行加速は求める",
+      "summary": "米ホワイトハウスの国家サイバーディレクター室（ONCD）、国家安全保障局（NSA）、サイバーセキュリティ・インフラセキュリティ庁（CISA）は12月2日、米フロンティアAI企業が開示した暗号に関する発見について共同声明を発表した。企業側と協議した現時点の評価として、最近のAIの進展は現在使われている暗号に差し迫った広範な脅威をもたらすものではないとする一方、AIの急速な進化を踏まえ産業界と政府が連携してデジタル基盤とサイバー能力を迅速に高度化すべきだとした。NSAは別途、国家安全保障システムの所有者・運用者・ベンダーに耐量子暗号（PQC）への移行を直ちに加速するよう勧告した。Anthropicの格子暗号の理論論文公開を受けた一連の未確認報道への、米政府としての公式見解。",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+      "source": "NSA（ONCD・NSA・CISA共同声明）／Reuters",
+      "topic": "AIセキュリティ",
+      "collected_at": "2026-12-03T05:14:47+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/AminExplains/status/2128196723155906676"
+    },
+    {
+      "headline": "Google、Geminiの「Tasks」無料提供を190の国と地域へ拡大——数億人規模が対象に",
+      "summary": "Googleは12月2日、Geminiアプリのエージェント機能「Tasks」の無料提供を190の国と地域へ拡大したと発表した。先月まず米国・日本など6カ国で無料化された機能で、指示を受けたGeminiがバックグラウンドで複数ステップの作業を進める。今回の拡大で対象は数億人規模に広がるが、欧州では今回の提供に含まれないと報じられている。Gemini公式アカウントと9to5Googleで確認した。",
+      "url": "https://9to5google.com/2026/12/02/gemini-tasks-free-world/",
+      "source": "9to5Google（Gemini公式アカウント）",
+      "topic": "エージェント",
+      "collected_at": "2026-12-03T05:14:47+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/GeminiApp/status/2128202754875441383"
     }
   ]
 }
