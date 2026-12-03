@@ -6,7 +6,7 @@
     "to": "2026-12-04T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 8,
+  "itemCount": 9,
   "items": [
     {
       "headline": "Mistral、車両の衝突挙動を数秒で予測する物理基盤モデル「Crashtral（Mistral Crash Dynamics）」を発表",
@@ -111,6 +111,19 @@
       "breaking": false,
       "collected_at": "2026-12-03T13:13:21+09:00",
       "queued_at": "2026-12-03T13:13:21+09:00"
+    },
+    {
+      "headline": "MiniMax、新フラッグシップ「M4」を提供開始——3T級のオープンウェイト・マルチモーダル推論モデル、100万トークン文脈",
+      "summary": "MiniMaxの新フラッグシップモデル「M4」が12月3日、MiniMax API・M Plan・MiniMax CodeおよびVercel AI Gatewayで提供開始された。Vercel公式changelogによれば、3T級パラメータのオープンウェイト・マルチモーダル推論モデルで、コーディングとcomputer-useエージェント向け。トークンごとに有効化するパラメータを絞るMoE設計、新しい画像エンコーディングと注意機構で100万トークン文脈を効率化し、ツール呼び出しとテキスト・画像入力に対応する。モデルウェイトは後日公開予定とされる。",
+      "url": "https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway",
+      "source": "Vercel",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "x_url": "https://x.com/MiniMax_AI/status/2128508504067436763",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-04T01:14:13+09:00",
+      "queued_at": "2026-12-04T01:14:13+09:00"
     }
   ]
 }
