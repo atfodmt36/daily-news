@@ -6,7 +6,7 @@
     "to": "2026-12-04T08:00:00+09:00"
   },
   "source": "web-search",
-  "itemCount": 2,
+  "itemCount": 3,
   "items": [
     {
       "headline": "メンバーズ「企業のAX実態調査2026」、主業務や新規事業までAIを使う企業は6割超でも売上・利益の増加を確認できたのは1割未満",
@@ -31,6 +31,18 @@
       "breaking": false,
       "collected_at": "2026-12-03T15:12:37+09:00",
       "queued_at": "2026-12-03T15:12:37+09:00"
+    },
+    {
+      "headline": "Akkodis「Capability Curve 2026」、生成AIを毎日使う労働者は66%に増えたが企業の業務再設計が追いつかず",
+      "summary": "AdeccoグループのAkkodisは12月3日、C-suiteリーダー2,000人（うちCTO500人）と世界40,500人の労働者を対象にした調査レポート「The Capability Curve: Engineering the Adaptive Enterprise」第2版を発表した。AIで仕事の進め方が変わったと答えた労働者は70%（2025年60%）、生成AIを毎日使う人は66%（同41%）に増えた一方、雇用主がAIガイダンスや方針を示していると答えた割合は78%から67%へ、実務研修は77%から67%へ下がった。今後5年で最も重要な能力として「適応力」を挙げた人は46%。労働者にとって最大のメガトレンドは生成AIだが、CTOにとってはAIエージェントが首位で、備える未来像にずれがあることも示された。",
+      "url": "https://markets.financialcontent.com/dailypennyalerts/article/accwirecq-2026-12-3-enterprises-are-not-engineered-for-the-next-wave-of-ai-akkodis-report-finds",
+      "source": "Akkodis（ACCESS Newswire配信リリース）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-03T21:13:48+09:00",
+      "queued_at": "2026-12-03T21:13:48+09:00"
     }
   ]
 }
