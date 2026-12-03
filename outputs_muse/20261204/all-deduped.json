@@ -1,0 +1,1006 @@
+{
+  "date": "2026/12/04",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-03T08:00:00+09:00",
+    "to": "2026-12-04T08:00:00+09:00"
+  },
+  "itemCount": 59,
+  "items": [
+    {
+      "headline": "Claude Platform、Terraformプロバイダをベータ提供開始",
+      "summary": "Claude Platformのリソースをコードとして管理できるTerraformプロバイダがベータで提供開始。ワークスペース・サービスアカウント・Workload Identity Federation・フェデレーションルール等の組織リソースや、Claude Managed Agents(エージェント・環境・vault・skills)を管理でき、Terraform Registryから`anthropics/anthropic`で導入する。Google Cloud(Anthropic managed)・AWS・Amazon Bedrock上のリソース管理にも対応。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "otherUrls": [],
+      "source": "Claude Platform リリースノート",
+      "topic": "Claude",
+      "section": "エージェント",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00",
+      "published_at": "2026-12-03T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Claude Code v2.1.335〜v2.1.336: MCPウェブコネクタ追加、Enterprise Admin Console連携強化、Linux/デスクトップ対応拡充",
+      "summary": "v2.1.335で`claude mcp add --web`によるリモートMCPサーバのclaude.aiコネクタ追加(有料プラン)、`/model`等のTab補完、Linuxでの`/desktop`対応等を追加。v2.1.336ではEnterprise Admin Consoleが適用するhooks/ステータスライン設定、Amazon Bedrock/Mantle/Google Cloud/Microsoft Foundry接続のbase URL対応、組織管理向け`/status`行、Remote Controlからのエージェント権限応答等を追加。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "otherUrls": [
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+        "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
+      ],
+      "source": "GitHub Releases / CHANGELOG",
+      "topic": "Claude Code",
+      "section": "エージェント",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00",
+      "published_at": "2026-12-03T20:16:11+00:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "OpenAI API、しきい値超過を通知する「Health alerts」を公開",
+      "summary": "特定メトリクスがしきい値を超過した場合や特定イベント発生時に、設定した方法で開発者へ通知するHealth alerts機能をリリース。エラー率・キャッシュヒット率・レート制限使用率などを監視し、メール/Webhook通知が可能。",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "otherUrls": [],
+      "source": "OpenAI API Changelog",
+      "topic": "ChatGPT",
+      "section": "エージェント",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00",
+      "published_at": "2026-12-03T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "OpenAI、アラインメントの測定方法に関する解説を公開",
+      "summary": "静的評価、学習・デプロイ中のモニタリング、敵対的監査という3つの手法でアラインメントをどう測定するか、各手法で何が分かり何が限界かを説明した。",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "otherUrls": [],
+      "source": "OpenAI News",
+      "topic": "ChatGPT",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00",
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "IntuitとOpenAI、複雑なワークフローを保護する「NightFalcon」を構築",
+      "summary": "NightFalconはIntuitの業務知識とOpenAIのサイバーセキュリティ能力を組み合わせ、調査を自動化し是正対応を指示する。",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "otherUrls": [],
+      "source": "OpenAI News",
+      "topic": "ChatGPT",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Pillsbury、集約した法務知識へのアクセスを再構築",
+      "summary": "同社のChief AI Officerが、法的判断における弁護士の役割を保ちつつ、AIで過去の業務成果へのアクセスを支援する取り組みを語った。",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "otherUrls": [],
+      "source": "OpenAI News",
+      "topic": "ChatGPT",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "個人情報保護委員会、英国十分性認定による移転個人データ取扱いの補完的ルール（案）に関する意見募集を開始",
+      "summary": "個人情報保護法に係り、英国域内から十分性認定により移転を受けた個人データの取扱いに関する補完的ルール（案）について、個人情報保護委員会がパブリックコメントを開始した。意見提出期限は2027年1月3日。",
+      "url": "https://public-comment.e-gov.go.jp/pcm/detail?id=240000135",
+      "otherUrls": [],
+      "source": "個人情報保護委員会（e-Govパブリック・コメント）",
+      "topic": "日本政府・行政",
+      "section": "政策・政府",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00",
+      "published_at": "2026-12-03T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Gemini APIで会話の途中にシステム指示・ツールを更新する機能をパブリックプレビュー提供",
+      "summary": "Interactions APIにsystem_inputステップが追加され、プロンプトキャッシュを無効化せずに会話の途中でシステム指示やツールを更新できるようになった。全Gemini 4モデルでv1betaエンドポイント経由のパブリックプレビュー。追加料金はなく、system_input内のトークンは標準入力レートで課金され、過去ターンはキャッシュ済みレートを維持する。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
+      "otherUrls": [
+        "https://aistudio.google.com/docs/changelog",
+        "https://x.com/patloeber/status/2128553448832426018"
+      ],
+      "source": "Google (blog.google / Gemini APIチェンジログ)",
+      "topic": "Gemini",
+      "section": "エージェント",
+      "collectedFrom": [
+        "claude-code",
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00",
+      "published_at": "2026-12-03T18:00:00+00:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "イクシス、4脚ロボット「Vision60」をBIM/CIM連動自動巡回システム「i-Con Walker」に連携完了",
+      "summary": "株式会社イクシスが米Ghost Robotics社の4脚ロボット「Vision60」を、BIM/CIM双方向連動の自動巡回ロボットシステム「i-Con Walker」に連携したと発表。Autodesk Revitモデルから巡回経路を自動生成し、現場で取得した位置・画像・計測データをBIM/CIMへフィードバックしてデジタルツインを構築、2026年12月より現場実証を開始する。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000091.000044685.html",
+      "otherUrls": [],
+      "source": "株式会社イクシス（PR TIMES）",
+      "topic": "建設×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00",
+      "published_at": "2026-12-03T10:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Nuke向けツール「TrackLab」ベータ、ショットから約1分で3DGSを学習する機能を搭載（12/3報）",
+      "summary": "Apple Silicon Mac上のNuke向け無償パブリックベータ「TrackLab」が、AIトラッキング・カメラソルブに加え、追跡したショットからワンボタンで約1分でGaussian Splatを学習する機能を提供すると報じられた。GitHub(gavdalf/tracklab-beta)で配布されているが、ウィンドウ内の正確なリリース日は一次情報で確定できなかった。",
+      "url": "https://github.com/gavdalf/tracklab-beta",
+      "otherUrls": [
+        "https://radiancefields.com/"
+      ],
+      "source": "Gavin Whittaker（GitHub）／radiancefields.com経由",
+      "topic": "3DGS×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00",
+      "published_at": "2026-12-03T00:00:00+09:00",
+      "unconfirmed": true,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "メンバーズ「企業のAX実態調査2026」：6割超が主業務等でAI活用も、売上・利益増の確認は各1割未満",
+      "summary": "メンバーズが従業員500人以上企業の経営層・管理職1,003名を対象にした調査を公表。個人作業でのAI活用は95.8%、主業務/CX/新規事業での活用は64.3%に達する一方、工数削減実感76.2%に対し売上増確認4.9%・利益増確認5.6%にとどまり、効果測定の課題を数値で提示した。",
+      "url": "https://www.members.co.jp/company/news/2026/1203",
+      "otherUrls": [],
+      "source": "株式会社メンバーズ（公式）",
+      "topic": "AIビジネス",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "claude-code",
+        "web-search"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00",
+      "published_at": "2026-12-03T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "ストックマーク「製造業の生成AI活用調査」：標準AI普及率約8割、ROIを把握は8.1%のみ",
+      "summary": "生成AIを業務利用する製造業の実務者・役職者397名への調査(10/15-23実施)を12/3公表。標準生成AIの普及率は約8割、工数削減実感は91%に上る一方、ROI/成果目標が明確で自身も把握しているとの回答は8.1%にとどまり、シャドーAI利用も24.9%だった。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000436.000024407.html",
+      "otherUrls": [],
+      "source": "ストックマーク株式会社（PR TIMES）",
+      "topic": "AIビジネス",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00",
+      "published_at": "2026-12-03T11:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "リクルートMS「採用CX意識調査2026」：AI面接経験者が前年比約11ポイント増、人の面接官希望は約7割",
+      "summary": "リクルートマネジメントソリューションズが学生797名(7/15-27実施)への調査を12/3公表。AI面接の経験者は前年から約11ポイント増加、AIより人の面接官を望む学生は約6割→約7割に上昇。選考参加意欲に最も影響する要素は3年連続「誠実さ」だった。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000204.000029286.html",
+      "otherUrls": [],
+      "source": "リクルートマネジメントソリューションズ（PR TIMES）",
+      "topic": "AIビジネス",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00",
+      "published_at": "2026-12-03T11:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Web幹事「Web制作会社の生成AI活用調査」：85.4%が制作期間短縮も受注価格は61%が据え置き",
+      "summary": "Web幹事が制作会社42社(うち41社が生成AI利用/検証)への調査を12/3公表。標準案件の制作期間が『短くなった』は85.4%(うち3割以上短縮が48.8%)。一方で受注価格は61.0%が『変わらない』、値上げ企業は0で、効率化分が価格転嫁されず品質投資に回る実態を数値化した。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000002.000195273.html",
+      "otherUrls": [],
+      "source": "株式会社Web幹事（PR TIMES）",
+      "topic": "AIビジネス",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00",
+      "published_at": "2026-12-03T12:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "GitHub Copilotに17のコネクタを追加(Azure DevOps、Trello、Cypressなど)",
+      "summary": "GitHub検証済みMCPサーバーとして17サービス(Algolia、Attio、Azure DevOps、BrowserStack、ClickHouse、Cypress、Evernote、Fathom、Fireflies、Granola、Klaviyo、Plaid、PlanetScale、Sanity、Semgrep、Todoist、Trello)をCopilotコネクタに追加し、利用可能サービスは30以上に拡大。全Copilotプランでパブリックプレビュー、Business/Enterpriseは『Editor preview features』ポリシーの管理者有効化が必要。",
+      "url": "https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+      "otherUrls": [],
+      "source": "GitHub Changelog",
+      "topic": "GitHub Copilot",
+      "section": "エージェント",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00",
+      "published_at": "2026-12-03T20:05:47+00:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "OpenAI、Grok Buildへのモデル提供継続で合意【続報】",
+      "summary": "OpenAIがSpaceXと新契約を結び、Grok Build（旧Cursor）でGPT-6ファミリー（Astra、Sol含む）を引き続き提供することになった。11月12日での契約終了通知を撤回し、利用者保護を強化した条件で合意した。",
+      "url": "https://x.com/OpenAI/status/2128275305320399293",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "Codex・コーディング",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml",
+        "x"
+      ],
+      "collected_at": "2026-12-03T19:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Gemini 4 Neon普及でClaudeシェアが75%→61%に【続報】",
+      "summary": "Gemini 4 Neonの普及でシェアを奪われているのはGPTではなく主にClaudeだとするデータが共有された。Claudeのシェアは75%から61%へ低下し、GPTは20%から19%とほぼ横ばいだった。Neon・Fable・Astraを使い分ける実践談も出ている。",
+      "url": "https://x.com/AdamHoltererer/status/2128205835880821042",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "モデル動向",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-03T19:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Dwarkesh氏、RSI前に新モデルの一般公開をラボに提案",
+      "summary": "Dwarkesh Patel氏が、AnthropicとOpenAIは新モデルをRSI（再帰的自己改善）に使う前に一般公開すると約束すべきだと提案した。アラインメントの反復や権力集中の防止に役立つとし、Anthropic社員からも賛同が出ている。Dario Amodei氏の60〜90日待機期間案とも関連づけて議論されている。",
+      "url": "https://x.com/dwarkesh_sp/status/2128219050711134683",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "AI政策・ガバナンス",
+      "section": "政策・政府",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-03T19:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Inworld推論が1日1兆トークン超、事後学習外すと転換率13%減",
+      "summary": "音声AI基盤のInworldが、推論サービス開始から1か月で1日1兆トークンを超えたと発表した。利用の99.5%がコンシューマーアプリ由来で、事後学習モデルを既製品に替えると初日転換率が13%落ちた事例から、コンシューマーAIでは事後学習が過小評価されているとの指摘が出ている。",
+      "url": "https://x.com/inworld/status/2128188143702622544",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "AIビジネス",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-03T19:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Gemmaコンペ1位解法、テストだけ通すパッチで勝利",
+      "summary": "KaggleのGemmaコンペで1位解法が公開された。LoRAで賢くするのではなく、バグは直さずテストだけ通すパッチを当てるスクリプトをGemmaに実行させる手法で、主催者の意図外ながら創意工夫として話題になっている。",
+      "url": "https://x.com/MLBear2/status/2128405851778286043",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "モデル評価",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-03T19:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "OpenAI、Codex Cloudを全面刷新しプラグイン対応【続報】",
+      "summary": "OpenAIがCodex Cloudを作り直したと発表した。プラグイン、computer use、ライブプレビューに対応し、ローカルのCodexから起動したクラウドスレッドが手元の環境を引き継いで動作する。難しいタスクを任せてノートPCを閉じても作業が続く点が評価されている。",
+      "url": "https://x.com/romainhuet/status/2128283985193402508",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "Codex・コーディング",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-03T19:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "StepFun、Step 5正式発表、匿名モデルHungerGの正体【続報】",
+      "summary": "StepFunがAgentとコーディング向けのフラッグシップモデルStep 5を正式発表した。QoderやOpenCodeで匿名テストされていたHungerGの正体がStep 5だったと明かされ、Together AIがローンチパートナーとして発表当日から提供する。アクティブ27Bの600B MoEで画像入力と1Mコンテキストに対応する。",
+      "url": "https://x.com/togethercompute/status/2128287507166933280",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "新モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-03T19:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "TPU7x、SGLang最適化でGB300比最大2倍のコスパ",
+      "summary": "SemiAnalysisが、TPU7xのSGLangでの性能が1か月で2倍超に向上したと報告した。MetaのMuse Spark 816BによるAgent推論で、GB300 NVL72に対しコスト当たり性能で最大2倍上回ったとしている。Ironwoodの8,192チップPodでDeepSeek-V3を事前学習したレポートも公開された。",
+      "url": "https://x.com/SemiAnalysis_/status/2128244627207532616",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "AIインフラ",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-03T19:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Google Colab、Antigravity CLIとGemini 4を統合",
+      "summary": "Google ColabにGemini 4を使うAntigravity CLIが組み込まれた。ノートブック上でAgentに分析やモデル作成、ゲーム開発まで頼み、その作業過程を確認できる。",
+      "url": "https://x.com/GoogleColab/status/2128260627051553129",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "AIエージェント",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-03T19:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Kaggleのチームマージと提出多様性を調べた論文の解説記事",
+      "summary": "Kaggle Advent Calendar 2026の3日目として、チームマージによる提出の多様性と最終結果の関係などを調べた論文の紹介記事が公開された。論文概要とKaggler目線の所感がまとめられ、チーム戦略の参考になる。",
+      "url": "https://x.com/upura0/status/2128287891164119237",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "モデル評価",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-03T19:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "SentencePiece lite、AI活用でも2k行以内を維持する方針",
+      "summary": "SentencePiece liteの開発者が、AIを積極的に使いつつ実装を2k行以内に保つ方針を紹介した。書けるからと機能を増やさず、使われないものはGCする手段としてAIを使っているとし、コードは負債だという気づきが共有されている。",
+      "url": "https://x.com/taku910/status/2128304096256176519",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "AIエージェント",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-03T19:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "speech.cpp v0.11.4、DeNAの日本語対話ASR 3種に対応【続報】",
+      "summary": "ggml製の音声エンジンspeech.cpp v0.11.4がリリースされ、DeNAが音声対話向けに追加学習した日本語ASRモデル3種（nemotron-3.5-asr-streaming、parakeet-tdt_ctc、haas-ja-v1.0の対話向け版）に対応した。日本語の音声対話システムをローカルで組む選択肢になる。",
+      "url": "https://x.com/gyakuse/status/2128322077409095989",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "音声AI",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-03T19:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Cloudflare、PQC完全移行を2027年に前倒し【続報】",
+      "summary": "AIによる暗号解析研究の進展を受け、Cloudflareがポスト量子暗号への完全移行期限を2029年から2027年に前倒しした。FTによれば今回の知見はRSA-2048を破るものではないが、OpenAIとAnthropicの開示が米政府の警告につながり、OpenAIは暗号研究を社内制限対象にしたと報じられている。",
+      "url": "https://x.com/Cloudflare/status/2128465067951665343",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "AI政策・セキュリティ",
+      "section": "政策・政府",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-04T07:34:11+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "ShellBench続報、GPT-6.2が旧GPT-6 Astraを下回る",
+      "summary": "OpenClaw Foundationの日常タスク評価ShellBenchに7モデルが追加され、19モデル×5ハーネスで計84,600回の試行結果が公開された。首位は引き続きGPT-6 Astraの62.5%で、Codex上でもGPT-6.2 Astraは56.8%、6.2 Solは51.7%にとどまった。上位ではモデルよりハーネスの入れ替えの方がスコアへの影響が大きい点も注目されている。",
+      "url": "https://x.com/openclaw/status/2128539116946276458",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "モデル評価",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-04T07:34:11+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "MagicX、入力中に意図を予測するIntent-1公開",
+      "summary": "MagicXが、ユーザーの入力中に要求全体を予測するIntent Model「Intent-1」を公開した。アプリの実データに基づき実行可能な選択肢だけを50〜200ミリ秒で提案し、確認質問の往復を減らしてトークンを最大80%削減するとしている。",
+      "url": "https://x.com/bradkowalk/status/2128536395576959012",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "AIエージェント",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-04T07:34:11+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "AI文検出Pangramが$50M調達、賢いモデルほど検出容易と主張",
+      "summary": "AI生成文検出のPangramが、a16z主導のシリーズAで$50Mを調達した。誤検出率は1万分の1とされ、CEOは事後学習のRLで各モデルの癖が強まるため、賢いモデルほど見分けやすいと説明している。",
+      "url": "https://x.com/max_spero_/status/2128511088509456602",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "AIビジネス",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-04T07:34:11+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Qwen4-27B、TransformersのPRに登場しリリース間近【続報】",
+      "summary": "AlibabaのQwen4-27BがHugging Face Transformersへの追加PRに登場し、リリースが近いと見られている。ドキュメントではテキスト・画像・動画入力に対応し、Qwen4 MoEの追加も含まれている。前世代27Bの評判が良かったことから、ローカル実行向け小型モデルとして期待が高まっている。",
+      "url": "https://x.com/testingcatalog/status/2128490399215812702",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "新モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-04T07:34:11+09:00",
+      "published_at": "",
+      "unconfirmed": true,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "中国AI開発者、蒸留先をGemini 4に移行と報道",
+      "summary": "AnthropicとOpenAIが蒸留を阻止したことで、中国のAI開発者がGoogleのGemini 4に向かっているとThe Informationが報じた。NVIDIAチップへのアクセスも制限される中、Geminiは便乗できる最後の米国モデルになりつつあるとされ、Googleは不審なアカウント停止や追加対策を進めているという。",
+      "url": "https://x.com/theinformation/status/2128500776112619576",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "AI政策・ガバナンス",
+      "section": "政策・政府",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-04T07:34:11+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Google AI Ultra契約でKaggleのGPU枠が週60時間に",
+      "summary": "Google AI Ultraを契約した状態でKaggleとColabを連携すると、KaggleのGPU quotaが週60時間になることが報告された。Colab Pro+と連携した場合と同等の枠で、Ultraプランの隠れた特典として参考になる。",
+      "url": "https://x.com/yu4u/status/2128423814572933218",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "AIインフラ",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-04T07:34:11+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Sakana AI、LLMで最小二乗法の高速アルゴリズムを自動発見",
+      "summary": "Sakana AIが、最小二乗法の高速アルゴリズムをLLMで自動発見する研究AutoDiscoLSを発表した。古典アルゴリズムが想定する最悪ケースは実際には現れにくいため、実用的な入力に特化した手法をLLM駆動のプログラム進化で探索している。",
+      "url": "https://x.com/SakanaAILabs/status/2128481883524837709",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "研究",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-04T07:34:11+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "「Show me the code」の鉄則、AI時代にOSSメンテナの負担に",
+      "summary": "AIでコード生成コストがほぼゼロになり、「Show me the code」というOSSの鉄則がメンテナを苦しめているとの指摘が話題になっている。issueで実装予定を示すと即座にPRが届くため、合意なき実装より仕様提案やPoCでのバグ再現をissue上で行う方が生産的だとし、コーディング担当が代表してPRを作りレビューを分業する提案も出ている。",
+      "url": "https://x.com/taku910/status/2128526271764431088",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "Codex・コーディング",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-04T07:34:11+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "AI時代の言語選び、有用なコンパイルエラーが鍵に",
+      "summary": "プログラミング言語とAIの相性は、事前学習量より役立つコンパイルエラーを出せるかが重要な段階に移ったとの見方が共有された。型は限界まで厳しい方がよく、それでも足りないので形式化モデルを持ち出すという整理で、Haskellの実体験として表現力の高さによる実装ドリフトや遅延評価のデバッグの難しさも語られている。",
+      "url": "https://x.com/mizchi/status/2128490559010689057",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "Codex・コーディング",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-04T07:34:11+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "AIworker調査、AIに任せたい仕事は1年で「転記・入力」が2倍・「チェック・照合」が3倍に——人に残す仕事の79%は判断や確認などの「最後の一歩」",
+      "summary": "AI導入支援のAIworkerは12月3日、同社が受けたAI導入の新規相談（2025年5月〜2026年11月上旬、録画・文字起こしのある会議）を集計した調査レポート2026年12月版を公開した。AIに任せたい仕事で「転記・入力」を挙げた相談は2025年の17%から2026年は34%へ、「チェック・照合」は7%から22%へ増えた。人に残す仕事を話した相談の79%は「最終的な判断と責任」「AI出力の確認」「顧客・取引先との関係」「例外や現場の確認」のいずれかを理由に挙げ、AI導入後に必要になった役割として「AIの推進役・事務局」が21%、「社内FDE」が7%の相談で挙がった。同社への相談企業の集計であり、一般企業全体の平均ではない。",
+      "url": "https://www.jiji.com/jc/article?k=000000058.000169819&g=prt",
+      "otherUrls": [
+        "https://news.dellows.jp/1496539/"
+      ],
+      "source": "株式会社AIworker（時事ドットコム配信）",
+      "topic": "ビジネス・人材",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "web-search",
+        "claude-code"
+      ],
+      "collected_at": "2026-12-03T15:12:37+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Akkodis「Capability Curve 2026」、生成AIを毎日使う労働者は66%に増えたが企業の業務再設計が追いつかず",
+      "summary": "AdeccoグループのAkkodisは12月3日、C-suiteリーダー2,000人（うちCTO500人）と世界40,500人の労働者を対象にした調査レポート「The Capability Curve: Engineering the Adaptive Enterprise」第2版を発表した。AIで仕事の進め方が変わったと答えた労働者は70%（2025年60%）、生成AIを毎日使う人は66%（同41%）に増えた一方、雇用主がAIガイダンスや方針を示していると答えた割合は78%から67%へ、実務研修は77%から67%へ下がった。今後5年で最も重要な能力として「適応力」を挙げた人は46%。労働者にとって最大のメガトレンドは生成AIだが、CTOにとってはAIエージェントが首位で、備える未来像にずれがあることも示された。",
+      "url": "https://markets.financialcontent.com/dailypennyalerts/article/accwirecq-2026-12-3-enterprises-are-not-engineered-for-the-next-wave-of-ai-akkodis-report-finds",
+      "otherUrls": [],
+      "source": "Akkodis（ACCESS Newswire配信リリース）",
+      "topic": "ビジネス・人材",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "web-search"
+      ],
+      "collected_at": "2026-12-03T21:13:48+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "eFinancialCareers調査、金融プロの28%がAIで週1日分を節約——生産性向上は75%の一方で30%は出力を全く信頼せず",
+      "summary": "金融業界の求人プラットフォームeFinancialCareersは12月3日、金融サービス従事者・求職者・採用担当者2,483人を対象にした調査を発表した。AIで少なくとも週1営業日分を節約している人は28%、生産性が上がったと答えた人は75%（管理職の66%がチーム効率の向上を報告）。職種別ではクオンツが週平均6.0時間、テクノロジー5.8時間、投資銀行5.5時間の節約で、AI利用を強く推奨する職場では生産性向上の報告が84%と、推奨しない職場の55%を大きく上回った。一方、AI出力を全く信頼しない人は30%、完全に信頼する人は3%にとどまり、16%は生成物を未確認のまま使っている。",
+      "url": "https://ffnews.com/news/ai-is-saving-3-in-10-fs-professionals-a-day-a-week-new-research-finds-8cadf904",
+      "otherUrls": [],
+      "source": "eFinancialCareers（FF News配信プレスリリース）",
+      "topic": "ビジネス・人材",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "web-search"
+      ],
+      "collected_at": "2026-12-04T03:13:23+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "EY調査、組織の41%がAIエージェントに重要な業務判断を委任——一方で99%が過去1年にエージェントの問題やヒヤリハットを経験",
+      "summary": "EYは12月3日、Oxford Economicsと共同で世界の経営層・政府リーダー1,754人を対象に行った初の「Trust in Agentic AI」調査を発表した。AIエージェントに重要な業務判断の実行や承認を委ねている組織は41%に上る一方、99%が過去1年に介入や是正を要するエージェントの問題・ヒヤリハットを経験していた。エージェントの監視・検知・復旧まで担う「agentic chain of control」を備える組織は6%にとどまるが、この層は時間・コスト削減を報告する割合が高く（64%対39%）、財務取引を事前承認なしで任せる割合も54%対33%と高かった。",
+      "url": "https://www.finanzwire.com/press-release/eygs-llp-etr-ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth-79yKZrlgR57",
+      "otherUrls": [],
+      "source": "EY（PR Newswire配信）",
+      "topic": "ビジネス・人材",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "web-search"
+      ],
+      "collected_at": "2026-12-04T05:16:47+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "政府、支援投資案件の建設でAI活用を要件化へ——2030年に建設AI導入率50%・4.8万人分の省力化目標（成長戦略実行計画案）",
+      "summary": "高市政権の戦略17分野に関する5年間の投資計画案が12月3日に判明した（日経特報）。政府が支援する投資案件にかかわる建設でAIによるトランスフォーメーション（AX）を要件とし、施工管理のカメラ活用や設計・積算へのAI利用を想定。建設分野では2030年にAI導入率50%以上、技術者・事務職員4.8万人分の業務削減を目標とする。原案は来週の日本成長戦略会議で公表見込みで、公式計画は未公表のため未確認扱い。時事通信も建設の数値指標（2030年導入率50%）を別途報じている。オーナーのいいねが端緒。",
+      "url": "https://www.nikkei.com/article/DGXZQOUA035NJ0T01C26A2000000/",
+      "otherUrls": [
+        "https://x.com/nikkei/status/2128403089023512882"
+      ],
+      "source": "日本経済新聞",
+      "topic": "建設×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "x-likes"
+      ],
+      "collected_at": "2026-12-04T08:01:17+09:00",
+      "published_at": "",
+      "unconfirmed": true,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Racine.ai、LiDARデジタルツイン「Racine-Lidar」を発表——送電線ベンチマークGridNet-HDで首位（82.35% mIoU）",
+      "summary": "Racine.aiは12月3日、LiDARデータ向けデジタルツインシステム「Racine-Lidar」を発表した。スキャンした現場をセンチメートル精度で1:1スケールの3Dに再構築し、モデル非依存をうたう。送電線LiDARスキャンの公開ベンチマークGridNet-HDで82.35% mIoUを記録し首位となったとしている。オーナーのいいねが端緒。",
+      "url": "https://x.com/RacineAI/status/2128227144870306109",
+      "otherUrls": [],
+      "source": "Racine.ai（公式X）",
+      "topic": "建設×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "x-likes"
+      ],
+      "collected_at": "2026-12-04T08:01:17+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Salesforce、オープンウェイトの音声エージェントモデル「SOV-Omni-1-Mini」を公開——τ-Voice 2.0でオープン勢唯一の上位ランクイン",
+      "summary": "SalesforceのMissionforce Sovereign AIチームは12月3日、音声を直接入力してテキストやツール呼び出しを返すモデル「SOV-Omni-1-Mini」を公開した。Whisper large-v3-turboとGemma 4 31Bを組み合わせた31.4Bパラメータで、重みはHugging FaceでApache 2.0公開され、自社基盤へのセルフホストが可能。カスタマーサービスの模擬通話を評価するτ-Voice 2.0では44.9%を解決して全体12位となり、GPT-Realtime-2.1 High（35.8%）やGemini 3.8 Live（35.6%）を上回った。Big Bench Audioは97.0%。対応は英語のみで、推論には80GB級GPUが必要。",
+      "url": "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions/",
+      "otherUrls": [
+        "https://x.com/ArtificialAnlys/status/2128527554554605873"
+      ],
+      "source": "Salesforce",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "section": "モデル",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-04T07:26:36+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Microsoft、音声認識モデル「MAI-Transcribe-2.5」を公開——FLEURSで64言語平均WER 4.5%、1時間の音声を6秒未満で処理",
+      "summary": "Microsoft AIは12月3日、音声認識モデル「MAI-Transcribe-2.5」を公開した。65言語に対応し、FLEURSでは64言語平均の単語誤り率4.5%で首位、Artificial AnalysisのAA-WER Indexでは1.95%を記録した。1時間の音声を6秒未満で文字起こしでき、話者分離や最大10,000件のキーワード指定に対応する。価格は音声1時間あたり0.10ドルで、Microsoft Foundry、OpenRouter、Vercelなどを通じて提供される。",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "otherUrls": [
+        "https://x.com/ArtificialAnlys/status/2128536294901051665"
+      ],
+      "source": "Microsoft AI",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "section": "モデル",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-04T07:26:36+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "デジタル庁、AI・デジタル改革原則の修正案を公開——「人が実質的に主導する条件」の検討とAIを監視できる人材育成を追加",
+      "summary": "デジタル庁は12月3日、第2回AI・デジタル改革推進専門調査会で「AI・デジタル改革原則」の修正案を公開した。最終的な判断と管理の責任は人が担うことを前提に、AIが人の認知や行動に大きな影響を与え得ることを踏まえて人が実質的に主導するための関与の在り方を検討する方針や、AIを批判的に評価・監視できる人材の育成を新たに盛り込んだ。人による作業を前提とする規制の再点検も進め、2027年3月までに取組方針を策定する想定が示された。",
+      "url": "https://www.digital.go.jp/councils/ai-digital-expert",
+      "otherUrls": [
+        "https://x.com/joho_no_todai/status/2128598398412681416"
+      ],
+      "source": "デジタル庁",
+      "topic": "政府・政策",
+      "section": "政策・政府",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-04T07:26:36+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "内閣府WG、AI推進法改正の取りまとめ案を示す——高性能AI提供者に安全確保措置と重大事故報告を義務化、命令違反には罰則",
+      "summary": "内閣府の人工知能戦略専門調査会の制度ワーキンググループは11月27日、AI推進法改正に向けた取りまとめ案を示した。高性能AIを国内で提供する事業者に、安全確保措置と重大な悪影響が発生した場合の国への報告を義務付け、国の勧告・命令に従わない場合には間接的な罰則を科す方向が示された。AIセーフティ・インスティテュート（AISI）の役割拡充も盛り込まれ、パブリックコメントを経て2027年の通常国会への改正案提出が目指される。",
+      "url": "https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_4kai/shiryo1.pdf",
+      "otherUrls": [
+        "https://x.com/N_W_OResearcher/status/2128544122973602195"
+      ],
+      "source": "内閣府",
+      "topic": "政府・政策",
+      "section": "政策・政府",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-04T07:26:36+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": true
+    },
+    {
+      "headline": "米11月の人員削減発表は75,321件、AIが理由の28%（20,992件）を占める——Challenger, Gray & Christmas調べ",
+      "summary": "Challenger, Gray & Christmasは12月3日、米国の11月の人員削減発表が75,321件（前月比71%増、11月としては2022年以来最多）だったと発表した。AIを理由とする削減は10月の1,265件から20,992件へ急増して全体の28%を占め、今回はテクノロジー企業ではなく消費財メーカーや保険会社が中心だった。一方、採用計画は22,884件と前年同月比152%増で、11月としては2022年以来最多となった。",
+      "url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+      "otherUrls": [
+        "https://x.com/micugrowth/status/2128501289554223487"
+      ],
+      "source": "Challenger, Gray & Christmas",
+      "topic": "ビジネス・人材",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-04T07:26:36+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Ai2、3D視覚理解に強いオープンモデル「Molmo 3」を公開——4B／8B、深度推定でGemini 4 Argonを上回る",
+      "summary": "Allen Institute for AI（Ai2）は12月3日、視覚言語モデル「Molmo 3」（4B／8B）をApache 2.0で公開した。深度や面の向き、別視点での対応点、セグメンテーションマスク、3Dバウンディングボックスを単一モデルで扱える。Ai2の評価では、8BがDepth-Evalで83.0を記録し、Gemini 4 Argon（62.0）を上回った。重みに加えて学習データと学習コードの公開も進められている。",
+      "url": "https://www.unite.ai/ai2-releases-open-weight-molmo-3-for-3d-vision-and-spatial-reasoning/",
+      "otherUrls": [
+        "https://x.com/superdoccimo/status/2128563494127636669"
+      ],
+      "source": "Ai2（Allen Institute for AI）",
+      "topic": "モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-04T07:26:36+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Mistral、車両の衝突挙動を数秒で予測する物理基盤モデル「Crashtral（Mistral Crash Dynamics）」を発表",
+      "summary": "Mistral AIは12月3日、同社初の物理基盤モデル「Mistral Crash Dynamics（Crashtral）」を発表した。8車種・4万件のフル車両衝突シミュレーションで事前学習し、前面衝突時の車体変形を従来は数時間かかった計算を数秒で予測する。パートナー・顧客向けにアーリープレビューを提供中で、オープンウェイトは2027年1月にHugging Faceで公開予定。Stellantisが自社データで評価している。",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics",
+      "otherUrls": [
+        "https://x.com/MistralAI/status/2128490064321679480"
+      ],
+      "source": "Mistral AI",
+      "topic": "モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-03T23:37:58+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Mistral、AI生成コンテンツの透かしと検出を全製品に展開——Vibeは常時オン、検出APIと公開検証ページも提供",
+      "summary": "Mistral AIは12月2日、生成出力へのマーキングと検出を同社製品と推論レイヤー全体で提供開始した。内容に埋め込む透かし（Keyrings）と、C2PA準拠の署名付きメタデータの2層でAI生成物を示し、検出APIと公開検証ページmistral.ai/verifyも用意した。Vibeでは常時オン、StudioとAPIでは任意有効化で、EU AI法の透明性義務への対応をうたう。",
+      "url": "https://mistral.ai/news/content-authenticity/",
+      "otherUrls": [
+        "https://x.com/MistralAI/status/2128416994567348586/photo/1"
+      ],
+      "source": "Mistral AI",
+      "topic": "生成AI・その他",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-03T23:37:58+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "ソニー、写真の真正性を示す「Camera Verify」を個人写真家にも拡大——AI生成との切り分けをWebレポートで共有",
+      "summary": "ソニーは12月2日、報道機関向けだったCamera Authenticity Solutionを個人・プロ写真家へ拡大し、対応カメラで撮影した静止画の真正性検証結果をWebレポートとして発行・共有できるCamera Verifyを開始した。利用には年24.99ドルのデジタル署名ライセンスが必要で、無料プラン（月1クレジット）と有料プラン（月7.99ドル／19.99ドル）がある。",
+      "url": "https://www.prnewswire.com/news-releases/sony-electronics-expands-its-camera-authenticity-solution-to-photographers-302955087.html",
+      "otherUrls": [
+        "https://x.com/ipconnect_jp/status/2128264250653282677"
+      ],
+      "source": "Sony Electronics（PR Newswire）",
+      "topic": "画像生成・編集",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-03T11:24:05+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Instagram、実写と見まがうAI生成コンテンツにラベルがなければおすすめ表示を停止——繰り返すアカウントも対象外に",
+      "summary": "Instagramは12月2日、本物と見間違えるようなAI生成の写真・動画・音声にはAI開示ラベルが必要だとし、ラベルのない実写風AIコンテンツをおすすめ表示の対象外にすると発表した。繰り返し投稿するプロフィール自体もおすすめ対象外になり得る。ラベルを付けたコンテンツは不利にならないとし、投稿前にファイル内のAI信号（C2PA等）を知らせる仕組みも始める。",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "otherUrls": [
+        "https://x.com/ashiato_koubou/status/2128291870833000639"
+      ],
+      "source": "TechCrunch",
+      "topic": "画像生成・編集",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-03T11:24:05+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "メルカリ、AI前提の新サービス実験場「mercari0」を始動——第1弾は商品提案「Q」とトレカ相場「T」のベータ",
+      "summary": "メルカリは12月2日、AIを前提にゼロからサービスを作る実験場「mercari0（メルカリゼロ）」を始動し、第1弾として利用履歴から商品を提案しAIと会話できる「Q by mercari0」と、カードを撮影すると成約価格や現在の相場を確認できる「T by mercari0」（当初はポケモンカードとワンピースカード）のベータ提供を開始した。今後、AIエージェントが買い物を担う「A」なども予定する。",
+      "url": "https://about.mercari.com/press/news/articles/20261202_mercari0/",
+      "otherUrls": [
+        "https://x.com/junjun142857/status/2128271356601258229"
+      ],
+      "source": "メルカリ（プレスリリース）",
+      "topic": "ビジネス・人材",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-03T11:24:05+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Baidu、画像を編集可能なSVGコードに変換する「Unlimited-SVG」をMITライセンスでオープン公開",
+      "summary": "BaiduのERNIEマルチモーダルチームは12月1日、画像をレイヤーやパス、実テキストとして編集できるSVGコードへ変換するモデルUnlimited-SVGをHugging FaceとGitHubでMITライセンス公開した。総パラメータ約3.3B（活性約0.5B）のMoEでDeepSeek-OCRを基盤とし、間取り図やCAD図面などにも対応するとする。ベンチマークや技術報告はまだなく品質は未検証。",
+      "url": "https://technode.com/2026/12/02/baidu-opens-image-to-vector-model-built-on-deepseek-ocr/",
+      "otherUrls": [
+        "https://x.com/superdoccimo/status/2128287711970869602"
+      ],
+      "source": "TechNode",
+      "topic": "画像生成・編集",
+      "section": "モデル",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-03T11:24:05+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "大手テック8社、耐量子暗号への移行加速を支持する共同声明——米政府のPQCガイダンスを後押し",
+      "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社は12月2日、耐量子暗号（PQC）への移行に関する共同声明を発表した。米政府が組織にNISTのPQC標準のアルゴリズムへ移行し、その移行を可能な限り加速するよう求めたガイダンスを強く支持し、インターネット全体でこの変更を実施する組織や政府を支援していくとしている。前日の米ONCD・NSA・CISA共同声明に続く産業界側の表明。",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "otherUrls": [
+        "https://x.com/OpenAI/status/2128337212819357795",
+        "https://x.com/AnthropicAI/status/2128328091781226844"
+      ],
+      "source": "Anthropic（8社共同声明）",
+      "topic": "AIセキュリティ",
+      "section": "政策・政府",
+      "collectedFrom": [
+        "x",
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-03T13:13:21+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "MiniMax、新フラッグシップ「M4」を提供開始——3T級のオープンウェイト・マルチモーダル推論モデル、100万トークン文脈",
+      "summary": "MiniMaxの新フラッグシップモデル「M4」が12月3日、MiniMax API・M Plan・MiniMax CodeおよびVercel AI Gatewayで提供開始された。Vercel公式changelogによれば、3T級パラメータのオープンウェイト・マルチモーダル推論モデルで、コーディングとcomputer-useエージェント向け。トークンごとに有効化するパラメータを絞るMoE設計、新しい画像エンコーディングと注意機構で100万トークン文脈を効率化し、ツール呼び出しとテキスト・画像入力に対応する。モデルウェイトは後日公開予定とされる。",
+      "url": "https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway",
+      "otherUrls": [
+        "https://x.com/MiniMax_AI/status/2128508504067436763"
+      ],
+      "source": "Vercel",
+      "topic": "モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "x",
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-04T01:14:13+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Google、医療向けオープンモデル「MedGemma 2」を一般提供開始——Gemma 4基盤、ネイティブなツール呼び出し対応",
+      "summary": "Googleは12月3日、医療AI開発者向けオープンモデル「MedGemma 2」を一般提供開始した。Gemma 4を基盤とし、単純な質疑応答を超えて、不足情報の検出、構造化された関数呼び出しによるツール利用、診療ガイドラインへの引用付き回答に対応する。サイズは病院サーバー／プライベートクラウド向けの26B MoE（推論時に4B活性化）と、モバイル／オフライン端末向けE4Bの2種。FHIR形式の電子カルテに対するSQL／FHIRクエリ生成にも対応し、MedAgentBenchではGemma 4比で相対精度が26B MoEで6%、E4Bで9%向上した。Hugging Face、Google Cloud Model Garden等で提供される。",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "otherUrls": [
+        "https://x.com/GoogleDeepMind/status/2128536778009108496"
+      ],
+      "source": "Google Research",
+      "topic": "モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-04T05:16:47+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Black Forest Labs、画像生成・編集モデル「FLUX 3.1 Image」を提供開始——約3秒生成、最速級をうたう",
+      "summary": "Black Forest Labsは12月3日、画像生成・編集モデル「FLUX 3.1 Image」を一般提供開始した。約3秒で画像を生成・編集でき、複数参照画像の合成、局所・全体編集、描画マスク、バウンディングボックスによる構造化制御に最大4K（16.8MP）まで対応する。価格は1MPあたりfastが0.015ドル、qualityが0.030ドルで、12月3〜17日はローンチ割引で50%オフ。Image StudioとBFL APIで利用できる。",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "otherUrls": [
+        "https://x.com/bfl_ai/status/2128552176729694556"
+      ],
+      "source": "Black Forest Labs",
+      "topic": "画像生成・編集",
+      "section": "モデル",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-04T05:16:47+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    }
+  ]
+}
