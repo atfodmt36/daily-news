@@ -6,7 +6,7 @@
     "to": "2026-12-04T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 1,
+  "itemCount": 5,
   "items": [
     {
       "headline": "OpenAIとSpaceXが新合意——Grok Build（旧Cursor）でOpenAIモデル提供を継続、Astraへのアクセスも拡大",
@@ -20,6 +20,58 @@
       "breaking": false,
       "collected_at": "2026-12-03T09:13:37+09:00",
       "queued_at": "2026-12-03T09:13:37+09:00"
+    },
+    {
+      "headline": "ソニー、写真の真正性を示す「Camera Verify」を個人写真家にも拡大——AI生成との切り分けをWebレポートで共有",
+      "summary": "ソニーは12月2日、報道機関向けだったCamera Authenticity Solutionを個人・プロ写真家へ拡大し、対応カメラで撮影した静止画の真正性検証結果をWebレポートとして発行・共有できるCamera Verifyを開始した。利用には年24.99ドルのデジタル署名ライセンスが必要で、無料プラン（月1クレジット）と有料プラン（月7.99ドル／19.99ドル）がある。",
+      "url": "https://www.prnewswire.com/news-releases/sony-electronics-expands-its-camera-authenticity-solution-to-photographers-302955087.html",
+      "source": "Sony Electronics（PR Newswire）",
+      "topic": "画像生成・編集",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ipconnect_jp/status/2128264250653282677",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-03T11:24:05+09:00",
+      "queued_at": "2026-12-03T11:24:05+09:00"
+    },
+    {
+      "headline": "Instagram、実写と見まがうAI生成コンテンツにラベルがなければおすすめ表示を停止——繰り返すアカウントも対象外に",
+      "summary": "Instagramは12月2日、本物と見間違えるようなAI生成の写真・動画・音声にはAI開示ラベルが必要だとし、ラベルのない実写風AIコンテンツをおすすめ表示の対象外にすると発表した。繰り返し投稿するプロフィール自体もおすすめ対象外になり得る。ラベルを付けたコンテンツは不利にならないとし、投稿前にファイル内のAI信号（C2PA等）を知らせる仕組みも始める。",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "source": "TechCrunch",
+      "topic": "画像生成・編集",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ashiato_koubou/status/2128291870833000639",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-03T11:24:05+09:00",
+      "queued_at": "2026-12-03T11:24:05+09:00"
+    },
+    {
+      "headline": "メルカリ、AI前提の新サービス実験場「mercari0」を始動——第1弾は商品提案「Q」とトレカ相場「T」のベータ",
+      "summary": "メルカリは12月2日、AIを前提にゼロからサービスを作る実験場「mercari0（メルカリゼロ）」を始動し、第1弾として利用履歴から商品を提案しAIと会話できる「Q by mercari0」と、カードを撮影すると成約価格や現在の相場を確認できる「T by mercari0」（当初はポケモンカードとワンピースカード）のベータ提供を開始した。今後、AIエージェントが買い物を担う「A」なども予定する。",
+      "url": "https://about.mercari.com/press/news/articles/20261202_mercari0/",
+      "source": "メルカリ（プレスリリース）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "x_url": "https://x.com/junjun142857/status/2128271356601258229",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-03T11:24:05+09:00",
+      "queued_at": "2026-12-03T11:24:05+09:00"
+    },
+    {
+      "headline": "Baidu、画像を編集可能なSVGコードに変換する「Unlimited-SVG」をMITライセンスでオープン公開",
+      "summary": "BaiduのERNIEマルチモーダルチームは12月1日、画像をレイヤーやパス、実テキストとして編集できるSVGコードへ変換するモデルUnlimited-SVGをHugging FaceとGitHubでMITライセンス公開した。総パラメータ約3.3B（活性約0.5B）のMoEでDeepSeek-OCRを基盤とし、間取り図やCAD図面などにも対応するとする。ベンチマークや技術報告はまだなく品質は未検証。",
+      "url": "https://technode.com/2026/12/02/baidu-opens-image-to-vector-model-built-on-deepseek-ocr/",
+      "source": "TechNode",
+      "topic": "画像生成・編集",
+      "unconfirmed": false,
+      "x_url": "https://x.com/superdoccimo/status/2128287711970869602",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-03T11:24:05+09:00",
+      "queued_at": "2026-12-03T11:24:05+09:00"
     }
   ]
 }
