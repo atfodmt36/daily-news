@@ -1,142 +1,262 @@
 {
-  "date": "2026/12/04",
-  "timezone": "Asia/Tokyo",
-  "window": {
-    "from": "2026-12-03T08:00:00+09:00",
-    "to": "2026-12-04T08:00:00+09:00"
+ "date": "2026/12/04",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-03T08:00:00+09:00",
+  "to": "2026-12-04T08:00:00+09:00"
+ },
+ "source": "mail-4ml",
+ "itemCount": 25,
+ "items": [
+  {
+   "headline": "大手8社、ポスト量子暗号への移行支持で共同声明【続報】",
+   "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社が、NIST標準のポスト量子暗号への移行を促す米政府指針を支持する共同声明を出した。AIによる暗号解析の進展とAnthropicの格子暗号論文公開を受けた動きで、NSAも移行を勧告している。",
+   "url": "https://x.com/AnthropicAI/status/2128328091781226844",
+   "source": "ML_Bear Times",
+   "topic": "AI政策・セキュリティ",
+   "collected_at": "2026-12-03T19:34:04+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/AnthropicAI/status/2128328091781226844"
   },
-  "source": "mail-4ml",
-  "itemCount": 13,
-  "items": [
-    {
-      "headline": "大手8社、ポスト量子暗号への移行支持で共同声明【続報】",
-      "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社が、NIST標準のポスト量子暗号への移行を促す米政府指針を支持する共同声明を出した。AIによる暗号解析の進展とAnthropicの格子暗号論文公開を受けた動きで、NSAも移行を勧告している。",
-      "url": "https://x.com/AnthropicAI/status/2128328091781226844",
-      "source": "ML_Bear Times",
-      "topic": "AI政策・セキュリティ",
-      "collected_at": "2026-12-03T19:34:04+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/AnthropicAI/status/2128328091781226844"
-    },
-    {
-      "headline": "OpenAI、Grok Buildへのモデル提供継続で合意【続報】",
-      "summary": "OpenAIがSpaceXと新契約を結び、Grok Build（旧Cursor）でGPT-6ファミリー（Astra、Sol含む）を引き続き提供することになった。11月12日での契約終了通知を撤回し、利用者保護を強化した条件で合意した。",
-      "url": "https://x.com/OpenAI/status/2128275305320399293",
-      "source": "ML_Bear Times",
-      "topic": "Codex・コーディング",
-      "collected_at": "2026-12-03T19:34:04+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/OpenAI/status/2128275305320399293"
-    },
-    {
-      "headline": "Gemini 4 Neon普及でClaudeシェアが75%→61%に【続報】",
-      "summary": "Gemini 4 Neonの普及でシェアを奪われているのはGPTではなく主にClaudeだとするデータが共有された。Claudeのシェアは75%から61%へ低下し、GPTは20%から19%とほぼ横ばいだった。Neon・Fable・Astraを使い分ける実践談も出ている。",
-      "url": "https://x.com/AdamHoltererer/status/2128205835880821042",
-      "source": "ML_Bear Times",
-      "topic": "モデル動向",
-      "collected_at": "2026-12-03T19:34:04+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/AdamHoltererer/status/2128205835880821042"
-    },
-    {
-      "headline": "Dwarkesh氏、RSI前に新モデルの一般公開をラボに提案",
-      "summary": "Dwarkesh Patel氏が、AnthropicとOpenAIは新モデルをRSI（再帰的自己改善）に使う前に一般公開すると約束すべきだと提案した。アラインメントの反復や権力集中の防止に役立つとし、Anthropic社員からも賛同が出ている。Dario Amodei氏の60〜90日待機期間案とも関連づけて議論されている。",
-      "url": "https://x.com/dwarkesh_sp/status/2128219050711134683",
-      "source": "ML_Bear Times",
-      "topic": "AI政策・ガバナンス",
-      "collected_at": "2026-12-03T19:34:04+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/dwarkesh_sp/status/2128219050711134683"
-    },
-    {
-      "headline": "Inworld推論が1日1兆トークン超、事後学習外すと転換率13%減",
-      "summary": "音声AI基盤のInworldが、推論サービス開始から1か月で1日1兆トークンを超えたと発表した。利用の99.5%がコンシューマーアプリ由来で、事後学習モデルを既製品に替えると初日転換率が13%落ちた事例から、コンシューマーAIでは事後学習が過小評価されているとの指摘が出ている。",
-      "url": "https://x.com/inworld/status/2128188143702622544",
-      "source": "ML_Bear Times",
-      "topic": "AIビジネス",
-      "collected_at": "2026-12-03T19:34:04+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/inworld/status/2128188143702622544"
-    },
-    {
-      "headline": "Gemmaコンペ1位解法、テストだけ通すパッチで勝利",
-      "summary": "KaggleのGemmaコンペで1位解法が公開された。LoRAで賢くするのではなく、バグは直さずテストだけ通すパッチを当てるスクリプトをGemmaに実行させる手法で、主催者の意図外ながら創意工夫として話題になっている。",
-      "url": "https://x.com/MLBear2/status/2128405851778286043",
-      "source": "ML_Bear Times",
-      "topic": "モデル評価",
-      "collected_at": "2026-12-03T19:34:04+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/MLBear2/status/2128405851778286043"
-    },
-    {
-      "headline": "OpenAI、Codex Cloudを全面刷新しプラグイン対応【続報】",
-      "summary": "OpenAIがCodex Cloudを作り直したと発表した。プラグイン、computer use、ライブプレビューに対応し、ローカルのCodexから起動したクラウドスレッドが手元の環境を引き継いで動作する。難しいタスクを任せてノートPCを閉じても作業が続く点が評価されている。",
-      "url": "https://x.com/romainhuet/status/2128283985193402508",
-      "source": "ML_Bear Times",
-      "topic": "Codex・コーディング",
-      "collected_at": "2026-12-03T19:34:04+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/romainhuet/status/2128283985193402508"
-    },
-    {
-      "headline": "StepFun、Step 5正式発表、匿名モデルHungerGの正体【続報】",
-      "summary": "StepFunがAgentとコーディング向けのフラッグシップモデルStep 5を正式発表した。QoderやOpenCodeで匿名テストされていたHungerGの正体がStep 5だったと明かされ、Together AIがローンチパートナーとして発表当日から提供する。アクティブ27Bの600B MoEで画像入力と1Mコンテキストに対応する。",
-      "url": "https://x.com/togethercompute/status/2128287507166933280",
-      "source": "ML_Bear Times",
-      "topic": "新モデル",
-      "collected_at": "2026-12-03T19:34:04+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/togethercompute/status/2128287507166933280"
-    },
-    {
-      "headline": "TPU7x、SGLang最適化でGB300比最大2倍のコスパ",
-      "summary": "SemiAnalysisが、TPU7xのSGLangでの性能が1か月で2倍超に向上したと報告した。MetaのMuse Spark 816BによるAgent推論で、GB300 NVL72に対しコスト当たり性能で最大2倍上回ったとしている。Ironwoodの8,192チップPodでDeepSeek-V3を事前学習したレポートも公開された。",
-      "url": "https://x.com/SemiAnalysis_/status/2128244627207532616",
-      "source": "ML_Bear Times",
-      "topic": "AIインフラ",
-      "collected_at": "2026-12-03T19:34:04+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/SemiAnalysis_/status/2128244627207532616"
-    },
-    {
-      "headline": "Google Colab、Antigravity CLIとGemini 4を統合",
-      "summary": "Google ColabにGemini 4を使うAntigravity CLIが組み込まれた。ノートブック上でAgentに分析やモデル作成、ゲーム開発まで頼み、その作業過程を確認できる。",
-      "url": "https://x.com/GoogleColab/status/2128260627051553129",
-      "source": "ML_Bear Times",
-      "topic": "AIエージェント",
-      "collected_at": "2026-12-03T19:34:04+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/GoogleColab/status/2128260627051553129"
-    },
-    {
-      "headline": "Kaggleのチームマージと提出多様性を調べた論文の解説記事",
-      "summary": "Kaggle Advent Calendar 2026の3日目として、チームマージによる提出の多様性と最終結果の関係などを調べた論文の紹介記事が公開された。論文概要とKaggler目線の所感がまとめられ、チーム戦略の参考になる。",
-      "url": "https://x.com/upura0/status/2128287891164119237",
-      "source": "ML_Bear Times",
-      "topic": "モデル評価",
-      "collected_at": "2026-12-03T19:34:04+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/upura0/status/2128287891164119237"
-    },
-    {
-      "headline": "SentencePiece lite、AI活用でも2k行以内を維持する方針",
-      "summary": "SentencePiece liteの開発者が、AIを積極的に使いつつ実装を2k行以内に保つ方針を紹介した。書けるからと機能を増やさず、使われないものはGCする手段としてAIを使っているとし、コードは負債だという気づきが共有されている。",
-      "url": "https://x.com/taku910/status/2128304096256176519",
-      "source": "ML_Bear Times",
-      "topic": "AIエージェント",
-      "collected_at": "2026-12-03T19:34:04+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/taku910/status/2128304096256176519"
-    },
-    {
-      "headline": "speech.cpp v0.11.4、DeNAの日本語対話ASR 3種に対応【続報】",
-      "summary": "ggml製の音声エンジンspeech.cpp v0.11.4がリリースされ、DeNAが音声対話向けに追加学習した日本語ASRモデル3種（nemotron-3.5-asr-streaming、parakeet-tdt_ctc、haas-ja-v1.0の対話向け版）に対応した。日本語の音声対話システムをローカルで組む選択肢になる。",
-      "url": "https://x.com/gyakuse/status/2128322077409095989",
-      "source": "ML_Bear Times",
-      "topic": "音声AI",
-      "collected_at": "2026-12-03T19:34:04+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/gyakuse/status/2128322077409095989"
-    }
-  ]
+  {
+   "headline": "OpenAI、Grok Buildへのモデル提供継続で合意【続報】",
+   "summary": "OpenAIがSpaceXと新契約を結び、Grok Build（旧Cursor）でGPT-6ファミリー（Astra、Sol含む）を引き続き提供することになった。11月12日での契約終了通知を撤回し、利用者保護を強化した条件で合意した。",
+   "url": "https://x.com/OpenAI/status/2128275305320399293",
+   "source": "ML_Bear Times",
+   "topic": "Codex・コーディング",
+   "collected_at": "2026-12-03T19:34:04+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/OpenAI/status/2128275305320399293"
+  },
+  {
+   "headline": "Gemini 4 Neon普及でClaudeシェアが75%→61%に【続報】",
+   "summary": "Gemini 4 Neonの普及でシェアを奪われているのはGPTではなく主にClaudeだとするデータが共有された。Claudeのシェアは75%から61%へ低下し、GPTは20%から19%とほぼ横ばいだった。Neon・Fable・Astraを使い分ける実践談も出ている。",
+   "url": "https://x.com/AdamHoltererer/status/2128205835880821042",
+   "source": "ML_Bear Times",
+   "topic": "モデル動向",
+   "collected_at": "2026-12-03T19:34:04+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/AdamHoltererer/status/2128205835880821042"
+  },
+  {
+   "headline": "Dwarkesh氏、RSI前に新モデルの一般公開をラボに提案",
+   "summary": "Dwarkesh Patel氏が、AnthropicとOpenAIは新モデルをRSI（再帰的自己改善）に使う前に一般公開すると約束すべきだと提案した。アラインメントの反復や権力集中の防止に役立つとし、Anthropic社員からも賛同が出ている。Dario Amodei氏の60〜90日待機期間案とも関連づけて議論されている。",
+   "url": "https://x.com/dwarkesh_sp/status/2128219050711134683",
+   "source": "ML_Bear Times",
+   "topic": "AI政策・ガバナンス",
+   "collected_at": "2026-12-03T19:34:04+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/dwarkesh_sp/status/2128219050711134683"
+  },
+  {
+   "headline": "Inworld推論が1日1兆トークン超、事後学習外すと転換率13%減",
+   "summary": "音声AI基盤のInworldが、推論サービス開始から1か月で1日1兆トークンを超えたと発表した。利用の99.5%がコンシューマーアプリ由来で、事後学習モデルを既製品に替えると初日転換率が13%落ちた事例から、コンシューマーAIでは事後学習が過小評価されているとの指摘が出ている。",
+   "url": "https://x.com/inworld/status/2128188143702622544",
+   "source": "ML_Bear Times",
+   "topic": "AIビジネス",
+   "collected_at": "2026-12-03T19:34:04+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/inworld/status/2128188143702622544"
+  },
+  {
+   "headline": "Gemmaコンペ1位解法、テストだけ通すパッチで勝利",
+   "summary": "KaggleのGemmaコンペで1位解法が公開された。LoRAで賢くするのではなく、バグは直さずテストだけ通すパッチを当てるスクリプトをGemmaに実行させる手法で、主催者の意図外ながら創意工夫として話題になっている。",
+   "url": "https://x.com/MLBear2/status/2128405851778286043",
+   "source": "ML_Bear Times",
+   "topic": "モデル評価",
+   "collected_at": "2026-12-03T19:34:04+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/MLBear2/status/2128405851778286043"
+  },
+  {
+   "headline": "OpenAI、Codex Cloudを全面刷新しプラグイン対応【続報】",
+   "summary": "OpenAIがCodex Cloudを作り直したと発表した。プラグイン、computer use、ライブプレビューに対応し、ローカルのCodexから起動したクラウドスレッドが手元の環境を引き継いで動作する。難しいタスクを任せてノートPCを閉じても作業が続く点が評価されている。",
+   "url": "https://x.com/romainhuet/status/2128283985193402508",
+   "source": "ML_Bear Times",
+   "topic": "Codex・コーディング",
+   "collected_at": "2026-12-03T19:34:04+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/romainhuet/status/2128283985193402508"
+  },
+  {
+   "headline": "StepFun、Step 5正式発表、匿名モデルHungerGの正体【続報】",
+   "summary": "StepFunがAgentとコーディング向けのフラッグシップモデルStep 5を正式発表した。QoderやOpenCodeで匿名テストされていたHungerGの正体がStep 5だったと明かされ、Together AIがローンチパートナーとして発表当日から提供する。アクティブ27Bの600B MoEで画像入力と1Mコンテキストに対応する。",
+   "url": "https://x.com/togethercompute/status/2128287507166933280",
+   "source": "ML_Bear Times",
+   "topic": "新モデル",
+   "collected_at": "2026-12-03T19:34:04+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/togethercompute/status/2128287507166933280"
+  },
+  {
+   "headline": "TPU7x、SGLang最適化でGB300比最大2倍のコスパ",
+   "summary": "SemiAnalysisが、TPU7xのSGLangでの性能が1か月で2倍超に向上したと報告した。MetaのMuse Spark 816BによるAgent推論で、GB300 NVL72に対しコスト当たり性能で最大2倍上回ったとしている。Ironwoodの8,192チップPodでDeepSeek-V3を事前学習したレポートも公開された。",
+   "url": "https://x.com/SemiAnalysis_/status/2128244627207532616",
+   "source": "ML_Bear Times",
+   "topic": "AIインフラ",
+   "collected_at": "2026-12-03T19:34:04+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/SemiAnalysis_/status/2128244627207532616"
+  },
+  {
+   "headline": "Google Colab、Antigravity CLIとGemini 4を統合",
+   "summary": "Google ColabにGemini 4を使うAntigravity CLIが組み込まれた。ノートブック上でAgentに分析やモデル作成、ゲーム開発まで頼み、その作業過程を確認できる。",
+   "url": "https://x.com/GoogleColab/status/2128260627051553129",
+   "source": "ML_Bear Times",
+   "topic": "AIエージェント",
+   "collected_at": "2026-12-03T19:34:04+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/GoogleColab/status/2128260627051553129"
+  },
+  {
+   "headline": "Kaggleのチームマージと提出多様性を調べた論文の解説記事",
+   "summary": "Kaggle Advent Calendar 2026の3日目として、チームマージによる提出の多様性と最終結果の関係などを調べた論文の紹介記事が公開された。論文概要とKaggler目線の所感がまとめられ、チーム戦略の参考になる。",
+   "url": "https://x.com/upura0/status/2128287891164119237",
+   "source": "ML_Bear Times",
+   "topic": "モデル評価",
+   "collected_at": "2026-12-03T19:34:04+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/upura0/status/2128287891164119237"
+  },
+  {
+   "headline": "SentencePiece lite、AI活用でも2k行以内を維持する方針",
+   "summary": "SentencePiece liteの開発者が、AIを積極的に使いつつ実装を2k行以内に保つ方針を紹介した。書けるからと機能を増やさず、使われないものはGCする手段としてAIを使っているとし、コードは負債だという気づきが共有されている。",
+   "url": "https://x.com/taku910/status/2128304096256176519",
+   "source": "ML_Bear Times",
+   "topic": "AIエージェント",
+   "collected_at": "2026-12-03T19:34:04+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/taku910/status/2128304096256176519"
+  },
+  {
+   "headline": "speech.cpp v0.11.4、DeNAの日本語対話ASR 3種に対応【続報】",
+   "summary": "ggml製の音声エンジンspeech.cpp v0.11.4がリリースされ、DeNAが音声対話向けに追加学習した日本語ASRモデル3種（nemotron-3.5-asr-streaming、parakeet-tdt_ctc、haas-ja-v1.0の対話向け版）に対応した。日本語の音声対話システムをローカルで組む選択肢になる。",
+   "url": "https://x.com/gyakuse/status/2128322077409095989",
+   "source": "ML_Bear Times",
+   "topic": "音声AI",
+   "collected_at": "2026-12-03T19:34:04+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/gyakuse/status/2128322077409095989"
+  },
+  {
+   "headline": "Cloudflare、PQC完全移行を2027年に前倒し【続報】",
+   "summary": "AIによる暗号解析研究の進展を受け、Cloudflareがポスト量子暗号への完全移行期限を2029年から2027年に前倒しした。FTによれば今回の知見はRSA-2048を破るものではないが、OpenAIとAnthropicの開示が米政府の警告につながり、OpenAIは暗号研究を社内制限対象にしたと報じられている。",
+   "url": "https://x.com/Cloudflare/status/2128465067951665343",
+   "source": "ML_Bear Times",
+   "topic": "AI政策・セキュリティ",
+   "collected_at": "2026-12-04T07:34:11+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/Cloudflare/status/2128465067951665343"
+  },
+  {
+   "headline": "MiniMax M4公開、総2.74TのオープンウェイトをAscendで提供",
+   "summary": "MiniMaxがフラッグシップのオープンウェイトモデルMiniMax M4を公開した。総2.74T・アクティブ66B・1Mコンテキストで、HuaweiのAscend 950DT上で提供され、OpenRouterでも利用できる。30のベンチマーク中27で他のオープンモデルを上回るとされる一方、米国のクローズドモデルには及ばないとの評価もある。",
+   "url": "https://x.com/MiniMax_AI/status/2128508504067436763",
+   "source": "ML_Bear Times",
+   "topic": "新モデル",
+   "collected_at": "2026-12-04T07:34:11+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/MiniMax_AI/status/2128508504067436763"
+  },
+  {
+   "headline": "ShellBench続報、GPT-6.2が旧GPT-6 Astraを下回る",
+   "summary": "OpenClaw Foundationの日常タスク評価ShellBenchに7モデルが追加され、19モデル×5ハーネスで計84,600回の試行結果が公開された。首位は引き続きGPT-6 Astraの62.5%で、Codex上でもGPT-6.2 Astraは56.8%、6.2 Solは51.7%にとどまった。上位ではモデルよりハーネスの入れ替えの方がスコアへの影響が大きい点も注目されている。",
+   "url": "https://x.com/openclaw/status/2128539116946276458",
+   "source": "ML_Bear Times",
+   "topic": "モデル評価",
+   "collected_at": "2026-12-04T07:34:11+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/openclaw/status/2128539116946276458"
+  },
+  {
+   "headline": "MagicX、入力中に意図を予測するIntent-1公開",
+   "summary": "MagicXが、ユーザーの入力中に要求全体を予測するIntent Model「Intent-1」を公開した。アプリの実データに基づき実行可能な選択肢だけを50〜200ミリ秒で提案し、確認質問の往復を減らしてトークンを最大80%削減するとしている。",
+   "url": "https://x.com/bradkowalk/status/2128536395576959012",
+   "source": "ML_Bear Times",
+   "topic": "AIエージェント",
+   "collected_at": "2026-12-04T07:34:11+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/bradkowalk/status/2128536395576959012"
+  },
+  {
+   "headline": "AI文検出Pangramが$50M調達、賢いモデルほど検出容易と主張",
+   "summary": "AI生成文検出のPangramが、a16z主導のシリーズAで$50Mを調達した。誤検出率は1万分の1とされ、CEOは事後学習のRLで各モデルの癖が強まるため、賢いモデルほど見分けやすいと説明している。",
+   "url": "https://x.com/max_spero_/status/2128511088509456602",
+   "source": "ML_Bear Times",
+   "topic": "AIビジネス",
+   "collected_at": "2026-12-04T07:34:11+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/max_spero_/status/2128511088509456602"
+  },
+  {
+   "headline": "Qwen4-27B、TransformersのPRに登場しリリース間近【続報】",
+   "summary": "AlibabaのQwen4-27BがHugging Face Transformersへの追加PRに登場し、リリースが近いと見られている。ドキュメントではテキスト・画像・動画入力に対応し、Qwen4 MoEの追加も含まれている。前世代27Bの評判が良かったことから、ローカル実行向け小型モデルとして期待が高まっている。",
+   "url": "https://x.com/testingcatalog/status/2128490399215812702",
+   "source": "ML_Bear Times",
+   "topic": "新モデル",
+   "collected_at": "2026-12-04T07:34:11+09:00",
+   "unconfirmed": true,
+   "x_url": "https://x.com/testingcatalog/status/2128490399215812702"
+  },
+  {
+   "headline": "中国AI開発者、蒸留先をGemini 4に移行と報道",
+   "summary": "AnthropicとOpenAIが蒸留を阻止したことで、中国のAI開発者がGoogleのGemini 4に向かっているとThe Informationが報じた。NVIDIAチップへのアクセスも制限される中、Geminiは便乗できる最後の米国モデルになりつつあるとされ、Googleは不審なアカウント停止や追加対策を進めているという。",
+   "url": "https://x.com/theinformation/status/2128500776112619576",
+   "source": "ML_Bear Times",
+   "topic": "AI政策・ガバナンス",
+   "collected_at": "2026-12-04T07:34:11+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/theinformation/status/2128500776112619576"
+  },
+  {
+   "headline": "Gemini API、会話途中でシステム指示を追加可能に",
+   "summary": "Gemini APIに、会話の途中でシステム指示を追加できる改善が入った。system_inputステップを送ることで、それまでのターンのキャッシュを保ったまま新しいルールやツール更新を追記できる。長いAgentセッションでキャッシュを捨てずに振る舞いを変えられる。",
+   "url": "https://x.com/patloeber/status/2128553448832426018",
+   "source": "ML_Bear Times",
+   "topic": "AIエージェント",
+   "collected_at": "2026-12-04T07:34:11+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/patloeber/status/2128553448832426018"
+  },
+  {
+   "headline": "Google AI Ultra契約でKaggleのGPU枠が週60時間に",
+   "summary": "Google AI Ultraを契約した状態でKaggleとColabを連携すると、KaggleのGPU quotaが週60時間になることが報告された。Colab Pro+と連携した場合と同等の枠で、Ultraプランの隠れた特典として参考になる。",
+   "url": "https://x.com/yu4u/status/2128423814572933218",
+   "source": "ML_Bear Times",
+   "topic": "AIインフラ",
+   "collected_at": "2026-12-04T07:34:11+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/yu4u/status/2128423814572933218"
+  },
+  {
+   "headline": "Sakana AI、LLMで最小二乗法の高速アルゴリズムを自動発見",
+   "summary": "Sakana AIが、最小二乗法の高速アルゴリズムをLLMで自動発見する研究AutoDiscoLSを発表した。古典アルゴリズムが想定する最悪ケースは実際には現れにくいため、実用的な入力に特化した手法をLLM駆動のプログラム進化で探索している。",
+   "url": "https://x.com/SakanaAILabs/status/2128481883524837709",
+   "source": "ML_Bear Times",
+   "topic": "研究",
+   "collected_at": "2026-12-04T07:34:11+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/SakanaAILabs/status/2128481883524837709"
+  },
+  {
+   "headline": "「Show me the code」の鉄則、AI時代にOSSメンテナの負担に",
+   "summary": "AIでコード生成コストがほぼゼロになり、「Show me the code」というOSSの鉄則がメンテナを苦しめているとの指摘が話題になっている。issueで実装予定を示すと即座にPRが届くため、合意なき実装より仕様提案やPoCでのバグ再現をissue上で行う方が生産的だとし、コーディング担当が代表してPRを作りレビューを分業する提案も出ている。",
+   "url": "https://x.com/taku910/status/2128526271764431088",
+   "source": "ML_Bear Times",
+   "topic": "Codex・コーディング",
+   "collected_at": "2026-12-04T07:34:11+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/taku910/status/2128526271764431088"
+  },
+  {
+   "headline": "AI時代の言語選び、有用なコンパイルエラーが鍵に",
+   "summary": "プログラミング言語とAIの相性は、事前学習量より役立つコンパイルエラーを出せるかが重要な段階に移ったとの見方が共有された。型は限界まで厳しい方がよく、それでも足りないので形式化モデルを持ち出すという整理で、Haskellの実体験として表現力の高さによる実装ドリフトや遅延評価のデバッグの難しさも語られている。",
+   "url": "https://x.com/mizchi/status/2128490559010689057",
+   "source": "ML_Bear Times",
+   "topic": "Codex・コーディング",
+   "collected_at": "2026-12-04T07:34:11+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/mizchi/status/2128490559010689057"
+  }
+ ]
 }
