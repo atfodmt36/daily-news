@@ -6,7 +6,7 @@
     "to": "2026-12-04T08:00:00+09:00"
   },
   "source": "web-search",
-  "itemCount": 3,
+  "itemCount": 4,
   "items": [
     {
       "headline": "メンバーズ「企業のAX実態調査2026」、主業務や新規事業までAIを使う企業は6割超でも売上・利益の増加を確認できたのは1割未満",
@@ -43,6 +43,18 @@
       "breaking": false,
       "collected_at": "2026-12-03T21:13:48+09:00",
       "queued_at": "2026-12-03T21:13:48+09:00"
+    },
+    {
+      "headline": "eFinancialCareers調査、金融プロの28%がAIで週1日分を節約——生産性向上は75%の一方で30%は出力を全く信頼せず",
+      "summary": "金融業界の求人プラットフォームeFinancialCareersは12月3日、金融サービス従事者・求職者・採用担当者2,483人を対象にした調査を発表した。AIで少なくとも週1営業日分を節約している人は28%、生産性が上がったと答えた人は75%（管理職の66%がチーム効率の向上を報告）。職種別ではクオンツが週平均6.0時間、テクノロジー5.8時間、投資銀行5.5時間の節約で、AI利用を強く推奨する職場では生産性向上の報告が84%と、推奨しない職場の55%を大きく上回った。一方、AI出力を全く信頼しない人は30%、完全に信頼する人は3%にとどまり、16%は生成物を未確認のまま使っている。",
+      "url": "https://ffnews.com/news/ai-is-saving-3-in-10-fs-professionals-a-day-a-week-new-research-finds-8cadf904",
+      "source": "eFinancialCareers（FF News配信プレスリリース）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-04T03:13:23+09:00",
+      "queued_at": "2026-12-04T03:13:23+09:00"
     }
   ]
 }
