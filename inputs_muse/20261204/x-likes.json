@@ -1,0 +1,32 @@
+{
+ "date": "20261204",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "start": "2026-12-03T08:00:00+09:00",
+  "end": "2026-12-04T08:00:00+09:00"
+ },
+ "source": "x-likes",
+ "itemCount": 2,
+ "items": [
+  {
+   "headline": "政府、支援投資案件の建設でAI活用を要件化へ——2030年に建設AI導入率50%・4.8万人分の省力化目標（成長戦略実行計画案）",
+   "summary": "高市政権の戦略17分野に関する5年間の投資計画案が12月3日に判明した（日経特報）。政府が支援する投資案件にかかわる建設でAIによるトランスフォーメーション（AX）を要件とし、施工管理のカメラ活用や設計・積算へのAI利用を想定。建設分野では2030年にAI導入率50%以上、技術者・事務職員4.8万人分の業務削減を目標とする。原案は来週の日本成長戦略会議で公表見込みで、公式計画は未公表のため未確認扱い。時事通信も建設の数値指標（2030年導入率50%）を別途報じている。オーナーのいいねが端緒。",
+   "url": "https://www.nikkei.com/article/DGXZQOUA035NJ0T01C26A2000000/",
+   "source": "日本経済新聞",
+   "topic": "建設×AI",
+   "unconfirmed": true,
+   "x_url": "https://x.com/nikkei/status/2128403089023512882",
+   "collected_at": "2026-12-04T08:01:17+09:00"
+  },
+  {
+   "headline": "Racine.ai、LiDARデジタルツイン「Racine-Lidar」を発表——送電線ベンチマークGridNet-HDで首位（82.35% mIoU）",
+   "summary": "Racine.aiは12月3日、LiDARデータ向けデジタルツインシステム「Racine-Lidar」を発表した。スキャンした現場をセンチメートル精度で1:1スケールの3Dに再構築し、モデル非依存をうたう。送電線LiDARスキャンの公開ベンチマークGridNet-HDで82.35% mIoUを記録し首位となったとしている。オーナーのいいねが端緒。",
+   "url": "https://x.com/RacineAI/status/2128227144870306109",
+   "source": "Racine.ai（公式X）",
+   "topic": "建設×AI",
+   "unconfirmed": false,
+   "x_url": "https://x.com/RacineAI/status/2128227144870306109",
+   "collected_at": "2026-12-04T08:01:17+09:00"
+  }
+ ]
+}
