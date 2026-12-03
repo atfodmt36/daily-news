@@ -6,8 +6,34 @@
     "to": "2026-12-04T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 6,
+  "itemCount": 8,
   "items": [
+    {
+      "headline": "Mistral、車両の衝突挙動を数秒で予測する物理基盤モデル「Crashtral（Mistral Crash Dynamics）」を発表",
+      "summary": "Mistral AIは12月3日、同社初の物理基盤モデル「Mistral Crash Dynamics（Crashtral）」を発表した。8車種・4万件のフル車両衝突シミュレーションで事前学習し、前面衝突時の車体変形を従来は数時間かかった計算を数秒で予測する。パートナー・顧客向けにアーリープレビューを提供中で、オープンウェイトは2027年1月にHugging Faceで公開予定。Stellantisが自社データで評価している。",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics",
+      "source": "Mistral AI",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "x_url": "https://x.com/MistralAI/status/2128490064321679480",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-03T23:37:58+09:00",
+      "queued_at": "2026-12-03T23:37:58+09:00"
+    },
+    {
+      "headline": "Mistral、AI生成コンテンツの透かしと検出を全製品に展開——Vibeは常時オン、検出APIと公開検証ページも提供",
+      "summary": "Mistral AIは12月2日、生成出力へのマーキングと検出を同社製品と推論レイヤー全体で提供開始した。内容に埋め込む透かし（Keyrings）と、C2PA準拠の署名付きメタデータの2層でAI生成物を示し、検出APIと公開検証ページmistral.ai/verifyも用意した。Vibeでは常時オン、StudioとAPIでは任意有効化で、EU AI法の透明性義務への対応をうたう。",
+      "url": "https://mistral.ai/news/content-authenticity/",
+      "source": "Mistral AI",
+      "topic": "生成AI・その他",
+      "unconfirmed": false,
+      "x_url": "https://x.com/MistralAI/status/2128416994567348586/photo/1",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-03T23:37:58+09:00",
+      "queued_at": "2026-12-03T23:37:58+09:00"
+    },
     {
       "headline": "OpenAIとSpaceXが新合意——Grok Build（旧Cursor）でOpenAIモデル提供を継続、Astraへのアクセスも拡大",
       "summary": "OpenAIは12月2日、SpaceXとの新たな合意により、コーディングツールGrok Build（旧Cursor）でOpenAIモデルを引き続き利用できると発表した。8月に買収を理由として供給終了（11月12日停止案）を通告していた方針の転換で、新モデルAstraを含むモデルへのアクセスもより多くの開発者・企業へ広げる。技術面の進展が合意の背景にあるとしている。",
