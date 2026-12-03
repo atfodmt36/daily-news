@@ -6,7 +6,7 @@
     "to": "2026-12-04T08:00:00+09:00"
   },
   "source": "web-search",
-  "itemCount": 4,
+  "itemCount": 5,
   "items": [
     {
       "headline": "メンバーズ「企業のAX実態調査2026」、主業務や新規事業までAIを使う企業は6割超でも売上・利益の増加を確認できたのは1割未満",
@@ -55,6 +55,18 @@
       "breaking": false,
       "collected_at": "2026-12-04T03:13:23+09:00",
       "queued_at": "2026-12-04T03:13:23+09:00"
+    },
+    {
+      "headline": "EY調査、組織の41%がAIエージェントに重要な業務判断を委任——一方で99%が過去1年にエージェントの問題やヒヤリハットを経験",
+      "summary": "EYは12月3日、Oxford Economicsと共同で世界の経営層・政府リーダー1,754人を対象に行った初の「Trust in Agentic AI」調査を発表した。AIエージェントに重要な業務判断の実行や承認を委ねている組織は41%に上る一方、99%が過去1年に介入や是正を要するエージェントの問題・ヒヤリハットを経験していた。エージェントの監視・検知・復旧まで担う「agentic chain of control」を備える組織は6%にとどまるが、この層は時間・コスト削減を報告する割合が高く（64%対39%）、財務取引を事前承認なしで任せる割合も54%対33%と高かった。",
+      "url": "https://www.finanzwire.com/press-release/eygs-llp-etr-ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth-79yKZrlgR57",
+      "source": "EY（PR Newswire配信）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-04T05:16:47+09:00",
+      "queued_at": "2026-12-04T05:16:47+09:00"
     }
   ]
 }

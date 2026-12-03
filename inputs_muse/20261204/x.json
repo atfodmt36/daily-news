@@ -6,7 +6,7 @@
     "to": "2026-12-04T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 9,
+  "itemCount": 11,
   "items": [
     {
       "headline": "Mistral、車両の衝突挙動を数秒で予測する物理基盤モデル「Crashtral（Mistral Crash Dynamics）」を発表",
@@ -124,6 +124,32 @@
       "breaking": false,
       "collected_at": "2026-12-04T01:14:13+09:00",
       "queued_at": "2026-12-04T01:14:13+09:00"
+    },
+    {
+      "headline": "Google、医療向けオープンモデル「MedGemma 2」を一般提供開始——Gemma 4基盤、ネイティブなツール呼び出し対応",
+      "summary": "Googleは12月3日、医療AI開発者向けオープンモデル「MedGemma 2」を一般提供開始した。Gemma 4を基盤とし、単純な質疑応答を超えて、不足情報の検出、構造化された関数呼び出しによるツール利用、診療ガイドラインへの引用付き回答に対応する。サイズは病院サーバー／プライベートクラウド向けの26B MoE（推論時に4B活性化）と、モバイル／オフライン端末向けE4Bの2種。FHIR形式の電子カルテに対するSQL／FHIRクエリ生成にも対応し、MedAgentBenchではGemma 4比で相対精度が26B MoEで6%、E4Bで9%向上した。Hugging Face、Google Cloud Model Garden等で提供される。",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "source": "Google Research",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "x_url": "https://x.com/GoogleDeepMind/status/2128536778009108496",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-04T05:16:47+09:00",
+      "queued_at": "2026-12-04T05:16:47+09:00"
+    },
+    {
+      "headline": "Black Forest Labs、画像生成・編集モデル「FLUX 3.1 Image」を提供開始——約3秒生成、最速級をうたう",
+      "summary": "Black Forest Labsは12月3日、画像生成・編集モデル「FLUX 3.1 Image」を一般提供開始した。約3秒で画像を生成・編集でき、複数参照画像の合成、局所・全体編集、描画マスク、バウンディングボックスによる構造化制御に最大4K（16.8MP）まで対応する。価格は1MPあたりfastが0.015ドル、qualityが0.030ドルで、12月3〜17日はローンチ割引で50%オフ。Image StudioとBFL APIで利用できる。",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "source": "Black Forest Labs",
+      "topic": "画像生成・編集",
+      "unconfirmed": false,
+      "x_url": "https://x.com/bfl_ai/status/2128552176729694556",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-04T05:16:47+09:00",
+      "queued_at": "2026-12-04T05:16:47+09:00"
     }
   ]
 }
