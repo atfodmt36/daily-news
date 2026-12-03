@@ -1,0 +1,284 @@
+{
+  "date": "2026/12/04",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-03T08:00:00+09:00",
+    "to": "2026-12-04T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 16,
+  "items": [
+    {
+      "topic": "Claude",
+      "headline": "Claude Platform、Terraformプロバイダをベータ提供開始",
+      "summary": "Claude Platformのリソースをコードとして管理できるTerraformプロバイダがベータで提供開始。ワークスペース・サービスアカウント・Workload Identity Federation・フェデレーションルール等の組織リソースや、Claude Managed Agents(エージェント・環境・vault・skills)を管理でき、Terraform Registryから`anthropics/anthropic`で導入する。Google Cloud(Anthropic managed)・AWS・Amazon Bedrock上のリソース管理にも対応。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "source": "Claude Platform リリースノート",
+      "published_at": "2026-12-03T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "date-only",
+        "api",
+        "terraform",
+        "managed-agents",
+        "iac"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00"
+    },
+    {
+      "topic": "Claude Code",
+      "headline": "Claude Code v2.1.335〜v2.1.336: MCPウェブコネクタ追加、Enterprise Admin Console連携強化、Linux/デスクトップ対応拡充",
+      "summary": "v2.1.335で`claude mcp add --web`によるリモートMCPサーバのclaude.aiコネクタ追加(有料プラン)、`/model`等のTab補完、Linuxでの`/desktop`対応等を追加。v2.1.336ではEnterprise Admin Consoleが適用するhooks/ステータスライン設定、Amazon Bedrock/Mantle/Google Cloud/Microsoft Foundry接続のbase URL対応、組織管理向け`/status`行、Remote Controlからのエージェント権限応答等を追加。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "source": "GitHub Releases / CHANGELOG",
+      "published_at": "2026-12-03T20:16:11+00:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "mcp",
+        "enterprise",
+        "linux",
+        "desktop",
+        "permissions"
+      ],
+      "related_urls": [
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+        "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI API、しきい値超過を通知する「Health alerts」を公開",
+      "summary": "特定メトリクスがしきい値を超過した場合や特定イベント発生時に、設定した方法で開発者へ通知するHealth alerts機能をリリース。エラー率・キャッシュヒット率・レート制限使用率などを監視し、メール/Webhook通知が可能。",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "source": "OpenAI API Changelog",
+      "published_at": "2026-12-03T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "api",
+        "date-only",
+        "borderline"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI、アラインメントの測定方法に関する解説を公開",
+      "summary": "静的評価、学習・デプロイ中のモニタリング、敵対的監査という3つの手法でアラインメントをどう測定するか、各手法で何が分かり何が限界かを説明した。",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI News",
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "unconfirmed": false,
+      "status": "policy",
+      "tags": [
+        "safety",
+        "alignment"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "IntuitとOpenAI、複雑なワークフローを保護する「NightFalcon」を構築",
+      "summary": "NightFalconはIntuitの業務知識とOpenAIのサイバーセキュリティ能力を組み合わせ、調査を自動化し是正対応を指示する。",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI News",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "customer-story",
+        "security"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "Pillsbury、集約した法務知識へのアクセスを再構築",
+      "summary": "同社のChief AI Officerが、法的判断における弁護士の役割を保ちつつ、AIで過去の業務成果へのアクセスを支援する取り組みを語った。",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "source": "OpenAI News",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "customer-story",
+        "legal"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00"
+    },
+    {
+      "topic": "日本政府・行政",
+      "headline": "個人情報保護委員会、英国十分性認定による移転個人データ取扱いの補完的ルール（案）に関する意見募集を開始",
+      "summary": "個人情報保護法に係り、英国域内から十分性認定により移転を受けた個人データの取扱いに関する補完的ルール（案）について、個人情報保護委員会がパブリックコメントを開始した。意見提出期限は2027年1月3日。",
+      "url": "https://public-comment.e-gov.go.jp/pcm/detail?id=240000135",
+      "source": "個人情報保護委員会（e-Govパブリック・コメント）",
+      "published_at": "2026-12-03T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "policy",
+      "tags": [
+        "個人情報",
+        "パブリックコメント",
+        "date-only"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Gemini APIで会話の途中にシステム指示・ツールを更新する機能をパブリックプレビュー提供",
+      "summary": "Interactions APIにsystem_inputステップが追加され、プロンプトキャッシュを無効化せずに会話の途中でシステム指示やツールを更新できるようになった。全Gemini 4モデルでv1betaエンドポイント経由のパブリックプレビュー。追加料金はなく、system_input内のトークンは標準入力レートで課金され、過去ターンはキャッシュ済みレートを維持する。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
+      "source": "Google (blog.google / Gemini APIチェンジログ)",
+      "published_at": "2026-12-03T18:00:00+00:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "gemini-api",
+        "interactions-api",
+        "gemini-4",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://aistudio.google.com/docs/changelog"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "イクシス、4脚ロボット「Vision60」をBIM/CIM連動自動巡回システム「i-Con Walker」に連携完了",
+      "summary": "株式会社イクシスが米Ghost Robotics社の4脚ロボット「Vision60」を、BIM/CIM双方向連動の自動巡回ロボットシステム「i-Con Walker」に連携したと発表。Autodesk Revitモデルから巡回経路を自動生成し、現場で取得した位置・画像・計測データをBIM/CIMへフィードバックしてデジタルツインを構築、2026年12月より現場実証を開始する。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000091.000044685.html",
+      "source": "株式会社イクシス（PR TIMES）",
+      "published_at": "2026-12-03T10:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "BIM",
+        "CIM",
+        "ロボット",
+        "デジタルツイン",
+        "測量"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "Nuke向けツール「TrackLab」ベータ、ショットから約1分で3DGSを学習する機能を搭載（12/3報）",
+      "summary": "Apple Silicon Mac上のNuke向け無償パブリックベータ「TrackLab」が、AIトラッキング・カメラソルブに加え、追跡したショットからワンボタンで約1分でGaussian Splatを学習する機能を提供すると報じられた。GitHub(gavdalf/tracklab-beta)で配布されているが、ウィンドウ内の正確なリリース日は一次情報で確定できなかった。",
+      "url": "https://github.com/gavdalf/tracklab-beta",
+      "source": "Gavin Whittaker（GitHub）／radiancefields.com経由",
+      "published_at": "2026-12-03T00:00:00+09:00",
+      "unconfirmed": true,
+      "status": "beta",
+      "tags": [
+        "3DGS",
+        "Nuke",
+        "VFX",
+        "date-only",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://radiancefields.com/"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "メンバーズ「企業のAX実態調査2026」：6割超が主業務等でAI活用も、売上・利益増の確認は各1割未満",
+      "summary": "メンバーズが従業員500人以上企業の経営層・管理職1,003名を対象にした調査を公表。個人作業でのAI活用は95.8%、主業務/CX/新規事業での活用は64.3%に達する一方、工数削減実感76.2%に対し売上増確認4.9%・利益増確認5.6%にとどまり、効果測定の課題を数値で提示した。",
+      "url": "https://www.members.co.jp/company/news/2026/1203",
+      "source": "株式会社メンバーズ（公式）",
+      "published_at": "2026-12-03T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "調査",
+        "効果測定",
+        "date-only"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "ストックマーク「製造業の生成AI活用調査」：標準AI普及率約8割、ROIを把握は8.1%のみ",
+      "summary": "生成AIを業務利用する製造業の実務者・役職者397名への調査(10/15-23実施)を12/3公表。標準生成AIの普及率は約8割、工数削減実感は91%に上る一方、ROI/成果目標が明確で自身も把握しているとの回答は8.1%にとどまり、シャドーAI利用も24.9%だった。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000436.000024407.html",
+      "source": "ストックマーク株式会社（PR TIMES）",
+      "published_at": "2026-12-03T11:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "調査",
+        "効果測定",
+        "製造業"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "リクルートMS「採用CX意識調査2026」：AI面接経験者が前年比約11ポイント増、人の面接官希望は約7割",
+      "summary": "リクルートマネジメントソリューションズが学生797名(7/15-27実施)への調査を12/3公表。AI面接の経験者は前年から約11ポイント増加、AIより人の面接官を望む学生は約6割→約7割に上昇。選考参加意欲に最も影響する要素は3年連続「誠実さ」だった。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000204.000029286.html",
+      "source": "リクルートマネジメントソリューションズ（PR TIMES）",
+      "published_at": "2026-12-03T11:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "調査",
+        "新卒採用",
+        "AI面接"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Web幹事「Web制作会社の生成AI活用調査」：85.4%が制作期間短縮も受注価格は61%が据え置き",
+      "summary": "Web幹事が制作会社42社(うち41社が生成AI利用/検証)への調査を12/3公表。標準案件の制作期間が『短くなった』は85.4%(うち3割以上短縮が48.8%)。一方で受注価格は61.0%が『変わらない』、値上げ企業は0で、効率化分が価格転嫁されず品質投資に回る実態を数値化した。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000002.000195273.html",
+      "source": "株式会社Web幹事（PR TIMES）",
+      "published_at": "2026-12-03T12:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "調査",
+        "効果測定",
+        "Web制作"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "AIworker「AIに任せる仕事 調査レポート(2026年12月版)」：『調べもの』『文書下書き』が各31%で上位",
+      "summary": "AIworkerがAI活用相談データ(2025/5〜2026/11)を分析した17ページのレポートを12/3公開。AIに任せたい仕事は『調べもの・社内情報探し』『文書の下書き』が各31%で上位。データ入力・書き起こしは17%→34%へ急増するなど、1年で委任タスクの構成が変化したとする。一次レポート本体が要登録で入口がニュース媒体のため未確認扱い。",
+      "url": "https://news.dellows.jp/1496539/",
+      "source": "株式会社AIworker（報道・要登録の一次レポート）",
+      "published_at": "2026-12-03T00:00:00+09:00",
+      "unconfirmed": true,
+      "status": "other",
+      "tags": [
+        "調査",
+        "secondary",
+        "date-only"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "GitHub Copilotに17のコネクタを追加(Azure DevOps、Trello、Cypressなど)",
+      "summary": "GitHub検証済みMCPサーバーとして17サービス(Algolia、Attio、Azure DevOps、BrowserStack、ClickHouse、Cypress、Evernote、Fathom、Fireflies、Granola、Klaviyo、Plaid、PlanetScale、Sanity、Semgrep、Todoist、Trello)をCopilotコネクタに追加し、利用可能サービスは30以上に拡大。全Copilotプランでパブリックプレビュー、Business/Enterpriseは『Editor preview features』ポリシーの管理者有効化が必要。",
+      "url": "https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-03T20:05:47+00:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "connectors",
+        "mcp",
+        "integrations"
+      ],
+      "collected_at": "2026-12-04T07:10:44+09:00"
+    }
+  ]
+}
