@@ -6,7 +6,7 @@
     "to": "2026-12-04T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 5,
+  "itemCount": 6,
   "items": [
     {
       "headline": "OpenAIとSpaceXが新合意——Grok Build（旧Cursor）でOpenAIモデル提供を継続、Astraへのアクセスも拡大",
@@ -72,6 +72,19 @@
       "breaking": false,
       "collected_at": "2026-12-03T11:24:05+09:00",
       "queued_at": "2026-12-03T11:24:05+09:00"
+    },
+    {
+      "headline": "大手テック8社、耐量子暗号への移行加速を支持する共同声明——米政府のPQCガイダンスを後押し",
+      "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社は12月2日、耐量子暗号（PQC）への移行に関する共同声明を発表した。米政府が組織にNISTのPQC標準のアルゴリズムへ移行し、その移行を可能な限り加速するよう求めたガイダンスを強く支持し、インターネット全体でこの変更を実施する組織や政府を支援していくとしている。前日の米ONCD・NSA・CISA共同声明に続く産業界側の表明。",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "source": "Anthropic（8社共同声明）",
+      "topic": "AIセキュリティ",
+      "unconfirmed": false,
+      "x_url": "https://x.com/OpenAI/status/2128337212819357795",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-03T13:13:21+09:00",
+      "queued_at": "2026-12-03T13:13:21+09:00"
     }
   ]
 }
