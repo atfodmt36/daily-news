@@ -1,0 +1,25 @@
+{
+  "date": "2026/12/04",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-03T08:00:00+09:00",
+    "to": "2026-12-04T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "OpenAIとSpaceXが新合意——Grok Build（旧Cursor）でOpenAIモデル提供を継続、Astraへのアクセスも拡大",
+      "summary": "OpenAIは12月2日、SpaceXとの新たな合意により、コーディングツールGrok Build（旧Cursor）でOpenAIモデルを引き続き利用できると発表した。8月に買収を理由として供給終了（11月12日停止案）を通告していた方針の転換で、新モデルAstraを含むモデルへのアクセスもより多くの開発者・企業へ広げる。技術面の進展が合意の背景にあるとしている。",
+      "url": "https://x.com/OpenAI/status/2128275305320399293",
+      "source": "OpenAI（公式X）",
+      "topic": "Codex・コーディング",
+      "unconfirmed": false,
+      "x_url": "https://x.com/OpenAI/status/2128275305320399293",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-03T09:13:37+09:00",
+      "queued_at": "2026-12-03T09:13:37+09:00"
+    }
+  ]
+}
