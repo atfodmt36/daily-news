@@ -1,0 +1,22 @@
+{
+ "date": "20261205",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "start": "2026-12-04T08:00:00+09:00",
+  "end": "2026-12-05T08:00:00+09:00"
+ },
+ "source": "x-likes",
+ "itemCount": 1,
+ "items": [
+  {
+   "headline": "NodeCloud、LASアップロード機能を追加——点群データを関係者で共有可能に",
+   "summary": "NodeCloudは、100MB以下のLASファイルをアップロードし、点群の標高などのデータを関係者で共有できる機能を追加した。SLAMやドローンで点群データを計測した測量士・調査士が、点群アプリを持たない建築設計会社へ計測データを提供する場面を想定している。オーナーのいいねが端緒。",
+   "url": "https://x.com/NodeCloud_Japan/status/2128635344384147885",
+   "source": "NodeCloud（公式X）",
+   "topic": "建設×AI",
+   "unconfirmed": false,
+   "x_url": "https://x.com/NodeCloud_Japan/status/2128635344384147885",
+   "collected_at": "2026-12-05T08:00:43+09:00"
+  }
+ ]
+}
