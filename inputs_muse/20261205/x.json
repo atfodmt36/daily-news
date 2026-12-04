@@ -6,7 +6,7 @@
     "to": "2026-12-05T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 2,
+  "itemCount": 5,
   "items": [
     {
       "headline": "Anthropic、公式Terraformプロバイダをパブリックベータ公開——Claude Managed Agentsやワークスペースをコードで管理",
@@ -33,6 +33,45 @@
       "breaking": false,
       "collected_at": "2026-12-04T19:41:42+09:00",
       "queued_at": "2026-12-04T19:41:42+09:00"
+    },
+    {
+      "headline": "Google、Gemini 4 Neonを検索のAI Modeに展開——AI Pro／Ultra加入者がモデル選択可能に",
+      "summary": "Googleは12月4日、Gemini 4 NeonをGoogle検索のAI Modeで利用可能にし、Google AI ProとAI Ultraの加入者向けに全世界で展開を開始した。検索VPのRobby Stein氏によると、難しい多段階の質問に対して最新情報とWebへのリンク付きで直接的で明快な回答が得られる。AI Modeのデフォルトは引き続きGemini 4 Hydrogenで、NeonとCarbonは「+」ボタンのモデル選択から切り替えられる。",
+      "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
+      "source": "9to5Google（Google公式発表）",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "x_url": "https://x.com/9to5Google/status/2128806587489833133",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-04T23:26:01+09:00",
+      "queued_at": "2026-12-04T23:26:01+09:00"
+    },
+    {
+      "headline": "DeepSeek、オープンウェイト公開に安全マージンの条件を設定——3段階のリスク方針を公表",
+      "summary": "DeepSeekは12月3日付で「Systemic Risk Management Policy」を自社サイトに公表し、モデルの公開可否を3段階のリスク水準で判断する方針を示した。サイバー攻撃、生物・化学脅威、人の操作、制御喪失の4分野でフロンティア水準に匹敵するモデルは、レッドラインリスクについて社内で文書化された安全マージンが確認できない限りオープンウェイトのダウンロード公開を見送る可能性がある。評価はオンラインサービスの安全フィルターなしの状態で実施する。ロイターが報じ、DeepSeek公式文書で確認した。",
+      "url": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/",
+      "source": "ロイター（DeepSeek公式方針）",
+      "topic": "AIセキュリティ",
+      "unconfirmed": false,
+      "x_url": "https://x.com/overshadowed_x/status/2128807779464872302",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-04T23:26:01+09:00",
+      "queued_at": "2026-12-04T23:26:01+09:00"
+    },
+    {
+      "headline": "アクセンチュア調査「Future of Work Trends 2026」：日本の従業員で成長の道筋を強く感じるのは7％、業務に即したAI導入の実感は3％",
+      "summary": "アクセンチュアは12月3日、最新調査「Future of Work Trends 2026」を発表した。米国の830超の職種分析では6割超でAIが定型業務を担い、人の判断力の重要性が拡大し、高い意思決定力が求められる中堅層の職務は賃金が50％超高い。一方日本では、AIツールが自分の業務を踏まえて導入されたと強く実感する従業員は3％（グローバル平均19％）、成長やキャリア転換への明確な道筋があると強く感じる従業員は7％（同21％）にとどまり、従業員の「置き去り」感が課題として浮かんだ。20カ国・地域の経営層3,000名と従業員3,000名への調査等に基づく。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000495.000019290.html",
+      "source": "アクセンチュア（PR Times）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "x_url": "https://x.com/hideot26/status/2128839118927077786",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-04T23:26:01+09:00",
+      "queued_at": "2026-12-04T23:26:01+09:00"
     }
   ]
 }
