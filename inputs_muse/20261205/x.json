@@ -1,0 +1,38 @@
+{
+  "date": "2026/12/05",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-04T08:00:00+09:00",
+    "to": "2026-12-05T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 2,
+  "items": [
+    {
+      "headline": "Anthropic、公式Terraformプロバイダをパブリックベータ公開——Claude Managed Agentsやワークスペースをコードで管理",
+      "summary": "Anthropicは12月3日、公式Terraformプロバイダ（ソースアドレス anthropics/anthropic、v0.1.0）をパブリックベータとして公開した。Claude Managed Agentsのエージェント、環境、ボールト、スキルや、ワークスペース、メンバー、サービスアカウント、Workload Identity FederationなどをTerraformコードで定義し、terraform planで変更をレビューできる。Google Cloud上のClaudeモデルやAWS上のClaude Platform、Amazon Bedrock上のManaged Agentsの一部リソースにも対応する。",
+      "url": "https://x.com/ClaudeDevs/status/2128621163396088106",
+      "source": "Anthropic（ClaudeDevs）",
+      "topic": "Claude／Codex",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ClaudeDevs/status/2128621163396088106",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-04T19:41:42+09:00",
+      "queued_at": "2026-12-04T19:41:42+09:00"
+    },
+    {
+      "headline": "Notion、文字起こしと要約を行うAI議事録機能「Notion Notetaker」を発表",
+      "summary": "Notionは12月1日、会議や音声メモを文字起こしし、要点の要約や対応事項の抽出まで行うAI議事録機能「Notion Notetaker」（日本語名：Notion AI議事録）を発表した。デスクトップアプリがマイクとスピーカーの音声を直接拾うため録音ボットなしで記録でき、発言者の識別やカレンダー連携に対応し、蓄積した議事録はNotionにつないだAIエージェントからも参照できる。ビジネスプラン以上が対象で、日本語にも対応する。",
+      "url": "https://www.notion.com/ja/releases/2026-12-01",
+      "source": "Notion",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/codezine/status/2128700841528054064",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-04T19:41:42+09:00",
+      "queued_at": "2026-12-04T19:41:42+09:00"
+    }
+  ]
+}
