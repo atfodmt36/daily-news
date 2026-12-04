@@ -6,7 +6,7 @@
     "to": "2026-12-05T08:00:00+09:00"
   },
   "source": "web-search",
-  "itemCount": 4,
+  "itemCount": 6,
   "items": [
     {
       "headline": "富士通、AIアーキテクチャ「Fujitsu Kozuchi PHOTON」を発表——TransformerのLLMを約10倍高速化、国産LLM「PHOTON 35B A3B」も開発",
@@ -39,6 +39,30 @@
       "source": "GIGAZINE",
       "topic": "音声AI（合成・認識・翻訳）",
       "unconfirmed": false
+    },
+    {
+      "headline": "メンバーズ「企業のAX実態調査2026」：主業務や新規事業でAIを活用する企業は6割超も、売上・利益の増加を確認できたのは各1割未満",
+      "summary": "メンバーズは12月3日、従業員500人以上の企業でAI活用・AX推進に関わる経営・管理職1,003名を対象とした「企業のAX実態調査2026」を発表した。主たる業務やCX、新規事業までAIを活用する「事業活用層」は64.3％に達し、76.2％が工数削減を実感する一方、売上の増加を確認できたのは4.9％、利益の増加は5.6％にとどまった。費用削減で期待通り以上の成果を確認できた割合は事業活用層42.5％に対し個人活用層16.7％で、成果と結びつく取り組みとして経営による定期確認、業務整理とAI・人の役割分担のセット実施、データ整備の3点が挙がった。",
+      "url": "https://www.members.co.jp/company/news/2026/1203",
+      "source": "メンバーズ",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-05T03:22:37+09:00",
+      "queued_at": "2026-12-05T03:22:37+09:00"
+    },
+    {
+      "headline": "EY「Trust in Agentic AI」調査：AIエージェントに重要な業務判断を任せる組織は41％、問題やニアミスの経験は99％",
+      "summary": "EYは12月4日、Oxford Economicsと共同で世界の経営層・政府リーダー1,754名を調査した初の「Trust in Agentic AI」調査結果を公表した。41％の組織がAIエージェントによる重要な業務判断や承認を認める一方、99％が過去1年にエージェントの問題やニアミスを経験していた。エージェントの監視・検知・復旧までを備えた管理体制（agentic chain of control）を持つ組織は6％のみで、その層は時間・コスト削減を報告し、効率化の成果を変革や成長へ再投資する割合が高かった。",
+      "url": "https://en.yna.co.kr/view/RPR20261204000600353",
+      "source": "EY（PR Newswire／聯合ニュース）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-05T03:22:37+09:00",
+      "queued_at": "2026-12-05T03:22:37+09:00"
     }
   ]
 }

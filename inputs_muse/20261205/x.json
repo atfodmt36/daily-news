@@ -6,7 +6,7 @@
     "to": "2026-12-05T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 7,
+  "itemCount": 9,
   "items": [
     {
       "headline": "Anthropic、公式Terraformプロバイダをパブリックベータ公開——Claude Managed Agentsやワークスペースをコードで管理",
@@ -98,6 +98,32 @@
       "breaking": false,
       "collected_at": "2026-12-05T01:14:19+09:00",
       "queued_at": "2026-12-05T01:14:19+09:00"
+    },
+    {
+      "headline": "Artificial AnalysisのCoding Agent Index、GitHub Copilotの「Copilot Fusion」がスコア60で首位——Claude Opus 5.5の3分の1のタスク単価",
+      "summary": "Artificial Analysisは12月4日、コーディングエージェントの評価指数「Coding Agent Index」で、GitHub CopilotのCopilot Fusionがスコア60で首位に立ったと発表した。タスクあたりコストはClaude Code上のClaude Opus 5.5の3分の1だった。Copilot FusionはAnthropicやOpenAIなど複数のモデルファミリーへリクエストを振り分けるオーケストレーション方式を取る。ベンチマーク運営元の公式投稿で確認した。",
+      "url": "https://x.com/ArtificialAnlys/status/2128897423720202341/photo/1",
+      "source": "Artificial Analysis",
+      "topic": "論文・ベンチマーク",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ArtificialAnlys/status/2128897423720202341/photo/1",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-05T03:22:37+09:00",
+      "queued_at": "2026-12-05T03:22:37+09:00"
+    },
+    {
+      "headline": "Hugging Face、OCI／Dockerイメージをモデルやデータセットと並べて管理できる「containers」を開始",
+      "summary": "Hugging Faceは12月4日、新機能「containers」を開始した。OCIおよびDockerイメージをモデル、データセット、Spacesのすぐ隣に置けるようになり、同じ組織権限、トークン、ストレージで管理でき、別のレジストリは不要になる。ストレージ基盤のXetと組み合わせることで、巨大な推論イメージへの小さな変更もチャンク単位で重複排除される。公式アカウントの発表投稿で確認した。",
+      "url": "https://x.com/huggingface/status/2128879369602867696/photo/1",
+      "source": "Hugging Face",
+      "topic": "生成AI・その他",
+      "unconfirmed": false,
+      "x_url": "https://x.com/huggingface/status/2128879369602867696/photo/1",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-05T03:22:37+09:00",
+      "queued_at": "2026-12-05T03:22:37+09:00"
     }
   ]
 }
