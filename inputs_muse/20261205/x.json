@@ -6,7 +6,7 @@
     "to": "2026-12-05T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 5,
+  "itemCount": 7,
   "items": [
     {
       "headline": "Anthropic、公式Terraformプロバイダをパブリックベータ公開——Claude Managed Agentsやワークスペースをコードで管理",
@@ -72,6 +72,32 @@
       "breaking": false,
       "collected_at": "2026-12-04T23:26:01+09:00",
       "queued_at": "2026-12-04T23:26:01+09:00"
+    },
+    {
+      "headline": "Artificial Analysis、オープンソースのAIモデルルーター「Tokedex」を公開——ベンチマークとコストで最適モデルを自動選択",
+      "summary": "モデル評価で知られるArtificial Analysisは12月3日、オープンソースのAIルーティングシステム「Tokedex」を公開した。同社が蓄積したモデルの性能・速度・料金データに基づき、要件に合うモデルを自動選択し、プロバイダ障害時には別モデルへ自動で切り替える。MITライセンスで自己ホストでき、データは手元で管理できる。Python／TypeScript／Rust向けSDKも提供される。DataconomyとGitHubリポジトリで確認した。",
+      "url": "https://dataconomy.com/2026/12/04/artificial-analysis-launches-open-source-ai-model-router/",
+      "source": "Dataconomy（Artificial Analysis発表）",
+      "topic": "エージェント",
+      "unconfirmed": false,
+      "x_url": "https://x.com/DataconomyMedia/status/2128870835117019566/photo/1",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-05T01:14:19+09:00",
+      "queued_at": "2026-12-05T01:14:19+09:00"
+    },
+    {
+      "headline": "UC BerkeleyとArenaの論文「HarnessTax」：コーディングエージェントはハーネスで成功率ほぼ不変でもコストは最大2倍超",
+      "summary": "UC BerkeleyとArenaの研究チームは12月3日、コーディングエージェントのハーネス（実行基盤）の影響を初めて体系的に調べた論文「HarnessTax」をarXivに公開した。8モデルをClaude Code、Codex、Piの3ハーネスで4ベンチマーク評価したところ、同一モデルではハーネスによる成功率の差は小さい一方、コスト差は大きく、例えばClaude Fable 5＋Terminal-Bench 4.0ではClaude CodeがPiの2.1倍のコストで成功率に統計的な差はなかった。余分なコストの主因はシステムプロンプトやツール定義、蓄積コンテキストの再送信で、Codexでサブエージェントを有効化するとコストが3倍になる事例も示された。",
+      "url": "https://arxiv.org/abs/2612.05657v1",
+      "source": "arXiv（UC Berkeley／Arena）",
+      "topic": "論文・ベンチマーク",
+      "unconfirmed": false,
+      "x_url": "https://x.com/arkyyang/status/2128863388520579170",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-05T01:14:19+09:00",
+      "queued_at": "2026-12-05T01:14:19+09:00"
     }
   ]
 }
