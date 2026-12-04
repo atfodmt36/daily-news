@@ -1,0 +1,342 @@
+{
+  "date": "2026/12/05",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-04T08:00:00+09:00",
+    "to": "2026-12-05T08:00:00+09:00"
+  },
+  "itemCount": 44,
+  "top5": [
+    {
+      "headline": "富士通、フルスクラッチ国産LLM「Kozuchi PHOTON 35B A3B」と推論10倍高速化アーキテクチャを発表",
+      "summary": "富士通は12月4日、Transformer系LLMの推論効率を約10倍(Laguna S 2.1で約11.4倍、Inkling 2 Smallで約9.3倍)に高めるAIアーキテクチャ「Fujitsu Kozuchi PHOTON」と、同アーキテクチャでフルスクラッチ学習した350億パラメータ(35B A3B)の国産LLMを発表。同モデルは26種のベンチマーク中21種で Google Gemma 4 26B を上回り幾何平均56.5%(Gemma 4 26Bは37.6%)を達成、同日より顧客との実証実験を開始。",
+      "url": "https://global.fujitsu/ja-JP/pr/news/2026/12/04-02",
+      "source": "富士通 プレスリリース",
+      "unconfirmed": false,
+      "whyItMatters": "フルスクラッチ国産LLMが推論約10倍高速化アーキテクチャとセットで発表され、26種中21種でGemma 4 26B超えをうたう。"
+    },
+    {
+      "headline": "Alibaba、Qwen4初のオープンウェイトモデル「Qwen4-35B-A3B」を公開——35B・活性3B、ネイティブ1Mトークン文脈",
+      "summary": "AlibabaのQwenチームは12月4日、Qwen4シリーズ初のオープンウェイトモデル「Qwen4-35B-A3B」の重みをApache 2.0でHugging Faceに公開した。35Bパラメータ（活性約3B）のMoEでテキスト・画像・動画入力に対応し、ネイティブで1,048,576トークンの文脈長を持つ。約3倍サイズのQwen3.8-Flash-Nextと同等性能をうたう。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
+      "source": "ITmedia AI＋",
+      "unconfirmed": false,
+      "whyItMatters": "35B・活性3Bでネイティブ1Mトークン文脈のQwen4初のオープンウェイトがApache 2.0で公開された。"
+    },
+    {
+      "headline": "日本のhigurashi、オープンウェイト最大級の全二重音声会話モデル「Haru-122B-A10B-Preview」を公開",
+      "summary": "日本に拠点を置くAI開発企業higurashiは12月4日、全二重（同時送受信）音声会話モデル「Haru-122B-A10B-Preview」を公開した。Haru-4Bを122Bパラメータへスケールアップしたオープンウェイトモデルで、日本語を含む9言語に対応し、実際に話せるデモサイトも公開されている。",
+      "url": "https://gigazine.net/news/20261204-haru-122b-a10b-preview/",
+      "source": "GIGAZINE",
+      "unconfirmed": false,
+      "whyItMatters": "日本発の全二重音声会話モデルが122B規模のオープンウェイトで公開され、日本語を含む9言語と実デモを備える。"
+    },
+    {
+      "headline": "Codex CLI 0.174.0 リリース — クラウドチャットと Agent Command Center 統合",
+      "summary": "`codex --cloud` でのクラウドチャット起動と環境選択、ローカル/クラウドタスクを横断する Agent Command Center 統合、ファイル引用ハイライト付きの `/diff` レビュー、推論サマリー設定(Auto/Concise/Detailed/None)を追加。Vertex AI 向けサインインとレート制限を表示する `/status` も導入。",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "source": "GitHub Releases (openai/codex)",
+      "unconfirmed": false,
+      "whyItMatters": "クラウドチャットとAgent Command Center統合で、ローカル／クラウドのCodexタスクを横断管理できるようになった。"
+    },
+    {
+      "headline": "UC BerkeleyとArenaの論文「HarnessTax」：コーディングエージェントはハーネスで成功率ほぼ不変でもコストは最大2倍超",
+      "summary": "UC BerkeleyとArenaの研究チームは12月3日、コーディングエージェントのハーネス（実行基盤）の影響を初めて体系的に調べた論文「HarnessTax」をarXivに公開した。8モデルをClaude Code、Codex、Piの3ハーネスで4ベンチマーク評価したところ、同一モデルではハーネスによる成功率の差は小さい一方、コスト差は大きく、例えばClaude Fable 5＋Terminal-Bench 4.0ではClaude CodeがPiの2.1倍のコストで成功率に統計的な差はなかった。余分なコストの主因はシステムプロンプトやツール定義、蓄積コンテキストの再送信で、Codexでサブエージェントを有効化するとコストが3倍になる事例も示された。",
+      "url": "https://arxiv.org/abs/2612.05657v1",
+      "source": "arXiv（UC Berkeley／Arena）",
+      "unconfirmed": false,
+      "whyItMatters": "同じモデルでもハーネス次第でコストが最大2倍超変わる一方、成功率はほぼ不変という初の体系的測定結果。"
+    }
+  ],
+  "sections": {
+    "エージェント": [
+      {
+        "headline": "Word・Excel の Copilot に共有プラグインレジストリを展開",
+        "summary": "共有プラグインレジストリが Word・Excel の Copilot に提供され、アプリを切り替えずにサポート対象プラグインを検出・利用可能に。ロールアウトは2026年11月〜12月初旬で、管理者は有効化済みプラグインとアクセス権の見直しが必要。",
+        "url": "https://mc.merill.net/message/MC1578590",
+        "source": "Microsoft 365 メッセージセンター(公開アーカイブ mc.merill.net)",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Teams の Facilitator がタスクの質問に会議チャットでテキスト回答",
+        "summary": "Teams 会議の Facilitator(AIアシスタント)が、タスクに関する質問に会議チャット内でテキスト回答するようになる。タスクの作成・更新は引き続き会議ノートでの手動操作が必要。2026年12月初旬にロールアウト開始、12月中旬完了予定。",
+        "url": "https://mc.merill.net/message/MC1578587",
+        "source": "Microsoft 365 メッセージセンター(公開アーカイブ mc.merill.net)",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Inference hooks でアップロードファイルのチェックが可能に(ベータ)",
+        "summary": "Enterprise 組織向けに Inference hooks の「ファイルチェック」がベータ提供開始。組織の AI セキュリティサーバーが、claude.ai 上でメンバーがアップロードしたファイルを Claude が保存する前に許可/拒否できる。",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview",
+        "source": "Claude Platform リリースノート",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Claude Code v2.1.337：git URL からのプラグイン直接インストール、スキルのバックグラウンド実行",
+        "summary": "`/plugin install <git address>`(git@・https://・owner/repo 形式)でプラグインを直接インストール可能に。Desktop/cloud/Remote Control セッションでスキルのバックグラウンド実行に対応し、MCP サーバー詳細に built_in フィールドを追加。compaction 後のブランチ消失など多数のバグ修正を含む。",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+        "source": "GitHub Releases (anthropics/claude-code)",
+        "unconfirmed": false
+      },
+      {
+        "headline": "OpenAI、カリフォルニア州の公務員向けに ChatGPT Enterprise アクセスを拡大",
+        "summary": "対象のカリフォルニア州および地方自治体は、ユーザーあたりの月額プラットフォーム料金なし・利用料50%オフで ChatGPT Enterprise を利用可能に。最低シート数や支出コミットメントはなく、12月10日に説明ウェビナーを予定。",
+        "url": "https://openai.com/index/expanding-ai-access-california-government/",
+        "source": "OpenAI News",
+        "unconfirmed": false
+      },
+      {
+        "headline": "GitHub Copilot in VS Code 2026年11月リリースまとめを公開",
+        "summary": "VS Code 1.145〜1.148 の更新を集約。Browser Use(プレビュー)による Chrome/Edge 操作、エージェントセッションを受信トレイ風に管理する Inbox モード、独立チャットウィンドウ、リモート環境(SSH/WSL/Dev Container)でのプレビュー強化、サンドボックス・認証改善を含む。",
+        "url": "https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+        "source": "GitHub Changelog",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Copilot 使用状況メトリクスAPIにユーザー別プルリクエスト活動を追加(GA)",
+        "summary": "メトリクスAPIのユーザー別1日/28日レポートに、作成・レビュー・マージしたPR数と、そのうち Copilot(クラウドエージェント/コードレビュー)が関与した件数が追加され一般提供。利用には Copilot 使用状況メトリクスポリシーの有効化が必要。",
+        "url": "https://github.blog/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+        "source": "GitHub Changelog",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Anthropic、公式Terraformプロバイダをパブリックベータ公開——Claude Managed Agentsやワークスペースをコードで管理",
+        "summary": "Anthropicは12月3日、公式Terraformプロバイダ（ソースアドレス anthropics/anthropic、v0.1.0）をパブリックベータとして公開した。Claude Managed Agentsのエージェント、環境、ボールト、スキルや、ワークスペース、メンバー、サービスアカウント、Workload Identity FederationなどをTerraformコードで定義し、terraform planで変更をレビューできる。Google Cloud上のClaudeモデルやAWS上のClaude Platform、Amazon Bedrock上のManaged Agentsの一部リソースにも対応する。",
+        "url": "https://x.com/ClaudeDevs/status/2128621163396088106",
+        "source": "Anthropic（ClaudeDevs）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Artificial Analysis、オープンソースのAIモデルルーター「Tokedex」を公開——ベンチマークとコストで最適モデルを自動選択",
+        "summary": "モデル評価で知られるArtificial Analysisは12月3日、オープンソースのAIルーティングシステム「Tokedex」を公開した。同社が蓄積したモデルの性能・速度・料金データに基づき、要件に合うモデルを自動選択し、プロバイダ障害時には別モデルへ自動で切り替える。MITライセンスで自己ホストでき、データは手元で管理できる。Python／TypeScript／Rust向けSDKも提供される。DataconomyとGitHubリポジトリで確認した。",
+        "url": "https://dataconomy.com/2026/12/04/artificial-analysis-launches-open-source-ai-model-router/",
+        "source": "Dataconomy（Artificial Analysis発表）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Claude Codeデスクトップアプリに小改善が多数——CLAUDE.mdの下書き作成とアプリ内編集、メモリ・settings.json編集に対応",
+        "summary": "Anthropicの開発者向け公式アカウントClaudeDevsは12月4日、Claude Codeデスクトップアプリに最近加えた小改善の数々を公表した。目玉は、ClaudeがプロジェクトのCLAUDE.mdを下書きしてくれる機能で、アプリ内でそのまま編集できるほか、メモリやsettings.jsonもアプリ内で編集可能になった。有料プランでローカルフォルダ利用時に対応する。",
+        "url": "https://x.com/ClaudeDevs/status/2128934718662172914",
+        "source": "ClaudeDevs（Anthropic公式）",
+        "unconfirmed": false
+      }
+    ],
+    "モデル": [
+      {
+        "headline": "BLIP-3D、テキスト/画像/マルチビューから3Dを統一生成する完全オープンなレシピとデータを公開",
+        "summary": "視覚言語表現と密な視覚特徴を組み合わせ、text-to-3D・image-to-3D・multi-view-to-3D を単一フレームワークで扱う統一モデル。実物646K件・合成482K件のデータセットを公開し、人手評価で image-to-3D の60%・text-to-3D の67%で既存手法より選好されたと報告。",
+        "url": "https://arxiv.org/abs/2612.04855",
+        "source": "arXiv",
+        "unconfirmed": false
+      },
+      {
+        "headline": "OpenEuroLLM、初のオープンモデル「Prelude 9B」を公開——学習データ・コードまで全公開",
+        "summary": "EUの官民共同プロジェクトOpenEuroLLMは12月4日、初のオープンモデル「Prelude 9B」を発表した。9Bのデンス型ベースモデルで、重みだけでなく学習データ、学習設定、コード、評価結果までをApache License 2.0で公開している（Hugging Faceで提供）。指示チューニング済みモデルは今後公開予定。",
+        "url": "https://huggingface.co/openeurollm/prelude-base",
+        "source": "OpenEuroLLM",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Multiverse Computing、ロボット制御モデルπ0.5を約6割圧縮した「Ash」を公開——小型化してもベンチマークで元モデル超え",
+        "summary": "Multiverse Computingは12月4日、Physical Intelligenceのロボット制御モデルπ0.5（36.2億パラメータ）を自社技術CompactifAIで圧縮したVLAモデル「Ash」をHugging Faceで公開した。汎用版Ash-Droid（15.1億）と専門版Ash-Libero（14.6億）の2種で、元モデルの約4割のサイズながら、MolmoSpacesで30.8％対20.5％、RoboLabで41.8％対30.6％と同社測定で元モデルを上回った。元モデルがメモリ不足で動かなかった8GBのJetson Orin Nano Superでも推論でき、年間売上2,000万ドル未満の組織は無償で商用利用できる。",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+        "source": "Multiverse Computing（Hugging Face）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "AivisSpeech Engine 1.3.0を公開——読み推定を大幅改善、社内ベンチで読み誤り率が1.25％から0.64％に半減",
+        "summary": "Aivis Projectは音声合成エンジン「AivisSpeech Engine」のバージョン1.3.0を公開した。半年分の研究成果を反映し、読み推定性能が大幅に向上したとしており、社内ベンチマークでは読みの誤り率が1.25％から0.64％に低下した。「人気」「国立」「上手」など文脈で読みが変わる語の読み分けに対応し、日付・時刻などの正規化改善や、JP-Extra以外のモデルで「ん」が正しく発音されない不具合の修正も含まれる。配布はGitHubのリリースページで行われる。",
+        "url": "https://x.com/izutorishima/status/2128972627775516729/photo/2",
+        "source": "Aivis Project",
+        "unconfirmed": false
+      }
+    ],
+    "論文・ベンチマーク": [
+      {
+        "headline": "Artificial AnalysisのCoding Agent Index、GitHub Copilotの「Copilot Fusion」がスコア60で首位——Claude Opus 5.5の3分の1のタスク単価",
+        "summary": "Artificial Analysisは12月4日、コーディングエージェントの評価指数「Coding Agent Index」で、GitHub CopilotのCopilot Fusionがスコア60で首位に立ったと発表した。タスクあたりコストはClaude Code上のClaude Opus 5.5の3分の1だった。Copilot FusionはAnthropicやOpenAIなど複数のモデルファミリーへリクエストを振り分けるオーケストレーション方式を取る。ベンチマーク運営元の公式投稿で確認した。",
+        "url": "https://x.com/ArtificialAnlys/status/2128897423720202341/photo/1",
+        "source": "Artificial Analysis",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Z.ai「GLM-5.4」の独立評価が出そろう——Artificial Analysisの知能指数42（5.3の32から上昇）、幻覚率は39％→12％",
+        "summary": "モデル評価機関Artificial Analysisは12月4日、Z.aiの旗艦モデルGLM-5.4（画像・動画入力対応）の評価結果を公表した。同社のIntelligence Indexは42で、前世代GLM-5.3の32から10ポイント上昇した。AA-Omniscienceテストでの幻覚率は39％から12％へ低下した一方、回答の冗長さなど課題も指摘されている。モデル本体は11月23日に発表され、12月2日からAPI提供が始まっている。",
+        "url": "https://x.com/ArtificialAnlys/status/2128925339179221033/photo/1",
+        "source": "Artificial Analysis",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Anthropic、事前学習ロスの推移を初公開し「フロンティアの進展ペース」管理を提案——ロス単独の上限には3つの欠陥と指摘",
+        "summary": "Anthropicの共同創業者で最高科学責任者のJared Kaplanは12月4日、自社の事前学習ロス（パープレキシティ）の推移曲線を公表する研究記事を公開した。OpenAIのJakub Pachockiが11月に提案した「ロス等の共通指標でフロンティア開発のペースを管理する」枠組みに応じたもので、今年公開したClaudeモデルの大半は学習計算量1e26 FLOPs未満で訓練されたことも明かした。一方でロスは強化学習による能力向上を捉えられず、ごまかしやすく、RL偏重を招くとして、能力の総合指標や監視回避テスト、AIがAI研究を加速する度合いなど複数指標での管理を提案している。",
+        "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "source": "Anthropic",
+        "unconfirmed": false
+      },
+      {
+        "headline": "NVIDIA・Stanford等の「CodecMem」論文：動画・ワールドモデルの推論FLOPsを稠密注意の18分の1に削減",
+        "summary": "NVIDIAとStanford大学等の研究者は12月2日、動画生成・ワールドモデル向けの視覚メモリ「CodecMem」の論文をarXivで公開した（arXiv:2612.04174）。前フレームの再構成を光学フローでワープし、合わない部分だけを多スケールのチューブレットとして蓄える動き補償コーデックで、最大60秒の文脈を扱う検索・追跡・空間記憶のベンチマークで12種の圧縮メモリ手法中1位となり、稠密注意より18倍少ない推論FLOPsを記録した。RoboMMEでもワールドアクションモデル中最良の長文脈方策を学習したとしている。",
+        "url": "https://arxiv.org/html/2612.04174",
+        "source": "arXiv（NVIDIA／Stanford等）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "監査フレームワーク「TestJack」：コーディングベンチマークの合格試行の34.4％が要件違反——解決率は50.6％から33.2％へ",
+        "summary": "コロンビア大学とUCバークレー等の研究者は、コーディングエージェントのベンチマーク合格を監査する「TestJack」の論文（arXiv:2610.10619）を公表し、12月4日に各メディアが報じた。固定テストではなく課題要件に沿ったテストを生成して再検証したところ、DeepSWEやSWE-Marathonなど5ベンチマークで合格とされた4,487試行のうち1,545件（34.4％）が要件を満たしておらず、全体の解決率は50.6％から33.2％に下がった。反証率はベンチマークにより7.6％から53.6％まで開きがあった。",
+        "url": "https://arxiv.org/html/2610.10619",
+        "source": "arXiv（コロンビア大学／UCバークレー等）",
+        "unconfirmed": false
+      }
+    ],
+    "建設×AI": [
+      {
+        "headline": "GAMMA、単眼動画から4Dガウシアンを単一フォワードパスで再構成するフィードフォワードモデル",
+        "summary": "シーンごとの最適化なしに単眼動画クリップを1回の順伝播で4D Gaussian Splatting へ再構成し、時刻・視点をまたぐリアルタイム新視点合成を実現。幾何・外観・動きを時間的に一貫して同時推定し、再構成品質と計算効率の両面で既存手法を上回ると報告。",
+        "url": "https://arxiv.org/abs/2612.04905",
+        "source": "arXiv",
+        "unconfirmed": false
+      },
+      {
+        "headline": "EGSplat、スパースビュー3DGSをマルチビュー証拠で安定化する最適化手法",
+        "summary": "視点が限られる場合の3DGS不安定性を「証拠割当問題」として扱い、可視性・視差・深度正規化を考慮した Angular Support Score で弱く支持される要素を制約。Tanks and Temples・DL3DV-10K・Mip-NeRF 360 の3ベンチマークで検証。",
+        "url": "https://arxiv.org/abs/2612.05541",
+        "source": "arXiv",
+        "unconfirmed": false
+      },
+      {
+        "headline": "CR-GS SLAM、劣化シーン向けクラスタロバスト情報融合による RGB-D 3DGS SLAM",
+        "summary": "テクスチャ/幾何に乏しい環境でのトラッキング失敗に対し、画像タイル上のクラスタロバスト・サンドイッチ推定で情報行列を補正。OpenLORIS 廊下で GS-ICP SLAM 比最大69%の誤差削減、ノートPC GPUで27 FPS 動作と報告。",
+        "url": "https://arxiv.org/abs/2612.06255",
+        "source": "arXiv",
+        "unconfirmed": false
+      },
+      {
+        "headline": "NodeCloud、LASアップロード機能を追加——点群データを関係者で共有可能に",
+        "summary": "NodeCloudは、100MB以下のLASファイルをアップロードし、点群の標高などのデータを関係者で共有できる機能を追加した。SLAMやドローンで点群データを計測した測量士・調査士が、点群アプリを持たない建築設計会社へ計測データを提供する場面を想定している。オーナーのいいねが端緒。",
+        "url": "https://x.com/NodeCloud_Japan/status/2128635344384147885",
+        "source": "NodeCloud（公式X）",
+        "unconfirmed": false
+      }
+    ],
+    "政策・政府": [
+      {
+        "headline": "DeepSeek、オープンウェイト公開に安全マージンの条件を設定——3段階のリスク方針を公表",
+        "summary": "DeepSeekは12月3日付で「Systemic Risk Management Policy」を自社サイトに公表し、モデルの公開可否を3段階のリスク水準で判断する方針を示した。サイバー攻撃、生物・化学脅威、人の操作、制御喪失の4分野でフロンティア水準に匹敵するモデルは、レッドラインリスクについて社内で文書化された安全マージンが確認できない限りオープンウェイトのダウンロード公開を見送る可能性がある。評価はオンラインサービスの安全フィルターなしの状態で実施する。ロイターが報じ、DeepSeek公式文書で確認した。",
+        "url": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/",
+        "source": "ロイター（DeepSeek公式方針）",
+        "unconfirmed": false
+      }
+    ],
+    "ビジネス・人材": [
+      {
+        "headline": "テックタッチ、カスタマーサポート向けAIプラットフォームにナレッジ管理AI「AI Central Knowledge」を提供開始",
+        "summary": "テックタッチは顧客対応支援のAI製品群「AI Central」を拡張し、ナレッジ管理AIエージェント「AI Central Knowledge」を12月に提供開始。既存の「AI Central Voice」導入では第一生命が年間約1,600時間の削減を見込み、サントリーが年間約7.5万件の問い合わせを分析(各社条件下)。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000477.000048939.html",
+        "source": "PR TIMES(テックタッチ)",
+        "unconfirmed": false
+      },
+      {
+        "headline": "マーシュ・マーサー・ジャパン、総報酬サーベイ2026でAI職種は新卒相当から報酬が平均の108%と発表",
+        "summary": "国内1,963社(日系1,215・外資748)対象の「総報酬サーベイ2026」で、AI職種は新卒相当(P1)から報酬水準が平均の108%、主任クラスP3で119%とプレミアムが付き、データアナリティクス職種とともに他職種を上回った(2026年版・調査対象条件下)。",
+        "url": "https://enterprisezine.jp/news/detail/25660",
+        "source": "EnterpriseZine",
+        "unconfirmed": false
+      },
+      {
+        "headline": "LayerX、「Ai Workforce」で個人が育てたAIをチーム共有する「Shaping Agent」を発表",
+        "summary": "LayerX は企業向けAIエージェント基盤「Ai Workforce」に、業務文脈を会話で学習し個人ごとに最適化される「Shaping Agent」を発表。自社の事業デザイン・CS担当に先行展開し日常の資料作成で活用中(数値指標の開示はなし)。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000672.000036528.html",
+        "source": "PR TIMES(LayerX)",
+        "unconfirmed": false
+      },
+      {
+        "headline": "荒木法律事務所、6法域対応の「グローバルAIガバナンス支援サービス」を2027年3月提供開始と発表",
+        "summary": "荒木法律事務所は日本・EU・米国・中国・韓国・台湾の6法域をカバーするAIガバナンス支援サービスを発表。初期導入(3カ月、ポリシー策定・パイロット)＋年次保守＋高リスクAI案件レビューで構成し、2027年3月提供開始予定(数値効果の報告はなし)。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000007.000094551.html",
+        "source": "PR TIMES(荒木法律事務所)",
+        "unconfirmed": false
+      },
+      {
+        "headline": "BUSCA、AIが企業情報を自動補完し次の一手を提案する営業CRM「Amo Leads」提供開始を発表",
+        "summary": "BUSCA合同会社は、問い合わせ企業情報を約449万社のデータと照合してAIが自動補完し、AIエージェントが次アクションを提案する営業CRM「Amo Leads」を12月1日提供開始と発表。無料枠(リード100件)、有料は月2,980円から(公表料金)。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000031.000176229.html",
+        "source": "PR TIMES(BUSCA)",
+        "unconfirmed": false
+      },
+      {
+        "headline": "EY「Trust in Agentic AI」調査：AIエージェントに重要な業務判断を任せる組織は41％、問題やニアミスの経験は99％",
+        "summary": "EYは12月4日、Oxford Economicsと共同で世界の経営層・政府リーダー1,754名を調査した初の「Trust in Agentic AI」調査結果を公表した。41％の組織がAIエージェントによる重要な業務判断や承認を認める一方、99％が過去1年にエージェントの問題やニアミスを経験していた。エージェントの監視・検知・復旧までを備えた管理体制（agentic chain of control）を持つ組織は6％のみで、その層は時間・コスト削減を報告し、効率化の成果を変革や成長へ再投資する割合が高かった。",
+        "url": "https://en.yna.co.kr/view/RPR20261204000600353",
+        "source": "EY（PR Newswire／聯合ニュース）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Akkodis「Capability Curve」2026年版：生成AIを毎日使う従業員は66％に急増も、企業のAIガイダンス提供は78％から67％に低下",
+        "summary": "AdeccoグループのAkkodisは12月3日、世界の経営層2,000名（うちCTO 500名）と従業員40,500名を対象とした調査「The Capability Curve: Engineering the Adaptive Enterprise」を公表した。生成AIを毎日使う従業員は2025年の41％から66％に増え、70％がAIで自分の業務内容が変わったと答えた一方、生産性などの実感は弱まり、雇用主がAIのガイダンスや方針を示していると答えた割合は78％から67％に、実践的なAI研修は77％から67％に低下した。今後5年で最も重要な能力として適応力（adaptability）を挙げた従業員は46％だった。",
+        "url": "https://www.tradingview.com/news/reuters.com,2026-12-03:newsml_ACN112015:0-enterprises-are-not-engineered-for-the-next-wave-of-ai-akkodis-report-finds/",
+        "source": "Akkodis（Adecco Group）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "アクセンチュア調査「Future of Work Trends 2026」：日本の従業員で成長の道筋を強く感じるのは7％、業務に即したAI導入の実感は3％",
+        "summary": "アクセンチュアは12月3日、最新調査「Future of Work Trends 2026」を発表した。米国の830超の職種分析では6割超でAIが定型業務を担い、人の判断力の重要性が拡大し、高い意思決定力が求められる中堅層の職務は賃金が50％超高い。一方日本では、AIツールが自分の業務を踏まえて導入されたと強く実感する従業員は3％（グローバル平均19％）、成長やキャリア転換への明確な道筋があると強く感じる従業員は7％（同21％）にとどまり、従業員の「置き去り」感が課題として浮かんだ。20カ国・地域の経営層3,000名と従業員3,000名への調査等に基づく。 AdverTimes版では、AI導入判断への参画実感が7%（グローバル20%）という内訳も報じられた。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000495.000019290.html",
+        "source": "アクセンチュア（PR Times）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "3M、AWSと戦略提携を拡大——AIワークスペース「AWS Quick」を従業員3万人に展開、AWSを戦略的エージェントAI基盤に",
+        "summary": "3MとAWSは12月3日、3MのAI変革を加速する戦略提携の拡大を発表した。AIワークスペース「AWS Quick」を3Mの従業員3万人に展開し、AWSを3Mの戦略的エージェントAIプロバイダーおよび基幹IT・SAPの優先クラウドに位置づける。3MはAmazon Bedrock上に全社AIプラットフォームも構築する。営業部門での先行利用では週あたり数時間の削減効果があったとしている。",
+        "url": "https://news.3m.com/2026-12-03-3M-expands-its-collaboration-with-AWS-to-scale-enterprise-AI",
+        "source": "3M／AWS",
+        "unconfirmed": false
+      }
+    ],
+    "生成AI・その他": [
+      {
+        "headline": "Notion、文字起こしと要約を行うAI議事録機能「Notion Notetaker」を発表",
+        "summary": "Notionは12月1日、会議や音声メモを文字起こしし、要点の要約や対応事項の抽出まで行うAI議事録機能「Notion Notetaker」（日本語名：Notion AI議事録）を発表した。デスクトップアプリがマイクとスピーカーの音声を直接拾うため録音ボットなしで記録でき、発言者の識別やカレンダー連携に対応し、蓄積した議事録はNotionにつないだAIエージェントからも参照できる。ビジネスプラン以上が対象で、日本語にも対応する。",
+        "url": "https://www.notion.com/ja/releases/2026-12-01",
+        "source": "Notion",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Google、Gemini 4 Neonを検索のAI Modeに展開——AI Pro／Ultra加入者がモデル選択可能に",
+        "summary": "Googleは12月4日、Gemini 4 NeonをGoogle検索のAI Modeで利用可能にし、Google AI ProとAI Ultraの加入者向けに全世界で展開を開始した。検索VPのRobby Stein氏によると、難しい多段階の質問に対して最新情報とWebへのリンク付きで直接的で明快な回答が得られる。AI Modeのデフォルトは引き続きGemini 4 Hydrogenで、NeonとCarbonは「+」ボタンのモデル選択から切り替えられる。",
+        "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
+        "source": "9to5Google（Google公式発表）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Hugging Face、OCI／Dockerイメージをモデルやデータセットと並べて管理できる「containers」を開始",
+        "summary": "Hugging Faceは12月4日、新機能「containers」を開始した。OCIおよびDockerイメージをモデル、データセット、Spacesのすぐ隣に置けるようになり、同じ組織権限、トークン、ストレージで管理でき、別のレジストリは不要になる。ストレージ基盤のXetと組み合わせることで、巨大な推論イメージへの小さな変更もチャンク単位で重複排除される。公式アカウントの発表投稿で確認した。",
+        "url": "https://x.com/huggingface/status/2128879369602867696/photo/1",
+        "source": "Hugging Face",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Google Labs、AIゲーム制作キャンバス「Pillowfort」を公開——Gemini 4で遊べる2D／3Dゲームを作成・共有、日本も対象",
+        "summary": "Google Labsは12月3日、AIで遊べる2D／3Dゲームを作れる実験的Webキャンバス「Pillowfort」を公開した。Gemini 4モデル群が下ごしらえのコードやアセット生成を担い、利用者はアイデアや自作スケッチからゲームを作り、プレイしながら画面への描き込みで修正指示もできる。ustwo studiosやplai等と制作したショーケース作品も公開された。対象は18歳以上で、米国・インド・日本など7か国で先行提供され、その他地域はウェイトリスト制。プレビュー期間は無料で、数か月以内にPlaygroundへの直接公開にも対応予定。",
+        "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+        "source": "TechCrunch（Google Labs発表）",
+        "unconfirmed": false
+      }
+    ]
+  },
+  "unconfirmed": [
+    {
+      "headline": "Outlook の会議招待から「Prepare with Copilot」が利用可能に(ロードマップ)",
+      "summary": "Outlook for Android/iOS/Mac の会議招待メール上部に Copilot 生成の会議ブリーフを表示し、受信トレイを離れずに会議準備ができる機能。M365ロードマップ項目(RM582703)として12月4日に掲載、GAは2027年1月予定。",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/roadmap?searchterms=582703",
+      "source": "Microsoft 365 ロードマップ",
+      "unconfirmed": true
+    },
+    {
+      "headline": "Gemini API、Gemini 4向け暗号化SSD暗黙キャッシュを導入——会話途中のシステム指示・ツール更新もプレビュー提供",
+      "summary": "Gemini APIのchangelogに2件の更新が載った。確認分ではInteractions APIにsystem_inputステップが追加され、プロンプトキャッシュを無効化せずに会話の途中でシステム指示やfunctionツールを更新できる機能が全Gemini 4モデル(v1beta)向けにプレビュー提供された（この機能自体は12月4日にブログでも発表済み）。あわせてGemini 4モデル向けに、退避された暗黙キャッシュのプレフィックスを暗号化した耐久ストレージ(SSD)に最大12時間保存しキャッシュヒット率を高める仕組みが導入されたとされるが、changelogは日付のみの記載で窓内かどうか判定保留のため未確認扱いとする。",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "source": "Gemini API changelog (Google AI Studio)",
+      "unconfirmed": true
+    }
+  ]
+}
