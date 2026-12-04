@@ -6,7 +6,7 @@
     "to": "2026-12-05T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 9,
+  "itemCount": 13,
   "items": [
     {
       "headline": "Anthropic、公式Terraformプロバイダをパブリックベータ公開——Claude Managed Agentsやワークスペースをコードで管理",
@@ -124,6 +124,58 @@
       "breaking": false,
       "collected_at": "2026-12-05T03:22:37+09:00",
       "queued_at": "2026-12-05T03:22:37+09:00"
+    },
+    {
+      "headline": "Z.ai「GLM-5.4」の独立評価が出そろう——Artificial Analysisの知能指数42（5.3の32から上昇）、幻覚率は39％→12％",
+      "summary": "モデル評価機関Artificial Analysisは12月4日、Z.aiの旗艦モデルGLM-5.4（画像・動画入力対応）の評価結果を公表した。同社のIntelligence Indexは42で、前世代GLM-5.3の32から10ポイント上昇した。AA-Omniscienceテストでの幻覚率は39％から12％へ低下した一方、回答の冗長さなど課題も指摘されている。モデル本体は11月23日に発表され、12月2日からAPI提供が始まっている。",
+      "url": "https://x.com/ArtificialAnlys/status/2128925339179221033/photo/1",
+      "source": "Artificial Analysis",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ArtificialAnlys/status/2128925339179221033/photo/1",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-05T05:14:46+09:00",
+      "queued_at": "2026-12-05T05:14:46+09:00"
+    },
+    {
+      "headline": "Anthropic、事前学習ロスの推移を初公開し「フロンティアの進展ペース」管理を提案——ロス単独の上限には3つの欠陥と指摘",
+      "summary": "Anthropicの共同創業者で最高科学責任者のJared Kaplanは12月4日、自社の事前学習ロス（パープレキシティ）の推移曲線を公表する研究記事を公開した。OpenAIのJakub Pachockiが11月に提案した「ロス等の共通指標でフロンティア開発のペースを管理する」枠組みに応じたもので、今年公開したClaudeモデルの大半は学習計算量1e26 FLOPs未満で訓練されたことも明かした。一方でロスは強化学習による能力向上を捉えられず、ごまかしやすく、RL偏重を招くとして、能力の総合指標や監視回避テスト、AIがAI研究を加速する度合いなど複数指標での管理を提案している。",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "source": "Anthropic",
+      "topic": "Claude",
+      "unconfirmed": false,
+      "x_url": "https://x.com/AnthropicAI/status/2128932614069444731/photo/1",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-05T05:14:46+09:00",
+      "queued_at": "2026-12-05T05:14:46+09:00"
+    },
+    {
+      "headline": "Google Labs、AIゲーム制作キャンバス「Pillowfort」を公開——Gemini 4で遊べる2D／3Dゲームを作成・共有、日本も対象",
+      "summary": "Google Labsは12月3日、AIで遊べる2D／3Dゲームを作れる実験的Webキャンバス「Pillowfort」を公開した。Gemini 4モデル群が下ごしらえのコードやアセット生成を担い、利用者はアイデアや自作スケッチからゲームを作り、プレイしながら画面への描き込みで修正指示もできる。ustwo studiosやplai等と制作したショーケース作品も公開された。対象は18歳以上で、米国・インド・日本など7か国で先行提供され、その他地域はウェイトリスト制。プレビュー期間は無料で、数か月以内にPlaygroundへの直接公開にも対応予定。",
+      "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+      "source": "TechCrunch（Google Labs発表）",
+      "topic": "生成AI・その他",
+      "unconfirmed": false,
+      "x_url": "https://x.com/iCleanAI/status/2128942659721142298",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-05T05:14:46+09:00",
+      "queued_at": "2026-12-05T05:14:46+09:00"
+    },
+    {
+      "headline": "Claude Codeデスクトップアプリに小改善が多数——CLAUDE.mdの下書き作成とアプリ内編集、メモリ・settings.json編集に対応",
+      "summary": "Anthropicの開発者向け公式アカウントClaudeDevsは12月4日、Claude Codeデスクトップアプリに最近加えた小改善の数々を公表した。目玉は、ClaudeがプロジェクトのCLAUDE.mdを下書きしてくれる機能で、アプリ内でそのまま編集できるほか、メモリやsettings.jsonもアプリ内で編集可能になった。有料プランでローカルフォルダ利用時に対応する。",
+      "url": "https://x.com/ClaudeDevs/status/2128934718662172914",
+      "source": "ClaudeDevs（Anthropic公式）",
+      "topic": "Claude",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ClaudeDevs/status/2128934718662172914",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-05T05:14:46+09:00",
+      "queued_at": "2026-12-05T05:14:46+09:00"
     }
   ]
 }
