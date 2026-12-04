@@ -6,7 +6,7 @@
     "to": "2026-12-05T08:00:00+09:00"
   },
   "source": "web-search",
-  "itemCount": 6,
+  "itemCount": 7,
   "items": [
     {
       "headline": "富士通、AIアーキテクチャ「Fujitsu Kozuchi PHOTON」を発表——TransformerのLLMを約10倍高速化、国産LLM「PHOTON 35B A3B」も開発",
@@ -63,6 +63,18 @@
       "breaking": false,
       "collected_at": "2026-12-05T03:22:37+09:00",
       "queued_at": "2026-12-05T03:22:37+09:00"
+    },
+    {
+      "headline": "Akkodis「Capability Curve」2026年版：生成AIを毎日使う従業員は66％に急増も、企業のAIガイダンス提供は78％から67％に低下",
+      "summary": "AdeccoグループのAkkodisは12月3日、世界の経営層2,000名（うちCTO 500名）と従業員40,500名を対象とした調査「The Capability Curve: Engineering the Adaptive Enterprise」を公表した。生成AIを毎日使う従業員は2025年の41％から66％に増え、70％がAIで自分の業務内容が変わったと答えた一方、生産性などの実感は弱まり、雇用主がAIのガイダンスや方針を示していると答えた割合は78％から67％に、実践的なAI研修は77％から67％に低下した。今後5年で最も重要な能力として適応力（adaptability）を挙げた従業員は46％だった。",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-03:newsml_ACN112015:0-enterprises-are-not-engineered-for-the-next-wave-of-ai-akkodis-report-finds/",
+      "source": "Akkodis（Adecco Group）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-05T07:21:43+09:00",
+      "queued_at": "2026-12-05T07:21:43+09:00"
     }
   ]
 }

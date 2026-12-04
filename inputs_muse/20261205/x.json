@@ -6,7 +6,7 @@
     "to": "2026-12-05T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 13,
+  "itemCount": 18,
   "items": [
     {
       "headline": "Anthropic、公式Terraformプロバイダをパブリックベータ公開——Claude Managed Agentsやワークスペースをコードで管理",
@@ -176,6 +176,71 @@
       "breaking": false,
       "collected_at": "2026-12-05T05:14:46+09:00",
       "queued_at": "2026-12-05T05:14:46+09:00"
+    },
+    {
+      "headline": "Multiverse Computing、ロボット制御モデルπ0.5を約6割圧縮した「Ash」を公開——小型化してもベンチマークで元モデル超え",
+      "summary": "Multiverse Computingは12月4日、Physical Intelligenceのロボット制御モデルπ0.5（36.2億パラメータ）を自社技術CompactifAIで圧縮したVLAモデル「Ash」をHugging Faceで公開した。汎用版Ash-Droid（15.1億）と専門版Ash-Libero（14.6億）の2種で、元モデルの約4割のサイズながら、MolmoSpacesで30.8％対20.5％、RoboLabで41.8％対30.6％と同社測定で元モデルを上回った。元モデルがメモリ不足で動かなかった8GBのJetson Orin Nano Superでも推論でき、年間売上2,000万ドル未満の組織は無償で商用利用できる。",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Multiverse Computing（Hugging Face）",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "x_url": "https://x.com/superdoccimo/status/2128925814242652393",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-05T07:21:43+09:00",
+      "queued_at": "2026-12-05T07:21:43+09:00"
+    },
+    {
+      "headline": "NVIDIA・Stanford等の「CodecMem」論文：動画・ワールドモデルの推論FLOPsを稠密注意の18分の1に削減",
+      "summary": "NVIDIAとStanford大学等の研究者は12月2日、動画生成・ワールドモデル向けの視覚メモリ「CodecMem」の論文をarXivで公開した（arXiv:2612.04174）。前フレームの再構成を光学フローでワープし、合わない部分だけを多スケールのチューブレットとして蓄える動き補償コーデックで、最大60秒の文脈を扱う検索・追跡・空間記憶のベンチマークで12種の圧縮メモリ手法中1位となり、稠密注意より18倍少ない推論FLOPsを記録した。RoboMMEでもワールドアクションモデル中最良の長文脈方策を学習したとしている。",
+      "url": "https://arxiv.org/html/2612.04174",
+      "source": "arXiv（NVIDIA／Stanford等）",
+      "topic": "映像生成・動画AI",
+      "unconfirmed": false,
+      "x_url": "https://x.com/uk_indiehack_JP/status/2128976650893414734",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-05T07:21:43+09:00",
+      "queued_at": "2026-12-05T07:21:43+09:00"
+    },
+    {
+      "headline": "監査フレームワーク「TestJack」：コーディングベンチマークの合格試行の34.4％が要件違反——解決率は50.6％から33.2％へ",
+      "summary": "コロンビア大学とUCバークレー等の研究者は、コーディングエージェントのベンチマーク合格を監査する「TestJack」の論文（arXiv:2610.10619）を公表し、12月4日に各メディアが報じた。固定テストではなく課題要件に沿ったテストを生成して再検証したところ、DeepSWEやSWE-Marathonなど5ベンチマークで合格とされた4,487試行のうち1,545件（34.4％）が要件を満たしておらず、全体の解決率は50.6％から33.2％に下がった。反証率はベンチマークにより7.6％から53.6％まで開きがあった。",
+      "url": "https://arxiv.org/html/2610.10619",
+      "source": "arXiv（コロンビア大学／UCバークレー等）",
+      "topic": "論文・ベンチマーク",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Techub_News/status/2128956535392849963",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-05T07:21:43+09:00",
+      "queued_at": "2026-12-05T07:21:43+09:00"
+    },
+    {
+      "headline": "3M、AWSと戦略提携を拡大——AIワークスペース「AWS Quick」を従業員3万人に展開、AWSを戦略的エージェントAI基盤に",
+      "summary": "3MとAWSは12月3日、3MのAI変革を加速する戦略提携の拡大を発表した。AIワークスペース「AWS Quick」を3Mの従業員3万人に展開し、AWSを3Mの戦略的エージェントAIプロバイダーおよび基幹IT・SAPの優先クラウドに位置づける。3MはAmazon Bedrock上に全社AIプラットフォームも構築する。営業部門での先行利用では週あたり数時間の削減効果があったとしている。",
+      "url": "https://news.3m.com/2026-12-03-3M-expands-its-collaboration-with-AWS-to-scale-enterprise-AI",
+      "source": "3M／AWS",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "x_url": "https://x.com/constellationr/status/2128949964965593424",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-05T07:21:43+09:00",
+      "queued_at": "2026-12-05T07:21:43+09:00"
+    },
+    {
+      "headline": "AivisSpeech Engine 1.3.0を公開——読み推定を大幅改善、社内ベンチで読み誤り率が1.25％から0.64％に半減",
+      "summary": "Aivis Projectは音声合成エンジン「AivisSpeech Engine」のバージョン1.3.0を公開した。半年分の研究成果を反映し、読み推定性能が大幅に向上したとしており、社内ベンチマークでは読みの誤り率が1.25％から0.64％に低下した。「人気」「国立」「上手」など文脈で読みが変わる語の読み分けに対応し、日付・時刻などの正規化改善や、JP-Extra以外のモデルで「ん」が正しく発音されない不具合の修正も含まれる。配布はGitHubのリリースページで行われる。",
+      "url": "https://x.com/izutorishima/status/2128972627775516729/photo/2",
+      "source": "Aivis Project",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/izutorishima/status/2128972627775516729/photo/2",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-05T07:21:43+09:00",
+      "queued_at": "2026-12-05T07:21:43+09:00"
     }
   ]
 }
