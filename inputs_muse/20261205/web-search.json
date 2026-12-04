@@ -1,0 +1,44 @@
+{
+  "date": "2026/12/05",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-04T08:00:00+09:00",
+    "to": "2026-12-05T08:00:00+09:00"
+  },
+  "source": "web-search",
+  "itemCount": 4,
+  "items": [
+    {
+      "headline": "富士通、AIアーキテクチャ「Fujitsu Kozuchi PHOTON」を発表——TransformerのLLMを約10倍高速化、国産LLM「PHOTON 35B A3B」も開発",
+      "summary": "富士通は12月4日、Transformerベースのオープンウェイトモデルを変換して推論スループットを約10倍に高めるAIアーキテクチャ「Fujitsu Kozuchi PHOTON」を発表し、同日から顧客との実証実験を開始した。あわせて同アーキテクチャでフルスクラッチ学習した350億パラメータの国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」を開発し、26種のベンチマーク幾何平均で56.5%とGemma 4 26B A4Bの37.6%を上回った（富士通測定）。",
+      "url": "https://global.fujitsu/ja-JP/pr/news/2026/12/04-02",
+      "source": "富士通",
+      "topic": "モデル",
+      "unconfirmed": false
+    },
+    {
+      "headline": "Alibaba、Qwen4初のオープンウェイトモデル「Qwen4-35B-A3B」を公開——35B・活性3B、ネイティブ1Mトークン文脈",
+      "summary": "AlibabaのQwenチームは12月4日、Qwen4シリーズ初のオープンウェイトモデル「Qwen4-35B-A3B」の重みをApache 2.0でHugging Faceに公開した。35Bパラメータ（活性約3B）のMoEでテキスト・画像・動画入力に対応し、ネイティブで1,048,576トークンの文脈長を持つ。約3倍サイズのQwen3.8-Flash-Nextと同等性能をうたう。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
+      "source": "ITmedia AI＋",
+      "topic": "モデル",
+      "unconfirmed": false
+    },
+    {
+      "headline": "OpenEuroLLM、初のオープンモデル「Prelude 9B」を公開——学習データ・コードまで全公開",
+      "summary": "EUの官民共同プロジェクトOpenEuroLLMは12月4日、初のオープンモデル「Prelude 9B」を発表した。9Bのデンス型ベースモデルで、重みだけでなく学習データ、学習設定、コード、評価結果までをApache License 2.0で公開している（Hugging Faceで提供）。指示チューニング済みモデルは今後公開予定。",
+      "url": "https://huggingface.co/openeurollm/prelude-base",
+      "source": "OpenEuroLLM",
+      "topic": "モデル",
+      "unconfirmed": false
+    },
+    {
+      "headline": "日本のhigurashi、オープンウェイト最大級の全二重音声会話モデル「Haru-122B-A10B-Preview」を公開",
+      "summary": "日本に拠点を置くAI開発企業higurashiは12月4日、全二重（同時送受信）音声会話モデル「Haru-122B-A10B-Preview」を公開した。Haru-4Bを122Bパラメータへスケールアップしたオープンウェイトモデルで、日本語を含む9言語に対応し、実際に話せるデモサイトも公開されている。",
+      "url": "https://gigazine.net/news/20261204-haru-122b-a10b-preview/",
+      "source": "GIGAZINE",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false
+    }
+  ]
+}
