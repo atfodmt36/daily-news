@@ -1,0 +1,410 @@
+{
+  "date": "2026/12/05",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-04T08:00:00+09:00",
+    "to": "2026-12-05T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 22,
+  "items": [
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Word・Excel の Copilot に共有プラグインレジストリを展開",
+      "summary": "共有プラグインレジストリが Word・Excel の Copilot に提供され、アプリを切り替えずにサポート対象プラグインを検出・利用可能に。ロールアウトは2026年11月〜12月初旬で、管理者は有効化済みプラグインとアクセス権の見直しが必要。",
+      "url": "https://mc.merill.net/message/MC1578590",
+      "source": "Microsoft 365 メッセージセンター(公開アーカイブ mc.merill.net)",
+      "published_at": "2026-12-04T09:42:37+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "word",
+        "excel",
+        "plugins",
+        "secondary"
+      ],
+      "collected_at": "2026-12-05T08:27:48+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Teams の Facilitator がタスクの質問に会議チャットでテキスト回答",
+      "summary": "Teams 会議の Facilitator(AIアシスタント)が、タスクに関する質問に会議チャット内でテキスト回答するようになる。タスクの作成・更新は引き続き会議ノートでの手動操作が必要。2026年12月初旬にロールアウト開始、12月中旬完了予定。",
+      "url": "https://mc.merill.net/message/MC1578587",
+      "source": "Microsoft 365 メッセージセンター(公開アーカイブ mc.merill.net)",
+      "published_at": "2026-12-04T09:40:17+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "microsoft-teams",
+        "facilitator",
+        "agent",
+        "secondary"
+      ],
+      "collected_at": "2026-12-05T08:27:48+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Outlook の会議招待から「Prepare with Copilot」が利用可能に(ロードマップ)",
+      "summary": "Outlook for Android/iOS/Mac の会議招待メール上部に Copilot 生成の会議ブリーフを表示し、受信トレイを離れずに会議準備ができる機能。M365ロードマップ項目(RM582703)として12月4日に掲載、GAは2027年1月予定。",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/roadmap?searchterms=582703",
+      "source": "Microsoft 365 ロードマップ",
+      "published_at": "2026-12-04T00:00:00+09:00",
+      "unconfirmed": true,
+      "status": "announced",
+      "tags": [
+        "outlook",
+        "roadmap",
+        "meeting-brief",
+        "mobile",
+        "date-only"
+      ],
+      "collected_at": "2026-12-05T08:27:48+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Inference hooks でアップロードファイルのチェックが可能に(ベータ)",
+      "summary": "Enterprise 組織向けに Inference hooks の「ファイルチェック」がベータ提供開始。組織の AI セキュリティサーバーが、claude.ai 上でメンバーがアップロードしたファイルを Claude が保存する前に許可/拒否できる。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "source": "Claude Platform リリースノート",
+      "published_at": "2026-12-04T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "enterprise",
+        "security",
+        "inference-hooks",
+        "file-upload",
+        "date-only"
+      ],
+      "collected_at": "2026-12-05T08:27:48+09:00"
+    },
+    {
+      "topic": "Claude Code",
+      "headline": "Claude Code v2.1.337：git URL からのプラグイン直接インストール、スキルのバックグラウンド実行",
+      "summary": "`/plugin install <git address>`(git@・https://・owner/repo 形式)でプラグインを直接インストール可能に。Desktop/cloud/Remote Control セッションでスキルのバックグラウンド実行に対応し、MCP サーバー詳細に built_in フィールドを追加。compaction 後のブランチ消失など多数のバグ修正を含む。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "source": "GitHub Releases (anthropics/claude-code)",
+      "published_at": "2026-12-05T04:25:32+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "plugins",
+        "mcp",
+        "skills",
+        "background-execution",
+        "bugfix"
+      ],
+      "collected_at": "2026-12-05T08:27:48+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI、カリフォルニア州の公務員向けに ChatGPT Enterprise アクセスを拡大",
+      "summary": "対象のカリフォルニア州および地方自治体は、ユーザーあたりの月額プラットフォーム料金なし・利用料50%オフで ChatGPT Enterprise を利用可能に。最低シート数や支出コミットメントはなく、12月10日に説明ウェビナーを予定。",
+      "url": "https://openai.com/index/expanding-ai-access-california-government/",
+      "source": "OpenAI News",
+      "published_at": "2026-12-05T01:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "chatgpt-enterprise",
+        "government",
+        "california",
+        "pricing"
+      ],
+      "collected_at": "2026-12-05T08:27:48+09:00"
+    },
+    {
+      "topic": "Codex",
+      "headline": "Codex CLI 0.174.0 リリース — クラウドチャットと Agent Command Center 統合",
+      "summary": "`codex --cloud` でのクラウドチャット起動と環境選択、ローカル/クラウドタスクを横断する Agent Command Center 統合、ファイル引用ハイライト付きの `/diff` レビュー、推論サマリー設定(Auto/Concise/Detailed/None)を追加。Vertex AI 向けサインインとレート制限を表示する `/status` も導入。",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "source": "GitHub Releases (openai/codex)",
+      "published_at": "2026-12-04T11:05:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "codex-cli",
+        "cloud",
+        "agent-command-center",
+        "release"
+      ],
+      "related_urls": [
+        "https://learn.chatgpt.com/docs/changelog"
+      ],
+      "collected_at": "2026-12-05T08:27:48+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Gemini API、会話の途中でシステム指示・ツールを更新できる機能をプレビュー提供",
+      "summary": "Interactions API に `system_input` ステップが追加され、プロンプトキャッシュを無効化せずに会話の途中でシステム指示や function ツールを更新可能に。全 Gemini 4 モデル(v1beta)対応で追加料金はなく、system_input トークンは標準入力レートで課金。現時点では function ツールの更新のみ対応(MCP サーバーツールは未対応)。",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "source": "Gemini API changelog (Google AI Studio)",
+      "published_at": "2026-12-04T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "gemini-api",
+        "interactions-api",
+        "system-instructions",
+        "prompt-cache",
+        "date-only"
+      ],
+      "related_urls": [
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+      ],
+      "collected_at": "2026-12-05T08:27:48+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Gemini 4 モデル向けに暗号化された耐久的(SSD)暗黙キャッシュを導入",
+      "summary": "Gemini 4 モデルで、退避された暗黙キャッシュのプレフィックスを暗号化した耐久ストレージに最大12時間(追加のストレージ料金なし)保存できるようになり、キャッシュヒット率が向上。ゼロデータ保持例外のプロジェクトは引き続きインメモリキャッシュを使用。changelog は日付のみ記載で、窓内かは判定保留。",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "source": "Gemini API changelog (Google AI Studio)",
+      "published_at": "2026-12-05T00:00:00+09:00",
+      "unconfirmed": true,
+      "status": "ga",
+      "tags": [
+        "gemini-api",
+        "caching",
+        "durable-cache",
+        "date-only",
+        "borderline"
+      ],
+      "collected_at": "2026-12-05T08:27:48+09:00"
+    },
+    {
+      "topic": "国産モデル",
+      "headline": "富士通、フルスクラッチ国産LLM「Kozuchi PHOTON 35B A3B」と推論10倍高速化アーキテクチャを発表",
+      "summary": "富士通は12月4日、Transformer系LLMの推論効率を約10倍(Laguna S 2.1で約11.4倍、Inkling 2 Smallで約9.3倍)に高めるAIアーキテクチャ「Fujitsu Kozuchi PHOTON」と、同アーキテクチャでフルスクラッチ学習した350億パラメータ(35B A3B)の国産LLMを発表。同モデルは26種のベンチマーク中21種で Google Gemma 4 26B を上回り幾何平均56.5%(Gemma 4 26Bは37.6%)を達成、同日より顧客との実証実験を開始。",
+      "url": "https://global.fujitsu/ja-JP/pr/news/2026/12/04-02",
+      "source": "富士通 プレスリリース",
+      "published_at": "2026-12-04T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "富士通",
+        "国産llm",
+        "kozuchi",
+        "photon",
+        "推論高速化",
+        "date-only"
+      ],
+      "related_urls": [
+        "https://ai.watch.impress.co.jp/docs/news/2162045.html"
+      ],
+      "collected_at": "2026-12-05T08:27:48+09:00"
+    },
+    {
+      "topic": "3Dモデル×AI",
+      "headline": "BLIP-3D、テキスト/画像/マルチビューから3Dを統一生成する完全オープンなレシピとデータを公開",
+      "summary": "視覚言語表現と密な視覚特徴を組み合わせ、text-to-3D・image-to-3D・multi-view-to-3D を単一フレームワークで扱う統一モデル。実物646K件・合成482K件のデータセットを公開し、人手評価で image-to-3D の60%・text-to-3D の67%で既存手法より選好されたと報告。",
+      "url": "https://arxiv.org/abs/2612.04855",
+      "source": "arXiv",
+      "published_at": "2026-12-04T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "text-to-3d",
+        "image-to-3d",
+        "dataset",
+        "arxiv",
+        "date-only",
+        "borderline"
+      ],
+      "collected_at": "2026-12-05T08:27:48+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "GAMMA、単眼動画から4Dガウシアンを単一フォワードパスで再構成するフィードフォワードモデル",
+      "summary": "シーンごとの最適化なしに単眼動画クリップを1回の順伝播で4D Gaussian Splatting へ再構成し、時刻・視点をまたぐリアルタイム新視点合成を実現。幾何・外観・動きを時間的に一貫して同時推定し、再構成品質と計算効率の両面で既存手法を上回ると報告。",
+      "url": "https://arxiv.org/abs/2612.04905",
+      "source": "arXiv",
+      "published_at": "2026-12-04T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "4dgs",
+        "feed-forward",
+        "novel-view-synthesis",
+        "arxiv",
+        "date-only",
+        "borderline"
+      ],
+      "collected_at": "2026-12-05T08:27:48+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "EGSplat、スパースビュー3DGSをマルチビュー証拠で安定化する最適化手法",
+      "summary": "視点が限られる場合の3DGS不安定性を「証拠割当問題」として扱い、可視性・視差・深度正規化を考慮した Angular Support Score で弱く支持される要素を制約。Tanks and Temples・DL3DV-10K・Mip-NeRF 360 の3ベンチマークで検証。",
+      "url": "https://arxiv.org/abs/2612.05541",
+      "source": "arXiv",
+      "published_at": "2026-12-04T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "sparse-view",
+        "optimization",
+        "arxiv",
+        "date-only",
+        "borderline"
+      ],
+      "collected_at": "2026-12-05T08:27:48+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "CR-GS SLAM、劣化シーン向けクラスタロバスト情報融合による RGB-D 3DGS SLAM",
+      "summary": "テクスチャ/幾何に乏しい環境でのトラッキング失敗に対し、画像タイル上のクラスタロバスト・サンドイッチ推定で情報行列を補正。OpenLORIS 廊下で GS-ICP SLAM 比最大69%の誤差削減、ノートPC GPUで27 FPS 動作と報告。",
+      "url": "https://arxiv.org/abs/2612.06255",
+      "source": "arXiv",
+      "published_at": "2026-12-04T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "slam",
+        "rgb-d",
+        "arxiv",
+        "date-only",
+        "borderline"
+      ],
+      "collected_at": "2026-12-05T08:27:48+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "テックタッチ、カスタマーサポート向けAIプラットフォームにナレッジ管理AI「AI Central Knowledge」を提供開始",
+      "summary": "テックタッチは顧客対応支援のAI製品群「AI Central」を拡張し、ナレッジ管理AIエージェント「AI Central Knowledge」を12月に提供開始。既存の「AI Central Voice」導入では第一生命が年間約1,600時間の削減を見込み、サントリーが年間約7.5万件の問い合わせを分析(各社条件下)。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000477.000048939.html",
+      "source": "PR TIMES(テックタッチ)",
+      "published_at": "2026-12-04T13:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "カスタマーサポート",
+        "aiエージェント",
+        "製品発表",
+        "named-case"
+      ],
+      "collected_at": "2026-12-05T08:27:48+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "アクセンチュア調査、日本で自分の業務にAI導入を強く実感する従業員は3%(グローバル19%)",
+      "summary": "アクセンチュアの「Future of Work トレンド2026」調査で、日本で自分の業務にAIツールが導入されていると強く感じる従業員は3%(グローバル平均19%)、AI導入判断への参画実感は7%(同20%)、AI下での明確なキャリア道筋を感じる割合は7%(同21%)にとどまった。",
+      "url": "https://www.advertimes.com/20261204/article566569/",
+      "source": "AdverTimes(宣伝会議)",
+      "published_at": "2026-12-04T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "調査",
+        "ai導入",
+        "従業員",
+        "primary-numbers",
+        "date-only"
+      ],
+      "collected_at": "2026-12-05T08:27:48+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "マーシュ・マーサー・ジャパン、総報酬サーベイ2026でAI職種は新卒相当から報酬が平均の108%と発表",
+      "summary": "国内1,963社(日系1,215・外資748)対象の「総報酬サーベイ2026」で、AI職種は新卒相当(P1)から報酬水準が平均の108%、主任クラスP3で119%とプレミアムが付き、データアナリティクス職種とともに他職種を上回った(2026年版・調査対象条件下)。",
+      "url": "https://enterprisezine.jp/news/detail/25660",
+      "source": "EnterpriseZine",
+      "published_at": "2026-12-04T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "報酬調査",
+        "ai人材",
+        "スキル",
+        "primary-numbers",
+        "date-only"
+      ],
+      "collected_at": "2026-12-05T08:27:48+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "LayerX、「Ai Workforce」で個人が育てたAIをチーム共有する「Shaping Agent」を発表",
+      "summary": "LayerX は企業向けAIエージェント基盤「Ai Workforce」に、業務文脈を会話で学習し個人ごとに最適化される「Shaping Agent」を発表。自社の事業デザイン・CS担当に先行展開し日常の資料作成で活用中(数値指標の開示はなし)。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000672.000036528.html",
+      "source": "PR TIMES(LayerX)",
+      "published_at": "2026-12-04T15:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "aiエージェント",
+        "全社ai",
+        "製品発表",
+        "named-case"
+      ],
+      "collected_at": "2026-12-05T08:27:48+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "荒木法律事務所、6法域対応の「グローバルAIガバナンス支援サービス」を2027年3月提供開始と発表",
+      "summary": "荒木法律事務所は日本・EU・米国・中国・韓国・台湾の6法域をカバーするAIガバナンス支援サービスを発表。初期導入(3カ月、ポリシー策定・パイロット)＋年次保守＋高リスクAI案件レビューで構成し、2027年3月提供開始予定(数値効果の報告はなし)。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000007.000094551.html",
+      "source": "PR TIMES(荒木法律事務所)",
+      "published_at": "2026-12-04T12:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "法務",
+        "aiガバナンス",
+        "サービス発表",
+        "named-case"
+      ],
+      "collected_at": "2026-12-05T08:27:48+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "BUSCA、AIが企業情報を自動補完し次の一手を提案する営業CRM「Amo Leads」提供開始を発表",
+      "summary": "BUSCA合同会社は、問い合わせ企業情報を約449万社のデータと照合してAIが自動補完し、AIエージェントが次アクションを提案する営業CRM「Amo Leads」を12月1日提供開始と発表。無料枠(リード100件)、有料は月2,980円から(公表料金)。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000031.000176229.html",
+      "source": "PR TIMES(BUSCA)",
+      "published_at": "2026-12-04T10:30:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "営業",
+        "crm",
+        "aiエージェント",
+        "製品発表"
+      ],
+      "collected_at": "2026-12-05T08:27:48+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "GitHub Copilot in VS Code 2026年11月リリースまとめを公開",
+      "summary": "VS Code 1.145〜1.148 の更新を集約。Browser Use(プレビュー)による Chrome/Edge 操作、エージェントセッションを受信トレイ風に管理する Inbox モード、独立チャットウィンドウ、リモート環境(SSH/WSL/Dev Container)でのプレビュー強化、サンドボックス・認証改善を含む。",
+      "url": "https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-05T05:53:47+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "vs-code",
+        "agent",
+        "browser-use",
+        "preview"
+      ],
+      "collected_at": "2026-12-05T08:27:48+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "Copilot 使用状況メトリクスAPIにユーザー別プルリクエスト活動を追加(GA)",
+      "summary": "メトリクスAPIのユーザー別1日/28日レポートに、作成・レビュー・マージしたPR数と、そのうち Copilot(クラウドエージェント/コードレビュー)が関与した件数が追加され一般提供。利用には Copilot 使用状況メトリクスポリシーの有効化が必要。",
+      "url": "https://github.blog/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-05T07:38:42+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "metrics-api",
+        "pull-requests",
+        "ga",
+        "enterprise"
+      ],
+      "collected_at": "2026-12-05T08:27:48+09:00"
+    }
+  ]
+}
