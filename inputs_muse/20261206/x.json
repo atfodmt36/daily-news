@@ -6,8 +6,34 @@
     "to": "2026-12-06T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 1,
+  "itemCount": 3,
   "items": [
+    {
+      "headline": "Microsoft、音声文字起こしモデル「MAI-Transcribe-2.5」を公開プレビュー開始——1時間の音声を6秒未満で処理、65言語対応で1時間あたり0.10ドル",
+      "summary": "Microsoftは12月3日、音声文字起こしモデルMAI-Transcribe-2.5のパブリックプレビュー開始を公式ブログで発表した。65言語に対応し、1時間の音声を6秒未満で文字起こしでき、前世代MAI-Transcribe-2の2倍の速度をうたう。多言語ベンチマークFLEURSでは64言語平均の単語誤り率4.5%で首位としている。価格は音声1時間あたり0.10ドルで、Azure Speech（Microsoft Foundry）のほかOpenRouterやVercelからも利用できる。話者分離や最大1万件のキーワードバイアスにも対応する。",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746",
+      "source": "Microsoft（公式ブログ）",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Tang11en/status/2129048937734807712",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-05T13:14:32+09:00",
+      "queued_at": "2026-12-05T13:14:32+09:00"
+    },
+    {
+      "headline": "Vercel、コーディング向け小型ステルスモデル「Tinsel Alpha」をAI Gatewayで無料公開",
+      "summary": "Vercelは公式変更履歴で、ステルスモデル「Tinsel Alpha」がAI Gateway上で無料公開されたと発表した（モデル名 stealth/tinsel-alpha）。繰り返しの多いコーディングのサブタスクやツール呼び出しに特化した小型モデルで、より大きな推論モデルが計画と複雑な作業を担い、Tinsel Alphaが焦点を絞った編集やチェックを受け持つ多モデル構成を想定する。文書の要約・抽出にも対応する。ステルス期間中は無料だが、Zero Data Retentionには対応しない。",
+      "url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
+      "source": "Vercel（公式変更履歴）",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "x_url": "https://x.com/vercel_dev/status/2129056611050070019",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-05T13:14:32+09:00",
+      "queued_at": "2026-12-05T13:14:32+09:00"
+    },
     {
       "headline": "YouTube、全面AI生成楽曲をサブスクリプション配当から除外——歌手の声を模したAI音声の検出ツールも提供開始",
       "summary": "YouTubeは12月4日、AIが音楽を変える中でのアーティスト保護策を公式ブログで発表した。全面AI生成の楽曲をサブスクリプション収益の配当対象から外す変更を順次展開し、ファンの支払いが人間のアーティストに届くようにする。あわせて、参加アーティストの歌声を模したAI生成コンテンツを自動で検出する歌声の類似性検出ツールの提供を開始し、一致が見つかればアーティスト側が削除申請か存続かを選べるようにした。レコメンドでも人間が作った高品質な楽曲を優先し、低品質なAI楽曲の拡散を抑えるとしている。",
