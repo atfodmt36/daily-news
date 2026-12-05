@@ -1,0 +1,24 @@
+{
+  "date": "2026/12/06",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-05T08:00:00+09:00",
+    "to": "2026-12-06T08:00:00+09:00"
+  },
+  "source": "web-search",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "OECD、経済見通し12月版のAI特集を公表——生成AIを使う成人は3分の2に達するも、仕事で毎日使う人は平均6％、生産性押し上げは年0.2〜0.6ポイントと試算",
+      "summary": "OECDは12月4日に経済見通し（Economic Outlook）2026年第2号を公表し、AIを特集章に据えた。Ipsos・Googleと共同実施した「Global Economic Survey on AI」（62カ国・約7万人）では、平均的なOECD国で成人の3分の2が生成AIを時々使う一方、仕事で毎日使う人は6％にとどまり、日常利用と業務への深い統合の間に大きな差があることが示された。大企業（250人以上）と小企業（50人未満）のAI導入率の差は2023年の23ポイントから2025年には35ポイントへ拡大。現状の技術と導入水準でも、AIは多要素生産性成長率を年0.2〜0.6ポイント押し上げる余地があると試算している。",
+      "url": "https://www.oecd.org/en/about/news/speech-statements/2026/12/launch-of-the-oecd-economic-outlook-remarks-by-oecd-secretary-general-mathias-cormann.html",
+      "source": "OECD",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-06T07:19:44+09:00",
+      "queued_at": "2026-12-06T07:19:44+09:00"
+    }
+  ]
+}
