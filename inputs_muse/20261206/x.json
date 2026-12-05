@@ -6,7 +6,7 @@
     "to": "2026-12-06T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 12,
+  "itemCount": 16,
   "items": [
     {
       "headline": "Microsoft、音声文字起こしモデル「MAI-Transcribe-2.5」を公開プレビュー開始——1時間の音声を6秒未満で処理、65言語対応で1時間あたり0.10ドル",
@@ -163,6 +163,58 @@
       "breaking": false,
       "collected_at": "2026-12-05T21:13:12+09:00",
       "queued_at": "2026-12-05T21:13:12+09:00"
+    },
+    {
+      "headline": "GUIグラウンディング効率ベンチマーク「ScreenSpot-Efficiency」公開——9,160タスクで38モデルを人間の専門家と速度比較、最高でもH-GATE 43.0対66.2",
+      "summary": "実画面の録画から作った9,160件のGUIグラウンディングタスクと、人間の専門家の完了時間を基準に精度と遅延を一体で測る指標H-GATEを提案する論文（arXiv:2611.41659、11月30日投稿・12月3日改訂）が公開された。14ファミリー38モデル・87構成を評価した結果、最良モデルでもH-GATE 43.0（精度42.2%）にとどまり、人間の専門家（66.2、同99.0%）との差は大きく、単純なタスクでは専門家に迫る一方、小さい対象・複雑な画面・応答時間が厳しいタスクでは大きく遅れる。思考時間を延ばす推論は精度を上げず効率を下げる場面も示された。",
+      "url": "https://arxiv.org/abs/2611.41659v2",
+      "source": "arXiv",
+      "topic": "論文・ベンチマーク",
+      "unconfirmed": false,
+      "x_url": "https://x.com/buntys2010/status/2129188588785164580",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-06T01:16:25+09:00",
+      "queued_at": "2026-12-06T01:16:25+09:00"
+    },
+    {
+      "headline": "Microsoft、自然言語でアプリを作る「Copilot Code」プレビューをWindows Insiderへ拡大——米国・カナダのM365 Premium／Pro契約者が対象",
+      "summary": "Microsoftは12月4日、Windows版Copilotアプリの「Copilot Code」プレビューをWindows Insiderへ拡大したと公式ブログで発表した。作りたいアプリやダッシュボードを平易な言葉で説明すると、PC上でライブプレビューを見ながらCopilotが構築し、コードもワンクリックで確認できる。対象は米国・カナダで個人MicrosoftアカウントにMicrosoft 365 PremiumまたはProを持つInsiderで、Copilotアプリ版157.0.4341.60以降が必要。商用顧客向けにはFrontierプログラムで展開中としている。",
+      "url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+      "source": "Microsoft（Windows Insider Blog）",
+      "topic": "Claude／Codex",
+      "unconfirmed": false,
+      "x_url": "https://x.com/haiderscorner/status/2129241637117444332",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-06T01:16:25+09:00",
+      "queued_at": "2026-12-06T01:16:25+09:00"
+    },
+    {
+      "headline": "xAI、開発者向けプログラム「Grok for Builders」を開始——参加者にUltraサブスクと新モデルへの早期アクセス",
+      "summary": "xAIは12月4日、開発者とオープンソースのメンテナーを対象とするプログラム「Grok for Builders」を発表した。参加が承認されると、月額200ドルのUltraサブスクリプションに加え、Grok BuildやAPI、Grok Botの利用権と新モデルへの早期アクセス、開発チームへのフィードバック経路が提供される。応募はgrok.com/buildersで受け付け、審査は随時行われる（RuntimeWire報道）。",
+      "url": "https://runtimewire.com/article/grok-for-builders-ultra-early-access-developers",
+      "source": "xAI（RuntimeWire報道）",
+      "topic": "エージェント",
+      "unconfirmed": false,
+      "x_url": "https://x.com/0xDrexo/status/2129190668870578668",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-06T01:16:25+09:00",
+      "queued_at": "2026-12-06T01:16:25+09:00"
+    },
+    {
+      "headline": "【未確認】正体不明の動画モデル「Black Falcon」がHiggsfield Arenaで首位——Alibabaの未発表「Wan 4.0」との見方",
+      "summary": "動画生成の対戦評価プラットフォームHiggsfield Arenaに「Black Falcon」と呼ばれる正体不明のモデルが登場し、ランキング首位に立ったと報じられた。一度に45秒の動画を作れるといった報告もあり、Alibabaの未発表モデル「Wan 4.0」のステルス評価ではないかとの見方が広がっているが、Alibabaは名称・仕様・公開時期のいずれも確認しておらず、現時点では噂の段階にとどまる（CryptoBriefing報道）。",
+      "url": "https://cryptobriefing.com/alibaba-wan-4-black-falcon-higgsfield-arena/",
+      "source": "CryptoBriefing",
+      "topic": "映像生成・動画AI",
+      "unconfirmed": true,
+      "x_url": "https://x.com/leesanghoon7777/status/2129216601610428420",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-06T01:16:25+09:00",
+      "queued_at": "2026-12-06T01:16:25+09:00"
     }
   ]
 }
