@@ -6,7 +6,7 @@
     "to": "2026-12-06T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 10,
+  "itemCount": 12,
   "items": [
     {
       "headline": "Microsoft、音声文字起こしモデル「MAI-Transcribe-2.5」を公開プレビュー開始——1時間の音声を6秒未満で処理、65言語対応で1時間あたり0.10ドル",
@@ -137,6 +137,32 @@
       "breaking": false,
       "collected_at": "2026-12-05T19:23:37+09:00",
       "queued_at": "2026-12-05T19:23:37+09:00"
+    },
+    {
+      "headline": "OpenBMB、オンデバイス向けオープンウェイトモデル「MiniCPM5-15B-A2.5B」を公開——15B総パラメータで活性化は2.5B",
+      "summary": "OpenBMB（清華大学NLPグループとModelBest）は、総パラメータ15B・活性化2.5BのスパースMoE推論モデル「MiniCPM5-15B-A2.5B」のウェイトをApache 2.0で公開した（Hugging Face、公式ドキュメントは12月3日に整備）。文脈長は524Kトークンで、Base／中間学習／SFTの各チェックポイントに加えGGUF・MLX・GPTQ版も用意され、スマートフォン上でのエージェント実行を狙う。Artificial AnalysisのIntelligence Indexでは11を記録し、活性化4B未満のオープンウェイトモデルで最高とされた。",
+      "url": "https://alphasignal.ai/news/openbmb-s-minicpm5-tops-all-open-models-running-under-4b-active-parameters?utm_source=rss&utm_medium=feed",
+      "source": "OpenBMB（AlphaSignal報道）",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "x_url": "https://x.com/francoboca/status/2129166762541551988",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-05T21:13:12+09:00",
+      "queued_at": "2026-12-05T21:13:12+09:00"
+    },
+    {
+      "headline": "Anthropic、インドに初の応用AIラボを2027年初頭に開設へ——政府機関や非営利と公共分野で協働",
+      "summary": "Anthropicは12月3日、インドに同社初の専任の応用フロンティアAIラボを設け、2027年初頭の稼働を目指すと発表した。ベンガルールとデリーを拠点に現地エンジニアの小規模チームを置き、政府機関・研究機関・非営利団体と協働して、行政サービス、医療、農業、教育、サイバー防衛などの公共課題に既存モデルを適用する。発表はCuéllar最高国際渉外責任者のインド訪問に合わせたもので、NeGDやCERT-Inとの既存協働の延長と位置づけられている。",
+      "url": "https://www.thehindubusinessline.com/news/anthropic-to-start-applied-frontier-ai-lab-in-india-to-be-operational-in-early-2027/article71772792.ece",
+      "source": "Anthropic（The Hindu BusinessLine報道）",
+      "topic": "Claude",
+      "unconfirmed": false,
+      "x_url": "https://x.com/NtokozoAI/status/2129182571703435639",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-05T21:13:12+09:00",
+      "queued_at": "2026-12-05T21:13:12+09:00"
     }
   ]
 }
