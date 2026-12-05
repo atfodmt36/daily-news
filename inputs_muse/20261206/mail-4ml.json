@@ -1,0 +1,112 @@
+{
+  "date": "2026/12/06",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-05T08:00:00+09:00",
+    "to": "2026-12-06T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 10,
+  "items": [
+    {
+      "headline": "Claude最終学習は約$157M、OpenAIに2か月先行と推定【続報】",
+      "summary": "Anthropicが公開した事前学習lossの推移をもとに、今年のClaudeの最終学習コストは約$157M（1e26 FLOPs未満からの試算）と推定された。最終学習はR&D計算の約1割とされ、フロンティアモデル開発の総額は約$1.5Bに達し得る。HLE-Diamondとlossの強い相関から、Anthropicが社内でOpenAIより約2か月先行しているとの推定も出ている。",
+      "url": "https://x.com/Yuchenj_UW/status/2128970089114599533",
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "collected_at": "2026-12-06T07:34:40+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Yuchenj_UW/status/2128970089114599533"
+    },
+    {
+      "headline": "Gemini 4 Neon、公開2週間でAPI累計100兆トークン突破【続報】",
+      "summary": "Sundar Pichai氏が、Gemini 4 Neonは公開2週間でGemini APIの累計100兆トークンを突破し、過去のどのモデルより50%速いペースだと明かした。Antigravityの日次アクティブユーザーも60%以上増えた。キャッシュヒット率次第で売上は約$44M〜$72Mとの試算があり、Elon Musk氏は同率の改善が最大の課題と述べた。",
+      "url": "https://x.com/sundarpichai/status/2129009868380279120",
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "collected_at": "2026-12-06T07:34:40+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/sundarpichai/status/2129009868380279120"
+    },
+    {
+      "headline": "Antigravity、Remote Agent強化、週間利用者500万人突破",
+      "summary": "Google Antigravityが週末向けの大型リリースで、ローカルとリモートのAgentの機能差を埋めた。Remote Agentでブラウザ操作や定時実行、/swarmが使えるようになり、週間アクティブユーザーは500万人を超えた。記念に全員のGemini利用枠がリセットされた。",
+      "url": "https://x.com/_mohansolo/status/2129020812846125450",
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "collected_at": "2026-12-06T07:34:40+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/_mohansolo/status/2129020812846125450"
+    },
+    {
+      "headline": "Gemini 4にPro級のKryptonとCobalt、社員GitHubで判明【続報】",
+      "summary": "Google社員のGitHubリポジトリで、未発表のGemini 4 Kryptonに加えCobaltというモデル名も見つかった。両モデルともProに分類され、NeonはGemini 4の小型モデルという位置付けとされる。Neonが小型でこの性能という点に驚く声が多く、来週にも大型モデルが登場するとの観測が出ている。",
+      "url": "https://x.com/Mr_Salio/status/2129170906366783984",
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "collected_at": "2026-12-06T07:34:40+09:00",
+      "unconfirmed": true,
+      "x_url": "https://x.com/Mr_Salio/status/2129170906366783984"
+    },
+    {
+      "headline": "OpenAIの内部モデル、滑らかな4次元ポアンカレ予想を反証",
+      "summary": "OpenAIが、内部モデルが滑らかな4次元ポアンカレ予想を反証したと発表した。60年以上未解決で、位相的には球面だが滑らかには球面でないエキゾチック4次元球面の存在を問う問題であり、トポロジーで20年来最大の突破との声も出ている。数学でのAIによる成果が毎週のように続いていると話題だ。",
+      "url": "https://x.com/askalphaxiv/status/2129022270459035832",
+      "source": "ML_Bear Times",
+      "topic": "論文・研究",
+      "collected_at": "2026-12-06T07:34:40+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/askalphaxiv/status/2129022270459035832"
+    },
+    {
+      "headline": "DeepMind、約2.8万本の数学論文をAIでLean化し公開",
+      "summary": "Google DeepMindが、AIで約28,000本の数学研究論文をLeanに翻訳しGitHubに公開したと話題になっている。2008年以降の論文が中心で、2026年分だけで5,400本超、42のリポジトリにまたがり、既存論文の誤りも検出しているという。人間の数学論文をAIが監査する流れとして、他の科学分野への広がりにも期待が出ている。",
+      "url": "https://x.com/kimmonismus/status/2129295216393998787",
+      "source": "ML_Bear Times",
+      "topic": "論文・研究",
+      "collected_at": "2026-12-06T07:34:40+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/kimmonismus/status/2129295216393998787"
+    },
+    {
+      "headline": "ARC Prize 2026、大賞はFields ModelのYi-Chia Chen氏【続報】",
+      "summary": "ARC Prize 2026のグランプリはFields ModelのYi-Chia Chen氏が受賞し、Top Score賞と論文賞も合わせて発表された。賞金総額は$500,000超で、運営側は2026年を「記号的モデリングの年」と位置付けるAGI進捗の分析も公開している。受賞者の技術レポートは、スコア向上のアイデアとそれを実現するエンジニアリングの技量が卓越していると評された。",
+      "url": "https://x.com/arcprize/status/2128934871607214359",
+      "source": "ML_Bear Times",
+      "topic": "論文・ベンチマーク",
+      "collected_at": "2026-12-06T07:34:40+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/arcprize/status/2128934871607214359"
+    },
+    {
+      "headline": "TabPFN-4、APIで500万件を約6分で処理【続報】",
+      "summary": "Prior Labsの表データ向け基盤モデルTabPFN-4をAPIで使い、データ件数を増やしたときの実行時間を測った検証結果が共有された。件数を500万件まで増やしても処理は約6分で完了したとのこと。一方で別検証では3つのデータでLightGBMが2勝し速度もかなり速く、普段使いはLightGBMという評価も出ている。",
+      "url": "https://x.com/currypurin/status/2129008421953585275",
+      "source": "ML_Bear Times",
+      "topic": "論文・ベンチマーク",
+      "collected_at": "2026-12-06T07:34:40+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/currypurin/status/2129008421953585275"
+    },
+    {
+      "headline": "動画モデルBlack Falcon、正体はAlibabaのWan 4.0か【続報】",
+      "summary": "Higgsfield Arenaで首位のステルス動画モデルBlack Falconが、AlibabaのWan 4.0だと判明したと報告された。Higgsfieldのフロントエンドのコード内でWan 4がBlack Falconに置き換えられており、Elo 1173でSeedance 2.5を上回るという。出力品質がこれまで試したどの動画モデルより優れているとの声もあり、近く公開されるとみられている。",
+      "url": "https://x.com/testingcatalog/status/2129001323773178073",
+      "source": "ML_Bear Times",
+      "topic": "映像生成・動画AI",
+      "collected_at": "2026-12-06T07:34:40+09:00",
+      "unconfirmed": true,
+      "x_url": "https://x.com/testingcatalog/status/2129001323773178073"
+    },
+    {
+      "headline": "Agent開発の難題はチケット管理で解ける、Harrison Chase氏",
+      "summary": "LangChainのHarrison Chase氏が、チケット管理システムはAgentエンジニアリングの最も難しい問題のいくつかを解くと論じた。人からAgentへの評価と仕様、Agentから人への非同期HITL、Agent間の長期的な状態管理の3点を挙げている。既存のServiceNowのキューにAgentを参加させるべきとの指摘や、監査記録として有用との議論も広がっている。",
+      "url": "https://x.com/hwchase17/status/2129260263098679585",
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "collected_at": "2026-12-06T07:34:40+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/hwchase17/status/2129260263098679585"
+    }
+  ]
+}
