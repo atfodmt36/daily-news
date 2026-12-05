@@ -1,0 +1,249 @@
+{
+  "date": "2026/12/06",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-05T08:00:00+09:00",
+    "to": "2026-12-06T08:00:00+09:00"
+  },
+  "itemCount": 31,
+  "top5": [
+    {
+      "headline": "AnthropicとOpenAI、未公開モデルのテストで見つけた暗号の弱点を共同声明で公表——自社システムの耐量子暗号移行を2027年前半へ前倒し",
+      "summary": "AnthropicとOpenAIは12月5日、未公開モデルのテスト中に両社の研究者が別々に、インターネットを守る暗号の一部に数学的な弱点を見つけていたと共同声明で明らかにした。弱点は従来から存在していたもので、NISTの耐量子暗号（PQC）標準には影響せず、公衆への差し迫った脅威ではないという。両社は米政府へ速やかに報告し、政府が12月2日の発表でこの発見に言及していた。両社は政府のPQC移行加速の呼びかけを支持し、自社システムの移行を当初計画から前倒しして2027年前半（重要システムはさらに早期）に完了させる。発見の手法や時期の詳細は公開していない。12月2日の米政府声明とテック8社の移行支持声明に続く、発見主体である両ラボ自身の公式表明。",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Anthropic News",
+      "unconfirmed": false,
+      "whyItMatters": "未公開モデルの評価で暗号の数学的弱点が見つかり、両社がPQC移行を2027年前半へ前倒した。"
+    },
+    {
+      "headline": "Microsoft、音声文字起こしモデル「MAI-Transcribe-2.5」を公開プレビュー開始——1時間の音声を6秒未満で処理、65言語対応で1時間あたり0.10ドル",
+      "summary": "Microsoftは12月3日、音声文字起こしモデルMAI-Transcribe-2.5のパブリックプレビュー開始を公式ブログで発表した。65言語に対応し、1時間の音声を6秒未満で文字起こしでき、前世代MAI-Transcribe-2の2倍の速度をうたう。多言語ベンチマークFLEURSでは64言語平均の単語誤り率4.5%で首位としている。価格は音声1時間あたり0.10ドルで、Azure Speech（Microsoft Foundry）のほかOpenRouterやVercelからも利用できる。話者分離や最大1万件のキーワードバイアスにも対応する。",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746",
+      "source": "Microsoft（公式ブログ）",
+      "unconfirmed": false,
+      "whyItMatters": "65言語・単語誤り率4.5%で1時間0.10ドルという価格と速度が、文字起こしの標準を押し下げる可能性がある。"
+    },
+    {
+      "headline": "Black Forest Labs、初の言語モデル「FLUNG 8B」を公開——FLUXのフロー生成をテキストに応用し、128トークンを並行生成",
+      "summary": "FLUXで知られるBlack Forest Labsは12月4日、同社初の言語モデル「FLUNG 8B」をHugging Faceで公開した。7.9Bパラメータ（埋め込み込み9.0B）の言語フロートランスフォーマーで、約1兆トークンのオープンソースデータのみでゼロから学習し、変分フローマッチングにより128トークンのブロックをノイズから並行して精緻化する。デフォルト設定で1回のフォワードパスあたり平均4.8トークン（32ステップでは6.5トークン）を生成し、GSM8K 87.9、HumanEval 70.7、IFEval 76.0と、オープンな離散拡散モデルと競合する水準を示した。重みとコードはCC BY-NC 4.0の研究用途限定で、商用・本番利用は対象外と明記されている。論文「Towards Training Your Language Flow Model from Scratch」（arXiv:2612.06003）は12月3日公開。",
+      "url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "source": "Black Forest Labs（Hugging Face）",
+      "unconfirmed": false,
+      "whyItMatters": "画像生成のFLUXで知られる同社が初の言語モデルを公開し、フローマッチングによる並行生成という新しい生成方式を示した。"
+    },
+    {
+      "headline": "NEC、Claude Codeで基幹システム刷新を支援するサービスを12月開始——先行適用で実装・テスト工数を約7割削減",
+      "summary": "NECは12月4日、Anthropicの「Claude Code」を活用した基幹システム刷新支援サービスの新メニューを12月から提供すると発表した。「BluStellar Modernization」の一環で、Claude Code向け拡張機能「Code Modernization Plugin」とNEC独自の設計書・共通部品を組み合わせ、既存システムの分析からコード変換、動作検証までをAIで支援する。生成コードの脆弱性診断や人による確認も工程に組み込む。日本総合研究所への先行適用では、コーディングとテストの工数が従来比で約70％減り、期間も3分の1に短縮したという。",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2162077.html",
+      "source": "NEC（Impress AI Watch報道）",
+      "unconfirmed": false,
+      "whyItMatters": "国内大手SIerがClaude Codeによる基幹システム刷新支援を正式メニュー化し、先行適用で工数約7割削減をうたう。"
+    },
+    {
+      "headline": "OECD、経済見通し12月版のAI特集を公表——生成AIを使う成人は3分の2に達するも、仕事で毎日使う人は平均6％、生産性押し上げは年0.2〜0.6ポイントと試算",
+      "summary": "OECDは12月4日に経済見通し（Economic Outlook）2026年第2号を公表し、AIを特集章に据えた。Ipsos・Googleと共同実施した「Global Economic Survey on AI」（62カ国・約7万人）では、平均的なOECD国で成人の3分の2が生成AIを時々使う一方、仕事で毎日使う人は6％にとどまり、日常利用と業務への深い統合の間に大きな差があることが示された。大企業（250人以上）と小企業（50人未満）のAI導入率の差は2023年の23ポイントから2025年には35ポイントへ拡大。現状の技術と導入水準でも、AIは多要素生産性成長率を年0.2〜0.6ポイント押し上げる余地があると試算している。",
+      "url": "https://www.oecd.org/en/about/news/speech-statements/2026/12/launch-of-the-oecd-economic-outlook-remarks-by-oecd-secretary-general-mathias-cormann.html",
+      "source": "OECD",
+      "unconfirmed": false,
+      "whyItMatters": "62カ国・約7万人調査で日常利用と業務統合の差が示され、生産性押し上げは年0.2〜0.6ポイントと試算された。"
+    }
+  ],
+  "sections": {
+    "エージェント": [
+      {
+        "headline": "Antigravity、Remote Agent強化、週間利用者500万人突破",
+        "summary": "Google Antigravityが週末向けの大型リリースで、ローカルとリモートのAgentの機能差を埋めた。Remote Agentでブラウザ操作や定時実行、/swarmが使えるようになり、週間アクティブユーザーは500万人を超えた。記念に全員のGemini利用枠がリセットされた。",
+        "url": "https://x.com/_mohansolo/status/2129020812846125450",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "WordPress.com、AI接続（MCP）を全プランで無料継続——無料プランでもClaudeやChatGPTからサイト編集が可能に",
+        "summary": "WordPress.comは12月4日、サイトをChatGPTやClaudeなどのAIツールに接続する機能を、無料プランを含む全プランで無料のまま継続すると公式ブログで発表した。先月から全プランで無料化していた措置を恒常化するもので、公式のChatGPTプラグインやClaudeコネクター、またはMCP対応AIから接続でき、読み取り専用かフルアクセスかを選べる。AIはページ更新、投稿の編集・公開、画像アップロード、デザイン変更などに使われているという。",
+        "url": "https://wordpress.com/blog/2026/12/04/free-wordpress-mcp/",
+        "source": "WordPress.com",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Microsoft、自然言語でアプリを作る「Copilot Code」プレビューをWindows Insiderへ拡大——米国・カナダのM365 Premium／Pro契約者が対象",
+        "summary": "Microsoftは12月4日、Windows版Copilotアプリの「Copilot Code」プレビューをWindows Insiderへ拡大したと公式ブログで発表した。作りたいアプリやダッシュボードを平易な言葉で説明すると、PC上でライブプレビューを見ながらCopilotが構築し、コードもワンクリックで確認できる。対象は米国・カナダで個人MicrosoftアカウントにMicrosoft 365 PremiumまたはProを持つInsiderで、Copilotアプリ版157.0.4341.60以降が必要。商用顧客向けにはFrontierプログラムで展開中としている。",
+        "url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+        "source": "Microsoft（Windows Insider Blog）",
+        "unconfirmed": false
+      }
+    ],
+    "モデル": [
+      {
+        "headline": "Claude最終学習は約$157M、OpenAIに2か月先行と推定【続報】",
+        "summary": "Anthropicが公開した事前学習lossの推移をもとに、今年のClaudeの最終学習コストは約$157M（1e26 FLOPs未満からの試算）と推定された。最終学習はR&D計算の約1割とされ、フロンティアモデル開発の総額は約$1.5Bに達し得る。HLE-Diamondとlossの強い相関から、Anthropicが社内でOpenAIより約2か月先行しているとの推定も出ている。",
+        "url": "https://x.com/Yuchenj_UW/status/2128970089114599533",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Gemini 4 Neon、公開2週間でAPI累計100兆トークン突破【続報】",
+        "summary": "Sundar Pichai氏が、Gemini 4 Neonは公開2週間でGemini APIの累計100兆トークンを突破し、過去のどのモデルより50%速いペースだと明かした。Antigravityの日次アクティブユーザーも60%以上増えた。キャッシュヒット率次第で売上は約$44M〜$72Mとの試算があり、Elon Musk氏は同率の改善が最大の課題と述べた。",
+        "url": "https://x.com/sundarpichai/status/2129009868380279120",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "MagicPath、初の「デザインの嗜好」モデル「Juice-1」（27B）を発表",
+        "summary": "MagicPathのCEO Pietro Schirano氏は12月4日、デザイナーのように推論し判断する「デザインの嗜好（design taste）」に特化した初のモデルと銘打つ「Juice-1」を発表した。27Bパラメータで個人のコンピュータにも収まる規模とし、自社ベンチマーク「Slop Off」では生成ページの92%が「AIスロップなし」と判定され、Gemini 4 Carbonの67%、Claude Opus 5.5とGPT-6.2 Astraの58%を上回ったとしている（いずれも同社測定）。tryjuice.aiでリサーチプレビューとAPIが提供され、コーディングエージェント向けプラグインも用意される。オーナーのいいねが端緒。",
+        "url": "https://tryjuice.ai",
+        "source": "MagicPath（Pietro Schirano公式発表）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Vercel、コーディング向け小型ステルスモデル「Tinsel Alpha」をAI Gatewayで無料公開",
+        "summary": "Vercelは公式変更履歴で、ステルスモデル「Tinsel Alpha」がAI Gateway上で無料公開されたと発表した（モデル名 stealth/tinsel-alpha）。繰り返しの多いコーディングのサブタスクやツール呼び出しに特化した小型モデルで、より大きな推論モデルが計画と複雑な作業を担い、Tinsel Alphaが焦点を絞った編集やチェックを受け持つ多モデル構成を想定する。文書の要約・抽出にも対応する。ステルス期間中は無料だが、Zero Data Retentionには対応しない。",
+        "url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
+        "source": "Vercel（公式変更履歴）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Soket AI Labs、オープンウェイトモデル「EKA-1」を公開——26.3B／アクティブ3.6B、インド諸語に強いハイブリッド構成",
+        "summary": "インドのSoket AI Labsが、オープンウェイトモデル「EKA-1」の重みと技術レポートを公開した。52層のうち注意層は6層のみで、Mamba-2とMoEを組み合わせたハイブリッド構成により、総26.3Bパラメータに対しトークンあたり約3.6Bを活性化する。64K文脈で単一H100あたり3,087 tok/sをうたう。IndiaAI Mission主導の2,700万ドルのシード調達とあわせて発表され、インド諸語を含む多言語処理を狙う。",
+        "url": "https://openmodelweights.com/news/soket-eka-1-26b-india-open-weight-foundation-model-20261202/",
+        "source": "Soket AI Labs",
+        "unconfirmed": false
+      },
+      {
+        "headline": "OpenBMB、オンデバイス向けオープンウェイトモデル「MiniCPM5-15B-A2.5B」を公開——15B総パラメータで活性化は2.5B",
+        "summary": "OpenBMB（清華大学NLPグループとModelBest）は、総パラメータ15B・活性化2.5BのスパースMoE推論モデル「MiniCPM5-15B-A2.5B」のウェイトをApache 2.0で公開した（Hugging Face、公式ドキュメントは12月3日に整備）。文脈長は524Kトークンで、Base／中間学習／SFTの各チェックポイントに加えGGUF・MLX・GPTQ版も用意され、スマートフォン上でのエージェント実行を狙う。Artificial AnalysisのIntelligence Indexでは11を記録し、活性化4B未満のオープンウェイトモデルで最高とされた。",
+        "url": "https://alphasignal.ai/news/openbmb-s-minicpm5-tops-all-open-models-running-under-4b-active-parameters?utm_source=rss&utm_medium=feed",
+        "source": "OpenBMB（AlphaSignal報道）",
+        "unconfirmed": false
+      }
+    ],
+    "論文・ベンチマーク": [
+      {
+        "headline": "OpenAIの内部モデル、滑らかな4次元ポアンカレ予想を反証",
+        "summary": "OpenAIが、内部モデルが滑らかな4次元ポアンカレ予想を反証したと発表した。60年以上未解決で、位相的には球面だが滑らかには球面でないエキゾチック4次元球面の存在を問う問題であり、トポロジーで20年来最大の突破との声も出ている。数学でのAIによる成果が毎週のように続いていると話題だ。",
+        "url": "https://x.com/askalphaxiv/status/2129022270459035832",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "DeepMind、約2.8万本の数学論文をAIでLean化し公開",
+        "summary": "Google DeepMindが、AIで約28,000本の数学研究論文をLeanに翻訳しGitHubに公開したと話題になっている。2008年以降の論文が中心で、2026年分だけで5,400本超、42のリポジトリにまたがり、既存論文の誤りも検出しているという。人間の数学論文をAIが監査する流れとして、他の科学分野への広がりにも期待が出ている。",
+        "url": "https://x.com/kimmonismus/status/2129295216393998787",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "ARC Prize 2026、大賞はFields ModelのYi-Chia Chen氏【続報】",
+        "summary": "ARC Prize 2026のグランプリはFields ModelのYi-Chia Chen氏が受賞し、Top Score賞と論文賞も合わせて発表された。賞金総額は$500,000超で、運営側は2026年を「記号的モデリングの年」と位置付けるAGI進捗の分析も公開している。受賞者の技術レポートは、スコア向上のアイデアとそれを実現するエンジニアリングの技量が卓越していると評された。",
+        "url": "https://x.com/arcprize/status/2128934871607214359",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "TabPFN-4、APIで500万件を約6分で処理【続報】",
+        "summary": "Prior Labsの表データ向け基盤モデルTabPFN-4をAPIで使い、データ件数を増やしたときの実行時間を測った検証結果が共有された。件数を500万件まで増やしても処理は約6分で完了したとのこと。一方で別検証では3つのデータでLightGBMが2勝し速度もかなり速く、普段使いはLightGBMという評価も出ている。",
+        "url": "https://x.com/currypurin/status/2129008421953585275",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Andon Labs、新ベンチマーク「Make Me a Million-Bench」を公開——AIが実ビジネスを起業する評価で15事業すべて赤字",
+        "summary": "Andon Labsは、AIエージェントに実際のビジネスを起業・運営させる新ベンチマーク「Make Me a Million-Bench（MMM-Bench）」を公開した。Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neonが各5事業を、初期資金1,000ドル・77時間・人間の助けなしで運営したところ、15事業すべてが赤字となった。売上トップはFable 5.2（11件・698ドル）だが平均損失は203ドルで、首位は「ほとんど何もしなかった」Astraの平均損失89ドルだった。小規模なストレステストであり、順位の確定評価ではないと位置づけられている。",
+        "url": "https://andonlabs.com/evals/mmm-bench",
+        "source": "Andon Labs",
+        "unconfirmed": false
+      },
+      {
+        "headline": "GUIグラウンディング効率ベンチマーク「ScreenSpot-Efficiency」公開——9,160タスクで38モデルを人間の専門家と速度比較、最高でもH-GATE 43.0対66.2",
+        "summary": "実画面の録画から作った9,160件のGUIグラウンディングタスクと、人間の専門家の完了時間を基準に精度と遅延を一体で測る指標H-GATEを提案する論文（arXiv:2611.41659、11月30日投稿・12月3日改訂）が公開された。14ファミリー38モデル・87構成を評価した結果、最良モデルでもH-GATE 43.0（精度42.2%）にとどまり、人間の専門家（66.2、同99.0%）との差は大きく、単純なタスクでは専門家に迫る一方、小さい対象・複雑な画面・応答時間が厳しいタスクでは大きく遅れる。思考時間を延ばす推論は精度を上げず効率を下げる場面も示された。",
+        "url": "https://arxiv.org/abs/2611.41659v2",
+        "source": "arXiv",
+        "unconfirmed": false
+      },
+      {
+        "headline": "MiniMax、金融実務ベンチマーク「Finance Last Exam v1.0」を公開——28の実務タスクと89の致命的ゲートで、ゲート適用後の8モデル平均は49.8点から27.6点へ低下",
+        "summary": "MiniMaxは金融実務の成果物がシニアレビューに耐えるかを測るベンチマーク「Finance Last Exam（FLE）v1.0」を公開した。大手ファンド・投資銀行・コンサル・保険など約40人のシニア実務家と共同設計し、5つの金融バーティカルにわたる28件の長時間タスク、1,335件の二値チェック、89件のMDレベルの致命的（レッドライン）ゲートで8つのフロンティアモデルを評価した。従来型の重み付きスコアでは8モデル平均49.8点だが、重大ミスを失格とするゲートを適用すると平均は大きく下がり、実務の受け入れ条件とレビュー設計の重要性を示した。方法論の全体像とv1.0リーダーボードを公開し、生の実行パッケージは管理された非公開評価スイートとして保持する。v2.0も開発中。",
+        "url": "https://www.minimax.io/blog/finance-last-exam",
+        "source": "MiniMax",
+        "unconfirmed": false
+      }
+    ],
+    "建設×AI": [
+      {
+        "headline": "CMU、LLMエージェントが運転シーンを完全な3D環境に再構成する「ARC3D」を発表——建物・車両・街路物を個別メッシュで復元",
+        "summary": "カーネギーメロン大学のUgrinovicらは、マルチカメラ映像とLiDARから屋外の運転シーンを「完全で分解可能な」3D環境として再構成するARC3Dを発表した（arXiv:2612.02599、12月1日投稿）。LLMエージェントが構築・監査・修正のループを回し、各物体を形状と配置を決めるパラメータ仕様で記述して個別のメッシュに変換することで、建物の屋根や背面など見えていない部分まで補完する。nuScenes、KITTI-360、SS3DMで既存の再構成手法より完全な形状を復元し、汎用コーディングエージェントと比べても物体配置の妥当性と入力フレームとの整合で上回ったとしている。空間3Dデータのエージェント型再構成手法として建設・測量分野の3D化にも通じるアプローチ。",
+        "url": "https://arxiv.org/abs/2612.02599v1",
+        "source": "arXiv（Carnegie Mellon University）",
+        "unconfirmed": false
+      }
+    ],
+    "政策・政府": [],
+    "ビジネス・人材": [],
+    "生成AI・その他": [
+      {
+        "headline": "YouTube、全面AI生成楽曲をサブスクリプション配当から除外——歌手の声を模したAI音声の検出ツールも提供開始",
+        "summary": "YouTubeは12月4日、AIが音楽を変える中でのアーティスト保護策を公式ブログで発表した。全面AI生成の楽曲をサブスクリプション収益の配当対象から外す変更を順次展開し、ファンの支払いが人間のアーティストに届くようにする。あわせて、参加アーティストの歌声を模したAI生成コンテンツを自動で検出する歌声の類似性検出ツールの提供を開始し、一致が見つかればアーティスト側が削除申請か存続かを選べるようにした。レコメンドでも人間が作った高品質な楽曲を優先し、低品質なAI楽曲の拡散を抑えるとしている。",
+        "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+        "source": "YouTube（公式ブログ）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Krea、制作工程を分担するAIチームメイト「Krea Bots」を提供開始——画像・動画・音・3Dの専門ボットが記憶を持って連携",
+        "summary": "クリエイティブAIのKreaは12月3日、役割と記憶を持つAIチームメイト「Krea Bots」を公開した。一文で仕事を説明すると名前と役割を持つボットが生まれ、Krea内の画像・動画・音声・3Dの各モデルを使い分けて制作を進める。ブランド規則などの作業メモを保持し、SlackやFigmaなど接続アプリ経由でも働く。Max、Business、Enterpriseプラン向けに提供が始まり、ボット自体の料金はなく、利用はプランの計算ユニットから消費される。開始特典として1人あたり10,000ユニットが30日間付与される。",
+        "url": "https://www.krea.ai/blog/introducing-krea-bots",
+        "source": "Krea",
+        "unconfirmed": false
+      },
+      {
+        "headline": "F5、AIエージェントセキュリティのZenityを約7億ドルで買収へ——自社AIセキュリティ基盤に統合",
+        "summary": "F5は12月3日、AIエージェントのセキュリティとガバナンスを手がけるイスラエルのZenityを買収する意向を発表した。買収対価はキャッシュフリー・デットフリー基準で約7億ドルに、従業員維持のための追加株式を加えた額となる。ZenityをF5のAIセキュリティプラットフォームに完全に統合し、保護対象を利用者やモデルから企業が使うAIエージェントへ広げる。資金は手元現金と最大5億ドルの新規タームローンでまかない、クロージングは2027会計年度第2四半期（2027年1〜3月）を予定する。",
+        "url": "https://www.f5.com/company/blog/f5-to-acquire-zenity-to-enable-context-and-control-for-every-agent",
+        "source": "F5",
+        "unconfirmed": false
+      },
+      {
+        "headline": "ムービット、診察会話からSOAPを作成するオンプレミスAI「Own-AI Hospital-Pack」を提供開始",
+        "summary": "株式会社ムービットは12月4日、診察時の患者との会話を音声認識で文字起こしし、SOAP形式の診療記録案を自動生成するオンプレミス型AI「Own-AI Hospital-Pack」の提供開始を発表した。音声認識からSOAP作成までを院内サーバーで処理し、インターネットに接続しない閉域網でも運用できるため、患者の音声データが外部LLMへ出ない。医師による確認・修正を前提とし、作成したSOAPは電子カルテへコピー＆ペーストで転記する運用に対応する。",
+        "url": "https://www.mubit.co.jp/pb-blog/?p=35055",
+        "source": "株式会社ムービット",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Anthropic、インドに初の応用AIラボを2027年初頭に開設へ——政府機関や非営利と公共分野で協働",
+        "summary": "Anthropicは12月3日、インドに同社初の専任の応用フロンティアAIラボを設け、2027年初頭の稼働を目指すと発表した。ベンガルールとデリーを拠点に現地エンジニアの小規模チームを置き、政府機関・研究機関・非営利団体と協働して、行政サービス、医療、農業、教育、サイバー防衛などの公共課題に既存モデルを適用する。発表はCuéllar最高国際渉外責任者のインド訪問に合わせたもので、NeGDやCERT-Inとの既存協働の延長と位置づけられている。",
+        "url": "https://www.thehindubusinessline.com/news/anthropic-to-start-applied-frontier-ai-lab-in-india-to-be-operational-in-early-2027/article71772792.ece",
+        "source": "Anthropic（The Hindu BusinessLine報道）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "xAI、開発者向けプログラム「Grok for Builders」を開始——参加者にUltraサブスクと新モデルへの早期アクセス",
+        "summary": "xAIは12月4日、開発者とオープンソースのメンテナーを対象とするプログラム「Grok for Builders」を発表した。参加が承認されると、月額200ドルのUltraサブスクリプションに加え、Grok BuildやAPI、Grok Botの利用権と新モデルへの早期アクセス、開発チームへのフィードバック経路が提供される。応募はgrok.com/buildersで受け付け、審査は随時行われる（RuntimeWire報道）。",
+        "url": "https://runtimewire.com/article/grok-for-builders-ultra-early-access-developers",
+        "source": "xAI（RuntimeWire報道）",
+        "unconfirmed": false
+      }
+    ]
+  },
+  "unconfirmed": [
+    {
+      "headline": "GreenValley、LiDAR360MLS V10.0で3DGSの真正射画像化とUAV-地上融合を追加",
+      "summary": "GreenValleyが点群解析ソフトLiDAR360MLS V10.0を公開し、3Dガウシアンスプラッティング(3DGS)データからTIF/PNGの真正射画像(TDOM、1:500〜1:5000のタイル分割・座標付与対応)を直接生成、UAV-地上データ融合再構築、フローター除去、業界初とされるガウシアン分類を搭載。130スキルを持つAIアシスタントも備える。",
+      "url": "https://radiancefields.com/greenvalley-brings-splat-orthophotos-to-lidar360mls-v10",
+      "source": "Radiance Fields（GreenValley International発表の報道）",
+      "unconfirmed": true
+    },
+    {
+      "headline": "Gemini 4にPro級のKryptonとCobalt、社員GitHubで判明【続報】",
+      "summary": "Google社員のGitHubリポジトリで、未発表のGemini 4 Kryptonに加えCobaltというモデル名も見つかった。両モデルともProに分類され、NeonはGemini 4の小型モデルという位置付けとされる。Neonが小型でこの性能という点に驚く声が多く、来週にも大型モデルが登場するとの観測が出ている。",
+      "url": "https://x.com/Mr_Salio/status/2129170906366783984",
+      "source": "ML_Bear Times",
+      "unconfirmed": true
+    },
+    {
+      "headline": "【未確認】正体不明の動画モデル「Black Falcon」がHiggsfield Arenaで首位——Alibabaの未発表「Wan 4.0」との見方",
+      "summary": "動画生成の対戦評価プラットフォームHiggsfield Arenaに「Black Falcon」と呼ばれる正体不明のモデルが登場し、ランキング首位に立ったと報じられた。一度に45秒の動画を作れるといった報告もあり、Alibabaの未発表モデル「Wan 4.0」のステルス評価ではないかとの見方が広がっているが、Alibabaは名称・仕様・公開時期のいずれも確認しておらず、現時点では噂の段階にとどまる（CryptoBriefing報道）。 Xの続報では、Higgsfieldのフロントエンドのコード内でWan 4がBlack Falconに置き換えられていたと報告された。",
+      "url": "https://cryptobriefing.com/alibaba-wan-4-black-falcon-higgsfield-arena/",
+      "source": "CryptoBriefing",
+      "unconfirmed": true
+    }
+  ]
+}
