@@ -1,0 +1,25 @@
+{
+  "date": "2026/12/06",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-05T08:00:00+09:00",
+    "to": "2026-12-06T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "YouTube、全面AI生成楽曲をサブスクリプション配当から除外——歌手の声を模したAI音声の検出ツールも提供開始",
+      "summary": "YouTubeは12月4日、AIが音楽を変える中でのアーティスト保護策を公式ブログで発表した。全面AI生成の楽曲をサブスクリプション収益の配当対象から外す変更を順次展開し、ファンの支払いが人間のアーティストに届くようにする。あわせて、参加アーティストの歌声を模したAI生成コンテンツを自動で検出する歌声の類似性検出ツールの提供を開始し、一致が見つかればアーティスト側が削除申請か存続かを選べるようにした。レコメンドでも人間が作った高品質な楽曲を優先し、低品質なAI楽曲の拡散を抑えるとしている。",
+      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "source": "YouTube（公式ブログ）",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/AminExplains/status/2128983143168557233",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-05T09:13:08+09:00",
+      "queued_at": "2026-12-05T09:13:08+09:00"
+    }
+  ]
+}
