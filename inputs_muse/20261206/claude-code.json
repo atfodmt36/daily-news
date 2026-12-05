@@ -1,0 +1,76 @@
+{
+  "date": "2026/12/06",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-05T08:00:00+09:00",
+    "to": "2026-12-06T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 3,
+  "items": [
+    {
+      "topic": "Claude",
+      "headline": "AnthropicとOpenAI、暗号の脆弱性に関する共同声明を発表し耐量子暗号への早期移行を表明",
+      "summary": "両社は未公開モデルのテスト中にインターネットを保護する一部の暗号の数学的な弱点をそれぞれ発見し米政府に報告、自社システムの耐量子暗号(PQC)への移行を数年先から2027年前半へ前倒しすると表明した。手法は非公開とし、モデル側のセーフガードも追加する。",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Anthropic News",
+      "published_at": "2026-12-05T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "policy",
+      "tags": [
+        "date-only",
+        "borderline",
+        "security",
+        "post-quantum",
+        "unreleased-models"
+      ],
+      "related_urls": [
+        "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      ],
+      "collected_at": "2026-12-06T08:28:57+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAIとAnthropic、未公開モデルのテスト中に既存暗号の数学的弱点を発見しポスト量子暗号移行を前倒し",
+      "summary": "両社は未公開モデルの評価中にインターネットを保護する一部の暗号に数学的な弱点を別々に発見したと共同声明で公表。自社システムのポスト量子暗号への移行を2027年前半(重要システムはさらに早期)へ前倒しし、手法の非公開化とモデル側のセーフガード追加を進めるとした。",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "published_at": "2026-12-05T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "policy",
+      "tags": [
+        "date-only",
+        "borderline",
+        "security",
+        "post-quantum"
+      ],
+      "related_urls": [
+        "https://www.anthropic.com/news/joint-statement-cryptography"
+      ],
+      "collected_at": "2026-12-06T08:28:57+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "GreenValley、LiDAR360MLS V10.0で3DGSの真正射画像化とUAV-地上融合を追加",
+      "summary": "GreenValleyが点群解析ソフトLiDAR360MLS V10.0を公開し、3Dガウシアンスプラッティング(3DGS)データからTIF/PNGの真正射画像(TDOM、1:500〜1:5000のタイル分割・座標付与対応)を直接生成、UAV-地上データ融合再構築、フローター除去、業界初とされるガウシアン分類を搭載。130スキルを持つAIアシスタントも備える。",
+      "url": "https://radiancefields.com/greenvalley-brings-splat-orthophotos-to-lidar360mls-v10",
+      "source": "Radiance Fields（GreenValley International発表の報道）",
+      "published_at": "2026-12-05T00:00:00+09:00",
+      "unconfirmed": true,
+      "status": "ga",
+      "tags": [
+        "3dgs",
+        "point-cloud",
+        "orthophoto",
+        "lidar",
+        "survey",
+        "date-only",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://www.greenvalleyintl.com/LiDAR360MLS"
+      ],
+      "collected_at": "2026-12-06T08:28:57+09:00"
+    }
+  ]
+}
