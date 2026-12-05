@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "start": "2026-12-05T08:00:00+09:00",
+    "end": "2026-12-06T08:00:00+09:00"
+  },
+  "source": "x-likes",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "MagicPath、初の「デザインの嗜好」モデル「Juice-1」（27B）を発表",
+      "summary": "MagicPathのCEO Pietro Schirano氏は12月4日、デザイナーのように推論し判断する「デザインの嗜好（design taste）」に特化した初のモデルと銘打つ「Juice-1」を発表した。27Bパラメータで個人のコンピュータにも収まる規模とし、自社ベンチマーク「Slop Off」では生成ページの92%が「AIスロップなし」と判定され、Gemini 4 Carbonの67%、Claude Opus 5.5とGPT-6.2 Astraの58%を上回ったとしている（いずれも同社測定）。tryjuice.aiでリサーチプレビューとAPIが提供され、コーディングエージェント向けプラグインも用意される。オーナーのいいねが端緒。",
+      "url": "https://tryjuice.ai",
+      "source": "MagicPath（Pietro Schirano公式発表）",
+      "topic": "モデル",
+      "collected_at": "2026-12-06T08:01:29+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/skirano/status/2128907172826288167"
+    }
+  ]
+}
