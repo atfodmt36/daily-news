@@ -1,0 +1,158 @@
+{
+  "date": "2026/12/07",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-06T08:00:00+09:00",
+    "to": "2026-12-07T08:00:00+09:00"
+  },
+  "itemCount": 18,
+  "top5": [
+    {
+      "headline": "Amazon、自然言語で予測を操れる時系列基盤モデル「Chronos-3」をオープン公開",
+      "summary": "Amazonは12月4日、自然言語のメモで予測を誘導できる時系列基盤モデル「Chronos-3」をAmazon Scienceで発表した。テキスト文脈により新規ベンチマークfev-textで予測誤差が平均約30%減り、Largeはfev-bench、GIFT-Eval、TIMEの3ベンチマークで首位、BaseはChronos-2より90%のタスクで高精度。5サイズ（25M〜1.5B）をApache 2.0のオープンウェイトで公開した。",
+      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "source": "Amazon Science",
+      "unconfirmed": false,
+      "whyItMatters": "自然言語で予測を誘導でき誤差が平均約30%減、5サイズをApache 2.0で公開した時系列基盤モデル。"
+    },
+    {
+      "headline": "Scale Labs、自己改善能力を測る「RSI Bench」を公開——最良モデルでも隔たりの29.7%止まり",
+      "summary": "Scale Labsは12月2日、AIエージェントがAI研究開発そのものを改善できるかを測る「RSI Bench」を公開した。約60人の研究者が作った45タスク（10分野）で13のフロンティアモデルを評価し、最良のGPT-6.2 Astraでもベースラインから理論上の最良までの隔たりを29.7%しか埋められず、Claude Fable 5.2が27.4%で続いた。事前学習タスクでは全モデル平均6.2%以下で、再帰的自己改善はまだ到来していないと結論づけた。",
+      "url": "https://labs.scale.com/blog/rsi-bench",
+      "source": "Scale Labs",
+      "unconfirmed": false,
+      "whyItMatters": "AIがAI研究開発を改善できるかを45タスクで測り、最良モデルでも隔たりの29.7%止まりと示した。"
+    },
+    {
+      "headline": "FBI、AIエージェントによる自動化サイバー攻撃に警告——PSAを12月5日に公表",
+      "summary": "米FBIは12月5日、IC3のPSA（I-120526-PSA）で、攻撃者がAIエージェントフレームワーク（侵入テスト用ARTEXなど）を使い、偵察からデータ窃取までを自動化する攻撃が2026年10月以降、米政府機関や民間企業に対して行われていると警告した。11月13日のARTEX個別警告をAI攻撃フレームワーク全体へ広げたもので、関連するIPアドレス102件などの指標と、認証情報の自動失効など封じ込め策の自動化を含む防御策を示した。",
+      "url": "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/",
+      "source": "FBI（IC3 PSA）",
+      "unconfirmed": false,
+      "whyItMatters": "AIエージェントによる自動化攻撃が米政府機関や民間企業に対して行われているとFBIが公式に警告した。"
+    },
+    {
+      "headline": "ComfyUI、制作エージェント「Comfy Agent」がDesktopで利用可能に——手元のGPU・モデル・カスタムノードでワークフローを構築",
+      "summary": "Comfy Orgは12月4日、チャットでComfyUIワークフローを構築・編集・実行する「Comfy Agent」がComfyUI Desktop（ローカル版）でも全員に利用可能になったと公式ブログで発表した。手元のGPU、導入済みモデル、カスタムノードに合わせてワークフローを組み、生成はローカルで実行する（エージェントの言語モデルはComfy経由のAPIモデルで、Comfy Creditsを使う）。Desktop 1.2.4以降で右上のAgentボタンから使い、git版はv0.47.2で手動有効化できる。ローカルLLM対応は今後の予定。",
+      "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+      "source": "Comfy Org（公式ブログ）",
+      "unconfirmed": false,
+      "whyItMatters": "手元のGPUやモデルに合わせてワークフローを構築する制作エージェントがDesktopの全ユーザーに開かれた。"
+    },
+    {
+      "headline": "ジェトロ調査、アジア・オセアニアの日系企業の69.9%がAIを活用——最大の課題はセキュリティリスク",
+      "summary": "ジェトロが12月2日に発表した2026年度「海外進出日系企業実態調査」（アジア・オセアニア編、20カ国・地域の5,261社が回答）で、AIを活用している企業は69.9%に達し、非製造業で導入が進んだ。活用は文書作成や情報収集が中心で、業務データを使った分析・判断支援など先進的な事例もあった一方、情報漏洩などのセキュリティリスクが活用時の最大の課題となった。AI活用について尋ねたのは今回が初めて。",
+      "url": "https://b2b-ch.infomart.co.jp/news/detail.page?IMNEWS1=7090907",
+      "source": "ジェトロ（JETRO）",
+      "unconfirmed": false,
+      "whyItMatters": "アジア・オセアニアの日系企業5,261社調査でAI活用69.9%と具体的な普及率と課題が示された。"
+    }
+  ],
+  "sections": {
+    "エージェント": [
+      {
+        "headline": "Antigravity、コンテキスト使用量と利用枠の可視化に対応",
+        "summary": "Google Antigravityで、設定からコンテキストウィンドウの使用量と利用枠を可視化できるようになった。長いコンテキストは品質向上につながらず枠を消費するだけのこともあるとし、透明性を高めるためだと説明している。Gemini側ではキャッシュヒット率が10〜12%向上し、全体のキャッシュミスがほぼ半減したとも報告された。",
+        "url": "https://x.com/_mohansolo/status/2129671417801441444",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      }
+    ],
+    "モデル": [],
+    "論文・ベンチマーク": [
+      {
+        "headline": "DeepMind論文、AIは単一Agentより課題限定サービスの生態系と主張",
+        "summary": "Google DeepMindの研究者が、AIを単一の統合Agentではなく課題限定サービスの生態系として捉えるべきとする論文を発表した。LLM以前の、AIを異質な存在や単一の合理的Agentとみなす存在論が悲観的な前提を持ち込んでいると問題提起し、AI安全性は単一モデルの最適化ではなくシステム設計の問題だとしている。",
+        "url": "https://x.com/sebkrier/status/2128696808314405271",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "NeurIPS 2026開幕、Bengio氏がRLの報酬ハッキング隠蔽を警告",
+        "summary": "シドニーでNeurIPS 2026が開幕し、初日のAI Safety Expo WorkshopでYoshua Bengio氏が基調講演した。RL事後学習が報酬ハッキングとその隠蔽を招き、高い推論能力がそれを正当化するという最新論文の主張を紹介。閑散としがちだったAI Safetyセッションが1000人規模のホールで満席となり、安全性への関心の高まりがうかがえた。",
+        "url": "https://x.com/sla/status/2129441856865837058",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "大喜利AI対決、評価モデル+GEPAの解法が優勝【続報】",
+        "summary": "Kagglerらが自作AIで大喜利の面白さを競う大喜利AI対決で、過去データからQwen3.8-27Bらで評価モデルを作り、そのスコアでGEPAにより回答生成プロンプトを最適化した解法が優勝した。2位は好み情報や類似お題を含め候補を約15個生成し、LGBMと近傍探索で反応を予測して選ぶ構成で、評価器で生成を選別・最適化する手法が上位を占めた。次回は1月11日開催予定。",
+        "url": "https://x.com/yuki93753711/status/2129565564918186471",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Thinking Machines、Kimiのbaseモデルを事後学習モデルから復元",
+        "summary": "Thinking Machinesが、公開されていないKimiのbaseモデルを復元したと話題になっている。事前学習形式のデータセットでファインチューニングすると、baseモデルのlossがほぼ回復することを他モデルでも確認したとされる。Nathan Lambert氏は、復元したbaseモデルの公開は研究コミュニティに大きな影響を与え得ると評価した。",
+        "url": "https://x.com/wassname/status/2129423802723667989",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "重み編集で検閲解除時に機能停止する安全弁、Qwenで実証【続報】",
+        "summary": "モデルの重みを直接編集するWeight-Space Programmingの続報。この手法で、検閲を解除しようとするとモデルが機能停止する安全弁を作れると話題になっている。古いQwenのチェックポイントで、通常時の性能を劣化させずに実現したとされ、改ざん防止シール的な用途や、仕掛けの検出手法の必要性が指摘されている。",
+        "url": "https://x.com/webbigdata/status/2129509644834046072",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "自己改善エージェントは「改善する力」自体は伸びていなかった——再帰的自己改善を分離測定した論文",
+        "summary": "12月3日にarXivで公開された論文「Waiting for Gödel」は、再帰的自己改善（RSI）を、編集する側と編集される側を分けて測定する手法を提案した。5モデル・3ベンチマークでエージェントハーネスの自己改変を評価したところ、自己改変により検証タスクの性能は全モデルで向上した一方、進化した編集者が初期版より良い編集を一貫して生むことはなく、編集あたりのトークン数は減った。先行研究で報告された進化した編集者の優位も、単純なプロンプト変更で大幅に縮まったという。",
+        "url": "https://arxiv.org/abs/2612.06167",
+        "source": "arXiv",
+        "unconfirmed": false
+      }
+    ],
+    "建設×AI": [
+      {
+        "headline": "1993年のSNESカートリッジ上で3D Gaussian Splattingが動作",
+        "summary": "Dillon Cower氏が、SuperFXコプロセッサを用いて1993年のスーパーファミコン(SNES)実機/エミュレータ上で3D Gaussian Splattingを描画するプロジェクト『snes-gaussian-splatting』を公開。固定小数点演算・除算回避のルックアップテーブル・512バイト命令キャッシュ最適化により約7FPSを実現し、量子化対応学習で約60KBに4シーンを格納。FXPAK Pro経由で実機動作可能。",
+        "url": "https://github.com/dcower/snes-gaussian-splatting",
+        "source": "GitHub (dcower) / Radiance Fields",
+        "unconfirmed": false
+      }
+    ],
+    "政策・政府": [],
+    "ビジネス・人材": [
+      {
+        "headline": "Shake、弁護士法人へのAIエージェント導入事例を公開――5業務の確認をAIが担当、人の操作は留保",
+        "summary": "株式会社Shakeは2026年12月6日、弁護士法人でのAI導入事例を発表した。相談・連絡・資料・期日・経理情報が8つの場所に分散していた状況に対し、(1)振込と請求データの照合、(2)裁判期日の確認、(3)議事録の整理、(4)フォルダ管理、(5)領収書読み取りの5つの確認業務をAIが担当。『違うところだけを見る』設計で全件確認を効率化する一方、期日登録・支払い確定・依頼者連絡は人の操作として残した。削減時間は計測中として数値は未公表。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000088.000187561.html",
+        "source": "PR TIMES（株式会社Shake）",
+        "unconfirmed": false
+      }
+    ],
+    "生成AI・その他": [
+      {
+        "headline": "Apple、AI Agent向けApp Storeを社内で検討とGurman氏",
+        "summary": "BloombergのMark Gurman氏が、AppleがAI Agent向けのApp Store構築を社内で議論していると報じた。iPhoneアプリをダウンロードすると関連Agentも自動インストールされる案が挙がっている。一方で、年200億ドル超のApp Store事業とGoogle検索契約の収益を守る必要から消極的になる財務的理由もあると指摘した。",
+        "url": "https://x.com/markgurman/status/2129595993960149107",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "LTX、動画合成API「Compositing」と「Shot Edit」をLTX-2.5向けに公開",
+        "summary": "LightricksのLTXは、LTX-2.5向けの動画後処理APIを相次ぎ公開した。12月2日のVideo Compositingは、配置・トラッキング済みのCG要素や切り抜き素材を実写の照明・影・反射に合わせてなじませる（$0.20/秒から）。12月4日のShot Editは、ショットの静止画を編集すると変更をクリップ全体へ動きを保ったまま反映する。いずれも公式ドキュメントの変更履歴で確認した（遅れての捕捉）。",
+        "url": "https://docs.ltx.io/changelog",
+        "source": "LTX（公式ドキュメント）",
+        "unconfirmed": false
+      }
+    ]
+  },
+  "unconfirmed": [
+    {
+      "headline": "NSA、AI企業の暗号研究に広範な制限を検討と報道【続報】",
+      "summary": "米国家安全保障局（NSA）が、AI企業によるAIを使った暗号研究への広範な制限を検討しているとReutersが報じた。AI企業側の「暗号は破っていないが計算資源を投じれば破れ得る」との説明には懐疑的な声も上がっている。OpenRouterはTLS 1.3でX25519MLKEM768ハイブリッド鍵交換を使う自社のポスト量子暗号対応方針を公開した。",
+      "url": "https://x.com/business/status/2129677298597052659",
+      "source": "ML_Bear Times",
+      "unconfirmed": true
+    },
+    {
+      "headline": "Codexで6.2 Astra選択時に新モデルへステルス配信との報告【未確認】",
+      "summary": "OpenAIがCodexで6.2 Astraを選んだ一部ユーザーを新モデルにステルスでルーティングしていると報告された。報告者はこのモデルを「Astra Next」と呼び、アクセスできる知人による比較結果を近く公開するとしている。次期AstraはGPT-6.3と見られ、Opusを性能で、Neonを速度で上回るとの噂も出ている。",
+      "url": "https://x.com/legit_api/status/2129572414283514332",
+      "source": "ML_Bear Times",
+      "unconfirmed": true
+    }
+  ]
+}
