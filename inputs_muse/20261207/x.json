@@ -1,0 +1,25 @@
+{
+  "date": "2026/12/07",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-06T08:00:00+09:00",
+    "to": "2026-12-07T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "ComfyUI、制作エージェント「Comfy Agent」がDesktopで利用可能に——手元のGPU・モデル・カスタムノードでワークフローを構築",
+      "summary": "Comfy Orgは12月4日、チャットでComfyUIワークフローを構築・編集・実行する「Comfy Agent」がComfyUI Desktop（ローカル版）でも全員に利用可能になったと公式ブログで発表した。手元のGPU、導入済みモデル、カスタムノードに合わせてワークフローを組み、生成はローカルで実行する（エージェントの言語モデルはComfy経由のAPIモデルで、Comfy Creditsを使う）。Desktop 1.2.4以降で右上のAgentボタンから使い、git版はv0.47.2で手動有効化できる。ローカルLLM対応は今後の予定。",
+      "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+      "source": "Comfy Org（公式ブログ）",
+      "topic": "画像生成・編集",
+      "unconfirmed": false,
+      "x_url": "https://x.com/aiweb_daily/status/2129348333001232603",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-06T09:09:00+09:00",
+      "queued_at": "2026-12-06T09:09:00+09:00"
+    }
+  ]
+}
