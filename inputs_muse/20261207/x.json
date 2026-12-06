@@ -6,7 +6,7 @@
     "to": "2026-12-07T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 1,
+  "itemCount": 4,
   "items": [
     {
       "headline": "ComfyUI、制作エージェント「Comfy Agent」がDesktopで利用可能に——手元のGPU・モデル・カスタムノードでワークフローを構築",
@@ -20,6 +20,36 @@
       "breaking": false,
       "collected_at": "2026-12-06T09:09:00+09:00",
       "queued_at": "2026-12-06T09:09:00+09:00"
+    },
+    {
+      "headline": "ジェトロ調査、アジア・オセアニアの日系企業の69.9%がAIを活用——最大の課題はセキュリティリスク",
+      "summary": "ジェトロが12月2日に発表した2026年度「海外進出日系企業実態調査」（アジア・オセアニア編、20カ国・地域の5,261社が回答）で、AIを活用している企業は69.9%に達し、非製造業で導入が進んだ。活用は文書作成や情報収集が中心で、業務データを使った分析・判断支援など先進的な事例もあった一方、情報漏洩などのセキュリティリスクが活用時の最大の課題となった。AI活用について尋ねたのは今回が初めて。",
+      "url": "https://b2b-ch.infomart.co.jp/news/detail.page?IMNEWS1=7090907",
+      "source": "ジェトロ（JETRO）",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-06T23:37:57+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/xtofug/status/2129516205606068734"
+    },
+    {
+      "headline": "FBI、AIエージェントによる自動化サイバー攻撃に警告——PSAを12月5日に公表",
+      "summary": "米FBIは12月5日、IC3のPSA（I-120526-PSA）で、攻撃者がAIエージェントフレームワーク（侵入テスト用ARTEXなど）を使い、偵察からデータ窃取までを自動化する攻撃が2026年10月以降、米政府機関や民間企業に対して行われていると警告した。11月13日のARTEX個別警告をAI攻撃フレームワーク全体へ広げたもので、関連するIPアドレス102件などの指標と、認証情報の自動失効など封じ込め策の自動化を含む防御策を示した。",
+      "url": "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/",
+      "source": "FBI（IC3 PSA）",
+      "topic": "AIセキュリティ",
+      "collected_at": "2026-12-06T23:37:57+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/take_yagura/status/2129535070038089829"
+    },
+    {
+      "headline": "LTX、動画合成API「Compositing」と「Shot Edit」をLTX-2.5向けに公開",
+      "summary": "LightricksのLTXは、LTX-2.5向けの動画後処理APIを相次ぎ公開した。12月2日のVideo Compositingは、配置・トラッキング済みのCG要素や切り抜き素材を実写の照明・影・反射に合わせてなじませる（$0.20/秒から）。12月4日のShot Editは、ショットの静止画を編集すると変更をクリップ全体へ動きを保ったまま反映する。いずれも公式ドキュメントの変更履歴で確認した（遅れての捕捉）。",
+      "url": "https://docs.ltx.io/changelog",
+      "source": "LTX（公式ドキュメント）",
+      "topic": "映像生成・動画AI",
+      "collected_at": "2026-12-06T23:37:57+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/cluelesslili56/status/2129373879097593863"
     }
   ]
 }
