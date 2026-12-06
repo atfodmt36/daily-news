@@ -1,0 +1,40 @@
+{
+  "date": "2026/12/07",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-06T08:00:00+09:00",
+    "to": "2026-12-07T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 2,
+  "items": [
+    {
+      "topic": "3DGS×AI",
+      "headline": "1993年のSNESカートリッジ上で3D Gaussian Splattingが動作",
+      "summary": "Dillon Cower氏が、SuperFXコプロセッサを用いて1993年のスーパーファミコン(SNES)実機/エミュレータ上で3D Gaussian Splattingを描画するプロジェクト『snes-gaussian-splatting』を公開。固定小数点演算・除算回避のルックアップテーブル・512バイト命令キャッシュ最適化により約7FPSを実現し、量子化対応学習で約60KBに4シーンを格納。FXPAK Pro経由で実機動作可能。",
+      "url": "https://github.com/dcower/snes-gaussian-splatting",
+      "source": "GitHub (dcower) / Radiance Fields",
+      "published_at": "2026-12-06T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only"
+      ],
+      "related_urls": [
+        "https://radiancefields.com/a-1993-snes-cartridge-now-runs-3d-gaussian-splatting"
+      ],
+      "collected_at": "2026-12-07T08:27:58+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Shake、弁護士法人へのAIエージェント導入事例を公開――5業務の確認をAIが担当、人の操作は留保",
+      "summary": "株式会社Shakeは2026年12月6日、弁護士法人でのAI導入事例を発表した。相談・連絡・資料・期日・経理情報が8つの場所に分散していた状況に対し、(1)振込と請求データの照合、(2)裁判期日の確認、(3)議事録の整理、(4)フォルダ管理、(5)領収書読み取りの5つの確認業務をAIが担当。『違うところだけを見る』設計で全件確認を効率化する一方、期日登録・支払い確定・依頼者連絡は人の操作として残した。削減時間は計測中として数値は未公表。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000088.000187561.html",
+      "source": "PR TIMES（株式会社Shake）",
+      "published_at": "2026-12-06T19:31:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "collected_at": "2026-12-07T08:27:58+09:00"
+    }
+  ]
+}
