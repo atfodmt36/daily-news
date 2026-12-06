@@ -6,7 +6,7 @@
     "to": "2026-12-07T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 5,
+  "itemCount": 7,
   "items": [
     {
       "headline": "ComfyUI、制作エージェント「Comfy Agent」がDesktopで利用可能に——手元のGPU・モデル・カスタムノードでワークフローを構築",
@@ -60,6 +60,26 @@
       "collected_at": "2026-12-07T01:13:40+09:00",
       "unconfirmed": false,
       "x_url": "https://x.com/arkyyang/status/2129588800083132680"
+    },
+    {
+      "headline": "Amazon、自然言語で予測を操れる時系列基盤モデル「Chronos-3」をオープン公開",
+      "summary": "Amazonは12月4日、自然言語のメモで予測を誘導できる時系列基盤モデル「Chronos-3」をAmazon Scienceで発表した。テキスト文脈により新規ベンチマークfev-textで予測誤差が平均約30%減り、Largeはfev-bench、GIFT-Eval、TIMEの3ベンチマークで首位、BaseはChronos-2より90%のタスクで高精度。5サイズ（25M〜1.5B）をApache 2.0のオープンウェイトで公開した。",
+      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "source": "Amazon Science",
+      "topic": "モデル",
+      "collected_at": "2026-12-07T05:16:40+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/bijaypandey/status/2129645170144751623"
+    },
+    {
+      "headline": "Scale Labs、自己改善能力を測る「RSI Bench」を公開——最良モデルでも隔たりの29.7%止まり",
+      "summary": "Scale Labsは12月2日、AIエージェントがAI研究開発そのものを改善できるかを測る「RSI Bench」を公開した。約60人の研究者が作った45タスク（10分野）で13のフロンティアモデルを評価し、最良のGPT-6.2 Astraでもベースラインから理論上の最良までの隔たりを29.7%しか埋められず、Claude Fable 5.2が27.4%で続いた。事前学習タスクでは全モデル平均6.2%以下で、再帰的自己改善はまだ到来していないと結論づけた。",
+      "url": "https://labs.scale.com/blog/rsi-bench",
+      "source": "Scale Labs",
+      "topic": "論文・ベンチマーク",
+      "collected_at": "2026-12-07T05:16:40+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/DisruptConcept/status/2129660398714413116"
     }
   ]
 }
