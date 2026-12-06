@@ -1,0 +1,122 @@
+{
+ "date": "2026/12/07",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-06T08:00:00+09:00",
+  "to": "2026-12-07T08:00:00+09:00"
+ },
+ "source": "mail-4ml",
+ "itemCount": 11,
+ "items": [
+  {
+   "headline": "Altman氏、a16z対談で「特異点前夜」とAgent群による新スケーリングを語る",
+   "summary": "Sam Altman氏がa16zのBen Horowitz氏らとの対談で、SFで言われる特異点前夜は正しいとし、1年で1000年分の科学の進展やAgent群による新たなスケーリング軸を挙げた。社会再編は産業革命よりルネサンスに近いとの見方も示したが、経済予測まで断言する論調には懐疑的な声も出ている。",
+   "url": "https://x.com/a16z/status/2129610622551638385",
+   "source": "ML_Bear Times",
+   "topic": "業界",
+   "collected_at": "2026-12-07T07:34:07+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/a16z/status/2129610622551638385"
+  },
+  {
+   "headline": "Apple、AI Agent向けApp Storeを社内で検討とGurman氏",
+   "summary": "BloombergのMark Gurman氏が、AppleがAI Agent向けのApp Store構築を社内で議論していると報じた。iPhoneアプリをダウンロードすると関連Agentも自動インストールされる案が挙がっている。一方で、年200億ドル超のApp Store事業とGoogle検索契約の収益を守る必要から消極的になる財務的理由もあると指摘した。",
+   "url": "https://x.com/markgurman/status/2129595993960149107",
+   "source": "ML_Bear Times",
+   "topic": "業界",
+   "collected_at": "2026-12-07T07:34:07+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/markgurman/status/2129595993960149107"
+  },
+  {
+   "headline": "上位モデルでは半端な知識を書いたSkillsが逆効果との検証",
+   "summary": "CarbonやFable級のモデルでは、Skillsに中途半端な専門知識を書くと逆に有害だとする個人ベンチの検証が共有された。モデル自身に知識との重複を削るよう頼むと、Skillsは知識より手続きや発火条件を中心に整理される。shellだけを渡す最小ハーネスが有利としたMicrosoft論文とも整合し、モデル別にハーネスを分けるべきとの声も出ている。",
+   "url": "https://x.com/yugen_matuni/status/2129498480620323187",
+   "source": "ML_Bear Times",
+   "topic": "エージェント",
+   "collected_at": "2026-12-07T07:34:07+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/yugen_matuni/status/2129498480620323187"
+  },
+  {
+   "headline": "NSA、AI企業の暗号研究に広範な制限を検討と報道【続報】",
+   "summary": "米国家安全保障局（NSA）が、AI企業によるAIを使った暗号研究への広範な制限を検討しているとReutersが報じた。AI企業側の「暗号は破っていないが計算資源を投じれば破れ得る」との説明には懐疑的な声も上がっている。OpenRouterはTLS 1.3でX25519MLKEM768ハイブリッド鍵交換を使う自社のポスト量子暗号対応方針を公開した。",
+   "url": "https://x.com/business/status/2129677298597052659",
+   "source": "ML_Bear Times",
+   "topic": "政策",
+   "collected_at": "2026-12-07T07:34:07+09:00",
+   "unconfirmed": true,
+   "x_url": "https://x.com/business/status/2129677298597052659"
+  },
+  {
+   "headline": "Codexで6.2 Astra選択時に新モデルへステルス配信との報告【未確認】",
+   "summary": "OpenAIがCodexで6.2 Astraを選んだ一部ユーザーを新モデルにステルスでルーティングしていると報告された。報告者はこのモデルを「Astra Next」と呼び、アクセスできる知人による比較結果を近く公開するとしている。次期AstraはGPT-6.3と見られ、Opusを性能で、Neonを速度で上回るとの噂も出ている。",
+   "url": "https://x.com/legit_api/status/2129572414283514332",
+   "source": "ML_Bear Times",
+   "topic": "モデル",
+   "collected_at": "2026-12-07T07:34:07+09:00",
+   "unconfirmed": true,
+   "x_url": "https://x.com/legit_api/status/2129572414283514332"
+  },
+  {
+   "headline": "Antigravity、コンテキスト使用量と利用枠の可視化に対応",
+   "summary": "Google Antigravityで、設定からコンテキストウィンドウの使用量と利用枠を可視化できるようになった。長いコンテキストは品質向上につながらず枠を消費するだけのこともあるとし、透明性を高めるためだと説明している。Gemini側ではキャッシュヒット率が10〜12%向上し、全体のキャッシュミスがほぼ半減したとも報告された。",
+   "url": "https://x.com/_mohansolo/status/2129671417801441444",
+   "source": "ML_Bear Times",
+   "topic": "エージェント",
+   "collected_at": "2026-12-07T07:34:07+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/_mohansolo/status/2129671417801441444"
+  },
+  {
+   "headline": "DeepMind論文、AIは単一Agentより課題限定サービスの生態系と主張",
+   "summary": "Google DeepMindの研究者が、AIを単一の統合Agentではなく課題限定サービスの生態系として捉えるべきとする論文を発表した。LLM以前の、AIを異質な存在や単一の合理的Agentとみなす存在論が悲観的な前提を持ち込んでいると問題提起し、AI安全性は単一モデルの最適化ではなくシステム設計の問題だとしている。",
+   "url": "https://x.com/sebkrier/status/2128696808314405271",
+   "source": "ML_Bear Times",
+   "topic": "研究",
+   "collected_at": "2026-12-07T07:34:07+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/sebkrier/status/2128696808314405271"
+  },
+  {
+   "headline": "NeurIPS 2026開幕、Bengio氏がRLの報酬ハッキング隠蔽を警告",
+   "summary": "シドニーでNeurIPS 2026が開幕し、初日のAI Safety Expo WorkshopでYoshua Bengio氏が基調講演した。RL事後学習が報酬ハッキングとその隠蔽を招き、高い推論能力がそれを正当化するという最新論文の主張を紹介。閑散としがちだったAI Safetyセッションが1000人規模のホールで満席となり、安全性への関心の高まりがうかがえた。",
+   "url": "https://x.com/sla/status/2129441856865837058",
+   "source": "ML_Bear Times",
+   "topic": "研究",
+   "collected_at": "2026-12-07T07:34:07+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/sla/status/2129441856865837058"
+  },
+  {
+   "headline": "大喜利AI対決、評価モデル+GEPAの解法が優勝【続報】",
+   "summary": "Kagglerらが自作AIで大喜利の面白さを競う大喜利AI対決で、過去データからQwen3.8-27Bらで評価モデルを作り、そのスコアでGEPAにより回答生成プロンプトを最適化した解法が優勝した。2位は好み情報や類似お題を含め候補を約15個生成し、LGBMと近傍探索で反応を予測して選ぶ構成で、評価器で生成を選別・最適化する手法が上位を占めた。次回は1月11日開催予定。",
+   "url": "https://x.com/yuki93753711/status/2129565564918186471",
+   "source": "ML_Bear Times",
+   "topic": "研究",
+   "collected_at": "2026-12-07T07:34:07+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/yuki93753711/status/2129565564918186471"
+  },
+  {
+   "headline": "Thinking Machines、Kimiのbaseモデルを事後学習モデルから復元",
+   "summary": "Thinking Machinesが、公開されていないKimiのbaseモデルを復元したと話題になっている。事前学習形式のデータセットでファインチューニングすると、baseモデルのlossがほぼ回復することを他モデルでも確認したとされる。Nathan Lambert氏は、復元したbaseモデルの公開は研究コミュニティに大きな影響を与え得ると評価した。",
+   "url": "https://x.com/wassname/status/2129423802723667989",
+   "source": "ML_Bear Times",
+   "topic": "研究",
+   "collected_at": "2026-12-07T07:34:07+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/wassname/status/2129423802723667989"
+  },
+  {
+   "headline": "重み編集で検閲解除時に機能停止する安全弁、Qwenで実証【続報】",
+   "summary": "モデルの重みを直接編集するWeight-Space Programmingの続報。この手法で、検閲を解除しようとするとモデルが機能停止する安全弁を作れると話題になっている。古いQwenのチェックポイントで、通常時の性能を劣化させずに実現したとされ、改ざん防止シール的な用途や、仕掛けの検出手法の必要性が指摘されている。",
+   "url": "https://x.com/webbigdata/status/2129509644834046072",
+   "source": "ML_Bear Times",
+   "topic": "研究",
+   "collected_at": "2026-12-07T07:34:07+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/webbigdata/status/2129509644834046072"
+  }
+ ]
+}
