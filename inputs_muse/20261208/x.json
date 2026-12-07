@@ -1,43 +1,91 @@
 {
- "date": "2026/12/08",
- "timezone": "Asia/Tokyo",
- "window": {
-  "from": "2026-12-07T08:00:00+09:00",
-  "to": "2026-12-08T08:00:00+09:00"
- },
- "source": "x",
- "itemCount": 3,
- "items": [
-  {
-   "headline": "GPUソフト開発の実務力を測る新ベンチマーク「SWE-GPU-Bench」公開——最良構成でも解決率58.3%",
-   "summary": "11月30日にarXivで公開されたSWE-GPU-Benchは、CUTLASSやTritonなど30のGPUリポジトリのマージ済みPRから作った417タスクで、リポジトリ単位の実務的なGPUソフト開発（カーネル・C++・Pythonバインディング等をまたぐ変更）を評価する。最良構成のGPT-6-Astra／GPT-6.1-Sol（Codex CLI）でも解決率は58.3%／58.0%にとどまった。NeurIPS 2026 Evaluations and Datasets Track採択。",
-   "url": "https://arxiv.org/abs/2611.41278v1",
-   "source": "arXiv",
-   "topic": "論文・ベンチマーク",
-   "collected_at": "2026-12-07T09:20:08+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/hgpu/status/2129709952767861140",
-   "via": "x",
-   "breaking": false,
-   "queued_at": "2026-12-07T09:20:08+09:00"
+  "date": "2026/12/08",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-07T08:00:00+09:00",
+    "to": "2026-12-08T08:00:00+09:00"
   },
-  {
-   "headline": "政府、「AX社会実装加速化プラン」を決定——建設は2030年に4.8万人分の業務削減目標、法令・制度約1.6万件を点検",
-   "summary": "政府は12月7日、AI・デジタル改革推進会議で行動計画「AX社会実装加速化プラン」と「AI・デジタル改革原則」を決定した。医療・介護・建設・運輸の4分野を重点とし、建設では政府支援の大規模事業でAI活用を要件化し、書類作成の自動化などで2030年までに技術者2.5万人・事務従事者2.3万人の計4.8万人分の業務削減と、建設企業のAI導入率50％以上を目指す。あわせてAI活用を阻む規制の見直しへ約1万6千の法令・制度を点検し、2027年3月までに規制見直しの行程表を作る。日経・朝日・共同の各報道で確認した。",
-   "url": "https://www.nikkei.com/article/DGXZQOUA0722L0X01C26A2000000/",
-   "source": "日本経済新聞",
-   "topic": "政府・政策",
-   "unconfirmed": false,
-   "x_url": "https://x.com/keizaireport/status/2129879111682404812"
-  },
-  {
-   "headline": "弁護士ドットコム、法務AIエージェント「LegalBrain エージェント」を大江橋法律事務所へ提供開始",
-   "summary": "弁護士ドットコムは12月7日、統合型・法務AIエージェント「LegalBrain エージェント」を大江橋法律事務所（大阪市）へ提供開始したと発表した。法令・判例・ガイドライン・法律専門書籍等を横断して調査できる点を評価されたとしている。法務分野の業務特化AIエージェントの導入事例。",
-   "url": "https://x.com/bengo4_official/status/2129869023739568401",
-   "source": "弁護士ドットコム",
-   "topic": "ビジネス・人材",
-   "unconfirmed": false,
-   "x_url": "https://x.com/bengo4_official/status/2129869023739568401"
-  }
- ]
+  "source": "x",
+  "itemCount": 7,
+  "items": [
+    {
+      "headline": "GPUソフト開発の実務力を測る新ベンチマーク「SWE-GPU-Bench」公開——最良構成でも解決率58.3%",
+      "summary": "11月30日にarXivで公開されたSWE-GPU-Benchは、CUTLASSやTritonなど30のGPUリポジトリのマージ済みPRから作った417タスクで、リポジトリ単位の実務的なGPUソフト開発（カーネル・C++・Pythonバインディング等をまたぐ変更）を評価する。最良構成のGPT-6-Astra／GPT-6.1-Sol（Codex CLI）でも解決率は58.3%／58.0%にとどまった。NeurIPS 2026 Evaluations and Datasets Track採択。",
+      "url": "https://arxiv.org/abs/2611.41278v1",
+      "source": "arXiv",
+      "topic": "論文・ベンチマーク",
+      "collected_at": "2026-12-07T09:20:08+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/hgpu/status/2129709952767861140",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-07T09:20:08+09:00"
+    },
+    {
+      "headline": "政府、「AX社会実装加速化プラン」を決定——建設は2030年に4.8万人分の業務削減目標、法令・制度約1.6万件を点検",
+      "summary": "政府は12月7日、AI・デジタル改革推進会議で行動計画「AX社会実装加速化プラン」と「AI・デジタル改革原則」を決定した。医療・介護・建設・運輸の4分野を重点とし、建設では政府支援の大規模事業でAI活用を要件化し、書類作成の自動化などで2030年までに技術者2.5万人・事務従事者2.3万人の計4.8万人分の業務削減と、建設企業のAI導入率50％以上を目指す。あわせてAI活用を阻む規制の見直しへ約1万6千の法令・制度を点検し、2027年3月までに規制見直しの行程表を作る。日経・朝日・共同の各報道で確認した。",
+      "url": "https://www.nikkei.com/article/DGXZQOUA0722L0X01C26A2000000/",
+      "source": "日本経済新聞",
+      "topic": "政府・政策",
+      "unconfirmed": false,
+      "x_url": "https://x.com/keizaireport/status/2129879111682404812"
+    },
+    {
+      "headline": "弁護士ドットコム、法務AIエージェント「LegalBrain エージェント」を大江橋法律事務所へ提供開始",
+      "summary": "弁護士ドットコムは12月7日、統合型・法務AIエージェント「LegalBrain エージェント」を大江橋法律事務所（大阪市）へ提供開始したと発表した。法令・判例・ガイドライン・法律専門書籍等を横断して調査できる点を評価されたとしている。法務分野の業務特化AIエージェントの導入事例。",
+      "url": "https://x.com/bengo4_official/status/2129869023739568401",
+      "source": "弁護士ドットコム",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "x_url": "https://x.com/bengo4_official/status/2129869023739568401"
+    },
+    {
+      "headline": "LINEヤフー、LINEトークルームで呼べるAIエージェント「Agent i」の「お願い」機能を提供開始",
+      "summary": "LINEヤフーは12月7日、LINEのトークルーム内で「@Agent i」と話しかけるだけで使えるAI「お願い」機能の提供を開始した。直近最大300件の会話の流れを踏まえて回答し、未読トークの要約、調べもの、旅行プラン提案、カレンダー登録や投票作成の支援、画像生成などができる。回答はトークルームに投稿され、友だちや家族と一緒に見ながら相談できる。有料の「Agent i+ プラン」も近日提供予定。",
+      "url": "https://www.lycorp.co.jp/ja/news/release/021041/",
+      "source": "LINEヤフー",
+      "topic": "エージェント",
+      "unconfirmed": false,
+      "x_url": "https://x.com/MiyamuraSo/status/2129893958251868218",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-07T23:24:36+09:00"
+    },
+    {
+      "headline": "Vercel、「AI SDK 7.1」を公開——実行中エージェントへの途中指示やCodexステアリングに対応",
+      "summary": "Vercelは12月3日、AI SDK 7.1を公開した（遅れての捕捉）。実行中のエージェントに修正メッセージを送れるステアリング、テキスト・画像生成のバッチ処理、途中エラーからの復旧などを追加した。HarnessAgentのアダプタにはCline、Cursor、GitHub Copilot、Grok Buildなどが加わり、Codexアダプタはターン途中での指示に対応。AI SDK 5のサポートは2026年末で終了する。",
+      "url": "https://vercel.com/blog/ai-sdk-7-1",
+      "source": "Vercel",
+      "topic": "エージェント",
+      "unconfirmed": false,
+      "x_url": "https://x.com/happyplus_it/status/2129923888960389322",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-07T23:24:36+09:00"
+    },
+    {
+      "headline": "韓国の国家AIデータセンターで侵害、NVIDIA GPUドライバの脆弱性を悪用——NHN Cloudが公表",
+      "summary": "NHN Cloudは12月6日、同社が運営する光州の国家AIデータセンターで外部からの侵害を確認したと公表した。攻撃者はNVIDIA GPUドライバの脆弱性を突いてコンテナ環境へ侵入し、ハイパーバイザーにマルウェアを設置した。一部顧客の仮想サーバーから外部通信の痕跡も確認された。侵入試行は11月29日からで、12月5日に侵害を確認。現時点で個人情報の漏えいは確認されていない。",
+      "url": "https://biz.chosun.com/en/en-it/2026/12/07/BEHFKES4TZHHHFL4YZSZWVYYKI/",
+      "source": "Chosun Biz（NHN Cloud発表）",
+      "topic": "AIセキュリティ",
+      "unconfirmed": false,
+      "x_url": "https://x.com/__kokumoto/status/2129943692895269011",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-07T23:24:36+09:00"
+    },
+    {
+      "headline": "Sand AI、動画生成モデル「MAGI-2」のバッチAPIを公開——標準APIは12月10日開始",
+      "summary": "Sand AIは公式Xで、動画生成モデルMAGI-2のバッチAPIを1秒あたり0.05ドルで公開したと発表した。即時性が不要な大量の動画生成向けの低価格オプションで、標準のMAGI-2 APIは12月10日に開始する。",
+      "url": "https://platform.sand.ai/docs/batches",
+      "source": "Sand AI",
+      "topic": "映像生成・動画AI",
+      "unconfirmed": false,
+      "x_url": "https://x.com/magiai_hq/status/2129941544576974969",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-07T23:24:36+09:00"
+    }
+  ]
 }

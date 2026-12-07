@@ -6,7 +6,7 @@
     "to": "2026-12-08T08:00:00+09:00"
   },
   "source": "web-search",
-  "itemCount": 1,
+  "itemCount": 2,
   "items": [
     {
       "headline": "HBR調査、AIは個人を速くするがチームを遅くする——高成果チームはAIを「思考の相棒」に使いプロンプトを共有",
@@ -19,6 +19,17 @@
       "via": "web-search",
       "breaking": false,
       "queued_at": "2026-12-07T15:24:00+09:00"
+    },
+    {
+      "headline": "S&P Global調査、企業のAI投資は28％に拡大も生産性・収益の伸びは期待を下回る",
+      "summary": "S&P Globalが12月7日に発表した第3回PMI特別調査（世界の製造・サービス両パネル6,500社超）によると、2026年にAIへ投資した民間企業は28％で、2025年の23％から増えた。2027年は3社に1社が投資を計画する。一方、AI投資で生産性が改善した企業のネットバランスは45％で前年の57％から低下し、収益改善の実績はネット22％と、前年に期待された40％を下回った。雇用への影響は概ね中立だった。",
+      "url": "https://technode.global/2026/12/07/global-ai-investment-rises-but-business-returns-fall-short-of-expectations-sp/",
+      "source": "S&P Global",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-07T23:24:36+09:00"
     }
   ]
 }
