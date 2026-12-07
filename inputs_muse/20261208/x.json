@@ -6,7 +6,7 @@
     "to": "2026-12-08T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 7,
+  "itemCount": 8,
   "items": [
     {
       "headline": "GPUソフト開発の実務力を測る新ベンチマーク「SWE-GPU-Bench」公開——最良構成でも解決率58.3%",
@@ -86,6 +86,18 @@
       "via": "x",
       "breaking": false,
       "collected_at": "2026-12-07T23:24:36+09:00"
+    },
+    {
+      "headline": "Cohere、オープンウェイト音声認識モデル「Transcribe 2」と450Mパラメータの「Transcribe 2 Nano」を公開",
+      "summary": "Cohereは12月7日、音声認識モデル「Transcribe 2」（2Bパラメータ）と、消費者向けデバイスで動く小型版「Transcribe 2 Nano」（450Mパラメータ）を公開した。14言語対応で、前世代より単語誤り率を低減し、単語単位のタイムスタンプ、自動言語検出、逐語／クリーンの2種の出力モードを追加。CohereはTranscribe 2がHugging FaceのOpen ASR Leaderboardでオープン勢首位で、ElevenLabs Scribe v3も上回るとしている。両モデルともApache 2.0のオープンウェイトで自社ハードウェア上で運用できる。",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "source": "TechCrunch",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Defiantfrontier/status/2129956346678399334",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-08T01:13:49+09:00"
     }
   ]
 }
