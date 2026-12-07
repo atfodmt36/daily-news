@@ -1,0 +1,186 @@
+{
+  "date": "2026/12/08",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-07T08:00:00+09:00",
+    "to": "2026-12-08T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 12,
+  "items": [
+    {
+      "topic": "Claude Code",
+      "headline": "Claude Code v2.1.339、Haiku 5.5対応とアカウント切替プロンプト、Remote Controlの既定オン前確認を追加",
+      "summary": "Bedrock/Vertex/Foundryの`/model`でHaiku 5.5を選択可能にし、会話が開始時と異なるアカウント・組織で続く際に終了/ログイン変更/コピーで継続を選べるプロンプトを追加(`CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1`で無効化可)。Remote Controlは既定でオンになる前にターミナルで確認するよう変更(管理者はMDM/managed-settings.jsonの`remoteControlAtStartup`で有効化可)。多数のバグ修正・権限プロンプト改善を含む。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "source": "Claude Code GitHub Releases",
+      "published_at": "2026-12-08T06:23:46+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "borderline",
+        "auth",
+        "mcp",
+        "vscode"
+      ],
+      "related_urls": [
+        "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
+      ],
+      "collected_at": "2026-12-08T08:27:36+09:00"
+    },
+    {
+      "topic": "日本政府・行政",
+      "headline": "デジタル庁、AI・デジタル改革推進会議で『AI・デジタル改革原則』と中間整理を決定",
+      "summary": "政府は2026-12-07のAI・デジタル改革推進会議(第2回)で、AI活用を前提に規制・制度を再設計する『AI前提再設計原則』など5原則から成る『AI・デジタル改革原則』と中間整理を決定した。最終判断と責任は人が負うことを明記し、医療で潜在看護師の就業者数を2031年までに50%増、建設で2030年までに技術者2万5000人分・事務従事者2万3000人分の業務削減などの数値目標を掲げた。",
+      "url": "https://www.digital.go.jp/councils/ai_digital",
+      "source": "デジタル庁",
+      "published_at": "2026-12-07T18:37:51+09:00",
+      "unconfirmed": false,
+      "status": "policy",
+      "related_urls": [
+        "https://www.jiji.com/jc/article?k=2026120700887&g=pol"
+      ],
+      "collected_at": "2026-12-08T08:27:36+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Interactions APIが会話途中のシステム指示・ツール更新に対応(プレビュー)",
+      "summary": "Gemini Enterprise Agent Platformで全Gemini 4モデル向けにInteractions APIがsystem_inputステップによる会話途中のシステム指示変更と関数ツールの追加/削除をサポート。キャッシュ済みプロンプトプレフィックスを無効化せずに更新できる。",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+      "source": "Google Cloud - Gemini Enterprise Agent Platform Release Notes",
+      "published_at": "2026-12-07T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "date-only"
+      ],
+      "related_urls": [
+        "https://docs.cloud.google.com/feeds/gemini-enterprise-agent-platform-release-notes.xml"
+      ],
+      "collected_at": "2026-12-08T08:27:36+09:00"
+    },
+    {
+      "topic": "Microsoft Foundry",
+      "headline": "Foundry Agent Service、自社AKSクラスターでのホステッドエージェント実行をパブリックプレビュー提供",
+      "summary": "Foundry Agent Serviceが顧客管理のAzure Kubernetes Service(AKS)クラスター上でホステッドエージェントを実行する「bring your own AKS」オプションをパブリックプレビューで提供。MicrosoftがAgent ServiceのAPI・デプロイ・オーケストレーションを管理し、顧客はクラスターを管理する。要件はAKS Standard+Kubernetes 1.31以上とKata VM分離の専用ノードプール。プレビュー中のFoundry課金は後日開始(AKS料金は標準適用)。",
+      "url": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/",
+      "source": "Microsoft Foundry Blog",
+      "published_at": "2026-12-07T21:32:38+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "related_urls": [
+        "https://devblogs.microsoft.com/foundry/feed/"
+      ],
+      "collected_at": "2026-12-08T08:27:36+09:00"
+    },
+    {
+      "topic": "Microsoft Foundry",
+      "headline": "Azure Speech LLM 11-2026を発表、166ロケールで103言語の文字起こしに対応",
+      "summary": "Azure SpeechのLLM文字起こしモデル「Azure Speech LLM 11-2026」を発表。09-2026版の50言語から倍増し、103言語・166ロケールに対応(Hausa、Yoruba、Tajik等を追加)。Fast Transcription APIで156x RTF(10分音声を約4秒で処理)、文中の言語切り替えも1リクエストで検出可能。更新は自動展開で顧客の操作不要。",
+      "url": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/",
+      "source": "Microsoft Foundry Blog",
+      "published_at": "2026-12-07T18:02:11+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "related_urls": [
+        "https://devblogs.microsoft.com/foundry/feed/"
+      ],
+      "collected_at": "2026-12-08T08:27:36+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "JAPAN AIとCONOC、建設業向けAIエージェント「ミツモリAI」「ブザイAI」を提供開始",
+      "summary": "JAPAN AI STUDIOを基盤に、過去見積から概算金額を提示する「ミツモリAI」と、請求書を読み取り資材単価表・仕入先リストを作成する「ブザイAI」を2026年12月7日に提供開始。建設業のDX導入率20.7%・AI活用率9.4%という課題に対応する第2弾。",
+      "url": "https://japan-ai.co.jp/news/press/2026/12/20261207/",
+      "source": "JAPAN AI株式会社",
+      "published_at": "2026-12-07T11:30:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "related_urls": [
+        "https://prtimes.jp/main/html/rd/p/000000086.000012493.html"
+      ],
+      "collected_at": "2026-12-08T08:27:36+09:00"
+    },
+    {
+      "topic": "Gemini CLI",
+      "headline": "Gemini CLI v0.72.1 パッチリリース",
+      "summary": "Gemini CLIのパッチ版v0.72.1が公開。v0.72.0に対しcherry-pick(d2d10b9)を適用したバージョン。",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
+      "source": "GitHub - google-gemini/gemini-cli Releases",
+      "published_at": "2026-12-07T18:17:40+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "related_urls": [
+        "https://github.com/google-gemini/gemini-cli/releases.atom"
+      ],
+      "collected_at": "2026-12-08T08:27:36+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Dataiku「エンタープライズAI成功レポート2026」、57%が検証可能な生産性向上を報告",
+      "summary": "Harris Pollが9カ国・6業界のAI意思決定者3,151人(年商5億ドル以上の企業のディレクター以上)を調査。63%がAI性能が期待を上回ったと回答、57%が測定可能で検証可能な生産性向上を報告。92%が2027年のAI投資を増やす計画、91%が業界特化型AIが2027年末までに競争上の必須要件になると予想。51%はAI予算の少なくとも1/4を本番未到達のプロジェクトで浪費したと回答。",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-7-dataikus-enterprise-ai-success-report-2026-91-of-ai-decision-makers-say-industry-specific-ai-will-be-a-competitive-requirement-by-2027",
+      "source": "Dataiku (The Harris Poll)",
+      "published_at": "2026-12-07T23:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "related_urls": [
+        "https://www.hpcwire.com/aiwire/2026/12/07/dataiku-survey-finds-93-of-ai-leaders-rank-industry-fit-above-model-size/"
+      ],
+      "collected_at": "2026-12-08T08:27:36+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "TechEquity調査、テック労働者の78%が「AIで仕事のストレス増加」と回答",
+      "summary": "非営利団体TechEquityがテック労働者373人を対象に実施した調査(30人にはインタビューも実施)。就業中の労働者の78%がAIでストレスが増したと回答、71%がAIによりプロジェクト期限が短縮されたと回答、レイオフされた労働者の47%が失職の一因にAI導入があったとみている。研究者は「効率向上を伴わない生産性圧力」と指摘。",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817",
+      "source": "TechEquity (The Register報道)",
+      "published_at": "2026-12-07T23:00:00+09:00",
+      "unconfirmed": true,
+      "status": "other",
+      "tags": [
+        "secondary"
+      ],
+      "collected_at": "2026-12-08T08:27:36+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Guidewire、保険金請求受付を担うAIエージェント群「Concierge」を提供開始",
+      "summary": "保険基幹システム大手Guidewireが、自動車・住宅保険の契約者が音声またはチャットで35言語に対応して保険金請求(FNOL)を行えるAIエージェント群「Concierge」を12月クラウドリリース「Revelstoke」で提供開始。24時間対応で初動対応・トリアージ用の整形済み情報を保険金請求チームに提供。Aioi Nissay Dowa New Zealandが稼働中の顧客。",
+      "url": "https://6ix.com/news/guidewire-launches-concierge-a-family-of-ai-agents-that-handle-claims-intake-after-hours-and-during-volume-spikes",
+      "source": "Guidewire Software",
+      "published_at": "2026-12-07T22:55:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "related_urls": [
+        "https://unite.ai/voice-and-chat-claims-intake-runs-around-the-clock-with-concierge"
+      ],
+      "collected_at": "2026-12-08T08:27:36+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "名古屋鉄道、AIエージェントによるマーケティング業務改革で外部委託費75%削減、「2026年度IT賞」受賞",
+      "summary": "名古屋鉄道が、簡素化された指示でAIが配信内容を自動生成し関心を持ちそうな顧客を選定、担当者が最終承認するプロセスへ改革。配信の開封率・クリック率向上とメール作成工数削減に加え外部委託費を75%削減し、「2026年度IT賞」のIT賞(経営・業務改革)を受賞した。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000581.000089084.html",
+      "source": "名古屋鉄道株式会社 (PR TIMES)",
+      "published_at": "2026-12-07T14:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "collected_at": "2026-12-08T08:27:36+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "弁護士ドットコム、大江橋法律事務所に統合型・法務AIエージェント「LegalBrainエージェント」を提供開始",
+      "summary": "弁護士ドットコムが、大江橋法律事務所(大阪市)に統合型・法務AIエージェント「LegalBrainエージェント」の提供を開始。法令・判例・ガイドライン・法律専門書籍など複数の情報源を横断調査でき、すべての回答に引用・原典参照を付す設計で、汎用生成AIとの連携機能も備える。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000622.000044347.html",
+      "source": "弁護士ドットコム株式会社 (PR TIMES)",
+      "published_at": "2026-12-07T15:30:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "related_urls": [
+        "https://legalbrain.com/"
+      ],
+      "collected_at": "2026-12-08T08:27:36+09:00"
+    }
+  ]
+}
