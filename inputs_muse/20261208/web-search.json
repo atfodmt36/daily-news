@@ -1,0 +1,24 @@
+{
+  "date": "2026/12/08",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-07T08:00:00+09:00",
+    "to": "2026-12-08T08:00:00+09:00"
+  },
+  "source": "web-search",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "HBR調査、AIは個人を速くするがチームを遅くする——高成果チームはAIを「思考の相棒」に使いプロンプトを共有",
+      "summary": "Harvard Business Reviewは12月2日、社会心理学者Ron Friedman氏による米国のナレッジワーカー1,021人への調査記事を公開した。AIは個人の作業を速める一方、レビューすべき資料の増加や不要なタスク、同僚との対話の減少を通じてチーム全体を遅くしうる。引用される研究ではAIで週間労働時間が3時間超増え、メール等のやり取り時間は2倍超になった。高成果チーム（スーパーチーム）ではAIを常時使う割合が49%（通常チーム27%）、有用なプロンプトを同僚と共有する割合が67%（同20%）で、業務負荷が減ったと答える割合も約2倍だった。自己申告ベースの調査。",
+      "url": "https://explainx.ai/blog/ai-individuals-faster-teams-slower-hbr-friedman-survey-december-2026",
+      "source": "Harvard Business Review（Ron Friedman調査、explainx.ai要約で確認）",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-07T15:24:00+09:00",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "queued_at": "2026-12-07T15:24:00+09:00"
+    }
+  ]
+}
