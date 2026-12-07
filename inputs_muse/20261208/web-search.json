@@ -6,7 +6,7 @@
     "to": "2026-12-08T08:00:00+09:00"
   },
   "source": "web-search",
-  "itemCount": 2,
+  "itemCount": 3,
   "items": [
     {
       "headline": "HBR調査、AIは個人を速くするがチームを遅くする——高成果チームはAIを「思考の相棒」に使いプロンプトを共有",
@@ -30,6 +30,15 @@
       "via": "web-search",
       "breaking": false,
       "collected_at": "2026-12-07T23:24:36+09:00"
+    },
+    {
+      "headline": "Dataiku「Enterprise AI Success Report 2026」——AI意思決定者の91%が「業界特化AIは2027年までに競争要件になる」",
+      "summary": "Dataikuは12月7日、Harris Pollによる9カ国・6業界のAI意思決定者3,151人への調査「Enterprise AI Success Report 2026」を公表した。91%が「業界を理解するAI推論が2027年末までに競争要件になる」と回答し、93%が次の主要なAIプラットフォーム選定ではモデルサイズより業界適合を重視するとした。一方、77%が汎用AIツールを業界要件に合わせる改修で時間と費用を大きく無駄にしたと答え、51%はAI予算の少なくとも4分の1が本番化しなかったプロジェクトで消えたとした。AIの成果自体は63%が期待以上、57%が測定可能な生産性向上を報告した。",
+      "url": "https://www.businesswire.com/news/home/20261207361798/en/",
+      "source": "Dataiku / Business Wire",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "collected_at": "2026-12-08T03:24:47+09:00"
     }
   ]
 }
