@@ -1,0 +1,122 @@
+{
+  "date": "2026/12/08",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-07T08:00:00+09:00",
+    "to": "2026-12-08T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 11,
+  "items": [
+    {
+      "headline": "匿名の450万行Lean証明、正標数の特異点解消を解決か【未確認】",
+      "summary": "Princetonの数学者Bhargav Bhatt氏とJános Kollár氏が、匿名の人物から450万行のLeanコードを受け取ったと話題になっている。正標数・混標数での特異点解消と半安定還元を証明すると主張するもので、数日かけて計算機で検証したとされる。送り主は不明で、60年以上未解決だった問題の突破になり得るとの声が出ている。",
+      "url": "https://x.com/alggeom/status/2129714712820793356",
+      "source": "ML_Bear Times",
+      "topic": "研究",
+      "collected_at": "2026-12-07T19:34:01+09:00",
+      "unconfirmed": true,
+      "x_url": "https://x.com/alggeom/status/2129714712820793356"
+    },
+    {
+      "headline": "Amodei氏、中国含む世界的停止以外の一方的停止を否定【続報】",
+      "summary": "Dario Amodei氏がLawAIのCharlie Bullock氏への長文返信で、AnthropicがAI法規制で支持する要素として内部リスク評価、義務的な試験と監査、ラボ内に評価者を置くこと、再帰的自己改善を遅らせる義務的な待機期間を挙げた。一方で、中国を含む検証可能な世界的停止でなければ自社も米業界も一方的に停止すべきではないと明言した。",
+      "url": "https://x.com/DarioAmodei/status/2129813875638100084",
+      "source": "ML_Bear Times",
+      "topic": "政策",
+      "collected_at": "2026-12-07T19:34:01+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/DarioAmodei/status/2129813875638100084"
+    },
+    {
+      "headline": "Software Factoryを巡り開発者の間で賛否",
+      "summary": "人がコードを書かずレビューもしないというStrongDMの定義による「Software Factory」が開発者の間で議論になっている。Windsurf創業者のVarun Mohan氏が何のことか分からないと投稿する一方、Agent群とは別の設計思想だと擁護する声や、名前よりプロンプトからタスク完了までを抽象化する足場作りが本質で、使い方次第で高くつくとの指摘も出ている。",
+      "url": "https://x.com/Yuchenj_UW/status/2129803164014764294",
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "collected_at": "2026-12-07T19:34:01+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Yuchenj_UW/status/2129803164014764294"
+    },
+    {
+      "headline": "MiniMax、SSDでKVキャッシュを扱うMFlashKVをOSS化",
+      "summary": "MiniMaxが、SSD上でKVキャッシュを扱う高性能NVMe I/OエンジンMFlashKVをオープンソース化した。GB単価はHBM 220ドル、DRAM 10〜34ドル、SSD 1.25ドルとされ、768セッションのMiniMax-M4再生でSSD版が全HBM版と同じ出力トークンあたり中央値14.2msを達成した。M4論文の非同期KV先読みと合わせeSSD需要が増えるとの見方も出ている。",
+      "url": "https://x.com/RyanLeeMiniMax/status/2129608621751505135",
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "collected_at": "2026-12-07T19:34:01+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/RyanLeeMiniMax/status/2129608621751505135"
+    },
+    {
+      "headline": "富士通のPHOTON、論文から有志が実装を公開",
+      "summary": "富士通のAIアーキテクチャPHOTONについて、論文を読んで実装したリビルド版がコミュニティで公開された。トークンを系列方向に階層的に圧縮し潜在空間だけでやり取りするため、エンコーダーを通さずメモリを大幅に削減できるとされる。Transformerをループする手法やKV圧縮のMLAとは相性が良く、DSA系スパース手法とは衝突し得るとの考察も出ている。",
+      "url": "https://x.com/Naritaasah1/status/2129794870185459919",
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "collected_at": "2026-12-07T19:34:01+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Naritaasah1/status/2129794870185459919"
+    },
+    {
+      "headline": "Opus/Sonnet 5.6のテスト経路撤去、公開間近か【続報・未確認】",
+      "summary": "一部ユーザー向けにテストされていたClaude Opus 5.6とSonnet 5.6について、Anthropicがテスト用ルーティングを取り下げたと報告された。Opus 5.5の公開直前にも同じ動きがあったとされ、早ければ明日か火曜日にも公開されるとの観測が出ている。今週はGPT-6.3 AstraやWan 4の登場も見込まれる大型ウィークとなりそうだとの声もある。",
+      "url": "https://x.com/cyrilXBT/status/2129825746583749088",
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "collected_at": "2026-12-07T19:34:01+09:00",
+      "unconfirmed": true,
+      "x_url": "https://x.com/cyrilXBT/status/2129825746583749088"
+    },
+    {
+      "headline": "Gemini次期モデル、最上位の推論レベルmax導入か【続報・未確認】",
+      "summary": "Googleの未発表モデルGemini Kryptonに関する続報。Googleが次期モデル向けに、既存より高い推論レベルとしてmaxのthinking levelを導入すると報告された。このモデルは社員のGitHubでPro級と判明したKryptonを指すとみられ、Fable級モデルに対抗する存在としてGoogleの大型モデル投入への期待が高まっている。",
+      "url": "https://x.com/lyraxana/status/2129688295705563148",
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "collected_at": "2026-12-07T19:34:01+09:00",
+      "unconfirmed": true,
+      "x_url": "https://x.com/lyraxana/status/2129688295705563148"
+    },
+    {
+      "headline": "GPT-6.2 Astraが直接書いた埋め込みベクトルがSOTA超え【未確認】",
+      "summary": "Jack Morris氏が、GPT-6.2 Astraに埋め込みベクトルをゼロから直接書かせる実験を報告した。Astraは文書群を読みながらベクトルを調整し続け、本人のモデルを含む既存SOTAの埋め込みモデルを上回ったとしている。埋め込みモデルを学習する代わりにLLMが直接ベクトルを作る従来とは異なるアプローチとして注目されている。",
+      "url": "https://x.com/jxmnop/status/2129696948122943677",
+      "source": "ML_Bear Times",
+      "topic": "研究",
+      "collected_at": "2026-12-07T19:34:01+09:00",
+      "unconfirmed": true,
+      "x_url": "https://x.com/jxmnop/status/2129696948122943677"
+    },
+    {
+      "headline": "Qwen4-35BがQwen3.8-27Bをブラウザ操作で上回る検証",
+      "summary": "社内のブラウザ操作で使うQwen3.8-27BをQwen4-35Bに置き換えられるかScreenSpot-Proで比較した結果が共有された。Qwen4-35Bの方がスコアが高く速度も速い一方、アイコンのみのターゲットでは互角だった。この程度の差なら社内のブラウザ動作確認用モデルは移行できそうだと評価されている。",
+      "url": "https://x.com/po3rin/status/2129725323772342364",
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "collected_at": "2026-12-07T19:34:01+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/po3rin/status/2129725323772342364"
+    },
+    {
+      "headline": "Claudeにデータを見せない運用はツール側の禁止が必須との指摘",
+      "summary": "データ処理はローカルモデルに任せClaude自身にはデータを見せない運用の注意点が共有された。ツールのレベルで禁止しないと、Claudeが勝手に保存済みJSONを眺めて言及し始める頻度が高いとのこと。プロンプトでの指示だけでは不十分で、機密データを扱う際は権限設定で制御すべきという実践的な知見。",
+      "url": "https://x.com/odashi_t/status/2129766551792562481",
+      "source": "ML_Bear Times",
+      "topic": "Claude",
+      "collected_at": "2026-12-07T19:34:01+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/odashi_t/status/2129766551792562481"
+    },
+    {
+      "headline": "Google、TSMCにEMIB-T類似技術の開発を依頼と報道【続報】",
+      "summary": "IntelのEMIB-Tの歩留まり不振とGoogleのTPUパッケージング見直しに関する続報。GoogleがTSMCにEMIB-Tに似たパッケージング技術の開発を依頼したと台湾メディアが報じた。超大型基板でのEMIB-Tの歩留まり問題が理由とされ、新技術は2028〜2029年頃に登場する見込み。TSMCは2027年に2回目の値上げを顧客と協議中とも報じられ、AIチップのコスト上昇が続きそうだ。",
+      "url": "https://x.com/jukan05/status/2129708850857295989",
+      "source": "ML_Bear Times",
+      "topic": "業界",
+      "collected_at": "2026-12-07T19:34:01+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/jukan05/status/2129708850857295989"
+    }
+  ]
+}
