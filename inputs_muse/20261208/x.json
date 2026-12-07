@@ -1,176 +1,216 @@
 {
-  "date": "2026/12/08",
-  "timezone": "Asia/Tokyo",
-  "window": {
-    "from": "2026-12-07T08:00:00+09:00",
-    "to": "2026-12-08T08:00:00+09:00"
+ "date": "2026/12/08",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-07T08:00:00+09:00",
+  "to": "2026-12-08T08:00:00+09:00"
+ },
+ "source": "x",
+ "itemCount": 19,
+ "items": [
+  {
+   "headline": "GPUソフト開発の実務力を測る新ベンチマーク「SWE-GPU-Bench」公開——最良構成でも解決率58.3%",
+   "summary": "11月30日にarXivで公開されたSWE-GPU-Benchは、CUTLASSやTritonなど30のGPUリポジトリのマージ済みPRから作った417タスクで、リポジトリ単位の実務的なGPUソフト開発（カーネル・C++・Pythonバインディング等をまたぐ変更）を評価する。最良構成のGPT-6-Astra／GPT-6.1-Sol（Codex CLI）でも解決率は58.3%／58.0%にとどまった。NeurIPS 2026 Evaluations and Datasets Track採択。",
+   "url": "https://arxiv.org/abs/2611.41278v1",
+   "source": "arXiv",
+   "topic": "論文・ベンチマーク",
+   "collected_at": "2026-12-07T09:20:08+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/hgpu/status/2129709952767861140",
+   "via": "x",
+   "breaking": false,
+   "queued_at": "2026-12-07T09:20:08+09:00"
   },
-  "source": "x",
-  "itemCount": 15,
-  "items": [
-    {
-      "headline": "GPUソフト開発の実務力を測る新ベンチマーク「SWE-GPU-Bench」公開——最良構成でも解決率58.3%",
-      "summary": "11月30日にarXivで公開されたSWE-GPU-Benchは、CUTLASSやTritonなど30のGPUリポジトリのマージ済みPRから作った417タスクで、リポジトリ単位の実務的なGPUソフト開発（カーネル・C++・Pythonバインディング等をまたぐ変更）を評価する。最良構成のGPT-6-Astra／GPT-6.1-Sol（Codex CLI）でも解決率は58.3%／58.0%にとどまった。NeurIPS 2026 Evaluations and Datasets Track採択。",
-      "url": "https://arxiv.org/abs/2611.41278v1",
-      "source": "arXiv",
-      "topic": "論文・ベンチマーク",
-      "collected_at": "2026-12-07T09:20:08+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/hgpu/status/2129709952767861140",
-      "via": "x",
-      "breaking": false,
-      "queued_at": "2026-12-07T09:20:08+09:00"
-    },
-    {
-      "headline": "政府、「AX社会実装加速化プラン」を決定——建設は2030年に4.8万人分の業務削減目標、法令・制度約1.6万件を点検",
-      "summary": "政府は12月7日、AI・デジタル改革推進会議で行動計画「AX社会実装加速化プラン」と「AI・デジタル改革原則」を決定した。医療・介護・建設・運輸の4分野を重点とし、建設では政府支援の大規模事業でAI活用を要件化し、書類作成の自動化などで2030年までに技術者2.5万人・事務従事者2.3万人の計4.8万人分の業務削減と、建設企業のAI導入率50％以上を目指す。あわせてAI活用を阻む規制の見直しへ約1万6千の法令・制度を点検し、2027年3月までに規制見直しの行程表を作る。日経・朝日・共同の各報道で確認した。",
-      "url": "https://www.nikkei.com/article/DGXZQOUA0722L0X01C26A2000000/",
-      "source": "日本経済新聞",
-      "topic": "政府・政策",
-      "unconfirmed": false,
-      "x_url": "https://x.com/keizaireport/status/2129879111682404812"
-    },
-    {
-      "headline": "弁護士ドットコム、法務AIエージェント「LegalBrain エージェント」を大江橋法律事務所へ提供開始",
-      "summary": "弁護士ドットコムは12月7日、統合型・法務AIエージェント「LegalBrain エージェント」を大江橋法律事務所（大阪市）へ提供開始したと発表した。法令・判例・ガイドライン・法律専門書籍等を横断して調査できる点を評価されたとしている。法務分野の業務特化AIエージェントの導入事例。",
-      "url": "https://x.com/bengo4_official/status/2129869023739568401",
-      "source": "弁護士ドットコム",
-      "topic": "ビジネス・人材",
-      "unconfirmed": false,
-      "x_url": "https://x.com/bengo4_official/status/2129869023739568401"
-    },
-    {
-      "headline": "LINEヤフー、LINEトークルームで呼べるAIエージェント「Agent i」の「お願い」機能を提供開始",
-      "summary": "LINEヤフーは12月7日、LINEのトークルーム内で「@Agent i」と話しかけるだけで使えるAI「お願い」機能の提供を開始した。直近最大300件の会話の流れを踏まえて回答し、未読トークの要約、調べもの、旅行プラン提案、カレンダー登録や投票作成の支援、画像生成などができる。回答はトークルームに投稿され、友だちや家族と一緒に見ながら相談できる。有料の「Agent i+ プラン」も近日提供予定。",
-      "url": "https://www.lycorp.co.jp/ja/news/release/021041/",
-      "source": "LINEヤフー",
-      "topic": "エージェント",
-      "unconfirmed": false,
-      "x_url": "https://x.com/MiyamuraSo/status/2129893958251868218",
-      "via": "x",
-      "breaking": false,
-      "collected_at": "2026-12-07T23:24:36+09:00"
-    },
-    {
-      "headline": "Vercel、「AI SDK 7.1」を公開——実行中エージェントへの途中指示やCodexステアリングに対応",
-      "summary": "Vercelは12月3日、AI SDK 7.1を公開した（遅れての捕捉）。実行中のエージェントに修正メッセージを送れるステアリング、テキスト・画像生成のバッチ処理、途中エラーからの復旧などを追加した。HarnessAgentのアダプタにはCline、Cursor、GitHub Copilot、Grok Buildなどが加わり、Codexアダプタはターン途中での指示に対応。AI SDK 5のサポートは2026年末で終了する。",
-      "url": "https://vercel.com/blog/ai-sdk-7-1",
-      "source": "Vercel",
-      "topic": "エージェント",
-      "unconfirmed": false,
-      "x_url": "https://x.com/happyplus_it/status/2129923888960389322",
-      "via": "x",
-      "breaking": false,
-      "collected_at": "2026-12-07T23:24:36+09:00"
-    },
-    {
-      "headline": "韓国の国家AIデータセンターで侵害、NVIDIA GPUドライバの脆弱性を悪用——NHN Cloudが公表",
-      "summary": "NHN Cloudは12月6日、同社が運営する光州の国家AIデータセンターで外部からの侵害を確認したと公表した。攻撃者はNVIDIA GPUドライバの脆弱性を突いてコンテナ環境へ侵入し、ハイパーバイザーにマルウェアを設置した。一部顧客の仮想サーバーから外部通信の痕跡も確認された。侵入試行は11月29日からで、12月5日に侵害を確認。現時点で個人情報の漏えいは確認されていない。",
-      "url": "https://biz.chosun.com/en/en-it/2026/12/07/BEHFKES4TZHHHFL4YZSZWVYYKI/",
-      "source": "Chosun Biz（NHN Cloud発表）",
-      "topic": "AIセキュリティ",
-      "unconfirmed": false,
-      "x_url": "https://x.com/__kokumoto/status/2129943692895269011",
-      "via": "x",
-      "breaking": false,
-      "collected_at": "2026-12-07T23:24:36+09:00"
-    },
-    {
-      "headline": "Sand AI、動画生成モデル「MAGI-2」のバッチAPIを公開——標準APIは12月10日開始",
-      "summary": "Sand AIは公式Xで、動画生成モデルMAGI-2のバッチAPIを1秒あたり0.05ドルで公開したと発表した。即時性が不要な大量の動画生成向けの低価格オプションで、標準のMAGI-2 APIは12月10日に開始する。",
-      "url": "https://platform.sand.ai/docs/batches",
-      "source": "Sand AI",
-      "topic": "映像生成・動画AI",
-      "unconfirmed": false,
-      "x_url": "https://x.com/magiai_hq/status/2129941544576974969",
-      "via": "x",
-      "breaking": false,
-      "collected_at": "2026-12-07T23:24:36+09:00"
-    },
-    {
-      "headline": "Cohere、オープンウェイト音声認識モデル「Transcribe 2」と450Mパラメータの「Transcribe 2 Nano」を公開",
-      "summary": "Cohereは12月7日、音声認識モデル「Transcribe 2」（2Bパラメータ）と、消費者向けデバイスで動く小型版「Transcribe 2 Nano」（450Mパラメータ）を公開した。14言語対応で、前世代より単語誤り率を低減し、単語単位のタイムスタンプ、自動言語検出、逐語／クリーンの2種の出力モードを追加。CohereはTranscribe 2がHugging FaceのOpen ASR Leaderboardでオープン勢首位で、ElevenLabs Scribe v3も上回るとしている。両モデルともApache 2.0のオープンウェイトで自社ハードウェア上で運用できる。",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "source": "TechCrunch",
-      "topic": "モデル",
-      "unconfirmed": false,
-      "x_url": "https://x.com/Defiantfrontier/status/2129956346678399334",
-      "via": "x",
-      "breaking": false,
-      "collected_at": "2026-12-08T01:13:49+09:00"
-    },
-    {
-      "headline": "Alibaba、動画生成モデル「HappyWan」を公開——最大45秒・参照70点、Runwayやfalでも提供開始",
-      "summary": "Alibabaは12月7日、動画生成モデル「HappyWan」を公開した。テキスト／画像／参照ベースの生成、編集、延長を1モデルで扱い、1回の生成で最大45秒、最大70点のオムニモーダル参照（画像・動画・音声）に対応する。匿名モデル「Black Falcon」としてHiggsfield Arenaの動画リーダーボードで1位を取っていたとされる。公式サイトhappywan.comで利用でき、APIはQwen Cloud経由で申請制。Runway、fal、Magnific、Alibaba Model Studioでも同日提供が始まり、falでは1080pで秒0.20ドル（初週50%オフ）。",
-      "url": "https://i10x.ai/news/alibaba-happywan-45-second-ai-video-price-api",
-      "source": "i10X News",
-      "topic": "映像生成・動画AI",
-      "unconfirmed": false,
-      "x_url": "https://x.com/aikangarooking/status/2129992223043494118",
-      "collected_at": "2026-12-08T03:24:47+09:00"
-    },
-    {
-      "headline": "Cognition、AIが先に攻撃して弱点を探す「Devin Red Teaming」を開始",
-      "summary": "Cognitionは12月7日、AIエージェント群が企業の実システムを攻撃者の視点でテストする新サービス「Devin Red Teaming」を開始した（Axiosが報道）。Claude Mythosや自社のサイバー特化モデルを使い、Cognitionの社員が監督し、顧客が対象を事前承認する。約2週間の試験運用で、バグバウンティや脆弱性開示プログラムを通じて数百件の脆弱性を報告し、Adobe・Coinbase・Uberなどから報奨金も得たという。開始に合わせ、無料のセキュリティ評価を1回提供する。",
-      "url": "https://mezha.net/eng/news/mezha-3c433f46b688d2627c0b8995_cognition_launches_ai-powered/",
-      "source": "Axios / Mezha",
-      "topic": "AIセキュリティ",
-      "unconfirmed": false,
-      "x_url": "https://x.com/MEDIADOGSweb/status/2129970253237252361",
-      "collected_at": "2026-12-08T03:24:47+09:00"
-    },
-    {
-      "headline": "SubQ Snap 1.3、Artificial Analysis Decision Index v2.1で首位（77）",
-      "summary": "Artificial Analysisは12月7日、SubQ（subquadratic）の意思決定モデル「Snap 1.3」がDecision Index v2.1で77を記録し首位になったと発表した。Liquid AIのd1.3-ultra（76）とBase LabsのBison 31B（76）をわずかに上回った。Snap 1.3は同シリーズの最新版で、Snap 1.2の73、Snap 1.1の68から継続的にスコアを伸ばしている。",
-      "url": "https://x.com/ArtificialAnlys/status/2129994849550237937/photo/1",
-      "source": "Artificial Analysis",
-      "topic": "評価",
-      "unconfirmed": false,
-      "x_url": "https://x.com/ArtificialAnlys/status/2129994849550237937/photo/1",
-      "collected_at": "2026-12-08T03:24:47+09:00"
-    },
-    {
-      "headline": "Hugging Face、ハーネス特化LoRAでTerminal-Bench 2.1が+14.6点——TRL AsyncGRPOレシピ公開",
-      "summary": "Hugging Faceは12月7日、TRLのAsyncGRPOレシピを公開した。オープンモデルInkling 2 Miniをエージェントハーネス「Pi」向けに適応させると、Terminal-Bench 2.1（89タスク×3試行、1時間上限）で成功率が56.2%から70.8%へ14.6点向上した。4時間上限では出力トークンが38%、ツール呼び出しが22%減った。同じモデルでも、使うハーネスに合わせた追加学習で結果が大きく変わることを示した。",
-      "url": "https://x.com/DevEmMontreal/status/2129979404352647388",
-      "source": "Hugging Face TRL（X経由）",
-      "topic": "評価",
-      "unconfirmed": false,
-      "x_url": "https://x.com/DevEmMontreal/status/2129979404352647388",
-      "collected_at": "2026-12-08T03:24:47+09:00"
-    },
-    {
-      "headline": "Zoom Scribe 2.1 Pro、英語音声認識の主要ベンチマーク3件で首位",
-      "summary": "Zoomは12月7日、音声認識サービス「Zoom AI Services Scribe 2.1 Pro」が、英語音声認識の精度でArtificial Analysis、Voice Arena、Sierraの3ベンチマークすべてで首位になったと発表した。詳細は同社のAIリサーチページで公開している。",
-      "url": "https://zoom.com/en/ai-research/three-benchmarks-scribe-pro-leads-voice-ai-accuracy/",
-      "source": "Zoom",
-      "topic": "音声AI（合成・認識・翻訳）",
-      "unconfirmed": false,
-      "x_url": "https://x.com/Zoom/status/2129995106224869850/photo/1",
-      "collected_at": "2026-12-08T03:24:47+09:00"
-    },
-    {
-      "headline": "Bria、ChatGPTとCodex向けプラグインを提供開始——ライセンス済みデータ学習の画像生成・編集がチャット内で利用可能に",
-      "summary": "Briaは12月7日、自社の画像AIがOpenAIのChatGPTとCodexでプラグインとして利用可能になったと公式アカウントで発表した。通常の生成AIが画像を作り直すのに対し、Briaは手持ちの製品写真そのものを編集し、切り抜きや新しいシーンへの配置、各サイズ展開でもラベル等を撮影時のまま保持できるとしている。プラグインはFIBO 2.0系モデルを使い、学習データはライセンス済みのもののみで、知的財産の補償も掲げる（プラグイン登録は12月3日）。",
-      "url": "https://x.com/bria_ai_/status/2130013122987467189",
-      "source": "Bria（公式X）",
-      "topic": "画像生成・編集",
-      "collected_at": "2026-12-08T05:13:41+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/bria_ai_/status/2130013122987467189",
-      "via": "x",
-      "breaking": false,
-      "queued_at": "2026-12-08T05:13:41+09:00"
-    },
-    {
-      "collected_at": "2026-12-08T07:21:23+09:00",
-      "headline": "OpenAI、Codex向け「Capture」プラグインを公開——アプリの動作を録画しPR用ビデオウォークスルーを自動作成",
-      "source": "OpenAI（@OpenAIDevs公式）",
-      "summary": "OpenAIは12月7日（日本時間12月8日）、Codex向けの新プラグイン「Capture」を公式開発者アカウントで発表した。Codexがアプリやプロジェクトの動作を録画し、映像を編集して、レビュアーやチームメイトと共有できるデモ動画を作成する。見せたい内容を言葉で伝えるだけで、操作・フレーミング・タイミングはCodexが担う。Codexにプラグインをインストールし、会話で @Capture とメンションして使う。",
-      "topic": "Claude／Codex",
-      "unconfirmed": false,
-      "url": "https://chatgpt.com/plugins/plugin_connector_1p_278dbe8efe8881918f033811c3d6c37f?open_in_app",
-      "x_url": "https://x.com/OpenAIDevs/status/2130036423755780118"
-    }
-  ]
+  {
+   "headline": "政府、「AX社会実装加速化プラン」を決定——建設は2030年に4.8万人分の業務削減目標、法令・制度約1.6万件を点検",
+   "summary": "政府は12月7日、AI・デジタル改革推進会議で行動計画「AX社会実装加速化プラン」と「AI・デジタル改革原則」を決定した。医療・介護・建設・運輸の4分野を重点とし、建設では政府支援の大規模事業でAI活用を要件化し、書類作成の自動化などで2030年までに技術者2.5万人・事務従事者2.3万人の計4.8万人分の業務削減と、建設企業のAI導入率50％以上を目指す。あわせてAI活用を阻む規制の見直しへ約1万6千の法令・制度を点検し、2027年3月までに規制見直しの行程表を作る。日経・朝日・共同の各報道で確認した。",
+   "url": "https://www.nikkei.com/article/DGXZQOUA0722L0X01C26A2000000/",
+   "source": "日本経済新聞",
+   "topic": "政府・政策",
+   "unconfirmed": false,
+   "x_url": "https://x.com/keizaireport/status/2129879111682404812"
+  },
+  {
+   "headline": "弁護士ドットコム、法務AIエージェント「LegalBrain エージェント」を大江橋法律事務所へ提供開始",
+   "summary": "弁護士ドットコムは12月7日、統合型・法務AIエージェント「LegalBrain エージェント」を大江橋法律事務所（大阪市）へ提供開始したと発表した。法令・判例・ガイドライン・法律専門書籍等を横断して調査できる点を評価されたとしている。法務分野の業務特化AIエージェントの導入事例。",
+   "url": "https://x.com/bengo4_official/status/2129869023739568401",
+   "source": "弁護士ドットコム",
+   "topic": "ビジネス・人材",
+   "unconfirmed": false,
+   "x_url": "https://x.com/bengo4_official/status/2129869023739568401"
+  },
+  {
+   "headline": "LINEヤフー、LINEトークルームで呼べるAIエージェント「Agent i」の「お願い」機能を提供開始",
+   "summary": "LINEヤフーは12月7日、LINEのトークルーム内で「@Agent i」と話しかけるだけで使えるAI「お願い」機能の提供を開始した。直近最大300件の会話の流れを踏まえて回答し、未読トークの要約、調べもの、旅行プラン提案、カレンダー登録や投票作成の支援、画像生成などができる。回答はトークルームに投稿され、友だちや家族と一緒に見ながら相談できる。有料の「Agent i+ プラン」も近日提供予定。",
+   "url": "https://www.lycorp.co.jp/ja/news/release/021041/",
+   "source": "LINEヤフー",
+   "topic": "エージェント",
+   "unconfirmed": false,
+   "x_url": "https://x.com/MiyamuraSo/status/2129893958251868218",
+   "via": "x",
+   "breaking": false,
+   "collected_at": "2026-12-07T23:24:36+09:00"
+  },
+  {
+   "headline": "Vercel、「AI SDK 7.1」を公開——実行中エージェントへの途中指示やCodexステアリングに対応",
+   "summary": "Vercelは12月3日、AI SDK 7.1を公開した（遅れての捕捉）。実行中のエージェントに修正メッセージを送れるステアリング、テキスト・画像生成のバッチ処理、途中エラーからの復旧などを追加した。HarnessAgentのアダプタにはCline、Cursor、GitHub Copilot、Grok Buildなどが加わり、Codexアダプタはターン途中での指示に対応。AI SDK 5のサポートは2026年末で終了する。",
+   "url": "https://vercel.com/blog/ai-sdk-7-1",
+   "source": "Vercel",
+   "topic": "エージェント",
+   "unconfirmed": false,
+   "x_url": "https://x.com/happyplus_it/status/2129923888960389322",
+   "via": "x",
+   "breaking": false,
+   "collected_at": "2026-12-07T23:24:36+09:00"
+  },
+  {
+   "headline": "韓国の国家AIデータセンターで侵害、NVIDIA GPUドライバの脆弱性を悪用——NHN Cloudが公表",
+   "summary": "NHN Cloudは12月6日、同社が運営する光州の国家AIデータセンターで外部からの侵害を確認したと公表した。攻撃者はNVIDIA GPUドライバの脆弱性を突いてコンテナ環境へ侵入し、ハイパーバイザーにマルウェアを設置した。一部顧客の仮想サーバーから外部通信の痕跡も確認された。侵入試行は11月29日からで、12月5日に侵害を確認。現時点で個人情報の漏えいは確認されていない。",
+   "url": "https://biz.chosun.com/en/en-it/2026/12/07/BEHFKES4TZHHHFL4YZSZWVYYKI/",
+   "source": "Chosun Biz（NHN Cloud発表）",
+   "topic": "AIセキュリティ",
+   "unconfirmed": false,
+   "x_url": "https://x.com/__kokumoto/status/2129943692895269011",
+   "via": "x",
+   "breaking": false,
+   "collected_at": "2026-12-07T23:24:36+09:00"
+  },
+  {
+   "headline": "Sand AI、動画生成モデル「MAGI-2」のバッチAPIを公開——標準APIは12月10日開始",
+   "summary": "Sand AIは公式Xで、動画生成モデルMAGI-2のバッチAPIを1秒あたり0.05ドルで公開したと発表した。即時性が不要な大量の動画生成向けの低価格オプションで、標準のMAGI-2 APIは12月10日に開始する。",
+   "url": "https://platform.sand.ai/docs/batches",
+   "source": "Sand AI",
+   "topic": "映像生成・動画AI",
+   "unconfirmed": false,
+   "x_url": "https://x.com/magiai_hq/status/2129941544576974969",
+   "via": "x",
+   "breaking": false,
+   "collected_at": "2026-12-07T23:24:36+09:00"
+  },
+  {
+   "headline": "Cohere、オープンウェイト音声認識モデル「Transcribe 2」と450Mパラメータの「Transcribe 2 Nano」を公開",
+   "summary": "Cohereは12月7日、音声認識モデル「Transcribe 2」（2Bパラメータ）と、消費者向けデバイスで動く小型版「Transcribe 2 Nano」（450Mパラメータ）を公開した。14言語対応で、前世代より単語誤り率を低減し、単語単位のタイムスタンプ、自動言語検出、逐語／クリーンの2種の出力モードを追加。CohereはTranscribe 2がHugging FaceのOpen ASR Leaderboardでオープン勢首位で、ElevenLabs Scribe v3も上回るとしている。両モデルともApache 2.0のオープンウェイトで自社ハードウェア上で運用できる。",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "source": "TechCrunch",
+   "topic": "モデル",
+   "unconfirmed": false,
+   "x_url": "https://x.com/Defiantfrontier/status/2129956346678399334",
+   "via": "x",
+   "breaking": false,
+   "collected_at": "2026-12-08T01:13:49+09:00"
+  },
+  {
+   "headline": "Alibaba、動画生成モデル「HappyWan」を公開——最大45秒・参照70点、Runwayやfalでも提供開始",
+   "summary": "Alibabaは12月7日、動画生成モデル「HappyWan」を公開した。テキスト／画像／参照ベースの生成、編集、延長を1モデルで扱い、1回の生成で最大45秒、最大70点のオムニモーダル参照（画像・動画・音声）に対応する。匿名モデル「Black Falcon」としてHiggsfield Arenaの動画リーダーボードで1位を取っていたとされる。公式サイトhappywan.comで利用でき、APIはQwen Cloud経由で申請制。Runway、fal、Magnific、Alibaba Model Studioでも同日提供が始まり、falでは1080pで秒0.20ドル（初週50%オフ）。",
+   "url": "https://i10x.ai/news/alibaba-happywan-45-second-ai-video-price-api",
+   "source": "i10X News",
+   "topic": "映像生成・動画AI",
+   "unconfirmed": false,
+   "x_url": "https://x.com/aikangarooking/status/2129992223043494118",
+   "collected_at": "2026-12-08T03:24:47+09:00"
+  },
+  {
+   "headline": "Cognition、AIが先に攻撃して弱点を探す「Devin Red Teaming」を開始",
+   "summary": "Cognitionは12月7日、AIエージェント群が企業の実システムを攻撃者の視点でテストする新サービス「Devin Red Teaming」を開始した（Axiosが報道）。Claude Mythosや自社のサイバー特化モデルを使い、Cognitionの社員が監督し、顧客が対象を事前承認する。約2週間の試験運用で、バグバウンティや脆弱性開示プログラムを通じて数百件の脆弱性を報告し、Adobe・Coinbase・Uberなどから報奨金も得たという。開始に合わせ、無料のセキュリティ評価を1回提供する。",
+   "url": "https://mezha.net/eng/news/mezha-3c433f46b688d2627c0b8995_cognition_launches_ai-powered/",
+   "source": "Axios / Mezha",
+   "topic": "AIセキュリティ",
+   "unconfirmed": false,
+   "x_url": "https://x.com/MEDIADOGSweb/status/2129970253237252361",
+   "collected_at": "2026-12-08T03:24:47+09:00"
+  },
+  {
+   "headline": "SubQ Snap 1.3、Artificial Analysis Decision Index v2.1で首位（77）",
+   "summary": "Artificial Analysisは12月7日、SubQ（subquadratic）の意思決定モデル「Snap 1.3」がDecision Index v2.1で77を記録し首位になったと発表した。Liquid AIのd1.3-ultra（76）とBase LabsのBison 31B（76）をわずかに上回った。Snap 1.3は同シリーズの最新版で、Snap 1.2の73、Snap 1.1の68から継続的にスコアを伸ばしている。",
+   "url": "https://x.com/ArtificialAnlys/status/2129994849550237937/photo/1",
+   "source": "Artificial Analysis",
+   "topic": "評価",
+   "unconfirmed": false,
+   "x_url": "https://x.com/ArtificialAnlys/status/2129994849550237937/photo/1",
+   "collected_at": "2026-12-08T03:24:47+09:00"
+  },
+  {
+   "headline": "Hugging Face、ハーネス特化LoRAでTerminal-Bench 2.1が+14.6点——TRL AsyncGRPOレシピ公開",
+   "summary": "Hugging Faceは12月7日、TRLのAsyncGRPOレシピを公開した。オープンモデルInkling 2 Miniをエージェントハーネス「Pi」向けに適応させると、Terminal-Bench 2.1（89タスク×3試行、1時間上限）で成功率が56.2%から70.8%へ14.6点向上した。4時間上限では出力トークンが38%、ツール呼び出しが22%減った。同じモデルでも、使うハーネスに合わせた追加学習で結果が大きく変わることを示した。",
+   "url": "https://x.com/DevEmMontreal/status/2129979404352647388",
+   "source": "Hugging Face TRL（X経由）",
+   "topic": "評価",
+   "unconfirmed": false,
+   "x_url": "https://x.com/DevEmMontreal/status/2129979404352647388",
+   "collected_at": "2026-12-08T03:24:47+09:00"
+  },
+  {
+   "headline": "Zoom Scribe 2.1 Pro、英語音声認識の主要ベンチマーク3件で首位",
+   "summary": "Zoomは12月7日、音声認識サービス「Zoom AI Services Scribe 2.1 Pro」が、英語音声認識の精度でArtificial Analysis、Voice Arena、Sierraの3ベンチマークすべてで首位になったと発表した。詳細は同社のAIリサーチページで公開している。",
+   "url": "https://zoom.com/en/ai-research/three-benchmarks-scribe-pro-leads-voice-ai-accuracy/",
+   "source": "Zoom",
+   "topic": "音声AI（合成・認識・翻訳）",
+   "unconfirmed": false,
+   "x_url": "https://x.com/Zoom/status/2129995106224869850/photo/1",
+   "collected_at": "2026-12-08T03:24:47+09:00"
+  },
+  {
+   "headline": "Bria、ChatGPTとCodex向けプラグインを提供開始——ライセンス済みデータ学習の画像生成・編集がチャット内で利用可能に",
+   "summary": "Briaは12月7日、自社の画像AIがOpenAIのChatGPTとCodexでプラグインとして利用可能になったと公式アカウントで発表した。通常の生成AIが画像を作り直すのに対し、Briaは手持ちの製品写真そのものを編集し、切り抜きや新しいシーンへの配置、各サイズ展開でもラベル等を撮影時のまま保持できるとしている。プラグインはFIBO 2.0系モデルを使い、学習データはライセンス済みのもののみで、知的財産の補償も掲げる（プラグイン登録は12月3日）。",
+   "url": "https://x.com/bria_ai_/status/2130013122987467189",
+   "source": "Bria（公式X）",
+   "topic": "画像生成・編集",
+   "collected_at": "2026-12-08T05:13:41+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/bria_ai_/status/2130013122987467189",
+   "via": "x",
+   "breaking": false,
+   "queued_at": "2026-12-08T05:13:41+09:00"
+  },
+  {
+   "collected_at": "2026-12-08T07:21:23+09:00",
+   "headline": "OpenAI、Codex向け「Capture」プラグインを公開——アプリの動作を録画しPR用ビデオウォークスルーを自動作成",
+   "source": "OpenAI（@OpenAIDevs公式）",
+   "summary": "OpenAIは12月7日（日本時間12月8日）、Codex向けの新プラグイン「Capture」を公式開発者アカウントで発表した。Codexがアプリやプロジェクトの動作を録画し、映像を編集して、レビュアーやチームメイトと共有できるデモ動画を作成する。見せたい内容を言葉で伝えるだけで、操作・フレーミング・タイミングはCodexが担う。Codexにプラグインをインストールし、会話で @Capture とメンションして使う。",
+   "topic": "Claude／Codex",
+   "unconfirmed": false,
+   "url": "https://chatgpt.com/plugins/plugin_connector_1p_278dbe8efe8881918f033811c3d6c37f?open_in_app",
+   "x_url": "https://x.com/OpenAIDevs/status/2130036423755780118"
+  },
+  {
+   "headline": "OpenAI、Codex向け「Capture」プラグインを公開——アプリの動作を録画しPR用の動画ウォークスルーを自動作成",
+   "summary": "OpenAIの開発者向け公式アカウントは12月7日、Codexの新プラグイン「Capture」を発表した。見せたい内容を言葉で伝えるだけで、Codexがアプリやプロジェクトを実際に操作して画面録画し、タイミングや構図を調整して編集済みのデモ動画を作成する。プルリクエストに動画ウォークスルーを添える用途を想定し、Codexにプラグインをインストールして会話で「@Capture」とメンションすれば使える。",
+   "url": "https://x.com/OpenAIDevs/status/2130036423755780118",
+   "source": "OpenAI Developers（公式X）",
+   "topic": "Claude／Codex",
+   "unconfirmed": false,
+   "x_url": "https://x.com/OpenAIDevs/status/2130036423755780118",
+   "collected_at": "2026-12-08T07:22:59+09:00"
+  },
+  {
+   "headline": "GitHub、Copilot Fusionを全プランで一般提供——Artificial AnalysisのCoding Agent Indexで首位、Opus 5.5の約3分の1のコスト",
+   "summary": "GitHubは12月7日、ターンごとに最適なモデルとワークフローを選ぶコーディングエージェント「Copilot Fusion」が全Copilotプランで一般提供になったと公式ブログで発表した。独立評価Artificial AnalysisのCoding Agent Index v2.1ではFusion Maxがスコア60で17エージェント中首位となり、タスク単価はClaude Code＋Claude Opus 5.5（max）の約3分の1だった。Terminal-Bench 4.1でも71.2%で首位。有料プランは12月31日までモデルコスト30%オフ。",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "source": "GitHub（公式ブログ）",
+   "topic": "Claude／Codex",
+   "unconfirmed": false,
+   "x_url": "https://x.com/f3rn4ndoluiz/status/2130060287441334733/photo/1",
+   "collected_at": "2026-12-08T07:22:59+09:00"
+  },
+  {
+   "headline": "Shengshu、リアルタイム動画モデル群「Vidu S3」の重みを12月7日からHugging Faceで公開——アバター・ライブ編集・ゲーム生成の3モデル",
+   "summary": "Shengshuの研究者らは、キャラクター対話・動画編集・コード駆動ゲーム生成を行うモデル群「Vidu S3」の技術報告をarXivで公開した（12月3日投稿）。大規模MoEバックボーンで1080p動画を民生GPU上でリアルタイム生成し、配信中の衣装・背景変更や、説明文から遊べるゲーム世界を生成して映像として描く。モデル重みは12月7日からHugging Faceで、コードはGitHubで公開されるとしている。",
+   "url": "https://arxiv.org/abs/2612.05429",
+   "source": "arXiv（Vidu S3技術報告）",
+   "topic": "映像生成・動画AI",
+   "unconfirmed": false,
+   "x_url": "https://x.com/aicafe_fukui/status/2130059803187679479/photo/1",
+   "collected_at": "2026-12-08T07:22:59+09:00"
+  },
+  {
+   "headline": "奈良県庁、生成AI活用で職員1人あたり月約4時間の労働時間削減——県調査、年間では約18万時間相当",
+   "summary": "奈良県が県庁での生成AI活用状況を調査した結果、職員1人あたり月におよそ4時間の労働時間が削減された計算になることが分かったとNHKが12月7日に報じた。県専用AI「NARAAI」はセキュリティに配慮した環境で全職員が利用でき、知事はアンケート結果から年間18万時間（職員100人分の年間労働時間に相当）の削減につながったと成果を報告している。",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87913",
+   "source": "NHKニュース（奈良県調査）",
+   "topic": "政策・政府",
+   "unconfirmed": false,
+   "x_url": "https://x.com/pokelele/status/2130045634166341920",
+   "collected_at": "2026-12-08T07:22:59+09:00"
+  }
+ ]
 }
