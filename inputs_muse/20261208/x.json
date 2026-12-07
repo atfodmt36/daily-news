@@ -6,7 +6,7 @@
     "to": "2026-12-08T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 13,
+  "itemCount": 14,
   "items": [
     {
       "headline": "GPUソフト開発の実務力を測る新ベンチマーク「SWE-GPU-Bench」公開——最良構成でも解決率58.3%",
@@ -148,6 +148,19 @@
       "unconfirmed": false,
       "x_url": "https://x.com/Zoom/status/2129995106224869850/photo/1",
       "collected_at": "2026-12-08T03:24:47+09:00"
+    },
+    {
+      "headline": "Bria、ChatGPTとCodex向けプラグインを提供開始——ライセンス済みデータ学習の画像生成・編集がチャット内で利用可能に",
+      "summary": "Briaは12月7日、自社の画像AIがOpenAIのChatGPTとCodexでプラグインとして利用可能になったと公式アカウントで発表した。通常の生成AIが画像を作り直すのに対し、Briaは手持ちの製品写真そのものを編集し、切り抜きや新しいシーンへの配置、各サイズ展開でもラベル等を撮影時のまま保持できるとしている。プラグインはFIBO 2.0系モデルを使い、学習データはライセンス済みのもののみで、知的財産の補償も掲げる（プラグイン登録は12月3日）。",
+      "url": "https://x.com/bria_ai_/status/2130013122987467189",
+      "source": "Bria（公式X）",
+      "topic": "画像生成・編集",
+      "collected_at": "2026-12-08T05:13:41+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/bria_ai_/status/2130013122987467189",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-08T05:13:41+09:00"
     }
   ]
 }
