@@ -6,7 +6,7 @@
     "to": "2026-12-08T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 14,
+  "itemCount": 15,
   "items": [
     {
       "headline": "GPUソフト開発の実務力を測る新ベンチマーク「SWE-GPU-Bench」公開——最良構成でも解決率58.3%",
@@ -161,6 +161,16 @@
       "via": "x",
       "breaking": false,
       "queued_at": "2026-12-08T05:13:41+09:00"
+    },
+    {
+      "collected_at": "2026-12-08T07:21:23+09:00",
+      "headline": "OpenAI、Codex向け「Capture」プラグインを公開——アプリの動作を録画しPR用ビデオウォークスルーを自動作成",
+      "source": "OpenAI（@OpenAIDevs公式）",
+      "summary": "OpenAIは12月7日（日本時間12月8日）、Codex向けの新プラグイン「Capture」を公式開発者アカウントで発表した。Codexがアプリやプロジェクトの動作を録画し、映像を編集して、レビュアーやチームメイトと共有できるデモ動画を作成する。見せたい内容を言葉で伝えるだけで、操作・フレーミング・タイミングはCodexが担う。Codexにプラグインをインストールし、会話で @Capture とメンションして使う。",
+      "topic": "Claude／Codex",
+      "unconfirmed": false,
+      "url": "https://chatgpt.com/plugins/plugin_connector_1p_278dbe8efe8881918f033811c3d6c37f?open_in_app",
+      "x_url": "https://x.com/OpenAIDevs/status/2130036423755780118"
     }
   ]
 }
