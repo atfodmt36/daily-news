@@ -1,0 +1,23 @@
+{
+  "date": "2026/12/09",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-08T08:00:00+09:00",
+    "to": "2026-12-09T08:00:00+09:00"
+  },
+  "source": "web-search",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "EY調査、経営層はAI導入の速度より信頼とデータ管理を優先——単一ベンダー依存をリスクと見る経営層は85%",
+      "summary": "EY USは12月8日、「AI Pulse Survey」第6波（米国の経営層504人対象）を発表した。AIに投資する組織の経営層は、独自データ保護のため保守負担や導入遅延を受け入れる傾向が強く、セキュリティ・コンプライアンスを速度より優先する割合は69%対31%だった。単一AIベンダーへの依存を重大な事業リスクと見る経営層は85%で、閉鎖型モデル優先の戦略は2年前の52%から28%へほぼ半減した。",
+      "url": "https://www.ey.com/en_us/newsroom/2026/12/ey-survey-c-suites-prioritize-ai-trust-and-data-control-over-deployment-speed",
+      "source": "EY",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-09T03:22:12+09:00",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false
+    }
+  ]
+}
