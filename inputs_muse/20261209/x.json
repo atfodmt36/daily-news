@@ -6,7 +6,7 @@
     "to": "2026-12-09T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 9,
+  "itemCount": 12,
   "items": [
     {
       "headline": "Claude Sonnet 5.5、Amazon Bedrockの日本リージョン間推論で利用可能に",
@@ -103,6 +103,36 @@
       "x_url": "https://x.com/perplexity_ai/status/2130054234397896732",
       "queued_at": "2026-12-08T17:09:00+09:00",
       "collected_at": "2026-12-08T17:09:00+09:00"
+    },
+    {
+      "headline": "Artificial Analysis、ブラウザ操作型オフィス業務ベンチマークをオープンソース化——上位モデルが52タスクで98％と飽和",
+      "summary": "Artificial Analysisは12月8日、Excel・Word・PowerPointのWeb版をブラウザ操作だけで編集させる52タスクのオフィス業務ベンチマークについて、GPT-6 Astra（max）、GPT-6.1 Terra（max）、Claude Opus 5.5（max）がいずれも98％とほぼ飽和したため、データと知見をオープンソース化すると発表した。ブラウザ利用ベンチマーク全体でも飽和の兆しがあるとしている。",
+      "url": "https://artificialanalysis.ai/articles/ai-agents-office-work-browser",
+      "source": "Artificial Analysis",
+      "topic": "評価",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ArtificialAnlys/status/2130226719311401195",
+      "collected_at": "2026-12-08T19:24:26+09:00"
+    },
+    {
+      "headline": "USEN、AVITAのAIアバター研修・面接「アバトレ」を導入——営業ロープレを月次必須化、AI面接は管理職育成研修の選考に活用",
+      "summary": "AVITAは、同社の「アバトレ」シリーズのAIロープレとAI面接がUSENに導入されたと発表した。AIアバターが顧客役を務める商談ロープレをプロダクトごとに作成し、営業社員が月次・四半期ごとに必須で取り組む。AI面接は次世代管理職育成研修の受講者選考に使い、受け答えをAIが分析して評価レポートを提供する。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000121.000085375.html",
+      "source": "AVITA / PR TIMES",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "x_url": "https://x.com/HRzine_jp/status/2130225900533018669",
+      "collected_at": "2026-12-08T19:24:26+09:00"
+    },
+    {
+      "headline": "NTTプレシジョンメディシン、診療会話を生成AIが文字起こし・SOAP要約する「音声認識AIオプション」を電子カルテ向けに提供開始",
+      "summary": "NTTプレシジョンメディシンは12月8日、在宅医療対応電子カルテ「movacal.net」と診療所向け「movacal.clinic」で、診療時の会話を医療用語対応の音声認識を持つ生成AIがリアルタイムに文字起こしし、SOAP形式などに要約する有料オプション「音声認識AIオプション」の提供を開始した。初期費用不要の従量課金制で、個人情報は学習に使われない。",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2162916.html",
+      "source": "AI Watch / NTTプレシジョンメディシン",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/aiwatch_jp/status/2130213308674551947",
+      "collected_at": "2026-12-08T19:24:26+09:00"
     }
   ]
 }
