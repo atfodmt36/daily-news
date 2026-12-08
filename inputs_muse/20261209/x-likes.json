@@ -1,0 +1,32 @@
+{
+  "date": "20261209",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "start": "2026-12-08T08:00:00+09:00",
+    "end": "2026-12-09T08:00:00+09:00"
+  },
+  "source": "x-likes",
+  "itemCount": 2,
+  "items": [
+    {
+      "headline": "AirCaps、音声エージェント向け音声認識モデル「Live-1」を発表——最終文字起こし9ミリ秒、ターン検出186ミリ秒",
+      "summary": "AirCapsは12月8日、音声エージェント向けのリアルタイム音声認識モデル「Live-1」を発表した。Cekura、Bluejay Labs、Covalの各ベンチマークで首位とし、最終文字起こしは9ミリ秒、ターン終了の検出は186ミリ秒としている。背景ノイズや発話途中の言語切り替えへの対応を課題として設計され、公式モデルページで提供される。オーナーのいいねが端緒。",
+      "url": "https://aircaps.ai/models/live-1",
+      "source": "AirCaps AI（公式モデルページ）",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/madlavak/status/2130362940448723001",
+      "collected_at": "2026-12-09T07:59:59+09:00"
+    },
+    {
+      "headline": "Respan、リアルタイム映像モデル「Span-03」を発表——動画ストリームを自然言語で監視し毎時0.20ドルで早期アクセス",
+      "summary": "Respanは12月7日、リアルタイム視覚と「無制限メモリ」をうたう初のモデルと銘打つ「Span-03」を公式ブログで発表した。ストリーミング動画を毎秒5フレーム処理し、見たい対象を平易な英語で指示するだけで学習や事前クラス定義なしにライブで判断・数値・ヒートマップを返すとしている。価格は毎時0.20ドルで、現在は早期アクセス登録を受け付けている（性能数値は同社公表）。オーナーのいいねが端緒。",
+      "url": "https://www.respan.ai/blog/introducing-span-3",
+      "source": "Respan（公式ブログ）",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "x_url": "https://x.com/RespanAI/status/2129999458540921120",
+      "collected_at": "2026-12-09T07:59:59+09:00"
+    }
+  ]
+}
