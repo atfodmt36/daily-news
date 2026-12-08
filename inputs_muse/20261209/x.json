@@ -6,7 +6,7 @@
     "to": "2026-12-09T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 8,
+  "itemCount": 9,
   "items": [
     {
       "headline": "Claude Sonnet 5.5、Amazon Bedrockの日本リージョン間推論で利用可能に",
@@ -90,6 +90,19 @@
       "unconfirmed": false,
       "x_url": "https://x.com/PRTIMES_TECH/status/2130122066523500581",
       "collected_at": "2026-12-08T15:09:00+09:00"
+    },
+    {
+      "headline": "Perplexity、AIエージェントがセキュリティ運用のほぼ全てを担う体制を公開——トリアージ5分以内・パッチ30分以内を目標に",
+      "summary": "Perplexityは12月7日、公式ブログでエージェントがアラートのトリアージ、PRのセキュリティレビュー、バグバウンティ報告の検証、継続的ペネトレーションテストなどセキュリティ運用のほぼ全てを担い、隔離など重要な操作は人間の承認を必須とする体制を公開した。平均トリアージ5分以内、平均パッチ30分以内、修正可能な既知の脆弱性ゼロを目標に掲げ、エージェント基盤「Perplexity Computer」上で運用している。",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defends-at-machine-speed",
+      "source": "Perplexity",
+      "topic": "AIセキュリティ",
+      "via": "x",
+      "breaking": false,
+      "unconfirmed": false,
+      "x_url": "https://x.com/perplexity_ai/status/2130054234397896732",
+      "queued_at": "2026-12-08T17:09:00+09:00",
+      "collected_at": "2026-12-08T17:09:00+09:00"
     }
   ]
 }
