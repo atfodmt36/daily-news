@@ -6,7 +6,7 @@
     "to": "2026-12-09T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 12,
+  "itemCount": 13,
   "items": [
     {
       "headline": "Claude Sonnet 5.5、Amazon Bedrockの日本リージョン間推論で利用可能に",
@@ -133,6 +133,16 @@
       "unconfirmed": false,
       "x_url": "https://x.com/aiwatch_jp/status/2130213308674551947",
       "collected_at": "2026-12-08T19:24:26+09:00"
+    },
+    {
+      "headline": "Reflection、839Bパラメータのオープンモデル「Beam 2」の事前学習完了を報告——計算効率は前世代の2.03倍",
+      "summary": "Reflectionは12月8日、MoEモデル「Beam 2」（総839Bパラメータ、活性39B）の事前学習完了を公式ブログで報告した。30.7兆トークンで学習し、自社の保持評価（非公開コード・最新論文・最新Web）平均で評価した全オープンウェイト・ベースモデルを上回ったと主張する。4ストリーム残差やMuonH最適化などで計算効率はBeam比2.03倍、学習グッドプットは92.4％。重みは未公開で、中間学習と事後学習が進行中。",
+      "url": "https://reflection.ai/blog/pretraining-beam2",
+      "source": "Reflection",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "x_url": "https://x.com/StatusLineHQ/status/2130269957749637136",
+      "collected_at": "2026-12-08T21:13:19+09:00"
     }
   ]
 }
