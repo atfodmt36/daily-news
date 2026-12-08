@@ -1,0 +1,32 @@
+{
+  "date": "2026/12/09",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-08T08:00:00+09:00",
+    "to": "2026-12-09T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 2,
+  "items": [
+    {
+      "headline": "Claude Sonnet 5.5、Amazon Bedrockの日本リージョン間推論で利用可能に",
+      "summary": "AWSは、AnthropicのClaude Sonnet 5.5がAmazon Bedrockの日本クロスリージョン推論で利用可能になったと発表した。東京・大阪リージョンから推論プロファイルID jp.anthropic.claude-sonnet-5-5 を使うと、推論処理を日本国内に保ちながらピーク時のスループットと可用性を維持でき、データレジデンシー要件のある金融・医療・公共分野での活用が見込まれる。グローバルクロスリージョン推論も引き続き選べる。",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
+      "source": "AWS",
+      "topic": "Claude",
+      "unconfirmed": false,
+      "x_url": "https://x.com/moritalous/status/2130121595763274040",
+      "collected_at": "2026-12-08T11:30:45+09:00"
+    },
+    {
+      "headline": "Hi3D、高速・低価格な3D生成モデル「V3.0 Flash」を公開",
+      "summary": "Hi3DはAI 3D生成モデル「Hi3D AI V3.0 Flash」を公開した。テクスチャなしの3Dモデルを最短18秒で生成でき、価格は1クレジットからと、高速で手頃な3D生成の新たなベンチマークをうたう。画像生成・編集に続くクリエイティブ3D生成の新モデルとして、制作ワークフローでの利用が想定される。",
+      "url": "https://x.com/Hi3D_AI/status/2130120963450929297",
+      "source": "Hi3D",
+      "topic": "3D生成・制作（クリエイティブ）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Hi3D_AI/status/2130120963450929297",
+      "collected_at": "2026-12-08T11:30:45+09:00"
+    }
+  ]
+}
