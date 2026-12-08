@@ -6,7 +6,7 @@
     "to": "2026-12-09T08:00:00+09:00"
   },
   "source": "web-search",
-  "itemCount": 1,
+  "itemCount": 2,
   "items": [
     {
       "headline": "EY調査、経営層はAI導入の速度より信頼とデータ管理を優先——単一ベンダー依存をリスクと見る経営層は85%",
@@ -18,6 +18,15 @@
       "unconfirmed": false,
       "via": "web-search",
       "breaking": false
+    },
+    {
+      "headline": "TechEquity、テックワーカー調査を公表——AIでストレス増78%、締切短縮71%",
+      "summary": "米オークランドの非営利団体TechEquityと労働団体What We Willは12月7日、米テックワーカー373名への調査報告を公表した。雇用中の回答者の78%がAIで仕事のストレスが増えたと答え、71%がプロジェクトの締切が短くなった、59%が仕事量が増えたと回答。AIの恩恵とされる効率化の一方で、現場の負荷が増している実態を示した。",
+      "url": "https://theoutpost.ai/news-story/tech-workers-say-ai-is-giving-them-more-work-not-less-34725/",
+      "source": "TechEquity / What We Will（The Register報道経由）",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-09T07:21:09+09:00",
+      "unconfirmed": false
     }
   ]
 }

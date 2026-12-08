@@ -6,7 +6,7 @@
     "to": "2026-12-09T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 22,
+  "itemCount": 25,
   "items": [
     {
       "headline": "Claude、QuickBooks連携を開始——取引の分類・勘定照合・請求書管理を承認付きで実行可能に",
@@ -238,6 +238,36 @@
       "topic": "画像生成・編集",
       "unconfirmed": false,
       "url": "https://x.com/GeminiApp/status/2130408817766944946"
+    },
+    {
+      "headline": "GitHub Copilot Fusion Max、Terminal-Bench-Science 0.1で首位——解決率78.1%",
+      "summary": "GitHubは12月8日、Copilot Fusion Maxが科学系コーディング課題のベンチマークTerminal-Bench-Science 0.1のリーダーボードで首位に立ったと発表した。解決率は78.1%で、GPT-6 Astra maxを10ポイント上回り、コストは74%低かったとしている。",
+      "url": "https://x.com/github/status/2130398686069035060/photo/1",
+      "source": "GitHub（公式X）",
+      "topic": "評価",
+      "collected_at": "2026-12-09T07:21:09+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/github/status/2130398686069035060/photo/1"
+    },
+    {
+      "headline": "Nous Research、Hermes Agent 1.0.0を公開——ベータを卒業しDesktop/Webを刷新",
+      "summary": "Nous Researchは12月8日、オープンソースの自律エージェントHermes Agentのv1.0.0をGitHubで公開し、ベータを卒業した。DesktopとWebアプリを刷新し、ローカルマシン・リモートサーバー・Hermes Cloud上のエージェントを一体で扱えるようにしたほか、手元で育てたエージェントを会話や記憶ごとHermes Cloudへ移行できる。",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+      "source": "Nous Research（GitHubリリース）",
+      "topic": "エージェント",
+      "collected_at": "2026-12-09T07:21:09+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/akira_papa_IT/status/2130401823706304615/photo/4"
+    },
+    {
+      "headline": "freee、中小企業のAI活用調査第2回を公開——毎日使う人は37.4%に増えるも「検証労働」は横ばい",
+      "summary": "freeeは12月4日、従業員500名以下の中小企業の経営者・バックオフィス担当者1,960名を対象としたAI活用調査の第2回結果を公開した。AIを毎日使う人は37.4%と前回（2026年6月調査）の28.1%から約1.3倍に増えた一方、削減できた時間と同程度に準備・確認・修正の手間がかかると答えた利用者は23.1%と横ばいで、同社はこの負担を「検証労働」と名付けている。",
+      "url": "https://corp.freee.co.jp/news/20261204_freee_AIsurvey.html",
+      "source": "freee（プレスリリース）",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-09T07:21:09+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/sota221/status/2130424358216863919"
     }
   ]
 }
