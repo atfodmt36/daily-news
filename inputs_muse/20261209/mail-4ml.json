@@ -1,0 +1,122 @@
+{
+  "date": "2026/12/09",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-08T08:00:00+09:00",
+    "to": "2026-12-09T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 11,
+  "items": [
+    {
+      "collected_at": "2026-12-08T19:33:52+09:00",
+      "headline": "Alpöge氏、Claude活用でabc予想やVojta予想など数論の難問を解いたと報告【未確認】",
+      "source": "ML_Bear Times",
+      "summary": "AnthropicのLevent Alpöge氏が、匿名の同僚とともにClaudeを非常に多く使って、数体上のabc予想、有効版Roth、有効版Mordell、Vojta予想などを得たと報告した。先日の一般化リーマン予想に関する報告の続報で、数学での優位はモデルよりもAlpöge氏個人の力によるのではないかとの見方も出ており、各ラボの数学力を巡る議論が起きている。証明の検証はこれからで、現時点では未確認の報告として扱う。",
+      "topic": "研究",
+      "unconfirmed": true,
+      "url": "https://x.com/__alpoge__/status/2130080183470411888",
+      "x_url": "https://x.com/__alpoge__/status/2130080183470411888"
+    },
+    {
+      "collected_at": "2026-12-08T19:33:52+09:00",
+      "headline": "Anthropicのモデルが楕円曲線暗号の弱点を発見していたとNYT報道【続報】",
+      "source": "ML_Bear Times",
+      "summary": "Anthropicのモデルが10月に楕円曲線暗号（ECC）の弱点を発見し、11月にOpenAIもほぼ再現したとNYTが報じた。影響はECCの弱い変種に限られるとみられ、先週のNSAの警告や暗号資産の売りの背景とされる。NATOのRutte事務総長も脅威を極めて深刻に受け止めていると述べ、各国政府や銀行、Bitcoin開発者が暗号強化を急いでいる。",
+      "topic": "AIセキュリティ",
+      "unconfirmed": false,
+      "url": "https://x.com/kimmonismus/status/2130203726392516671",
+      "x_url": "https://x.com/kimmonismus/status/2130203726392516671"
+    },
+    {
+      "collected_at": "2026-12-08T19:33:52+09:00",
+      "headline": "Logan氏の投稿にバナナ絵文字が集まり、Nano Banana 3の公開が近いとの観測【未確認】",
+      "source": "ML_Bear Times",
+      "summary": "GoogleのLogan Kilpatrick氏の投稿に、Google関係者を含む複数のアカウントがバナナ絵文字で反応し、画像生成モデルNano Banana 3のリリースが今日ではないかとの観測が広がった。今月はGemini Kryptonなど大型モデルの登場も見込まれており、Googleの発表ラッシュへの期待が高まっている。公式発表はまだなく未確認。",
+      "topic": "モデル",
+      "unconfirmed": true,
+      "url": "https://x.com/OfficialLoganK/status/2130088951138427261",
+      "x_url": "https://x.com/OfficialLoganK/status/2130088951138427261"
+    },
+    {
+      "collected_at": "2026-12-08T19:33:52+09:00",
+      "headline": "論文の再実装やOSSへのただ乗りを巡り開発者の間で議論",
+      "source": "ML_Bear Times",
+      "summary": "研究成果のOSS公開や論文情報の再実装を巡る議論が開発者の間で起きた。海外では自作物を模倣されOSSでの事業が難しくなったため研究のライブ配信を止めたという投稿に共感が集まり、国内では論文に公開された情報を再実装しただけで「勝手なOSS化」と批判されたことへの疑問の声も上がった。AI時代の公開と収益化のバランスが論点になっている。",
+      "topic": "開発",
+      "unconfirmed": false,
+      "url": "https://x.com/jsuarez/status/2130018339091071060",
+      "x_url": "https://x.com/jsuarez/status/2130018339091071060"
+    },
+    {
+      "collected_at": "2026-12-08T19:33:52+09:00",
+      "headline": "OpenRouter、オープンウェイトモデルのトークン比率が今年約30%から76%に拡大【続報】",
+      "source": "ML_Bear Times",
+      "summary": "OpenRouterは、オープンウェイトモデルのトークン比率が今年の約30%から76%に増えたと発表した。10月にa16zが示した約72%からさらに伸びており、12月10日9時（PT）にHugging Faceとライブ解説も予定している。NVIDIAもオープンモデルがロングテール推論の成長要因になるとして開発者向けの利点を強調した。",
+      "topic": "業界",
+      "unconfirmed": false,
+      "url": "https://x.com/OpenRouter/status/2130040419996340275",
+      "x_url": "https://x.com/OpenRouter/status/2130040419996340275"
+    },
+    {
+      "collected_at": "2026-12-08T19:33:52+09:00",
+      "headline": "OpenAIのCFO、スケーリング則は健在と発言したと投稿【未確認】",
+      "source": "ML_Bear Times",
+      "summary": "OpenAIのCFOが「スケーリング則は驚くほど維持されており、X上の見方は誤りだ」と述べたとJukan氏が投稿した。OpenAIにとっての大きな変化は自社チップへの投資だとし、2026年Q4も成長しているとされる。一次の発言記録はまだ出回っておらず未確認で、国内ではどのサービスで成長しているのか具体例が欲しいとの声も出ている。",
+      "topic": "業界",
+      "unconfirmed": true,
+      "url": "https://x.com/jukan05/status/2130087209663668604",
+      "x_url": "https://x.com/jukan05/status/2130087209663668604"
+    },
+    {
+      "collected_at": "2026-12-08T19:33:52+09:00",
+      "headline": "ZapierのAutomationBench 1.5が公開、Kaggleでホスト",
+      "source": "ML_Bear Times",
+      "summary": "実業務のワークフローをAIが完遂できるかを測るAutomationBench 1.5が公開され、Kaggleがホストしている。複数アプリにまたがりAgentがつまずきやすい100件の実ワークフローを使い、1.0より難しく採点も厳しくした。誰も見ていない時に仕事を任せられるモデルを見極める指標として、Agent評価の参考になる。",
+      "topic": "評価",
+      "unconfirmed": false,
+      "url": "https://x.com/zapier/status/2130045060779540897",
+      "x_url": "https://x.com/zapier/status/2130045060779540897"
+    },
+    {
+      "collected_at": "2026-12-08T19:33:52+09:00",
+      "headline": "Harness LeaderboardにCopilot CLIなど3ハーネスを追加、Copilot CLIが首位タイ【続報】",
+      "source": "ML_Bear Times",
+      "summary": "Hugging FaceのHarness Leaderboardに、GitHub CopilotのCopilot CLI、Cline、OpenHands SDKの3つのコーディングAgentハーネスが新たに追加された。同じモデルで各ハーネスを走らせる比較でCopilot CLIが首位タイになったと報告されている。軽量〜中級モデルではハーネスの作り込みが重要で、自分のユースケースに照らして見るべきとの指摘も出ている。",
+      "topic": "エージェント",
+      "unconfirmed": false,
+      "url": "https://x.com/joelniklaus/status/2128885485246521438",
+      "x_url": "https://x.com/joelniklaus/status/2128885485246521438"
+    },
+    {
+      "collected_at": "2026-12-08T19:33:52+09:00",
+      "headline": "Tinker、複数モデルの推論・学習価格を値下げ",
+      "source": "ML_Bear Times",
+      "summary": "Thinking MachinesのTinkerが、基盤システムの効率化に伴い複数モデルの推論と学習の価格を引き下げた（Inkling 2 Miniは元々無料のため対象外）。Soumith Chintala氏は、値下げは利益率を含め事業に好影響でタイムシェア型システムならではの性質だと説明し、今後も値下げを続けるとしている。",
+      "topic": "プラットフォーム",
+      "unconfirmed": false,
+      "url": "https://x.com/tinkerapi/status/2130037581538898271",
+      "x_url": "https://x.com/tinkerapi/status/2130037581538898271"
+    },
+    {
+      "collected_at": "2026-12-08T19:33:52+09:00",
+      "headline": "speech.cpp v0.14.0、Cohere Transcribe 2.0に対応【続報】",
+      "source": "ML_Bear Times",
+      "summary": "ggml製の音声合成・認識エンジンspeech.cppのv0.14.0がリリースされ、Cohere Labsの音声認識モデルCohere Transcribe 2.0に対応した。対象は2Bとnano（450M）の2種で、単語ごとのタイムスタンプも出力できる。日本語を含む14言語対応のモデルをローカルで手軽に動かせる選択肢として注目されている。なお原投稿はwatchがseen_onlyとしていたが、speech.cppの新版対応は過去もメール経由で登録しており今回も登録する。",
+      "topic": "音声AI",
+      "unconfirmed": false,
+      "url": "https://x.com/gyakuse/status/2130152413982228973",
+      "x_url": "https://x.com/gyakuse/status/2130152413982228973"
+    },
+    {
+      "collected_at": "2026-12-08T19:33:52+09:00",
+      "headline": "Live imitation、ロボットがマッチを擦るタスクを17分で習得",
+      "source": "ML_Bear Times",
+      "summary": "ロボットの方策をゼロから数十分で学習するLive imitationという手法が発表された。方策を非同期でできるだけ速く更新し、最新の方策に人が介入を与えるだけのシンプルな仕組みで、マッチを擦るタスクで17分で成功率75%の方策を獲得したとされる。論文とコードが公開されている。",
+      "topic": "ロボティクス",
+      "unconfirmed": false,
+      "url": "https://x.com/chelseabfinn/status/2130122238653550619",
+      "x_url": "https://x.com/chelseabfinn/status/2130122238653550619"
+    }
+  ]
+}
