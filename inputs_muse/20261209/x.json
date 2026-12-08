@@ -6,8 +6,28 @@
     "to": "2026-12-09T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 13,
+  "itemCount": 15,
   "items": [
+    {
+      "headline": "Claude、QuickBooks連携を開始——取引の分類・勘定照合・請求書管理を承認付きで実行可能に",
+      "summary": "Anthropicは12月8日、ClaudeでIntuit QuickBooksを利用できる連携を開始した。取引の分類、勘定の照合、請求書・支払いの管理ができ、変更は利用者が確認・承認してから保存される。銀行・カードの接続やShopify、PayPal、Stripe、Squareからの売上取り込みにも対応し、米国の全Claudeプランで利用できる。",
+      "url": "https://x.com/claudeai/status/2130290328305565878",
+      "source": "Claude（Anthropic）",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-08T23:26:20+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/claudeai/status/2130290328305565878"
+    },
+    {
+      "headline": "Microsoft AI、音声認識モデル「MAI Transcribe 2.5」をリリース——65言語対応、1時間の音声を6秒未満で文字起こし",
+      "summary": "Microsoft AIは12月3日、音声認識モデルMAI Transcribe 2.5を公開した（遅れて捕捉）。65言語に対応し自動言語判定が可能で、前世代比で単語誤り率を23％削減、FLEURSベンチマーク64言語平均で誤り率4.5％と首位を主張する。話者分離や最大1万語のキーワードバイアスに対応し、1時間の音声を6秒未満で処理、価格は音声1時間あたり0.10ドル。Microsoft Foundry、OpenRouter、Vercel等で利用できる。",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source": "Microsoft AI",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "collected_at": "2026-12-08T23:26:20+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Gugen_inc/status/2130250317124215264"
+    },
     {
       "headline": "Claude Sonnet 5.5、Amazon Bedrockの日本リージョン間推論で利用可能に",
       "summary": "AWSは、AnthropicのClaude Sonnet 5.5がAmazon Bedrockの日本クロスリージョン推論で利用可能になったと発表した。東京・大阪リージョンから推論プロファイルID jp.anthropic.claude-sonnet-5-5 を使うと、推論処理を日本国内に保ちながらピーク時のスループットと可用性を維持でき、データレジデンシー要件のある金融・医療・公共分野での活用が見込まれる。グローバルクロスリージョン推論も引き続き選べる。",
