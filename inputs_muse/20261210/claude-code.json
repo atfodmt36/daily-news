@@ -1,0 +1,452 @@
+{
+  "date": "2026/12/10",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-09T08:00:00+09:00",
+    "to": "2026-12-10T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 25,
+  "items": [
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot内のClaudeモデルがEUデータ境界内で既定有効化、12/9開始",
+      "summary": "2026年12月9日より、対象のEU/EFTAテナントでClaude Opus 5.5とSonnet 5.5がEUデータ境界内ホスティングで既定有効化される。管理者はM365管理センター(Copilot>設定>AIプロバイダー>Anthropic)でEU内限定/EU内外/無効を選択可能で、既定を受け入れる場合は操作不要。",
+      "url": "https://mc.merill.net/message/MC1546438",
+      "source": "Microsoft 365 Message Center (MC1546438、非公式アーカイブ)",
+      "published_at": "2026-12-09T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "policy",
+      "tags": [
+        "date-only",
+        "message-center",
+        "eu-data-boundary",
+        "claude",
+        "admin"
+      ],
+      "related_urls": [
+        "https://mc.merill.net/rss.xml"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot Workspacesがワークスペースメモリを保持",
+      "summary": "Copilot WorkspacesがWork IQを活用して作業設定や繰り返し指示などの文脈を保持し、応答の関連性と一貫性を向上。Copilot Premiumライセンスの商用ユーザー向けで、パブリックプレビューは2026年11月中旬〜12月下旬、GAは12月初旬〜2027年2月下旬に展開。",
+      "url": "https://mc.merill.net/message/MC1584668",
+      "source": "Microsoft 365 Message Center (MC1584668、非公式アーカイブ)",
+      "published_at": "2026-12-09T08:32:00+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "message-center",
+        "copilot-workspaces",
+        "memory",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://mc.merill.net/rss.xml"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Sales Development AgentとService Agentが有料プレビュー、Copilot Creditsで課金",
+      "summary": "2026年12月7日より、Frontierプログラムの両エージェントが有料パブリックプレビューに入りCopilot Creditsを消費。既定では無効で、Frontier登録・M365 CopilotまたはE7ライセンス・課金有効化が必要で、60日の猶予後は有効な支出ポリシーが必須。管理はM365管理センターのAgent 365。",
+      "url": "https://mc.merill.net/message/MC1584660",
+      "source": "Microsoft 365 Message Center (MC1584660、非公式アーカイブ)",
+      "published_at": "2026-12-09T08:26:00+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "message-center",
+        "agent-365",
+        "copilot-credits",
+        "billing",
+        "frontier",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://mc.merill.net/rss.xml"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude「Explore」がTeam/Enterprise向けにベータ公開",
+      "summary": "同僚が共有したダッシュボードや計算ツールなどのアーティファクトを発見・流用できる新しいExploreページがWebとデスクトップでベータ提供開始。そのまま使うか「Make your own」で自分用コピーを作成できる。",
+      "url": "https://claude.com/changelog/explore-is-now-in-beta",
+      "source": "Anthropic (claude.com changelog)",
+      "published_at": "2026-12-09T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "date-only",
+        "claude.ai",
+        "team",
+        "enterprise",
+        "artifacts"
+      ],
+      "related_urls": [
+        "https://claude.com/resources/articles/explore-artifacts"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Messages APIで非同期ツール(async tools)が利用可能に",
+      "summary": "時間のかかるツール呼び出しを即座に\"running\"ステータスで返し、バックグラウンド実行後に結果を送信できる非同期ツール機能がMessages APIで提供開始。対応モデルはModels APIのcapabilities.async_tools.supportedで確認。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "source": "Anthropic (platform release notes)",
+      "published_at": "2026-12-09T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "api",
+        "tools"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Enterprise向けSecurity Center(Security Posture)が正式提供",
+      "summary": "Enterprise組織のオーナーおよび指定メンバーがチャット・Cowork・Claude Codeのセキュリティ設定を確認できるSecurity Center/Security PostureがベータからGAに。",
+      "url": "https://claude.com/changelog",
+      "source": "Anthropic (claude.com changelog)",
+      "published_at": "2026-12-09T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "enterprise",
+        "admin",
+        "security"
+      ],
+      "related_urls": [
+        "https://platform.claude.com/docs/en/manage-claude/compliance-security-posture/overview"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Admin APIでIP許可リスト管理がベータ提供",
+      "summary": "Claude ConsoleおよびClaude Enterprise組織のIP許可リストをAdmin API経由で読み取り・置換できる機能がベータで提供開始(ベータヘッダーと所定の認証情報が必要)。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "source": "Anthropic (platform release notes)",
+      "published_at": "2026-12-09T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "date-only",
+        "api",
+        "enterprise",
+        "admin"
+      ],
+      "related_urls": [
+        "https://platform.claude.com/docs/en/manage-claude/ip-allowlist-api"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "Claude Code",
+      "headline": "Claude Code v2.1.341リリース(customHeadersHelper追加ほか)",
+      "summary": "モデルリクエストにHTTPヘッダーを付与するcustomHeadersHelper設定を追加(短命トークンを使うゲートウェイ向け)。claude -pでの別アカウント/APIキーのセッション継続前の停止、MCPサインインのコールバックポート指定、クラウドセッション再起動後のサブエージェント自動再開などを含む多数の修正。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "source": "Anthropic (GitHub Releases)",
+      "published_at": "2026-12-10T05:25:55+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "cli",
+        "mcp",
+        "auth",
+        "subagents"
+      ],
+      "related_urls": [
+        "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI、Moonshotと提携しChatGPTに暴力関連被害を防ぐ早期介入を導入",
+      "summary": "暴力への固執が見られる場合のチャット内警告、支援リソース案内付きの会話終了、複数会話で懸念が続く場合の24時間アカウント一時停止を導入。新保護下のアカウントでは潜在的被害を示すメッセージが43%減少し、専門家レビュー対象アカウントの約60%で早期介入が可能だったとする。",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI",
+      "published_at": "2026-12-10T03:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "safety",
+        "policy"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI、AIモデルAstraでマツダと自動車設計の自律最適化に取り組む",
+      "summary": "Astraは設計・シミュレーション・最適化を自律実行するモデルで、2017年式マツダCX-5の車体空力で9.3%の抗力低減、ノーズパネルの圧力欠損を12.8%改善、24時間で多数の反復を完了。クラッシュカン部品では同一ピーク荷重かつ軽量で約2倍のエネルギー吸収を達成。",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI",
+      "published_at": "2026-12-10T01:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "model",
+        "enterprise"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI、ChatGPTとCodexの1クエリあたり電力・水使用量の技術分析を公開",
+      "summary": "2026年7月の実データに基づき、1クエリの電力は中央値0.33ワット時(平均2.9ワット時)、データセンターでの直接水使用は中央値0.002ミリリットル(平均0.97ミリリットル)と算出。発電に伴う水(米国のみ)は中央値0.91ミリリットル、CO2換算は中央値0.15グラムとする。",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "OpenAI",
+      "published_at": "2026-12-09T18:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "report",
+        "sustainability"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "Codex",
+      "headline": "Codex CLI 0.175.0リリース、`codex exec --cloud`でCloudタスク実行に対応",
+      "summary": "スクリプトからCloudタスクを実行しJSONで結果をストリーム可能に。`/diff`がworktree全体のステージ済み/未ステージ/未追跡の変更を表示、`tui.max_conversation_width`で会話幅を設定可能に。レガシーの`codex cloud`/`codex apply`は削除。",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "source": "OpenAI Codex (GitHub)",
+      "published_at": "2026-12-09T10:56:07+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "release",
+        "cli"
+      ],
+      "related_urls": [
+        "https://learn.chatgpt.com/docs/changelog"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "日本政府・行政",
+      "headline": "経産省、「デジタルガバナンス・コード4.0〜AI時代における企業価値向上に向けて〜(案)」のパブコメを開始",
+      "summary": "経済産業省が、AI時代の企業価値向上に向けたデジタルガバナンス・コード4.0改訂案について意見公募を開始。受付期間は2026年12月9日14時から2027年1月12日23時59分までで、AIリスク管理の基本的事項などを盛り込む。",
+      "url": "https://public-comment.e-gov.go.jp/pcm/detail?id=595320129&Mode=0",
+      "source": "経済産業省(e-Govパブリックコメント)",
+      "published_at": "2026-12-09T14:00:00+09:00",
+      "unconfirmed": false,
+      "status": "policy",
+      "tags": [
+        "public-comment"
+      ],
+      "related_urls": [
+        "https://esgjournaljapan.com/domestic-news/56086"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Gemini Enterprise Agent Platformの「Verify AI」がGAに、画像のAI生成判定とC2PA検証に対応",
+      "summary": "Verify AIがglobalエンドポイントで許可リスト方式によりGAとなった。JPEG/PNG/WebP画像を`:detectContent` REST APIおよびPython SDKで評価し、AI生成の可能性レベルとC2PA Content Credentials検証を1回の応答で返す。",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+      "source": "Google Cloud (Gemini Enterprise Agent Platform リリースノート)",
+      "published_at": "2026-12-09T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only"
+      ],
+      "related_urls": [
+        "https://docs.cloud.google.com/feeds/gemini-enterprise-agent-platform-release-notes.xml"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "Miter、建設バックオフィス向けAI「Miter Intelligence」を提供開始",
+      "summary": "建設業向け労務管理プラットフォームのMiterが、給与・人事・勤怠・原価・経費データを横断してチャット/音声で質問応答やタスク実行を行うAIレイヤー「Miter Intelligence」(中核はMiter AI)を発表。既存顧客は追加費用なしで利用可能。",
+      "url": "https://www.prnewswire.com/news-releases/miter-launches-miter-intelligence-ai-that-does-real-work-for-construction-back-offices-302961463.html",
+      "source": "Miter (PR Newswire)",
+      "published_at": "2026-12-09T22:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "Benetics AI、MCPサーバ提供で現場データをChatGPT/Claudeから直接操作可能に",
+      "summary": "建設テックのBenetics AIがMCPサーバを公開し、契約業者が5,000超の現場チームのタスク・図面・写真・レポート・文書をChatGPTとClaudeから直接参照・作成・提出できるようにしたと発表。全有料プランで追加費用なしで利用可能。",
+      "url": "https://finance.yahoo.com/technology/ai/articles/chatgpt-claude-access-jobsite-data-142100906.html",
+      "source": "Benetics AI (Business Wire)",
+      "published_at": "2026-12-09T23:21:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "borderline"
+      ],
+      "related_urls": [
+        "https://www.morningstar.com/news/business-wire/20261209803132/chatgpt-and-claude-get-access-to-jobsite-data-through-benetics-ai"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "HPE年次調査、エージェント型AIの導入が企業の運用体制の整備を上回って先行",
+      "summary": "HPEの第3回年次調査(IT意思決定者2,450名、2026年9月実施)で、82%がエージェント型AIを試験導入・展開済みの一方、本番ワークフローで自律的アクションを許可する企業は21%、完全自律の意思決定を認めるのは10%にとどまり、事業価値を測定できた企業は60%だった。",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-9-hpe-research-highlights-agentic-ai-deployment-is-moving-faster-than-enterprise-readiness",
+      "source": "HPE (Business Wire経由)",
+      "published_at": "2026-12-09T23:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "survey",
+        "agentic-ai",
+        "enterprise"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Gartner調査、組織の35%がAIの試験導入段階にとどまる",
+      "summary": "Gartnerの調査(I&O・AI戦略担当の上級技術リーダー298名、2026年6〜8月実施)で、35%の組織がAIを一部の本番領域に限定し試験導入段階にとどまっていると判明。2029年までに企業の70%がIT基盤運用にエージェント型AIを導入すると予測。",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-09-gartner-says-35-percent-of-organizations-remain-locked-in-the-ai-pilot-phase",
+      "source": "Gartner",
+      "published_at": "2026-12-09T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "survey",
+        "enterprise",
+        "date-only",
+        "borderline"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "テラスカイとCuon、営業支援の自社専用AI「AI エージェント for SFA」を提供開始",
+      "summary": "テラスカイとCuonが、散在する営業データを整理し各社の営業手法に合わせたAIエージェントを構築する「AI エージェント for SFA」を提供開始。朝の訪問優先順位付けから商談準備・ブリーフィング・商談後フォローまで標準4シナリオで次の一手を提案する。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000299.000009955.html",
+      "source": "株式会社テラスカイ",
+      "published_at": "2026-12-09T10:08:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "sales",
+        "業務×AI",
+        "ai-agent"
+      ],
+      "related_urls": [
+        "https://news.yahoo.co.jp/articles/5233f3d0e21748d89ab0029ad8f8a8e700a03d1c"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "ギアソリューションズ、AIインサイドセールスエージェント「Milla」を提供開始",
+      "summary": "ギアソリューションズが最短1週間で実装可能なAIインサイドセールスエージェント「Milla」を提供開始。スーパーサンシとGTM Transformation Councilの先行2社でPoCを開始し、追加3社を募集する。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000008.000184312.html",
+      "source": "株式会社ギアソリューションズ",
+      "published_at": "2026-12-09T10:10:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "sales",
+        "業務×AI",
+        "ai-agent"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "つかえるAI、社内AI定着支援サービスを提供開始し東証上場2社の事例を公開",
+      "summary": "株式会社つかえるAIが、企業の86%が直面する「社員がAIを使わない壁」に対しカスタマーサクセス手法を応用したAI定着支援サービスを提供開始。タメニー(東証グロース6181)とINTLOOP(同9556)の支援事例を公開した。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000002.000183504.html",
+      "source": "株式会社つかえるAI",
+      "published_at": "2026-12-09T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "業務×AI",
+        "adoption",
+        "case-study",
+        "date-only"
+      ],
+      "related_urls": [
+        "https://www.zaikei.co.jp/releases/3757595/"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "博報堂、BtoBの決裁者・選定者をAIで再現する「バーチャルクライアント」を提供開始",
+      "summary": "博報堂が、顧客組織の購買決裁者・選定者をAIで再現しBtoB営業・マーケティングの提案を事前検証できる「バーチャルクライアント」を提供開始。先行する「バーチャル生活者」は約1,000名の業界専門家の知見を取り込み、40社超が導入済み(2026年7月時点)。",
+      "url": "https://prtimes.jp/main/html/rd/p/000001268.000008062.html",
+      "source": "株式会社博報堂",
+      "published_at": "2026-12-09T10:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "sales",
+        "業務×AI",
+        "ai-agent"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "GitHub Copilotコードレビューの重要度フィルターがGA",
+      "summary": "リポジトリ管理者がCopilotコードレビューの投稿コメントを重要度別に制御可能になりGA。選択肢は「すべて表示(既定)」「中・高のみ」「高のみ」で、リポジトリ設定>Copilot>Code reviewから構成。Copilot Pro/Pro+/Max/Business/Enterpriseで利用可。",
+      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-10T07:36:10+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "code-review",
+        "github.com",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://github.blog/changelog/label/copilot/feed/"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "その他",
+      "headline": "Meta、小型・高効率モデル「Muse Ember 1.1」を公開しタスク単価を約半減",
+      "summary": "Metaが小型モデルMuse Ember 1.1を発表。Artificial Analysis Intelligence Index 41、1Mトークンのコンテキスト(最大512Kトークン出力)に対応し、タスク単価は約$0.077とEmber 1.0比で実質約半減。API価格は入力$0.07/出力$0.35(各100万トークン)で30%値下げ、12/15まで無料。重みは非公開でAPI提供のみ。",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "source": "Meta AI Research",
+      "published_at": "2026-12-09T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    },
+    {
+      "topic": "その他",
+      "headline": "Hugging Face、エージェントの記憶検索を測るベンチマーク「recall-eval」を公開",
+      "summary": "Hugging Faceがコーディングエージェントの記憶ツール評価用データセットrecall-evalを公開。英語・中国語・ポルトガル語の6セットで計676問を収録し、セッション記録・回答参照・スコアリングスクリプト・ベースラインの記憶ツールを同梱する。",
+      "url": "https://huggingface.co/blog",
+      "source": "Hugging Face",
+      "published_at": "2026-12-09T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "date-only"
+      ],
+      "collected_at": "2026-12-10T08:28:15+09:00"
+    }
+  ]
+}
