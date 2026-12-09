@@ -6,7 +6,7 @@
     "to": "2026-12-10T08:00:00+09:00"
   },
   "source": "web-search",
-  "itemCount": 9,
+  "itemCount": 10,
   "items": [
     {
       "breaking": false,
@@ -113,6 +113,18 @@
       "unconfirmed": false,
       "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-research-highlights-agentic-ai-deployment-is-moving-faster-than-enterprise-readiness.html",
       "via": "web-search"
+    },
+    {
+      "headline": "Simbian、創発的なサイバー防御能力を持つモデル「Simbian-1 Forester」を公開",
+      "summary": "米Simbianは12月9日、攻撃調査を自律的に行うセキュリティ特化モデル「Simbian-1 Forester」を発表した。オープンウェイト27Bモデルを強化学習環境でポストトレーニングしたもので、訓練中に仮説を分岐させて不審な対象を追跡する振る舞いが創発したという。Cyber Defense Benchmarkで未訓練のベース比79％高スコア、新種攻撃の検出は77％向上、価格は60倍規模の主要オープンウェイトモデルと同等性能で30％のコストとしている。学習データはDeep Cogitoによる独立検証付きで複数のフロンティアラボに共有される。",
+      "url": "https://www.businesswire.com/news/home/20261209909809/en/Simbian-Releases-the-Worlds-First-AI-Model-With-an-Emergent-Cyber-Defense-Capability",
+      "source": "Simbian（Business Wire）",
+      "topic": "AIセキュリティ",
+      "via": "web-search",
+      "breaking": false,
+      "unconfirmed": false,
+      "queued_at": "2026-12-10T05:17:00+09:00",
+      "collected_at": "2026-12-10T05:17:00+09:00"
     }
   ]
 }
