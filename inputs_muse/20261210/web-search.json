@@ -6,7 +6,7 @@
     "to": "2026-12-10T08:00:00+09:00"
   },
   "source": "web-search",
-  "itemCount": 8,
+  "itemCount": 9,
   "items": [
     {
       "breaking": false,
@@ -101,6 +101,18 @@
       "queued_at": "2026-12-10T01:12:40+09:00",
       "unconfirmed": false,
       "collected_at": "2026-12-10T01:12:40+09:00"
+    },
+    {
+      "breaking": false,
+      "collected_at": "2026-12-10T03:12:02+09:00",
+      "headline": "HPE調査、企業の82％がエージェント型AIを導入・試行も本番での自律実行を許可するのは21％にとどまる",
+      "queued_at": "2026-12-10T03:12:02+09:00",
+      "source": "HPE",
+      "summary": "HPEは12月9日、北米・アジア太平洋・欧州のITリーダー2,450人を対象とした第3回年次調査を発表した。エージェント型AIを試行・導入している企業は82％（前年のユースケース検討48％から拡大）だが、本番ワークフローで自律的なアクションの実行を許可しているのは21％、完全自律の意思決定を許可しているのは10％にとどまる。AIから測定可能な事業価値を得ているとする企業は60％ある一方、コスト・利用量・価値の関係をエンドツーエンドで把握できているのは20％のみで、正式なAI戦略を持つ企業は約90％でも全社的な運用モデルと結び付けているのは50％だった。",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-research-highlights-agentic-ai-deployment-is-moving-faster-than-enterprise-readiness.html",
+      "via": "web-search"
     }
   ]
 }
