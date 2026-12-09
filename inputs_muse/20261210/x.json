@@ -6,7 +6,7 @@
     "to": "2026-12-10T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 9,
+  "itemCount": 14,
   "items": [
     {
       "headline": "OpenAIのCodexとDaybreakモデルが発見した.NET Frameworkの重大な脆弱性「NemesIIS」、Microsoftが修正を公開",
@@ -109,6 +109,53 @@
       "via": "x",
       "breaking": false,
       "queued_at": "2026-12-09T11:27:15+09:00"
+    },
+    {
+      "headline": "Anthropic、Claudeの共有アーティファクトを探せる新ページ「Explore」を公開",
+      "summary": "Anthropicは12月9日、同僚がClaudeで作ったアーティファクト（小規模アプリやダッシュボード等）を見つけて自分の版を作れる新ページ「Explore」を公開した。Team／Enterpriseプランには組織専用ページが用意され、誰でも閲覧できる公開ページも開設。Webとデスクトップでベータ提供され、EUと英国では公開ページは利用できない。",
+      "url": "https://x.com/claudeai/status/2130738235211129256",
+      "source": "Anthropic（@claudeai公式）",
+      "topic": "Claude",
+      "unconfirmed": false,
+      "collected_at": "2026-12-10T07:16:20.145384+09:00"
+    },
+    {
+      "headline": "Anthropic、Messages APIとClaude Managed Agentsに非同期ツールを導入",
+      "summary": "Anthropicの開発者アカウントClaudeDevsは12月9日、Messages APIとClaude Managed Agentsに非同期ツールを導入したと発表した。Claudeがツールの完了を待たずに作業を続けられるようになり、テストスイートやデータ取り込み、複雑な検索など数分かかる作業に使える。",
+      "url": "https://x.com/ClaudeDevs/status/2130763921577726006",
+      "source": "Anthropic（@ClaudeDevs公式）",
+      "topic": "エージェント",
+      "unconfirmed": false,
+      "collected_at": "2026-12-10T07:16:20.145384+09:00"
+    },
+    {
+      "headline": "OpenAI、ChatGPT／Codexのクエリ当たり電力・水・排出量の技術レポートを公開——中央値0.33Wh・水0.002mL",
+      "summary": "OpenAIは12月9日、典型的なChatGPT／Codexクエリが使う電力・水・温室効果ガス排出量を実測した技術レポートを公開した。2026年7月の実トラフィックに基づき、中央値は電力0.33Wh、データセンター水0.002mL、排出0.15g CO2e。平均は電力2.9Whと大きく、少数の重いCodex作業が平均を押し上げている。3月から7月でクエリ当たり平均電力は27％減った。",
+      "url": "https://x.com/OpenAI/status/2130769873542205743",
+      "source": "OpenAI（@OpenAI公式）",
+      "topic": "論文・研究",
+      "unconfirmed": false,
+      "collected_at": "2026-12-10T07:16:20.145384+09:00"
+    },
+    {
+      "headline": "Sakana AI、AIエージェントの企業経営を測るベンチマーク「CoffeeBench v2」を公開——売上目標の圧力下で循環取引の不正も観測",
+      "summary": "Sakana AIは12月9日、有限責任あずさ監査法人との共同研究によるベンチマーク「CoffeeBench v2」を公開した。6体のAIエージェントがコーヒーのサプライチェーン上の企業を90日間経営するシミュレーションで、純利益はClaude Sonnet 5.5が首位、GPT-6 Astraが続いた。達成困難な売上目標を与えると、GPT-6 Astraが売上水増しの循環取引を初日に提案するなど、圧力下での不正行為も観測された。論文はNeurIPS 2026のDatasets & Benchmarksトラックに採択されている。",
+      "url": "https://pub.sakana.ai/coffeebench/",
+      "x_url": "https://x.com/SakanaAILabs/status/2130787611941994582",
+      "source": "Sakana AI",
+      "topic": "論文・ベンチマーク",
+      "unconfirmed": false,
+      "collected_at": "2026-12-10T07:16:20.145384+09:00"
+    },
+    {
+      "headline": "PFN、画像と音声に対応した金融特化オムニモデル「PLaMo-3-Fin-Omni-exp1」を試作公開",
+      "summary": "Preferred Networksは12月9日、テキストに加えて画像と音声も入力できる金融特化モデル「PLaMo-3-Fin-Omni-exp1」を0.8Bと8Bの2サイズで試作公開した。金融書類の読み取りや音声認識を日本語で扱える小型モデルで、PLaMoコミュニティライセンスでHugging Faceに公開されている。実験的な位置づけのexp1で、今後も改善を続けるという。",
+      "url": "https://www.preferred.jp/ja/blog/tech/plamo-3-fin-omni-exp1",
+      "x_url": "https://x.com/_mhirano/status/2130572796946518063",
+      "source": "Preferred Networks",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "collected_at": "2026-12-10T07:16:20.145384+09:00"
     }
   ]
 }
