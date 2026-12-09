@@ -1,0 +1,51 @@
+{
+  "date": "20261210",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "start": "2026-12-09T08:00:00+09:00",
+    "end": "2026-12-10T08:00:00+09:00"
+  },
+  "source": "x-likes",
+  "items": [
+    {
+      "headline": "Black Forest Labs、動画生成モデル「FLUX 3.1 Video」を一般提供開始——参照画像・動画・音声から音付きクリップ生成、参照系リーダーボード首位デビュー",
+      "summary": "Black Forest Labsは12月9日、参照ベース動画生成モデル「FLUX 3.1 Video」をBFL APIとFLUX Studioで一般提供開始した。画像・動画・音声を最大8点まで参照として組み合わせ（Omni Reference）、人物や製品の見た目を保ったまま音声付きクリップを生成できる。Quality版はDesign Arenaの参照系リーダーボード2部門で首位デビューし、参照画像2点からの5秒720p生成は28.1秒（平均の2.4倍超の速さ）と同社は述べている。オーナーのいいねが端緒。",
+      "url": "https://x.com/bfl_ai/status/2130707248989307321",
+      "source": "Black Forest Labs",
+      "topic": "映像生成・動画AI",
+      "unconfirmed": false,
+      "x_url": "https://x.com/bfl_ai/status/2130707248989307321",
+      "collected_at": "2026-12-10T08:01:26+09:00",
+      "via": "x-likes",
+      "breaking": false,
+      "queued_at": "2026-12-10T08:01:26+09:00"
+    },
+    {
+      "headline": "Tripo、3Dプリント特化AIエージェント「Polipop」を提供開始——アイデアから造形・印刷までを一貫支援",
+      "summary": "Tripo（VAST）は、アイデアを伝えるだけで3Dモデリングから印刷準備、対応プリンターへの出力までを担う3Dプリント特化AIエージェント「Polipop」を提供開始した。11月のFormnext 2026で初公開され、12月に正式ローンチ。寸法やクリアランスを意識した機能部品の生成やSTEP形式の書き出しにも対応し、Bambu LabやCreality、Prusaなど主要FDMプリンターをサポートするとしている。オーナーのいいねが端緒。",
+      "url": "https://x.com/polipopai/status/2130697959759335906",
+      "source": "Tripo（Polipop）",
+      "topic": "3D生成・制作（クリエイティブ）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/polipopai/status/2130697959759335906",
+      "collected_at": "2026-12-10T08:01:26+09:00",
+      "via": "x-likes",
+      "breaking": false,
+      "queued_at": "2026-12-10T08:01:26+09:00"
+    },
+    {
+      "headline": "Familiar、全二重音声モデル「Familiar-1」を発表——27BでGPT-Live-1.1に匹敵、応答遅延は25%低減と主張",
+      "summary": "音声AIスタートアップFamiliar（旧MetaVoice）は12月9日、27Bパラメータの全二重音声モデル「Familiar-1」を発表した。別モデルへの委譲なしに聞きながら話せるとし、自社測定ではGPT-Live-1.1（GPT-6 Luna、推論オフ）と知能・自然さで同等、応答遅延は約25%低いとしている。音声ベンチマーク4種の平均は75.2%対71.4%。単一A100 GPUでライブ通話を処理でき、価格は分あたり0.05ドル（数値は同社公表）。オーナーのいいねが端緒。",
+      "url": "https://x.com/sidroopdaska/status/2130709313023095209",
+      "source": "Familiar",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/sidroopdaska/status/2130709313023095209",
+      "collected_at": "2026-12-10T08:01:26+09:00",
+      "via": "x-likes",
+      "breaking": false,
+      "queued_at": "2026-12-10T08:01:26+09:00"
+    }
+  ],
+  "itemCount": 3
+}
