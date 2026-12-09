@@ -1,0 +1,102 @@
+{
+  "date": "2026/12/10",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-09T08:00:00+09:00",
+    "to": "2026-12-10T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 9,
+  "items": [
+    {
+      "headline": "米司法省、Nvidiaチップ中国密輸でSuper Micro共同創業者らを起訴【続報】",
+      "summary": "米司法省が、シンガポールのMegaspeedと共謀してNvidia製AIチップを中国へ密輸した疑いで、Super Microの共同創業者と中国人実業家らを起訴した。Megaspeedを巡る疑惑が刑事訴追に発展した初のケースで、Stargateに関わるSkyVault AIの米国法人をSoftBankが買収していた件との関係から、議会の懸念も強まっている。",
+      "url": "https://x.com/FT/status/2130406108988633403",
+      "source": "ML_Bear Times",
+      "topic": "輸出規制・地政学",
+      "collected_at": "2026-12-09T19:33:56+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/FT/status/2130406108988633403"
+    },
+    {
+      "headline": "Samsung電子、データセンター冷却のModexus Solutionsを約145億ドルで買収合意",
+      "summary": "Samsung電子が冷却システムメーカーModexus Solutionsを株式価値約145億ドル（1株267.35ドルの現金）で買収することで合意した。韓国企業による海外買収として過去最大の案件で、急成長するAIデータセンターインフラ市場への進出が狙いとされ、電力・冷却がAI投資の焦点になっていることを示している。",
+      "url": "https://x.com/StockMKTNewz/status/2130475985065644449",
+      "source": "ML_Bear Times",
+      "topic": "AIインフラ",
+      "collected_at": "2026-12-09T19:33:56+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/StockMKTNewz/status/2130475985065644449"
+    },
+    {
+      "headline": "博士課程学生がClaude活用で公開望遠鏡データから新たな準惑星候補を発見",
+      "summary": "銀河を研究する博士課程学生Nolan Koblischke氏が、Claudeを使って公開望遠鏡データから新たな準惑星候補を見つけたとAnthropicが紹介した。プラネット9か絶対等級4.5より明るい準惑星候補を探すという1つのプロンプトで、5時間弱で候補に到達したとされる。なおAnthropic公式投稿はwatchがseen_onlyとしていたため、紹介投稿経由で登録する。",
+      "url": "https://x.com/rohanpaul_ai/status/2130440395989680339",
+      "source": "ML_Bear Times",
+      "topic": "研究",
+      "collected_at": "2026-12-09T19:33:56+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/rohanpaul_ai/status/2130440395989680339"
+    },
+    {
+      "headline": "Kaggle、AI生成ピッチ資料の出来を比べる「AI Slop Arena」を公開",
+      "summary": "KaggleがRise Data Labsと提携し、13のフロンティアモデルに70件のブリーフからスタートアップのピッチ資料を作らせ、実際に使いたい資料に投票するAI Slop Arenaを公開した。ベンチマーク化しにくい生成品質を人の目で評価する試みとして注目される。",
+      "url": "https://x.com/kaggle/status/2130422654922592352",
+      "source": "ML_Bear Times",
+      "topic": "評価・ベンチマーク",
+      "collected_at": "2026-12-09T19:33:56+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/kaggle/status/2130422654922592352"
+    },
+    {
+      "headline": "Weight Space Labs、NNの重みを読み書きする初の基盤モデル「Theta」を公開",
+      "summary": "Weight Space Labsが、ニューラルネットワークの重みを読み書きする初の基盤モデルThetaを公開した。Hugging Faceの5万モデルで学習し、任意のネットワークを1つの潜在空間に写して埋め込み・改良・最適化できる。サイズは200M／1B／3Bの3種で、LLMの重みを直接編集する試みを体系化する流れとして注目されている。",
+      "url": "https://x.com/WeightSpaceLabs/status/2130286280332505465",
+      "source": "ML_Bear Times",
+      "topic": "基盤モデル",
+      "collected_at": "2026-12-09T19:33:56+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/WeightSpaceLabs/status/2130286280332505465"
+    },
+    {
+      "headline": "技術評論社、生成AIプロダクト評価の実践書『評価駆動開発入門』を2027年1月8日発売",
+      "summary": "技術評論社が新刊『評価駆動開発入門』（風間正弘・太田満久・三枝洸介・爲岡啓 著、本体3,000円+税）を2027年1月8日に発売する。生成AIプロダクトの品質を評価で守り育てる実践書で、プロンプトやRAGの評価、LLM-as-a-Judgeのルーブリック作成なども扱う。",
+      "url": "https://x.com/gihyo_hansoku/status/2130497672721354999",
+      "source": "ML_Bear Times",
+      "topic": "開発手法・評価",
+      "collected_at": "2026-12-09T19:33:56+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/gihyo_hansoku/status/2130497672721354999"
+    },
+    {
+      "headline": "さくらのAI Engineに国産モデル「llm-jp-4.1-33b-thinking」が登場予定",
+      "summary": "さくらインターネットが、AI EngineにLLM-jpの後継モデル「llm-jp-4.1-33b-thinking」が登場予定と発表した。現行のllm-jp-3.1-8x13b-instruct4は2027年2月15日で提供終了となり、開始日と料金は後日案内される。第三者評価でかなり強いとの声もあり、国産モデルの選択肢として期待されている。",
+      "url": "https://x.com/sakura_AI_pr/status/2130498009184252030",
+      "source": "ML_Bear Times",
+      "topic": "日本モデル",
+      "collected_at": "2026-12-09T19:33:56+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/sakura_AI_pr/status/2130498009184252030"
+    },
+    {
+      "headline": "speech.cpp v0.15.0リリース、日本語TTSモデルIrodori-TTS v5に対応【続報】",
+      "summary": "ggml製の音声合成・認識エンジンspeech.cppのv0.15.0がリリースされ、日本語音声合成モデルIrodori-TTS v5に対応した。テキスト中のタグで笑い声やささやきを入れたり、録音の続きを同じ声で話させたりできる。v5 Smallで使える声質をシード値で引くデモもHugging Face Spaceで公開されている。",
+      "url": "https://x.com/gyakuse/status/2130496153086996870",
+      "source": "ML_Bear Times",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "collected_at": "2026-12-09T19:33:56+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/gyakuse/status/2130496153086996870"
+    },
+    {
+      "headline": "LLM推論のサイドチャネル攻撃を整理したSoKが紹介、キャッシュ経由でプロンプト復元可能と指摘",
+      "summary": "LLM推論におけるサイドチャネル攻撃を整理したSoK論文がLayerXの機械学習勉強会で紹介された。prefixキャッシュやsemanticキャッシュを悪用すると、PROMPTPEEKなどが示すように攻撃者が高精度でプロンプトを復元できるとしており、推論サービス提供者は特にキャッシュ設計に注意すべきとされる。",
+      "url": "https://x.com/po3rin/status/2130548941892821318",
+      "source": "ML_Bear Times",
+      "topic": "セキュリティ",
+      "collected_at": "2026-12-09T19:33:56+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/po3rin/status/2130548941892821318"
+    }
+  ]
+}
