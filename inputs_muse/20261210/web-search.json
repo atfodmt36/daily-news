@@ -1,24 +1,48 @@
 {
-  "date": "2026/12/10",
-  "timezone": "Asia/Tokyo",
-  "window": {
-    "from": "2026-12-09T08:00:00+09:00",
-    "to": "2026-12-10T08:00:00+09:00"
+ "date": "2026/12/10",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-09T08:00:00+09:00",
+  "to": "2026-12-10T08:00:00+09:00"
+ },
+ "source": "web-search",
+ "itemCount": 3,
+ "items": [
+  {
+   "breaking": false,
+   "collected_at": "2026-12-09T17:11:36+09:00",
+   "headline": "Sakana AI、データから数値シミュレータを書くエージェント「AutoSim」をオープン公開",
+   "queued_at": "2026-12-09T17:11:36+09:00",
+   "source": "Sakana AI（公式GitHub／pub.sakana.ai）",
+   "summary": "Sakana AIは12月9日、観測データから物理シミュレーションのプログラム自体を探索・生成するエージェントシステム「AutoSim」を公開した（GitHubでオープンソース）。方程式・境界条件・離散化・パラメータ fittingを一体で探索し、20件の物理データセットで最終ステップ予測誤差が最良だったのは9件と報告している。",
+   "topic": "生成AI・その他",
+   "unconfirmed": false,
+   "url": "https://github.com/SakanaAI/AutoSim",
+   "via": "web-search"
   },
-  "source": "web-search",
-  "itemCount": 1,
-  "items": [
-    {
-      "headline": "UKG調査、現場従業員と経営層でAIの評価が大きく乖離——Z世代の73%が「仕事が大変になった」",
-      "summary": "UKGとWorkplace Intelligenceが12月7日に公表した調査（10カ国の現場従業員7,400人と米英豪の経営層1,770人）によると、AIを現場業務に使う企業の経営層の91%が「従業員の仕事が楽になった」と考える一方、Z世代の現場従業員の73%が「仕事が大変になった」と答え、58%がAIで仕事が悪化したことを理由に退職を計画している。",
-      "url": "https://www.hcamag.com/us/specialization/employee-engagement/executives-say-ai-is-helping-frontline-workers-the-workers-disagree/600194",
-      "source": "UKG / Workplace Intelligence（Human Resources Director）",
-      "topic": "ビジネス・人材",
-      "collected_at": "2026-12-09T11:27:15+09:00",
-      "unconfirmed": false,
-      "via": "web-search",
-      "breaking": false,
-      "queued_at": "2026-12-09T11:27:15+09:00"
-    }
-  ]
+  {
+   "breaking": false,
+   "collected_at": "2026-12-09T17:11:36+09:00",
+   "headline": "富士通、人とマルチロボットの協働を支援するフィジカルAI基盤「Fujitsu Kozuchi Physical OS」V1.0を開発",
+   "queued_at": "2026-12-09T17:11:36+09:00",
+   "source": "富士通（公式プレスリリース）",
+   "summary": "富士通は12月9日、行動知能・空間知能（3Dデジタルツイン）・マルチロボット協調制御とセキュリティ技術から成るフィジカルAIプラットフォーム「Fujitsu Kozuchi Physical OS」V1.0の開発を発表した。ロボット動作の平均2.4倍高速化、シミュレーションでのタスク遂行効率約3.4倍、協調タスク成功率98.3％（従来81.3％）を確認し、製造・物流・建設などへの展開を目指す。",
+   "topic": "建設×AI",
+   "unconfirmed": false,
+   "url": "https://global.fujitsu/ja-JP/pr/news/2026/12/09-01",
+   "via": "web-search"
+  },
+  {
+   "headline": "UKG調査、現場従業員と経営層でAIの評価が大きく乖離——Z世代の73%が「仕事が大変になった」",
+   "summary": "UKGとWorkplace Intelligenceが12月7日に公表した調査（10カ国の現場従業員7,400人と米英豪の経営層1,770人）によると、AIを現場業務に使う企業の経営層の91%が「従業員の仕事が楽になった」と考える一方、Z世代の現場従業員の73%が「仕事が大変になった」と答え、58%がAIで仕事が悪化したことを理由に退職を計画している。",
+   "url": "https://www.hcamag.com/us/specialization/employee-engagement/executives-say-ai-is-helping-frontline-workers-the-workers-disagree/600194",
+   "source": "UKG / Workplace Intelligence（Human Resources Director）",
+   "topic": "ビジネス・人材",
+   "collected_at": "2026-12-09T11:27:15+09:00",
+   "unconfirmed": false,
+   "via": "web-search",
+   "breaking": false,
+   "queued_at": "2026-12-09T11:27:15+09:00"
+  }
+ ]
 }
