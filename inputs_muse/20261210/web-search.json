@@ -6,7 +6,7 @@
     "to": "2026-12-10T08:00:00+09:00"
   },
   "source": "web-search",
-  "itemCount": 6,
+  "itemCount": 8,
   "items": [
     {
       "breaking": false,
@@ -77,6 +77,30 @@
       "collected_at": "2026-12-09T23:20:00+09:00",
       "unconfirmed": false,
       "x_url": "https://x.com/HDyuukimizuhata/status/2130480410757104079"
+    },
+    {
+      "headline": "Google、企業向け「Gemini agent」を全世界に拡大——Workspace統合と同僚エージェント「minis」をプレビュー開始",
+      "summary": "Googleは12月9日、10月に発表した企業向け統合エージェント「Gemini agent for business」の提供を全世界に拡大した。GmailのAI InboxなどGoogle Workspace内に直接組み込まれ、JiraやMicrosoft 365、Salesforceなどとも接続する。定型業務を担う同僚エージェント「minis」（個人用とチーム用があり、チーム用は独自のWorkspaceアカウントを持つ）をプレビュー開始。管理者はAnthropicのClaude Opus 5.5／Sonnet 5.5を今日から追加でき、OpenAIモデルは来週プレビューで加わる。Knowledge Catalog有効時は回答精度が約4倍、レイテンシ最大33％減、トークン使用量最大75％減としている。",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "source": "Google（公式ブログ）",
+      "topic": "エージェント",
+      "via": "web-search",
+      "breaking": false,
+      "queued_at": "2026-12-10T01:12:40+09:00",
+      "unconfirmed": false,
+      "collected_at": "2026-12-10T01:12:40+09:00"
+    },
+    {
+      "headline": "Nous Research、自己改善型エージェント「Hermes Agent v1.0.0」を正式リリース——Desktop／Web UIを全面刷新",
+      "summary": "Nous Researchは12月8日（日本時間12月9日）、オープンソースの自己改善型AIエージェント「Hermes Agent」のv1.0.0「The Olympus Release」を正式リリースし、ベータを終了した（遅れて捕捉）。DesktopとWebappのUIを全面刷新してデフォルトとし、Hermes Cloudマシンの自動表示、ログイン時の自動起動、プロンプトキャッシュの自動管理（API費用を約15％削減）、再起動やクラッシュ後も継続できるサブエージェント、MCPサーバの一元管理などを搭載した。プラグインカタログは2,918件に拡大している。",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+      "source": "Nous Research（GitHubリリースノート）",
+      "topic": "エージェント",
+      "via": "web-search",
+      "breaking": false,
+      "queued_at": "2026-12-10T01:12:40+09:00",
+      "unconfirmed": false,
+      "collected_at": "2026-12-10T01:12:40+09:00"
     }
   ]
 }
