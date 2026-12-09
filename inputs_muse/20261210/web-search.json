@@ -1,0 +1,24 @@
+{
+  "date": "2026/12/10",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-09T08:00:00+09:00",
+    "to": "2026-12-10T08:00:00+09:00"
+  },
+  "source": "web-search",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "UKG調査、現場従業員と経営層でAIの評価が大きく乖離——Z世代の73%が「仕事が大変になった」",
+      "summary": "UKGとWorkplace Intelligenceが12月7日に公表した調査（10カ国の現場従業員7,400人と米英豪の経営層1,770人）によると、AIを現場業務に使う企業の経営層の91%が「従業員の仕事が楽になった」と考える一方、Z世代の現場従業員の73%が「仕事が大変になった」と答え、58%がAIで仕事が悪化したことを理由に退職を計画している。",
+      "url": "https://www.hcamag.com/us/specialization/employee-engagement/executives-say-ai-is-helping-frontline-workers-the-workers-disagree/600194",
+      "source": "UKG / Workplace Intelligence（Human Resources Director）",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-09T11:27:15+09:00",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "queued_at": "2026-12-09T11:27:15+09:00"
+    }
+  ]
+}
