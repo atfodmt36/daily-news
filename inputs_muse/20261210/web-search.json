@@ -6,7 +6,7 @@
     "to": "2026-12-10T08:00:00+09:00"
   },
   "source": "web-search",
-  "itemCount": 5,
+  "itemCount": 6,
   "items": [
     {
       "breaking": false,
@@ -67,6 +67,16 @@
       "queued_at": "2026-12-09T21:12:07+09:00",
       "unconfirmed": false,
       "collected_at": "2026-12-09T21:12:07+09:00"
+    },
+    {
+      "headline": "中小企業が求めるAI人材は「業務改善・自動化」が49.7％、専門開発は14.7％——JITSUGYO調査",
+      "summary": "中小企業の採用支援を行うJITSUGYOは12月8日、経営者・役員480人を対象とした生成AI時代の採用課題調査を公表した。AI人材の必要性を感じる企業は41.0％で、そのうち求める人材は「AIを活用して業務改善・自動化を進められる人材」が49.7％と最多、「AIシステムの開発・構築ができる専門人材」は14.7％にとどまった。一方、全回答者の60.0％はAI人材の確保・育成に「現在は取り組んでおらず、予定もない」と回答した。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000024.000140950.html",
+      "source": "株式会社JITSUGYO（公式プレスリリース／PR TIMES）",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-09T23:20:00+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/HDyuukimizuhata/status/2130480410757104079"
     }
   ]
 }
