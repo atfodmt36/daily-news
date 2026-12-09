@@ -1,0 +1,62 @@
+{
+ "date": "2026/12/10",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-09T08:00:00+09:00",
+  "to": "2026-12-10T08:00:00+09:00"
+ },
+ "source": "x",
+ "itemCount": 5,
+ "items": [
+  {
+   "headline": "OpenAIのCodexとDaybreakモデルが発見した.NET Frameworkの重大な脆弱性「NemesIIS」、Microsoftが修正を公開",
+   "summary": "Searchlight Cyberの研究者がOpenAIのCodexとDaybreakモデルを用いて.NET Frameworkの脆弱性NemesIIS（CVE-2026-142748、CVSSスコア9.8）を発見し、OpenAIがExchange ServerやSharePoint Serverへの影響範囲の特定を支援した。Microsoftは12月8日のセキュリティ更新で修正を公開した。",
+   "url": "https://x.com/OpenAI/status/2130429982266843333",
+   "source": "OpenAI（公式X）",
+   "topic": "AIセキュリティ",
+   "collected_at": "2026-12-09T09:13:29+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/OpenAI/status/2130429982266843333"
+  },
+  {
+   "headline": "Black Forest Labs、初の言語モデル「FLUNG 8B」を公開——128トークンを並列に洗練するフロー型モデル",
+   "summary": "FLUXで知られるBlack Forest Labsが12月4日、同社初の言語モデルFLUNG 8BをHugging Faceで公開した（遅れて捕捉）。7.9Bパラメータの言語フロートランスフォーマで、128トークンを一括で下書きし並列に洗練することで最大6.5トークン/フォワードパスを実現する。重みはCC BY-NC 4.0の非商用研究限定で、GSM8K 87.9、HumanEval 70.7などを報告している。",
+   "url": "https://huggingface.co/black-forest-labs/flung-8b",
+   "source": "Black Forest Labs（Hugging Face）",
+   "topic": "モデル",
+   "collected_at": "2026-12-09T09:13:29+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/taylorbuley/status/2130445575044931760"
+  },
+  {
+   "headline": "Canva、次世代AIデザインエージェント「Cora」を発表——全製品を横断し編集可能なデザインを生成",
+   "summary": "Canvaは12月8日、単一のAIエージェントがプレゼンテーション、ドキュメント、シート、Webサイト、SNS投稿、動画までを編集可能な形で生成・編集するCoraを発表した。従来の十数個の専門エージェントを1つに統合し、無料プランを含む全世界のユーザーへの順次提供を開始した。",
+   "url": "https://www.businesswire.com/news/home/20261208256233/en/Canva-Unveils-Cora-A-Breakthrough-in-Creative-AI",
+   "source": "Canva（BusinessWire）",
+   "topic": "生成AI・その他",
+   "collected_at": "2026-12-09T09:13:29+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/haiderscorner/status/2130449883211432354"
+  },
+  {
+   "headline": "Roblox、AIゲーム制作ツール「Build」の米国提供を開始——先行5カ国で130万人が30万本超のゲームを公開",
+   "summary": "Robloxは12月8日、テキストプロンプトからモバイルでゲームを作れるAIツールBuildの米国展開を開始した。7月の公開アルファ以来、カナダなど5カ国で130万人超が利用し30万本超のゲームを公開しており、対象は年齢確認済みの9歳以上。2027年に全世界展開を予定する。",
+   "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+   "source": "Roblox（TechCrunch）",
+   "topic": "生成AI・その他",
+   "collected_at": "2026-12-09T09:13:29+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/Grzegorz_Lat/status/2130453567890669907"
+  },
+  {
+   "headline": "OpenAI、ChatGPTのDotに専用メールアドレス「Dotmail」を提供開始",
+   "summary": "OpenAIは12月8日、常時稼働エージェントDotが独自のメールアドレス（@dotmail.com）を持てるDotmailを開始した。タスクの送信、スレッドの転送、CCへの追加で仕事を任せられ、自分の受信箱をChatGPTに接続する必要はない。まずProとBusiness向けに順次提供し、Enterpriseはプレビュー、Plusは近日対応予定。",
+   "url": "https://community.openai.com/t/email-for-dots-you-ve-got-dotmail/1427782",
+   "source": "OpenAI（Developer Community）",
+   "topic": "agent",
+   "collected_at": "2026-12-09T09:13:29+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/Alexel_Official/status/2130442679637205299/photo/1"
+  }
+ ]
+}
