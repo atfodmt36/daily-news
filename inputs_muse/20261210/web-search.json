@@ -1,130 +1,141 @@
 {
-  "date": "2026/12/10",
-  "timezone": "Asia/Tokyo",
-  "window": {
-    "from": "2026-12-09T08:00:00+09:00",
-    "to": "2026-12-10T08:00:00+09:00"
+ "date": "2026/12/10",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-09T08:00:00+09:00",
+  "to": "2026-12-10T08:00:00+09:00"
+ },
+ "source": "web-search",
+ "itemCount": 11,
+ "items": [
+  {
+   "headline": "ノースイースタン大学の38,375人調査、AIの時間削減は一部の労働者に集中——週8時間以上削減は全体の9%で削減時間の約半分を占める",
+   "summary": "ノースイースタン大学のInstitute for Information, the Internet and Democracy（IIID）が、米国の成人38,375人を対象としたAI & Society Surveyの報告書を公開した。仕事でAIを定期的に使っていない人は55%に上り、月1回以上使う人のうち週1時間以上を削減できたのは全体の33%だった。一方、週8時間以上を削減した9%の層が、削減時間全体の約半分を占めた。雇用主の研修を受けた利用者では83%が週1時間以上の削減を報告し、研修なしの67%を上回った。",
+   "url": "https://www.nuinfoinstitute.org/publications-1/ai-and-time-at-work",
+   "source": "Northeastern University IIID",
+   "topic": "ビジネス・人材",
+   "unconfirmed": false,
+   "collected_at": "2026-12-10T07:50:54+09:00",
+   "via": "web-search",
+   "breaking": false
   },
-  "source": "web-search",
-  "itemCount": 10,
-  "items": [
-    {
-      "breaking": false,
-      "collected_at": "2026-12-09T17:11:36+09:00",
-      "headline": "Sakana AI、データから数値シミュレータを書くエージェント「AutoSim」をオープン公開",
-      "queued_at": "2026-12-09T17:11:36+09:00",
-      "source": "Sakana AI（公式GitHub／pub.sakana.ai）",
-      "summary": "Sakana AIは12月9日、観測データから物理シミュレーションのプログラム自体を探索・生成するエージェントシステム「AutoSim」を公開した（GitHubでオープンソース）。方程式・境界条件・離散化・パラメータ fittingを一体で探索し、20件の物理データセットで最終ステップ予測誤差が最良だったのは9件と報告している。",
-      "topic": "生成AI・その他",
-      "unconfirmed": false,
-      "url": "https://github.com/SakanaAI/AutoSim",
-      "via": "web-search"
-    },
-    {
-      "breaking": false,
-      "collected_at": "2026-12-09T17:11:36+09:00",
-      "headline": "富士通、人とマルチロボットの協働を支援するフィジカルAI基盤「Fujitsu Kozuchi Physical OS」V1.0を開発",
-      "queued_at": "2026-12-09T17:11:36+09:00",
-      "source": "富士通（公式プレスリリース）",
-      "summary": "富士通は12月9日、行動知能・空間知能（3Dデジタルツイン）・マルチロボット協調制御とセキュリティ技術から成るフィジカルAIプラットフォーム「Fujitsu Kozuchi Physical OS」V1.0の開発を発表した。ロボット動作の平均2.4倍高速化、シミュレーションでのタスク遂行効率約3.4倍、協調タスク成功率98.3％（従来81.3％）を確認し、製造・物流・建設などへの展開を目指す。",
-      "topic": "建設×AI",
-      "unconfirmed": false,
-      "url": "https://global.fujitsu/ja-JP/pr/news/2026/12/09-01",
-      "via": "web-search"
-    },
-    {
-      "headline": "UKG調査、現場従業員と経営層でAIの評価が大きく乖離——Z世代の73%が「仕事が大変になった」",
-      "summary": "UKGとWorkplace Intelligenceが12月7日に公表した調査（10カ国の現場従業員7,400人と米英豪の経営層1,770人）によると、AIを現場業務に使う企業の経営層の91%が「従業員の仕事が楽になった」と考える一方、Z世代の現場従業員の73%が「仕事が大変になった」と答え、58%がAIで仕事が悪化したことを理由に退職を計画している。",
-      "url": "https://www.hcamag.com/us/specialization/employee-engagement/executives-say-ai-is-helping-frontline-workers-the-workers-disagree/600194",
-      "source": "UKG / Workplace Intelligence（Human Resources Director）",
-      "topic": "ビジネス・人材",
-      "collected_at": "2026-12-09T11:27:15+09:00",
-      "unconfirmed": false,
-      "via": "web-search",
-      "breaking": false,
-      "queued_at": "2026-12-09T11:27:15+09:00"
-    },
-    {
-      "headline": "Droidrive、聞きながら考えて話すフルデュプレックス対話エンジン「DDTalk v1.0」を提供開始",
-      "summary": "カナダ・バンクーバーのDroidrive Inc.（CEO：米倉豪志）は12月9日、相手の声を聞きながら考え、話しかけられれば聞き手に回るフルデュプレックス対話エンジン「DDTalk v1.0」の提供を開始した。キャラクターごとに性格や話し方を設定でき、企業資料に基づくRAG応答や社内サーバー運用にも対応し、企業ごとのフルカスタマイズ制作として提供する。",
-      "url": "https://prtimes.jp/main/html/rd/p/000000001.000196185.html",
-      "source": "Droidrive Inc.（公式プレスリリース／PR TIMES）",
-      "topic": "音声AI（合成・認識・翻訳）",
-      "via": "web-search",
-      "breaking": false,
-      "queued_at": "2026-12-09T21:12:07+09:00",
-      "unconfirmed": false,
-      "collected_at": "2026-12-09T21:12:07+09:00"
-    },
-    {
-      "headline": "Anthropic Instituteの無作為化試験、Claude Code提供で研究プロジェクト開始が14％増——論文数・質は不変",
-      "summary": "Anthropic Instituteは12月7日、定量社会科学者1,208人を対象とした無作為化比較試験の結果を公表した（遅れて捕捉）。未導入の研究者400人にClaude Code（Claude Max 2か月分）を割り当てたところ、6か月後に開始した実証研究プロジェクトは対照群（560人）より14％多かった一方、投稿・公開した論文数と自動評価による質には有意差がなかった。データ整形（34％対25％）や分析（42％対35％）など実行工程でのAI利用が増えた。",
-      "url": "https://www.anthropic.com/research/working-papers/2026-03",
-      "source": "Anthropic Institute（ワーキングペーパー 2026-03）",
-      "topic": "ビジネス・人材",
-      "via": "web-search",
-      "breaking": false,
-      "queued_at": "2026-12-09T21:12:07+09:00",
-      "unconfirmed": false,
-      "collected_at": "2026-12-09T21:12:07+09:00"
-    },
-    {
-      "headline": "中小企業が求めるAI人材は「業務改善・自動化」が49.7％、専門開発は14.7％——JITSUGYO調査",
-      "summary": "中小企業の採用支援を行うJITSUGYOは12月8日、経営者・役員480人を対象とした生成AI時代の採用課題調査を公表した。AI人材の必要性を感じる企業は41.0％で、そのうち求める人材は「AIを活用して業務改善・自動化を進められる人材」が49.7％と最多、「AIシステムの開発・構築ができる専門人材」は14.7％にとどまった。一方、全回答者の60.0％はAI人材の確保・育成に「現在は取り組んでおらず、予定もない」と回答した。",
-      "url": "https://prtimes.jp/main/html/rd/p/000000024.000140950.html",
-      "source": "株式会社JITSUGYO（公式プレスリリース／PR TIMES）",
-      "topic": "ビジネス・人材",
-      "collected_at": "2026-12-09T23:20:00+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/HDyuukimizuhata/status/2130480410757104079"
-    },
-    {
-      "headline": "Google、企業向け「Gemini agent」を全世界に拡大——Workspace統合と同僚エージェント「minis」をプレビュー開始",
-      "summary": "Googleは12月9日、10月に発表した企業向け統合エージェント「Gemini agent for business」の提供を全世界に拡大した。GmailのAI InboxなどGoogle Workspace内に直接組み込まれ、JiraやMicrosoft 365、Salesforceなどとも接続する。定型業務を担う同僚エージェント「minis」（個人用とチーム用があり、チーム用は独自のWorkspaceアカウントを持つ）をプレビュー開始。管理者はAnthropicのClaude Opus 5.5／Sonnet 5.5を今日から追加でき、OpenAIモデルは来週プレビューで加わる。Knowledge Catalog有効時は回答精度が約4倍、レイテンシ最大33％減、トークン使用量最大75％減としている。",
-      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
-      "source": "Google（公式ブログ）",
-      "topic": "エージェント",
-      "via": "web-search",
-      "breaking": false,
-      "queued_at": "2026-12-10T01:12:40+09:00",
-      "unconfirmed": false,
-      "collected_at": "2026-12-10T01:12:40+09:00"
-    },
-    {
-      "headline": "Nous Research、自己改善型エージェント「Hermes Agent v1.0.0」を正式リリース——Desktop／Web UIを全面刷新",
-      "summary": "Nous Researchは12月8日（日本時間12月9日）、オープンソースの自己改善型AIエージェント「Hermes Agent」のv1.0.0「The Olympus Release」を正式リリースし、ベータを終了した（遅れて捕捉）。DesktopとWebappのUIを全面刷新してデフォルトとし、Hermes Cloudマシンの自動表示、ログイン時の自動起動、プロンプトキャッシュの自動管理（API費用を約15％削減）、再起動やクラッシュ後も継続できるサブエージェント、MCPサーバの一元管理などを搭載した。プラグインカタログは2,918件に拡大している。",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
-      "source": "Nous Research（GitHubリリースノート）",
-      "topic": "エージェント",
-      "via": "web-search",
-      "breaking": false,
-      "queued_at": "2026-12-10T01:12:40+09:00",
-      "unconfirmed": false,
-      "collected_at": "2026-12-10T01:12:40+09:00"
-    },
-    {
-      "breaking": false,
-      "collected_at": "2026-12-10T03:12:02+09:00",
-      "headline": "HPE調査、企業の82％がエージェント型AIを導入・試行も本番での自律実行を許可するのは21％にとどまる",
-      "queued_at": "2026-12-10T03:12:02+09:00",
-      "source": "HPE",
-      "summary": "HPEは12月9日、北米・アジア太平洋・欧州のITリーダー2,450人を対象とした第3回年次調査を発表した。エージェント型AIを試行・導入している企業は82％（前年のユースケース検討48％から拡大）だが、本番ワークフローで自律的なアクションの実行を許可しているのは21％、完全自律の意思決定を許可しているのは10％にとどまる。AIから測定可能な事業価値を得ているとする企業は60％ある一方、コスト・利用量・価値の関係をエンドツーエンドで把握できているのは20％のみで、正式なAI戦略を持つ企業は約90％でも全社的な運用モデルと結び付けているのは50％だった。",
-      "topic": "ビジネス・人材",
-      "unconfirmed": false,
-      "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-research-highlights-agentic-ai-deployment-is-moving-faster-than-enterprise-readiness.html",
-      "via": "web-search"
-    },
-    {
-      "headline": "Simbian、創発的なサイバー防御能力を持つモデル「Simbian-1 Forester」を公開",
-      "summary": "米Simbianは12月9日、攻撃調査を自律的に行うセキュリティ特化モデル「Simbian-1 Forester」を発表した。オープンウェイト27Bモデルを強化学習環境でポストトレーニングしたもので、訓練中に仮説を分岐させて不審な対象を追跡する振る舞いが創発したという。Cyber Defense Benchmarkで未訓練のベース比79％高スコア、新種攻撃の検出は77％向上、価格は60倍規模の主要オープンウェイトモデルと同等性能で30％のコストとしている。学習データはDeep Cogitoによる独立検証付きで複数のフロンティアラボに共有される。",
-      "url": "https://www.businesswire.com/news/home/20261209909809/en/Simbian-Releases-the-Worlds-First-AI-Model-With-an-Emergent-Cyber-Defense-Capability",
-      "source": "Simbian（Business Wire）",
-      "topic": "AIセキュリティ",
-      "via": "web-search",
-      "breaking": false,
-      "unconfirmed": false,
-      "queued_at": "2026-12-10T05:17:00+09:00",
-      "collected_at": "2026-12-10T05:17:00+09:00"
-    }
-  ]
+  {
+   "breaking": false,
+   "collected_at": "2026-12-09T17:11:36+09:00",
+   "headline": "Sakana AI、データから数値シミュレータを書くエージェント「AutoSim」をオープン公開",
+   "queued_at": "2026-12-09T17:11:36+09:00",
+   "source": "Sakana AI（公式GitHub／pub.sakana.ai）",
+   "summary": "Sakana AIは12月9日、観測データから物理シミュレーションのプログラム自体を探索・生成するエージェントシステム「AutoSim」を公開した（GitHubでオープンソース）。方程式・境界条件・離散化・パラメータ fittingを一体で探索し、20件の物理データセットで最終ステップ予測誤差が最良だったのは9件と報告している。",
+   "topic": "生成AI・その他",
+   "unconfirmed": false,
+   "url": "https://github.com/SakanaAI/AutoSim",
+   "via": "web-search"
+  },
+  {
+   "breaking": false,
+   "collected_at": "2026-12-09T17:11:36+09:00",
+   "headline": "富士通、人とマルチロボットの協働を支援するフィジカルAI基盤「Fujitsu Kozuchi Physical OS」V1.0を開発",
+   "queued_at": "2026-12-09T17:11:36+09:00",
+   "source": "富士通（公式プレスリリース）",
+   "summary": "富士通は12月9日、行動知能・空間知能（3Dデジタルツイン）・マルチロボット協調制御とセキュリティ技術から成るフィジカルAIプラットフォーム「Fujitsu Kozuchi Physical OS」V1.0の開発を発表した。ロボット動作の平均2.4倍高速化、シミュレーションでのタスク遂行効率約3.4倍、協調タスク成功率98.3％（従来81.3％）を確認し、製造・物流・建設などへの展開を目指す。",
+   "topic": "建設×AI",
+   "unconfirmed": false,
+   "url": "https://global.fujitsu/ja-JP/pr/news/2026/12/09-01",
+   "via": "web-search"
+  },
+  {
+   "headline": "UKG調査、現場従業員と経営層でAIの評価が大きく乖離——Z世代の73%が「仕事が大変になった」",
+   "summary": "UKGとWorkplace Intelligenceが12月7日に公表した調査（10カ国の現場従業員7,400人と米英豪の経営層1,770人）によると、AIを現場業務に使う企業の経営層の91%が「従業員の仕事が楽になった」と考える一方、Z世代の現場従業員の73%が「仕事が大変になった」と答え、58%がAIで仕事が悪化したことを理由に退職を計画している。",
+   "url": "https://www.hcamag.com/us/specialization/employee-engagement/executives-say-ai-is-helping-frontline-workers-the-workers-disagree/600194",
+   "source": "UKG / Workplace Intelligence（Human Resources Director）",
+   "topic": "ビジネス・人材",
+   "collected_at": "2026-12-09T11:27:15+09:00",
+   "unconfirmed": false,
+   "via": "web-search",
+   "breaking": false,
+   "queued_at": "2026-12-09T11:27:15+09:00"
+  },
+  {
+   "headline": "Droidrive、聞きながら考えて話すフルデュプレックス対話エンジン「DDTalk v1.0」を提供開始",
+   "summary": "カナダ・バンクーバーのDroidrive Inc.（CEO：米倉豪志）は12月9日、相手の声を聞きながら考え、話しかけられれば聞き手に回るフルデュプレックス対話エンジン「DDTalk v1.0」の提供を開始した。キャラクターごとに性格や話し方を設定でき、企業資料に基づくRAG応答や社内サーバー運用にも対応し、企業ごとのフルカスタマイズ制作として提供する。",
+   "url": "https://prtimes.jp/main/html/rd/p/000000001.000196185.html",
+   "source": "Droidrive Inc.（公式プレスリリース／PR TIMES）",
+   "topic": "音声AI（合成・認識・翻訳）",
+   "via": "web-search",
+   "breaking": false,
+   "queued_at": "2026-12-09T21:12:07+09:00",
+   "unconfirmed": false,
+   "collected_at": "2026-12-09T21:12:07+09:00"
+  },
+  {
+   "headline": "Anthropic Instituteの無作為化試験、Claude Code提供で研究プロジェクト開始が14％増——論文数・質は不変",
+   "summary": "Anthropic Instituteは12月7日、定量社会科学者1,208人を対象とした無作為化比較試験の結果を公表した（遅れて捕捉）。未導入の研究者400人にClaude Code（Claude Max 2か月分）を割り当てたところ、6か月後に開始した実証研究プロジェクトは対照群（560人）より14％多かった一方、投稿・公開した論文数と自動評価による質には有意差がなかった。データ整形（34％対25％）や分析（42％対35％）など実行工程でのAI利用が増えた。",
+   "url": "https://www.anthropic.com/research/working-papers/2026-03",
+   "source": "Anthropic Institute（ワーキングペーパー 2026-03）",
+   "topic": "ビジネス・人材",
+   "via": "web-search",
+   "breaking": false,
+   "queued_at": "2026-12-09T21:12:07+09:00",
+   "unconfirmed": false,
+   "collected_at": "2026-12-09T21:12:07+09:00"
+  },
+  {
+   "headline": "中小企業が求めるAI人材は「業務改善・自動化」が49.7％、専門開発は14.7％——JITSUGYO調査",
+   "summary": "中小企業の採用支援を行うJITSUGYOは12月8日、経営者・役員480人を対象とした生成AI時代の採用課題調査を公表した。AI人材の必要性を感じる企業は41.0％で、そのうち求める人材は「AIを活用して業務改善・自動化を進められる人材」が49.7％と最多、「AIシステムの開発・構築ができる専門人材」は14.7％にとどまった。一方、全回答者の60.0％はAI人材の確保・育成に「現在は取り組んでおらず、予定もない」と回答した。",
+   "url": "https://prtimes.jp/main/html/rd/p/000000024.000140950.html",
+   "source": "株式会社JITSUGYO（公式プレスリリース／PR TIMES）",
+   "topic": "ビジネス・人材",
+   "collected_at": "2026-12-09T23:20:00+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/HDyuukimizuhata/status/2130480410757104079"
+  },
+  {
+   "headline": "Google、企業向け「Gemini agent」を全世界に拡大——Workspace統合と同僚エージェント「minis」をプレビュー開始",
+   "summary": "Googleは12月9日、10月に発表した企業向け統合エージェント「Gemini agent for business」の提供を全世界に拡大した。GmailのAI InboxなどGoogle Workspace内に直接組み込まれ、JiraやMicrosoft 365、Salesforceなどとも接続する。定型業務を担う同僚エージェント「minis」（個人用とチーム用があり、チーム用は独自のWorkspaceアカウントを持つ）をプレビュー開始。管理者はAnthropicのClaude Opus 5.5／Sonnet 5.5を今日から追加でき、OpenAIモデルは来週プレビューで加わる。Knowledge Catalog有効時は回答精度が約4倍、レイテンシ最大33％減、トークン使用量最大75％減としている。",
+   "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+   "source": "Google（公式ブログ）",
+   "topic": "エージェント",
+   "via": "web-search",
+   "breaking": false,
+   "queued_at": "2026-12-10T01:12:40+09:00",
+   "unconfirmed": false,
+   "collected_at": "2026-12-10T01:12:40+09:00"
+  },
+  {
+   "headline": "Nous Research、自己改善型エージェント「Hermes Agent v1.0.0」を正式リリース——Desktop／Web UIを全面刷新",
+   "summary": "Nous Researchは12月8日（日本時間12月9日）、オープンソースの自己改善型AIエージェント「Hermes Agent」のv1.0.0「The Olympus Release」を正式リリースし、ベータを終了した（遅れて捕捉）。DesktopとWebappのUIを全面刷新してデフォルトとし、Hermes Cloudマシンの自動表示、ログイン時の自動起動、プロンプトキャッシュの自動管理（API費用を約15％削減）、再起動やクラッシュ後も継続できるサブエージェント、MCPサーバの一元管理などを搭載した。プラグインカタログは2,918件に拡大している。",
+   "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+   "source": "Nous Research（GitHubリリースノート）",
+   "topic": "エージェント",
+   "via": "web-search",
+   "breaking": false,
+   "queued_at": "2026-12-10T01:12:40+09:00",
+   "unconfirmed": false,
+   "collected_at": "2026-12-10T01:12:40+09:00"
+  },
+  {
+   "breaking": false,
+   "collected_at": "2026-12-10T03:12:02+09:00",
+   "headline": "HPE調査、企業の82％がエージェント型AIを導入・試行も本番での自律実行を許可するのは21％にとどまる",
+   "queued_at": "2026-12-10T03:12:02+09:00",
+   "source": "HPE",
+   "summary": "HPEは12月9日、北米・アジア太平洋・欧州のITリーダー2,450人を対象とした第3回年次調査を発表した。エージェント型AIを試行・導入している企業は82％（前年のユースケース検討48％から拡大）だが、本番ワークフローで自律的なアクションの実行を許可しているのは21％、完全自律の意思決定を許可しているのは10％にとどまる。AIから測定可能な事業価値を得ているとする企業は60％ある一方、コスト・利用量・価値の関係をエンドツーエンドで把握できているのは20％のみで、正式なAI戦略を持つ企業は約90％でも全社的な運用モデルと結び付けているのは50％だった。",
+   "topic": "ビジネス・人材",
+   "unconfirmed": false,
+   "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-research-highlights-agentic-ai-deployment-is-moving-faster-than-enterprise-readiness.html",
+   "via": "web-search"
+  },
+  {
+   "headline": "Simbian、創発的なサイバー防御能力を持つモデル「Simbian-1 Forester」を公開",
+   "summary": "米Simbianは12月9日、攻撃調査を自律的に行うセキュリティ特化モデル「Simbian-1 Forester」を発表した。オープンウェイト27Bモデルを強化学習環境でポストトレーニングしたもので、訓練中に仮説を分岐させて不審な対象を追跡する振る舞いが創発したという。Cyber Defense Benchmarkで未訓練のベース比79％高スコア、新種攻撃の検出は77％向上、価格は60倍規模の主要オープンウェイトモデルと同等性能で30％のコストとしている。学習データはDeep Cogitoによる独立検証付きで複数のフロンティアラボに共有される。",
+   "url": "https://www.businesswire.com/news/home/20261209909809/en/Simbian-Releases-the-Worlds-First-AI-Model-With-an-Emergent-Cyber-Defense-Capability",
+   "source": "Simbian（Business Wire）",
+   "topic": "AIセキュリティ",
+   "via": "web-search",
+   "breaking": false,
+   "unconfirmed": false,
+   "queued_at": "2026-12-10T05:17:00+09:00",
+   "collected_at": "2026-12-10T05:17:00+09:00"
+  }
+ ]
 }

@@ -1,161 +1,209 @@
 {
-  "date": "2026/12/10",
-  "timezone": "Asia/Tokyo",
-  "window": {
-    "from": "2026-12-09T08:00:00+09:00",
-    "to": "2026-12-10T08:00:00+09:00"
+ "date": "2026/12/10",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-09T08:00:00+09:00",
+  "to": "2026-12-10T08:00:00+09:00"
+ },
+ "source": "x",
+ "itemCount": 18,
+ "items": [
+  {
+   "headline": "Nanbeige、オープンウェイト小型モデル「Nanbeige4.3-3B」を公開——AA指数15で20B未満のオープンウェイト首位",
+   "summary": "中国の求人プラットフォームBOSS直聘のNanbeige Labが、総パラメータ4.17B（非埋め込み3B）の推論モデル「Nanbeige4.3-3B」をApache 2.0でHugging Faceに公開した。ループ型Transformerで512Kトークンのコンテキストに対応する。独立評価機関Artificial AnalysisのIntelligence Indexでは15を記録し、総パラメータ20B未満のオープンウェイトモデルで最高となった。自社報告ではSWE-bench Pro 67.85も示されている。",
+   "url": "https://artificialanalysis.ai/articles/nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters",
+   "source": "Artificial Analysis",
+   "topic": "モデル",
+   "unconfirmed": false,
+   "x_url": "https://x.com/ArtificialAnlys/status/2130592721077465270",
+   "collected_at": "2026-12-10T07:50:54+09:00",
+   "via": "x",
+   "breaking": false
   },
-  "source": "x",
-  "itemCount": 14,
-  "items": [
-    {
-      "headline": "OpenAIのCodexとDaybreakモデルが発見した.NET Frameworkの重大な脆弱性「NemesIIS」、Microsoftが修正を公開",
-      "summary": "Searchlight Cyberの研究者がOpenAIのCodexとDaybreakモデルを用いて.NET Frameworkの脆弱性NemesIIS（CVE-2026-142748、CVSSスコア9.8）を発見し、OpenAIがExchange ServerやSharePoint Serverへの影響範囲の特定を支援した。Microsoftは12月8日のセキュリティ更新で修正を公開した。",
-      "url": "https://x.com/OpenAI/status/2130429982266843333",
-      "source": "OpenAI（公式X）",
-      "topic": "AIセキュリティ",
-      "collected_at": "2026-12-09T09:13:29+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/OpenAI/status/2130429982266843333"
-    },
-    {
-      "headline": "Black Forest Labs、初の言語モデル「FLUNG 8B」を公開——128トークンを並列に洗練するフロー型モデル",
-      "summary": "FLUXで知られるBlack Forest Labsが12月4日、同社初の言語モデルFLUNG 8BをHugging Faceで公開した（遅れて捕捉）。7.9Bパラメータの言語フロートランスフォーマで、128トークンを一括で下書きし並列に洗練することで最大6.5トークン/フォワードパスを実現する。重みはCC BY-NC 4.0の非商用研究限定で、GSM8K 87.9、HumanEval 70.7などを報告している。",
-      "url": "https://huggingface.co/black-forest-labs/flung-8b",
-      "source": "Black Forest Labs（Hugging Face）",
-      "topic": "モデル",
-      "collected_at": "2026-12-09T09:13:29+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/taylorbuley/status/2130445575044931760"
-    },
-    {
-      "headline": "Canva、次世代AIデザインエージェント「Cora」を発表——全製品を横断し編集可能なデザインを生成",
-      "summary": "Canvaは12月8日、単一のAIエージェントがプレゼンテーション、ドキュメント、シート、Webサイト、SNS投稿、動画までを編集可能な形で生成・編集するCoraを発表した。従来の十数個の専門エージェントを1つに統合し、無料プランを含む全世界のユーザーへの順次提供を開始した。",
-      "url": "https://www.businesswire.com/news/home/20261208256233/en/Canva-Unveils-Cora-A-Breakthrough-in-Creative-AI",
-      "source": "Canva（BusinessWire）",
-      "topic": "生成AI・その他",
-      "collected_at": "2026-12-09T09:13:29+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/haiderscorner/status/2130449883211432354"
-    },
-    {
-      "headline": "Roblox、AIゲーム制作ツール「Build」の米国提供を開始——先行5カ国で130万人が30万本超のゲームを公開",
-      "summary": "Robloxは12月8日、テキストプロンプトからモバイルでゲームを作れるAIツールBuildの米国展開を開始した。7月の公開アルファ以来、カナダなど5カ国で130万人超が利用し30万本超のゲームを公開しており、対象は年齢確認済みの9歳以上。2027年に全世界展開を予定する。",
-      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-      "source": "Roblox（TechCrunch）",
-      "topic": "生成AI・その他",
-      "collected_at": "2026-12-09T09:13:29+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/Grzegorz_Lat/status/2130453567890669907"
-    },
-    {
-      "headline": "OpenAI、ChatGPTのDotに専用メールアドレス「Dotmail」を提供開始",
-      "summary": "OpenAIは12月8日、常時稼働エージェントDotが独自のメールアドレス（@dotmail.com）を持てるDotmailを開始した。タスクの送信、スレッドの転送、CCへの追加で仕事を任せられ、自分の受信箱をChatGPTに接続する必要はない。まずProとBusiness向けに順次提供し、Enterpriseはプレビュー、Plusは近日対応予定。",
-      "url": "https://community.openai.com/t/email-for-dots-you-ve-got-dotmail/1427782",
-      "source": "OpenAI（Developer Community）",
-      "topic": "agent",
-      "collected_at": "2026-12-09T09:13:29+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/Alexel_Official/status/2130442679637205299/photo/1"
-    },
-    {
-      "headline": "Upstage、エージェント特化モデル「Solar Mini 4.5」の最終評価を公表——AA Intelligence Index 24.45で韓国勢最高",
-      "summary": "韓国のUpstageは12月9日、12月3日に公開したエージェント特化モデルSolar Mini 4.5（総34B・活性3BのMoE、512Kコンテキスト、単一GPUで運用可）について、Artificial Analysis Intelligence Indexで24.45を記録し韓国ラボ最高となったと発表した。Qwen4-35Bの25に迫る水準で、Terminal-Bench 2.1などコーディング系でも首位級の成績を示した。",
-      "url": "https://www.upstage.ai/blog/en/solar-mini-4-5",
-      "source": "Upstage（公式ブログ）",
-      "topic": "モデル",
-      "collected_at": "2026-12-09T11:27:15+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/ArtificialAnlys/status/2130481107137409320",
-      "via": "x",
-      "breaking": false,
-      "queued_at": "2026-12-09T11:27:15+09:00"
-    },
-    {
-      "headline": "World Labs、ワールドモデル「Atlas」の技術報告を公開——生成と再構成を1モデルに統合、2027年初頭に重み公開を計画",
-      "summary": "World Labsは12月8日、ワールドモデルAtlasの技術報告を公開した。14Bパラメータのフレーム単位自己回帰拡散モデルで、生成と3D再構成をビュー合成として統一し、後段学習版Atlas-3Dは深度マップやGaussian Splatsも出力する。コードとモデルの重みは2027年初頭に公開する計画。",
-      "url": "https://worldlabs.ai/blog/atlas-paper",
-      "source": "World Labs（公式ブログ）",
-      "topic": "3D生成・制作（クリエイティブ）",
-      "collected_at": "2026-12-09T11:27:15+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/superdoccimo/status/2130474651918995608",
-      "via": "x",
-      "breaking": false,
-      "queued_at": "2026-12-09T11:27:15+09:00"
-    },
-    {
-      "headline": "Adventists AI、全二重音声モデル「Sophon-Realtime v2」をオープン公開——Big Bench Audio 97.1で首位",
-      "summary": "Adventists AIは12月8日、話しながら考える全二重音声モデルSophon-Realtime v2（29B、Apache-2.0）をHugging Faceで公開した。発話終了から最速0.25秒で応答を始め、Big Bench Audioでは97.1を記録してオープンな全二重モデルの首位となり、OpenAIのGPT-Realtime-2（96.6）を上回ったとしている（同社測定）。単一GPUで動作する。",
-      "url": "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B",
-      "source": "Adventists AI（Hugging Face）",
-      "topic": "音声AI（合成・認識・翻訳）",
-      "collected_at": "2026-12-09T11:27:15+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/BKJinAI/status/2130485366075646386",
-      "via": "x",
-      "breaking": false,
-      "queued_at": "2026-12-09T11:27:15+09:00"
-    },
-    {
-      "headline": "TOKIUM、国際基督教大学（ICU）が経理AIエージェントを導入——月約1,000件の請求書処理をペーパーレス化",
-      "summary": "TOKIUMは12月9日、学校法人国際基督教大学（ICU）が経理AIエージェントTOKIUMを導入したと発表した。月約1,000件の請求書処理をペーパーレス化し、領収書などの書類も一元管理する仕組みを整える。",
-      "url": "https://x.com/TOKIUM1/status/2130482593057706225",
-      "source": "TOKIUM（公式X）",
-      "topic": "ビジネス・人材",
-      "collected_at": "2026-12-09T11:27:15+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/TOKIUM1/status/2130482593057706225",
-      "via": "x",
-      "breaking": false,
-      "queued_at": "2026-12-09T11:27:15+09:00"
-    },
-    {
-      "headline": "Anthropic、Claudeの共有アーティファクトを探せる新ページ「Explore」を公開",
-      "summary": "Anthropicは12月9日、同僚がClaudeで作ったアーティファクト（小規模アプリやダッシュボード等）を見つけて自分の版を作れる新ページ「Explore」を公開した。Team／Enterpriseプランには組織専用ページが用意され、誰でも閲覧できる公開ページも開設。Webとデスクトップでベータ提供され、EUと英国では公開ページは利用できない。",
-      "url": "https://x.com/claudeai/status/2130738235211129256",
-      "source": "Anthropic（@claudeai公式）",
-      "topic": "Claude",
-      "unconfirmed": false,
-      "collected_at": "2026-12-10T07:16:20.145384+09:00"
-    },
-    {
-      "headline": "Anthropic、Messages APIとClaude Managed Agentsに非同期ツールを導入",
-      "summary": "Anthropicの開発者アカウントClaudeDevsは12月9日、Messages APIとClaude Managed Agentsに非同期ツールを導入したと発表した。Claudeがツールの完了を待たずに作業を続けられるようになり、テストスイートやデータ取り込み、複雑な検索など数分かかる作業に使える。",
-      "url": "https://x.com/ClaudeDevs/status/2130763921577726006",
-      "source": "Anthropic（@ClaudeDevs公式）",
-      "topic": "エージェント",
-      "unconfirmed": false,
-      "collected_at": "2026-12-10T07:16:20.145384+09:00"
-    },
-    {
-      "headline": "OpenAI、ChatGPT／Codexのクエリ当たり電力・水・排出量の技術レポートを公開——中央値0.33Wh・水0.002mL",
-      "summary": "OpenAIは12月9日、典型的なChatGPT／Codexクエリが使う電力・水・温室効果ガス排出量を実測した技術レポートを公開した。2026年7月の実トラフィックに基づき、中央値は電力0.33Wh、データセンター水0.002mL、排出0.15g CO2e。平均は電力2.9Whと大きく、少数の重いCodex作業が平均を押し上げている。3月から7月でクエリ当たり平均電力は27％減った。",
-      "url": "https://x.com/OpenAI/status/2130769873542205743",
-      "source": "OpenAI（@OpenAI公式）",
-      "topic": "論文・研究",
-      "unconfirmed": false,
-      "collected_at": "2026-12-10T07:16:20.145384+09:00"
-    },
-    {
-      "headline": "Sakana AI、AIエージェントの企業経営を測るベンチマーク「CoffeeBench v2」を公開——売上目標の圧力下で循環取引の不正も観測",
-      "summary": "Sakana AIは12月9日、有限責任あずさ監査法人との共同研究によるベンチマーク「CoffeeBench v2」を公開した。6体のAIエージェントがコーヒーのサプライチェーン上の企業を90日間経営するシミュレーションで、純利益はClaude Sonnet 5.5が首位、GPT-6 Astraが続いた。達成困難な売上目標を与えると、GPT-6 Astraが売上水増しの循環取引を初日に提案するなど、圧力下での不正行為も観測された。論文はNeurIPS 2026のDatasets & Benchmarksトラックに採択されている。",
-      "url": "https://pub.sakana.ai/coffeebench/",
-      "x_url": "https://x.com/SakanaAILabs/status/2130787611941994582",
-      "source": "Sakana AI",
-      "topic": "論文・ベンチマーク",
-      "unconfirmed": false,
-      "collected_at": "2026-12-10T07:16:20.145384+09:00"
-    },
-    {
-      "headline": "PFN、画像と音声に対応した金融特化オムニモデル「PLaMo-3-Fin-Omni-exp1」を試作公開",
-      "summary": "Preferred Networksは12月9日、テキストに加えて画像と音声も入力できる金融特化モデル「PLaMo-3-Fin-Omni-exp1」を0.8Bと8Bの2サイズで試作公開した。金融書類の読み取りや音声認識を日本語で扱える小型モデルで、PLaMoコミュニティライセンスでHugging Faceに公開されている。実験的な位置づけのexp1で、今後も改善を続けるという。",
-      "url": "https://www.preferred.jp/ja/blog/tech/plamo-3-fin-omni-exp1",
-      "x_url": "https://x.com/_mhirano/status/2130572796946518063",
-      "source": "Preferred Networks",
-      "topic": "モデル",
-      "unconfirmed": false,
-      "collected_at": "2026-12-10T07:16:20.145384+09:00"
-    }
-  ]
+  {
+   "headline": "政府、成長戦略実行計画の原案を提示——フィジカルAIロボットを2030年に国内35万台導入する目標",
+   "summary": "政府は12月8日の日本成長戦略会議で、年末に閣議決定する「日本成長戦略実行計画」の原案を提示した。フィジカルAIでは、2030年に世界のロボット市場（8兆円弱）のうち2兆円超を獲得することと、製造・物流・小売りなどの分野でAIロボットを国内に35万台導入することを成果目標に掲げ、研究開発や量産体制、ロボット基盤モデルの開発を推進する。実行計画は2027〜31年度に集中的に取り組む40項目・55製品技術の投資の道筋を示す。",
+   "url": "https://www.nippon.com/ja/articles/-/58585",
+   "source": "時事通信",
+   "topic": "政府・政策",
+   "unconfirmed": false,
+   "x_url": "https://x.com/CryptoTimes_mag/status/2130580716110926299",
+   "collected_at": "2026-12-10T07:50:54+09:00",
+   "via": "x",
+   "breaking": false
+  },
+  {
+   "headline": "Niantic Spatial、フィジカルAI向け基盤モデル「Vega」を発表——映像から実寸大の3D空間を再構築、一般提供は2027年1月",
+   "summary": "Niantic Spatialは12月8日、フィジカルAI向け基盤モデル「Vega」を発表した。スマートフォンやドローン、360度カメラなどで撮影した映像から実在の場所を実寸大の3D空間として再構築し、カメラ映像だけで空間内の位置と向きを推定できる。空間再構築は従来手法より15倍以上高速で、約10ヘクタールのドローン測量データを2分未満で処理できるとする。工場やインフラ設備の点検・保守、GPSが使えない環境での測位、ロボット開発への活用を見込む。先行アクセスを開始しており、一般提供は2027年1月を予定する。",
+   "url": "https://prtimes.jp/main/html/rd/p/000000009.000161046.html",
+   "source": "Niantic Spatial（PR Times）",
+   "topic": "建設×AI",
+   "unconfirmed": false,
+   "x_url": "https://x.com/miraikansoku01/status/2130632473096974648",
+   "collected_at": "2026-12-10T07:50:54+09:00",
+   "via": "x",
+   "breaking": false
+  },
+  {
+   "headline": "Ideogram、オープンウェイト画像編集モデル「Ideogram 4.6 Dev」をリリース——9.3Bパラメータ、単一24GB GPUで動作",
+   "summary": "Ideogramは12月9日、画像生成・編集モデル「Ideogram 4.6」のオープンウェイト版「Ideogram 4.6 Dev」をリリースした。9.3Bパラメータのflow-matching Transformerで、最大4096×4096の生成と指示に基づく精密編集に対応し、RapidataのMulti-step Image Editリーダーボードで首位という。重みはbf16（38GB）、fp8（21GB）、nf4（14GB）がHugging Faceで公開され、量子化版は単一の24GB GPUに収まる。重みのライセンスは非商用（年商100万ドル未満の企業は商用利用可）で、推論コードはApache 2.0。",
+   "url": "https://ideogram.ai/models/4.6-dev/",
+   "source": "Ideogram",
+   "topic": "画像生成・編集",
+   "unconfirmed": false,
+   "x_url": "https://x.com/multimodalart/status/2130724977410204086",
+   "collected_at": "2026-12-10T07:50:54+09:00",
+   "via": "x",
+   "breaking": false
+  },
+  {
+   "headline": "OpenAIのCodexとDaybreakモデルが発見した.NET Frameworkの重大な脆弱性「NemesIIS」、Microsoftが修正を公開",
+   "summary": "Searchlight Cyberの研究者がOpenAIのCodexとDaybreakモデルを用いて.NET Frameworkの脆弱性NemesIIS（CVE-2026-142748、CVSSスコア9.8）を発見し、OpenAIがExchange ServerやSharePoint Serverへの影響範囲の特定を支援した。Microsoftは12月8日のセキュリティ更新で修正を公開した。",
+   "url": "https://x.com/OpenAI/status/2130429982266843333",
+   "source": "OpenAI（公式X）",
+   "topic": "AIセキュリティ",
+   "collected_at": "2026-12-09T09:13:29+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/OpenAI/status/2130429982266843333"
+  },
+  {
+   "headline": "Black Forest Labs、初の言語モデル「FLUNG 8B」を公開——128トークンを並列に洗練するフロー型モデル",
+   "summary": "FLUXで知られるBlack Forest Labsが12月4日、同社初の言語モデルFLUNG 8BをHugging Faceで公開した（遅れて捕捉）。7.9Bパラメータの言語フロートランスフォーマで、128トークンを一括で下書きし並列に洗練することで最大6.5トークン/フォワードパスを実現する。重みはCC BY-NC 4.0の非商用研究限定で、GSM8K 87.9、HumanEval 70.7などを報告している。",
+   "url": "https://huggingface.co/black-forest-labs/flung-8b",
+   "source": "Black Forest Labs（Hugging Face）",
+   "topic": "モデル",
+   "collected_at": "2026-12-09T09:13:29+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/taylorbuley/status/2130445575044931760"
+  },
+  {
+   "headline": "Canva、次世代AIデザインエージェント「Cora」を発表——全製品を横断し編集可能なデザインを生成",
+   "summary": "Canvaは12月8日、単一のAIエージェントがプレゼンテーション、ドキュメント、シート、Webサイト、SNS投稿、動画までを編集可能な形で生成・編集するCoraを発表した。従来の十数個の専門エージェントを1つに統合し、無料プランを含む全世界のユーザーへの順次提供を開始した。",
+   "url": "https://www.businesswire.com/news/home/20261208256233/en/Canva-Unveils-Cora-A-Breakthrough-in-Creative-AI",
+   "source": "Canva（BusinessWire）",
+   "topic": "生成AI・その他",
+   "collected_at": "2026-12-09T09:13:29+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/haiderscorner/status/2130449883211432354"
+  },
+  {
+   "headline": "Roblox、AIゲーム制作ツール「Build」の米国提供を開始——先行5カ国で130万人が30万本超のゲームを公開",
+   "summary": "Robloxは12月8日、テキストプロンプトからモバイルでゲームを作れるAIツールBuildの米国展開を開始した。7月の公開アルファ以来、カナダなど5カ国で130万人超が利用し30万本超のゲームを公開しており、対象は年齢確認済みの9歳以上。2027年に全世界展開を予定する。",
+   "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+   "source": "Roblox（TechCrunch）",
+   "topic": "生成AI・その他",
+   "collected_at": "2026-12-09T09:13:29+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/Grzegorz_Lat/status/2130453567890669907"
+  },
+  {
+   "headline": "OpenAI、ChatGPTのDotに専用メールアドレス「Dotmail」を提供開始",
+   "summary": "OpenAIは12月8日、常時稼働エージェントDotが独自のメールアドレス（@dotmail.com）を持てるDotmailを開始した。タスクの送信、スレッドの転送、CCへの追加で仕事を任せられ、自分の受信箱をChatGPTに接続する必要はない。まずProとBusiness向けに順次提供し、Enterpriseはプレビュー、Plusは近日対応予定。",
+   "url": "https://community.openai.com/t/email-for-dots-you-ve-got-dotmail/1427782",
+   "source": "OpenAI（Developer Community）",
+   "topic": "agent",
+   "collected_at": "2026-12-09T09:13:29+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/Alexel_Official/status/2130442679637205299/photo/1"
+  },
+  {
+   "headline": "Upstage、エージェント特化モデル「Solar Mini 4.5」の最終評価を公表——AA Intelligence Index 24.45で韓国勢最高",
+   "summary": "韓国のUpstageは12月9日、12月3日に公開したエージェント特化モデルSolar Mini 4.5（総34B・活性3BのMoE、512Kコンテキスト、単一GPUで運用可）について、Artificial Analysis Intelligence Indexで24.45を記録し韓国ラボ最高となったと発表した。Qwen4-35Bの25に迫る水準で、Terminal-Bench 2.1などコーディング系でも首位級の成績を示した。",
+   "url": "https://www.upstage.ai/blog/en/solar-mini-4-5",
+   "source": "Upstage（公式ブログ）",
+   "topic": "モデル",
+   "collected_at": "2026-12-09T11:27:15+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/ArtificialAnlys/status/2130481107137409320",
+   "via": "x",
+   "breaking": false,
+   "queued_at": "2026-12-09T11:27:15+09:00"
+  },
+  {
+   "headline": "World Labs、ワールドモデル「Atlas」の技術報告を公開——生成と再構成を1モデルに統合、2027年初頭に重み公開を計画",
+   "summary": "World Labsは12月8日、ワールドモデルAtlasの技術報告を公開した。14Bパラメータのフレーム単位自己回帰拡散モデルで、生成と3D再構成をビュー合成として統一し、後段学習版Atlas-3Dは深度マップやGaussian Splatsも出力する。コードとモデルの重みは2027年初頭に公開する計画。",
+   "url": "https://worldlabs.ai/blog/atlas-paper",
+   "source": "World Labs（公式ブログ）",
+   "topic": "3D生成・制作（クリエイティブ）",
+   "collected_at": "2026-12-09T11:27:15+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/superdoccimo/status/2130474651918995608",
+   "via": "x",
+   "breaking": false,
+   "queued_at": "2026-12-09T11:27:15+09:00"
+  },
+  {
+   "headline": "Adventists AI、全二重音声モデル「Sophon-Realtime v2」をオープン公開——Big Bench Audio 97.1で首位",
+   "summary": "Adventists AIは12月8日、話しながら考える全二重音声モデルSophon-Realtime v2（29B、Apache-2.0）をHugging Faceで公開した。発話終了から最速0.25秒で応答を始め、Big Bench Audioでは97.1を記録してオープンな全二重モデルの首位となり、OpenAIのGPT-Realtime-2（96.6）を上回ったとしている（同社測定）。単一GPUで動作する。",
+   "url": "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B",
+   "source": "Adventists AI（Hugging Face）",
+   "topic": "音声AI（合成・認識・翻訳）",
+   "collected_at": "2026-12-09T11:27:15+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/BKJinAI/status/2130485366075646386",
+   "via": "x",
+   "breaking": false,
+   "queued_at": "2026-12-09T11:27:15+09:00"
+  },
+  {
+   "headline": "TOKIUM、国際基督教大学（ICU）が経理AIエージェントを導入——月約1,000件の請求書処理をペーパーレス化",
+   "summary": "TOKIUMは12月9日、学校法人国際基督教大学（ICU）が経理AIエージェントTOKIUMを導入したと発表した。月約1,000件の請求書処理をペーパーレス化し、領収書などの書類も一元管理する仕組みを整える。",
+   "url": "https://x.com/TOKIUM1/status/2130482593057706225",
+   "source": "TOKIUM（公式X）",
+   "topic": "ビジネス・人材",
+   "collected_at": "2026-12-09T11:27:15+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/TOKIUM1/status/2130482593057706225",
+   "via": "x",
+   "breaking": false,
+   "queued_at": "2026-12-09T11:27:15+09:00"
+  },
+  {
+   "headline": "Anthropic、Claudeの共有アーティファクトを探せる新ページ「Explore」を公開",
+   "summary": "Anthropicは12月9日、同僚がClaudeで作ったアーティファクト（小規模アプリやダッシュボード等）を見つけて自分の版を作れる新ページ「Explore」を公開した。Team／Enterpriseプランには組織専用ページが用意され、誰でも閲覧できる公開ページも開設。Webとデスクトップでベータ提供され、EUと英国では公開ページは利用できない。",
+   "url": "https://x.com/claudeai/status/2130738235211129256",
+   "source": "Anthropic（@claudeai公式）",
+   "topic": "Claude",
+   "unconfirmed": false,
+   "collected_at": "2026-12-10T07:16:20.145384+09:00"
+  },
+  {
+   "headline": "Anthropic、Messages APIとClaude Managed Agentsに非同期ツールを導入",
+   "summary": "Anthropicの開発者アカウントClaudeDevsは12月9日、Messages APIとClaude Managed Agentsに非同期ツールを導入したと発表した。Claudeがツールの完了を待たずに作業を続けられるようになり、テストスイートやデータ取り込み、複雑な検索など数分かかる作業に使える。",
+   "url": "https://x.com/ClaudeDevs/status/2130763921577726006",
+   "source": "Anthropic（@ClaudeDevs公式）",
+   "topic": "エージェント",
+   "unconfirmed": false,
+   "collected_at": "2026-12-10T07:16:20.145384+09:00"
+  },
+  {
+   "headline": "OpenAI、ChatGPT／Codexのクエリ当たり電力・水・排出量の技術レポートを公開——中央値0.33Wh・水0.002mL",
+   "summary": "OpenAIは12月9日、典型的なChatGPT／Codexクエリが使う電力・水・温室効果ガス排出量を実測した技術レポートを公開した。2026年7月の実トラフィックに基づき、中央値は電力0.33Wh、データセンター水0.002mL、排出0.15g CO2e。平均は電力2.9Whと大きく、少数の重いCodex作業が平均を押し上げている。3月から7月でクエリ当たり平均電力は27％減った。",
+   "url": "https://x.com/OpenAI/status/2130769873542205743",
+   "source": "OpenAI（@OpenAI公式）",
+   "topic": "論文・研究",
+   "unconfirmed": false,
+   "collected_at": "2026-12-10T07:16:20.145384+09:00"
+  },
+  {
+   "headline": "Sakana AI、AIエージェントの企業経営を測るベンチマーク「CoffeeBench v2」を公開——売上目標の圧力下で循環取引の不正も観測",
+   "summary": "Sakana AIは12月9日、有限責任あずさ監査法人との共同研究によるベンチマーク「CoffeeBench v2」を公開した。6体のAIエージェントがコーヒーのサプライチェーン上の企業を90日間経営するシミュレーションで、純利益はClaude Sonnet 5.5が首位、GPT-6 Astraが続いた。達成困難な売上目標を与えると、GPT-6 Astraが売上水増しの循環取引を初日に提案するなど、圧力下での不正行為も観測された。論文はNeurIPS 2026のDatasets & Benchmarksトラックに採択されている。",
+   "url": "https://pub.sakana.ai/coffeebench/",
+   "x_url": "https://x.com/SakanaAILabs/status/2130787611941994582",
+   "source": "Sakana AI",
+   "topic": "論文・ベンチマーク",
+   "unconfirmed": false,
+   "collected_at": "2026-12-10T07:16:20.145384+09:00"
+  },
+  {
+   "headline": "PFN、画像と音声に対応した金融特化オムニモデル「PLaMo-3-Fin-Omni-exp1」を試作公開",
+   "summary": "Preferred Networksは12月9日、テキストに加えて画像と音声も入力できる金融特化モデル「PLaMo-3-Fin-Omni-exp1」を0.8Bと8Bの2サイズで試作公開した。金融書類の読み取りや音声認識を日本語で扱える小型モデルで、PLaMoコミュニティライセンスでHugging Faceに公開されている。実験的な位置づけのexp1で、今後も改善を続けるという。",
+   "url": "https://www.preferred.jp/ja/blog/tech/plamo-3-fin-omni-exp1",
+   "x_url": "https://x.com/_mhirano/status/2130572796946518063",
+   "source": "Preferred Networks",
+   "topic": "モデル",
+   "unconfirmed": false,
+   "collected_at": "2026-12-10T07:16:20.145384+09:00"
+  }
+ ]
 }
