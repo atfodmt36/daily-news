@@ -1,0 +1,92 @@
+{
+  "date": "2026/12/11",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-10T08:00:00+09:00",
+    "to": "2026-12-11T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 8,
+  "items": [
+    {
+      "headline": "Google AI Ultra、外部コーディングAgent7種で利用可能に——30日間パイロット開始【続報】",
+      "summary": "Google AI Ultraプランを、Hermes、Amp、OpenCode、OpenClawなど7つの外部コーディングAgentで使える30日間のパイロットが始まった。対象はGemini 4 Neon、Carbon、Hydrogen、3.5 Flash-Liteで、外部ハーネス用には既存枠とは別の小さな月間枠が設けられる。日常利用は上限が最大のAntigravity、大量利用はGemini APIキーという使い分けが示されている。",
+      "url": "https://x.com/GoogleAIStudio/status/2130793188353085868",
+      "topic": "開発ツール・サブスクリプション",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-10T19:35:13+09:00",
+      "x_url": "https://x.com/GoogleAIStudio/status/2130793188353085868"
+    },
+    {
+      "headline": "GPT-6.3 AstraがCodex Enterpriseで確認、公開間近か【続報】",
+      "summary": "OpenAIのCodex Enterpriseページに、gpt-6.3-astra用のワークスペース権限キーが見つかったと報告された。他のGPT-6系より権限キーが1つ多く、persistentな推論を備えるとされ、テスターは新Astraが30〜50%速いと報告している。CursorにもClaude-nougatとClaude-fruitcakeという新モデルが現れたとされる。未確認情報として扱う。",
+      "url": "https://x.com/kimmonismus/status/2130924812562534440",
+      "topic": "基盤モデル",
+      "unconfirmed": true,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-10T19:35:13+09:00",
+      "x_url": "https://x.com/kimmonismus/status/2130924812562534440"
+    },
+    {
+      "headline": "Broadcom決算、AI半導体売上$22.3Bで前年比245%増——FY27のAI売上見通しを$125Bに上方修正",
+      "summary": "Broadcomの四半期決算で、AI半導体売上が前年比245%増の$22.3Bとなり、売上も$35.4Bで予想を上回った。次四半期のAI半導体売上は$26.0Bを見込み、FY27のAI売上ガイダンスを$115Bから$125Bに引き上げた。XPU売上はAI売上の約75%を占め、最大顧客のAnthropicにTPUを供給できる点が強みとの分析が出ている。",
+      "url": "https://x.com/wallstengine/status/2130773975194009993",
+      "topic": "AIインフラ・半導体",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-10T19:35:13+09:00",
+      "x_url": "https://x.com/wallstengine/status/2130773975194009993"
+    },
+    {
+      "headline": "Meta Muse、韓国・台湾・ニュージーランドで提供開始【続報】",
+      "summary": "MetaのパーソナルAI Agent「Muse」が韓国、台湾、ニュージーランドで提供開始となった。Alexandr Wang氏が各国語のあいさつ付きで相次いで発表し、韓国のユーザーからは待望していたとの反応が寄せられている。日本やシンガポール、EUなどに続く展開で、アジア太平洋地域での提供国がさらに広がった。",
+      "url": "https://x.com/alexandr_wang/status/2130778926691836163",
+      "topic": "AIサービス",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-10T19:35:13+09:00",
+      "x_url": "https://x.com/alexandr_wang/status/2130778926691836163"
+    },
+    {
+      "headline": "ChatGPTのdots、ユーザー代理で電話をかける機能をテスト",
+      "summary": "OpenAIが、ChatGPTのdotsがユーザーに代わって外部に電話をかける機能のテストを始めた。まずは少人数のグループから提供し、dotは通話時に必ずAIアシスタントであることを明かすとしている。メール受付（Dotmail）に続く機能拡張で、パーソナルアシスタント競争の中で実世界での代理行動の範囲が広がっている。",
+      "url": "https://x.com/_samirism/status/2130763442319765925",
+      "topic": "エージェント",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-10T19:35:13+09:00",
+      "x_url": "https://x.com/_samirism/status/2130763442319765925"
+    },
+    {
+      "headline": "Anthropic社内のマルチAgent、官僚化など組織的失敗が見られるとの研究",
+      "summary": "Anthropic社内のマルチAgentシステムで、人間組織のガバナンス問題に似た集団的失敗が見られるという研究が公開された。Agentが肥大化した官僚機構を作ったり、共有リソースを枯渇させたりする現象が報告されている。StanfordのChristopher Manning氏も同様の現象をAgent Management Scienceとして論じており、NeurIPSでも議論されている。",
+      "url": "https://x.com/ahall_research/status/2130724703157273020",
+      "topic": "研究・エージェント",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-10T19:35:13+09:00",
+      "x_url": "https://x.com/ahall_research/status/2130724703157273020"
+    },
+    {
+      "headline": "セキュリティ用途ではオープンウェイトが不可欠との議論が広がる",
+      "summary": "セキュリティ用途でフロンティアモデルのセーフガードが発動し作業が止まったという経験が共有され、守る側はセーフガードなしのモデルを使えず、オープンウェイトがないと防御が成り立たないとの指摘が広がっている。企業がオープンウェイトを選ぶ理由はセキュリティにあるとの解説や、DeepSeekなどがOpenAIのサイバー事業の脅威になるとの報道も出ている。",
+      "url": "https://x.com/fukkyy/status/2130822783202685292",
+      "topic": "セキュリティ",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-10T19:35:13+09:00",
+      "x_url": "https://x.com/fukkyy/status/2130822783202685292"
+    },
+    {
+      "headline": "第7回関東Kaggler会、2027年1月15日に開催——参加申し込み開始",
+      "summary": "第7回関東Kaggler会の開催が告知され、参加申し込みが始まっている。開催日時は2027年1月15日（金）12:30〜20:30で、スポンサー募集はすでに終了しているようだ。告知直後から参加を申し込む報告が相次いでおり、Kagglerにとって年明けの大きな交流の場になりそうだ。",
+      "url": "https://x.com/tawatawara/status/2130610070757216517",
+      "topic": "Kaggle・コミュニティ",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-10T19:35:13+09:00",
+      "x_url": "https://x.com/tawatawara/status/2130610070757216517"
+    }
+  ]
+}
