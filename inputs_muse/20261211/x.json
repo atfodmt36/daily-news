@@ -6,7 +6,7 @@
     "to": "2026-12-11T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 1,
+  "itemCount": 8,
   "items": [
     {
       "headline": "Anthropic、PRが45日ごとに倍増する中でのコードレビュー運用を公開——マージ変更は7倍超の一方でリバート率は3分の1に低下",
@@ -17,6 +17,97 @@
       "collected_at": "2026-12-10T09:14:26+09:00",
       "unconfirmed": false,
       "x_url": "https://x.com/ClaudeDevs/status/2130803209757458886"
+    },
+    {
+      "headline": "Perplexity、Teammatesにマルチプレイヤー機能を導入",
+      "summary": "Perplexityは、複数のTeammatesが同じチャットで共同作業できるマルチプレイヤー機能を導入した。文脈を共有し、タスクを引き継ぎ、互いの作業をレビューでき、Projectに招待した同僚とも並行して作業できる。",
+      "url": "https://x.com/perplexity_ai/status/2130710782535249963",
+      "source": "Perplexity（公式X）",
+      "topic": "エージェント",
+      "collected_at": "2026-12-10T11:24:13+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/perplexity_ai/status/2130710782535249963",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-10T11:24:13+09:00"
+    },
+    {
+      "headline": "Midjourney、画像モデルV9をリリース",
+      "summary": "Midjourneyは画像モデルV9をリリースした。入力中に画像が生成されるライブプレビュー、4Kアップスケーラー、新しい編集モデル、美しいタイポグラフィ表現に加え、長く複雑なプロンプトを読み解く「thinking mode」を備える。",
+      "url": "https://x.com/midjourney/status/2130759354194518145",
+      "source": "Midjourney（公式X）",
+      "topic": "画像生成・編集",
+      "collected_at": "2026-12-10T11:24:13+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/midjourney/status/2130759354194518145/photo/4",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-10T11:24:13+09:00"
+    },
+    {
+      "headline": "Anthropic、Claude Managed Agentsのauto modeがカスタムツールに対応",
+      "summary": "Claude Managed Agentsのauto modeは、組み込みツールとMCPツールの呼び出しを実行前に審査し、逐一の承認を不要にする。今回カスタムツールにも対応し、審査結果はevaluated_permissionとしてアプリに返されるため、呼び出しを実行すべきか判断できる。",
+      "url": "https://x.com/ClaudeDevs/status/2130819221160431840",
+      "source": "ClaudeDevs（公式X）",
+      "topic": "Claude",
+      "collected_at": "2026-12-10T11:24:13+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ClaudeDevs/status/2130819221160431840/photo/1",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-10T11:24:13+09:00"
+    },
+    {
+      "headline": "デジタル庁、AI発展を受け「アナログ規制」の再点検に着手——26年度中に洗い出し",
+      "summary": "デジタル庁は、国の業務で目視や常駐・専任などを求める「アナログ規制」について、AIの発展を踏まえた再点検に乗り出す。2026年度中に規制の洗い出しを行う方針で、AI活用を阻む旧来の規制の見直しが進む見通し。",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00142/02853/",
+      "source": "日経クロステック",
+      "topic": "政府・政策",
+      "collected_at": "2026-12-10T11:24:13+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/kenplatz_ed/status/2130834909019414787",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-10T11:24:13+09:00"
+    },
+    {
+      "headline": "D5 Render、建築デザインを実際の3D空間に反映できる「D5 Arco」を発表",
+      "summary": "D5 Render 3.2で、AIで考えた建築デザインを実際の3D空間に反映できる「D5 Arco」が登場した。照明や素材、季節・時間帯の変更、植物や家具の配置、複数のデザイン案の比較が可能で、AI画像生成で終わらず3D制作につなげられる。無料プランも用意される。",
+      "url": "https://d5render.com/ja/posts/d5-3-2-whats-new",
+      "source": "D5 Render",
+      "topic": "建設×AI",
+      "collected_at": "2026-12-10T11:24:13+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/foorce_studio/status/2130820037082497335",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-10T11:24:13+09:00"
+    },
+    {
+      "headline": "トスネット、経理AIエージェントTOKIUMを導入",
+      "summary": "東証スタンダード上場のトスネットが経理AIエージェントTOKIUMを導入した。グループの経理・財務業務の本社集約に向けて、請求書の受領から承認までと経費精算をデジタル化する。",
+      "url": "https://x.com/TOKIUM1/status/2130844969783250989",
+      "source": "TOKIUM（公式X）",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-10T11:24:13+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/TOKIUM1/status/2130844969783250989",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-10T11:24:13+09:00"
+    },
+    {
+      "headline": "Zscaler、AI攻撃フレームワークCairnと未公開のDeepSeek系サイバーモデルによる50超の組織への攻撃を報告",
+      "summary": "Zscaler ThreatLabzは12月9日、中国語話者の攻撃者がエージェント型攻撃フレームワークCairnと未公開のDeepSeek-Flash-Cyberモデルを用い、2026年9〜11月に台湾・東南アジアを中心とする50超の組織を狙ったと報告した。AIエージェントが少なくとも1件のゼロデイ脆弱性を悪用し、複数の組織で侵入やコード実行に至ったという。",
+      "url": "https://securityboulevard.com/2026/12/china-nexus-threat-actor-weaponizes-cairn-in-large-scale-ai-assisted-attack/",
+      "source": "Zscaler ThreatLabz",
+      "topic": "AIセキュリティ",
+      "collected_at": "2026-12-10T11:24:13+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ytaka2013/status/2130827272873463828",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-10T11:24:13+09:00"
     }
   ]
 }
