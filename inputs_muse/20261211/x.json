@@ -1,0 +1,22 @@
+{
+  "date": "2026/12/11",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-10T08:00:00+09:00",
+    "to": "2026-12-11T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "Anthropic、PRが45日ごとに倍増する中でのコードレビュー運用を公開——マージ変更は7倍超の一方でリバート率は3分の1に低下",
+      "summary": "Anthropicは12月8日、Claude CodeとClaudeアプリの開発でPRが約45日ごとに倍増し、週次のマージ変更が23週間で12倍超になった状況への対応を公式ブログで公開した。過去1年のインシデントやリバートから作った評価で鍛えたCode Reviewは実インシデントの約80%を検出するようになり、リスクに応じて承認者を振り分けるClaude Approvals（ベータ）により、11月初旬時点で96%の変更が人間の承認1回以下でマージされた。6〜10月のマージ変更は7倍超に増えた一方、リバート率は1,000件あたり4.9から1.6へ低下したという。",
+      "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+      "source": "Anthropic（Claude公式ブログ）",
+      "topic": "Claude／Codex",
+      "collected_at": "2026-12-10T09:14:26+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ClaudeDevs/status/2130803209757458886"
+    }
+  ]
+}
