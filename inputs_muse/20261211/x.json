@@ -6,7 +6,7 @@
     "to": "2026-12-11T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 22,
+  "itemCount": 25,
   "items": [
     {
       "headline": "Anthropic、PRが45日ごとに倍増する中でのコードレビュー運用を公開——マージ変更は7倍超の一方でリバート率は3分の1に低下",
@@ -290,6 +290,36 @@
       "via": "x",
       "breaking": false,
       "queued_at": "2026-12-11T01:14:55+09:00"
+    },
+    {
+      "headline": "Google DeepMind、音声認識モデル「Gemini Transcribe 1」と「Transcribe Live 1」をリリース",
+      "summary": "Google DeepMindは12月10日、音声認識（speech-to-text）の新モデル2種を一般提供開始した。バッチ・長尺向けのGemini Transcribe 1は最長8時間の録音を93言語で文字起こしでき、単語単位のタイムスタンプや最大8話者の話者分離（15分以内の録音）に対応し、Artificial Analysisで非ストリーミングWER 2.2%を記録した。リアルタイム向けのTranscribe Live 1は88言語対応で、Voice ArenaのストリーミングWERとエンティティ精度で首位。両モデルともカスタム語彙バイアス（最大1,000語）に対応し、Gemini API、Google AI Studio、Gemini for business、GeminiアプリやYouTube自動字幕で提供される。",
+      "url": "https://deepmind.google/models/gemini-audio/ai-transcription/",
+      "source": "Google DeepMind（公式モデルページ）",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "x_url": "https://x.com/GoogleDeepMind/status/2131074195765227562",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T03:37:21+09:00"
+    },
+    {
+      "headline": "Microsoftの自社コーディングモデル「MAI Code 2.1」がCoding Agent Indexで53点——GPT-6.2 Astra（Codex）と同点、タスク単価は約0.52ドル",
+      "summary": "Artificial Analysisは12月10日、Microsoftの自社コーディングモデルMAI Code 2.1（GitHub Copilot CLIで実行）がCoding Agent Indexで53点を記録したと発表した。前世代MAI Code 2から14点の大幅上昇で、OpenAIのGPT-6.2 Astra（Codex）と同点。リポジトリ理解を測るSWE-Atlas-QnA-AAでは68%でGemini 4 Neonと並んだ。プロモーション価格に基づくタスク当たりコストは約0.52ドルで、GPT-6.2 Astraの約10分の1とされる。Microsoftは近くGitHub CopilotとMicrosoft Foundryで開発者向けに提供する予定。",
+      "url": "https://x.com/ArtificialAnlys/status/2131058213025894543",
+      "source": "Artificial Analysis",
+      "topic": "評価",
+      "x_url": "https://x.com/ArtificialAnlys/status/2131058213025894543",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T03:37:21+09:00"
+    },
+    {
+      "headline": "Anthropic、180カ国・約49万人への大規模インタビュー結果と18万7千件の逐語録を公開",
+      "summary": "Anthropicは12月10日、2026年10月にAnthropic Interviewerで実施した大規模調査の結果を公開した。180カ国の490,074人がAIが生活をどう変えているかや企業への要望を語り、同意を得た187,098件の逐語録（合計14年分の会話量）を研究者向けに公開した。企業への要望で最も多かったのは「より安全なAI開発」と「アクセスのしやすさ」で、高所得国では安全性が首位だった。対象はClaude利用者に限られるため一般代表性はないとAnthropic自身が注記している。",
+      "url": "https://www.anthropic.com/research/your-thoughts-on-ai",
+      "source": "Anthropic（公式）",
+      "topic": "ビジネス・人材",
+      "x_url": "https://x.com/AnthropicAI/status/2131077830750732795",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T03:37:21+09:00"
     }
   ]
 }
