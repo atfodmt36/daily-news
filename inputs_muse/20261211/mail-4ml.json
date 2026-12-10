@@ -6,7 +6,7 @@
     "to": "2026-12-11T08:00:00+09:00"
   },
   "source": "mail-4ml",
-  "itemCount": 8,
+  "itemCount": 15,
   "items": [
     {
       "headline": "Google AI Ultra、外部コーディングAgent7種で利用可能に——30日間パイロット開始【続報】",
@@ -87,6 +87,76 @@
       "source": "ML_Bear Times",
       "collected_at": "2026-12-10T19:35:13+09:00",
       "x_url": "https://x.com/tawatawara/status/2130610070757216517"
+    },
+    {
+      "headline": "米法案「TRACE act」、AIモデルのダウンロードにKYCを要求する内容で反発広がる",
+      "summary": "米議員が、GitHubやHugging Faceで強力なAIモデルをダウンロードする際に本人確認（KYC）を求める法案「TRACE act」を提出した。対象は中国・イラン・北朝鮮など「懸念される外国主体」に関係するモデルと、そのファインチューン・蒸留・マージ・量子化などの派生版に限られ、米国ラボのオープンモデルは対象外とされる。リスクは減らずイノベーションを阻むだけだとの批判が広がり、Hugging FaceのClement Delangue氏もオープンソースAIを守る声を上げるよう呼びかけ、PalantirのカープCEOもオープンとクローズド両方が必要だと述べている。",
+      "url": "https://x.com/solidintel_x/status/2130950396084711534",
+      "topic": "AI政策・規制",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-11T07:34:26+09:00",
+      "x_url": "https://x.com/solidintel_x/status/2130950396084711534"
+    },
+    {
+      "headline": "LangChain「State of Agent Engineering 2027」：Agent本番化の最大の障壁は初めて品質を抜いてセキュリティに",
+      "summary": "LangChainが1100人超を対象とした2027年版State of Agent Engineeringレポートを公開した。本番化の最大の障壁は、過去2年トップだったAgentの品質を初めて抜いてセキュリティとコンプライアンスになった。回答者の76%が既製のハーネスを使い自作は24%にとどまる。レイテンシを懸念する割合は20%から5%に下がり、バックグラウンドで動く常駐型Agentへの移行を裏付ける結果だとHarrison Chase氏は解説している。",
+      "url": "https://x.com/LangChain/status/2131086329073066019",
+      "topic": "エージェント・調査",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-11T07:34:26+09:00",
+      "x_url": "https://x.com/LangChain/status/2131086329073066019"
+    },
+    {
+      "headline": "Meta、NVIDIA Vera Rubin NVL72ラックを本番稼働——TorchTitan最適化で事前学習を4倍高速化",
+      "summary": "Metaが、最初のNVIDIA Vera Rubin NVL72ラックを本番環境で稼働させたと発表した。NVIDIAと協力してTorchTitanでPyTorchを最適化し、Muse Spark Openの事前学習を模したワークロードで4倍の高速化を示した。推論ではSemiAnalysisのAgentXで毎秒1000万トークンを達成したとされ、Rubin世代の実運用が始まっている。",
+      "url": "https://x.com/Meta_Engineers/status/2131071445421736132",
+      "topic": "AIインフラ・半導体",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-11T07:34:26+09:00",
+      "x_url": "https://x.com/Meta_Engineers/status/2131071445421736132"
+    },
+    {
+      "headline": "Mintlify、ドキュメント閲覧の8割超がAgentに——1年で12%から急増、自動更新Agent「Autopilot」を中心に再構築",
+      "summary": "Mintlifyは、ドキュメントサイトへのアクセスに占めるAgentの割合が1年で12%から80%超に増えたと報告した。同社はAgent向けに基盤を作り直し、ドキュメントを自動更新する常駐Agent「Autopilot」を中心に据えている。Agentはページの記述を真とみなすため、古いページ1つでワークフローが壊れうるとされ、Google Cloudもコードから文脈を生成するKnowledge Catalogの機能を出している。",
+      "url": "https://x.com/handotdev/status/2131072003339952348",
+      "topic": "エージェント・開発ツール",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-11T07:34:26+09:00",
+      "x_url": "https://x.com/handotdev/status/2131072003339952348"
+    },
+    {
+      "headline": "OpenRouter、12月の支出の71%がリリース3か月未満の新モデルに——6か月超のモデルは11%のみ",
+      "summary": "OpenRouterが、12月これまでの支出のうち71%がリリースから3か月未満のモデルに向かっていると公表した。6か月以上前のモデルへの支出はわずか11%で、直近9日間で28モデルがOpenRouterに追加されている。フロンティアに居続けることの重要性や、モデル開発は過酷なトレッドミルだという受け止めが広がっている。",
+      "url": "https://x.com/OpenRouter/status/2131018654620041516",
+      "topic": "AIビジネス・利用動向",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-11T07:34:26+09:00",
+      "x_url": "https://x.com/OpenRouter/status/2131018654620041516"
+    },
+    {
+      "headline": "Stockmark、0.8Bの日本語構造化OCRモデル「Stockmark-OCR」を公開",
+      "summary": "StockmarkがTech Blogで、複雑な日本語文書向けの構造化OCRモデル「Stockmark-OCR」を紹介した。縦書き・横書きの混在や複雑な読み順に対応し、一般的なGPU1枚で動く0.8Bの小型モデルながら、日本語文書のベンチマークで多くの大規模モデルを上回ったとされる。日本語文書処理の実務での活用が期待される。",
+      "url": "https://x.com/Stockmark_Tech/status/2130933362785440024",
+      "topic": "日本語モデル・OCR",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-11T07:34:26+09:00",
+      "x_url": "https://x.com/Stockmark_Tech/status/2130933362785440024"
+    },
+    {
+      "headline": "Weekly Kaggle Newsの記事データから2020〜2026年の「Kaggle流行語大賞」を算出",
+      "summary": "Weekly Kaggle Newsの記事データを使って、2020〜2026年の年ごとのKaggle流行語大賞を算出した記事が公開された。懐かしい雰囲気の単語も並ぶ中、Kaggleで話題になった技術の移り変わりを振り返る内容となっている。",
+      "url": "https://x.com/upura0/status/2130999173092970984",
+      "topic": "Kaggle・コミュニティ",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-11T07:34:26+09:00",
+      "x_url": "https://x.com/upura0/status/2130999173092970984"
     }
   ]
 }
