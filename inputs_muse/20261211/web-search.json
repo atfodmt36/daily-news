@@ -1,32 +1,44 @@
 {
-  "date": "2026/12/11",
-  "timezone": "Asia/Tokyo",
-  "window": {
-    "from": "2026-12-10T08:00:00+09:00",
-    "to": "2026-12-11T08:00:00+09:00"
+ "date": "2026/12/11",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-10T08:00:00+09:00",
+  "to": "2026-12-11T08:00:00+09:00"
+ },
+ "source": "web-search",
+ "itemCount": 3,
+ "items": [
+  {
+   "headline": "韓国Startup Alliance調査、AI導入企業の97.4%が生産性向上を実感——一方で53.2%が新規採用や外注を削減",
+   "summary": "韓国のStartup AllianceとOPENSURVEYが12月10日、創業者・スタートアップ/大企業社員・求職者800人を対象とした「Startup Trends Report 2026」を公表した。会社としてAIを導入した創業者は77%で、その97.4%が全社の生産性向上を実感した。一方、61%がAIが一部の業務を代替したとし、53.2%が新規採用や外注・契約サービスの支出を削減した。従業員の76.5%がほぼ毎日業務でAIを使う一方、55.3%がAI依存によるスキル低下を懸念。創業者が業務で使う外部生成AIはClaudeが65%で首位（ChatGPT 58.2%、Gemini 50.8%）。",
+   "url": "https://www.mk.co.kr/en/business/12230965",
+   "source": "Startup Alliance／OPENSURVEY（MK報道）",
+   "topic": "ビジネス・人材",
+   "collected_at": "2026-12-10T15:09:00+09:00",
+   "unconfirmed": false,
+   "via": "web-search"
   },
-  "source": "web-search",
-  "itemCount": 2,
-  "items": [
-    {
-      "headline": "韓国Startup Alliance調査、AI導入企業の97.4%が生産性向上を実感——一方で53.2%が新規採用や外注を削減",
-      "summary": "韓国のStartup AllianceとOPENSURVEYが12月10日、創業者・スタートアップ/大企業社員・求職者800人を対象とした「Startup Trends Report 2026」を公表した。会社としてAIを導入した創業者は77%で、その97.4%が全社の生産性向上を実感した。一方、61%がAIが一部の業務を代替したとし、53.2%が新規採用や外注・契約サービスの支出を削減した。従業員の76.5%がほぼ毎日業務でAIを使う一方、55.3%がAI依存によるスキル低下を懸念。創業者が業務で使う外部生成AIはClaudeが65%で首位（ChatGPT 58.2%、Gemini 50.8%）。",
-      "url": "https://www.mk.co.kr/en/business/12230965",
-      "source": "Startup Alliance／OPENSURVEY（MK報道）",
-      "topic": "ビジネス・人材",
-      "collected_at": "2026-12-10T15:09:00+09:00",
-      "unconfirmed": false,
-      "via": "web-search"
-    },
-    {
-      "headline": "MetaMoJi、建設AI「DEKKKAI」を発表——施工計画書作成を自動化しベテランの暗黙知をAIが実行する「メソッド」として伝承、実証企業の募集を開始",
-      "summary": "MetaMoJiは12月10日、施工管理アプリ「eYACHO」に搭載予定の建設AI「DEKKKAI（デッカイ）」の開発構想と、メソッド活用基盤「MethodWare」を発表した。ベテランの問題解決ノウハウをAIが実行可能な「メソッド」として管理し、設計図書の突き合わせを含む総合・工種別施工計画書の作成を自動化するほか、承認時のベテランの判断基準や指摘を形式知として蓄積して技術伝承に使う。同日より実証企業の募集を開始し、12月16日の「eYACHO現場会議2026」でデモを行う。",
-      "url": "https://prtimes.jp/main/html/rd/p/000000427.000004007.html",
-      "source": "MetaMoJi（PR Timesプレスリリース）",
-      "topic": "建設×AI",
-      "collected_at": "2026-12-10T17:09:00+09:00",
-      "unconfirmed": false,
-      "via": "web-search"
-    }
-  ]
+  {
+   "headline": "MetaMoJi、建設AI「DEKKKAI」を発表——施工計画書作成を自動化しベテランの暗黙知をAIが実行する「メソッド」として伝承、実証企業の募集を開始",
+   "summary": "MetaMoJiは12月10日、施工管理アプリ「eYACHO」に搭載予定の建設AI「DEKKKAI（デッカイ）」の開発構想と、メソッド活用基盤「MethodWare」を発表した。ベテランの問題解決ノウハウをAIが実行可能な「メソッド」として管理し、設計図書の突き合わせを含む総合・工種別施工計画書の作成を自動化するほか、承認時のベテランの判断基準や指摘を形式知として蓄積して技術伝承に使う。同日より実証企業の募集を開始し、12月16日の「eYACHO現場会議2026」でデモを行う。",
+   "url": "https://prtimes.jp/main/html/rd/p/000000427.000004007.html",
+   "source": "MetaMoJi（PR Timesプレスリリース）",
+   "topic": "建設×AI",
+   "collected_at": "2026-12-10T17:09:00+09:00",
+   "unconfirmed": false,
+   "via": "web-search"
+  },
+  {
+   "headline": "ワークポート調査、転職活動での生成AI活用が8割超——企業の採用AI活用には約7割が賛成も「面接は人間と」の声",
+   "summary": "ワークポートが12月10日に公表した転職活動におけるAI活用実態調査（全国のビジネスパーソン248人、11月26日〜12月3日実施）によると、生成AIを活用している求職者は81.0%に上り、用途は応募書類の作成・添削が71.6%で最多だった。一方で「自分らしさや熱意の喪失」への不安が39.3%など、8割超が何らかの懸念を抱えながら使っている。企業側の採用AI活用には約7割が賛成するものの、代理面接は72.2%がNGとするなど、最終判断や面接は人間を求める声が目立った。",
+   "url": "https://www.workport.co.jp/corporate/news/detail/979.html",
+   "source": "ワークポート（公式発表）",
+   "topic": "ビジネス・人材",
+   "unconfirmed": false,
+   "collected_at": "2026-12-10T23:28:53+09:00",
+   "via": "web-search",
+   "breaking": false,
+   "queued_at": "2026-12-10T23:28:53+09:00"
+  }
+ ]
 }

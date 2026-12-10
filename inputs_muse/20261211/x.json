@@ -6,7 +6,7 @@
   "to": "2026-12-11T08:00:00+09:00"
  },
  "source": "x",
- "itemCount": 14,
+ "itemCount": 19,
  "items": [
   {
    "headline": "Anthropic、PRが45日ごとに倍増する中でのコードレビュー運用を公開——マージ変更は7倍超の一方でリバート率は3分の1に低下",
@@ -186,6 +186,71 @@
    "via": "x",
    "breaking": false,
    "queued_at": "2026-12-10T19:36:44+09:00"
+  },
+  {
+   "headline": "Google DeepMind、新モデル「AlphaFold Kinome」を発表——細胞内シグナル伝達を予測し、6種・1億5,000万件超の予測を公開",
+   "summary": "Google DeepMindは12月10日、AlphaFold 3を基盤とする新モデル「AlphaFold Kinome」を発表した。タンパク質をオン・オフする酵素キナーゼがどのタンパク質を標的にするかを予測し、細胞内のシグナル伝達ネットワークを地図化する。EMBL-EBIと共同で、ヒトを含む6種について1億5,000万件超のキナーゼシグナル予測をAlphaFold Databaseで公開したほか、Google Antigravity向けのScience Skillも提供。全長タンパク質を3Dでモデル化し、ペプチド実験を上回る精度で候補キナーゼの絞り込みを約3分の1にできるとしている。",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "source": "Google DeepMind（公式ブログ）",
+   "topic": "モデル",
+   "x_url": "https://x.com/GoogleDeepMind/status/2131026645905551768",
+   "unconfirmed": false,
+   "collected_at": "2026-12-10T23:28:53+09:00",
+   "via": "x",
+   "breaking": false,
+   "queued_at": "2026-12-10T23:28:53+09:00"
+  },
+  {
+   "headline": "Black Forest Labs、ロボット学習のmimic roboticsを買収——9桁規模、欧州最大のロボットスタートアップ買収で物理AIへ進出",
+   "summary": "FLUXで知られるBlack Forest Labsは12月10日、チューリッヒのフルスタック・ロボット学習企業mimic roboticsを9桁（億ドル）規模で買収したと発表した。欧州のロボットスタートアップ買収として最大規模とされる。ETHチューリッヒ発のmimicはVideo-Action Modelや器用なロボットハンドを開発しており、60人超のチームが新部門「Black Forest Labs Robotics」として加わり、拠点は3都市・総勢175人超になる。両社は7月に工場向けモデルFLUX-mimicを共同発表していた。",
+   "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+   "source": "Black Forest Labs（公式ブログ）",
+   "topic": "生成AI・その他",
+   "x_url": "https://x.com/bfl_ai/status/2130936846410518746",
+   "unconfirmed": false,
+   "collected_at": "2026-12-10T23:28:53+09:00",
+   "via": "x",
+   "breaking": false,
+   "queued_at": "2026-12-10T23:28:53+09:00"
+  },
+  {
+   "headline": "Tether AI Research、オープン音声認識「TranscribePsy2」を公開——欧州25言語対応の0.6B版と8言語の小型版",
+   "summary": "Tether AI Researchは12月10日、オープンウェイト音声認識モデル第2世代「QVAC TranscribePsy2」を公開した。欧州25言語対応のTranscribePsy2-0.6B（627Mパラメータ）はOpen ASR Leaderboardの全テストセットでNVIDIA Parakeet-TDT-0.6B-v3を上回り、英語で19%・多言語で17%エラーが少ないと報告。8言語対応の254M版も前世代比で英語エラー27%減。GGUF版は最小411MiBでスマートフォン上でも完全オフラインで動作し、重みはApache 2.0で公開されている。",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "source": "Tether AI Research（Hugging Face）",
+   "topic": "音声AI（合成・認識・翻訳）",
+   "x_url": "https://x.com/TW2018612/status/2131021651823542412",
+   "unconfirmed": false,
+   "collected_at": "2026-12-10T23:28:53+09:00",
+   "via": "x",
+   "breaking": false,
+   "queued_at": "2026-12-10T23:28:53+09:00"
+  },
+  {
+   "headline": "Anthropic、Claude EnterpriseにMicrosoft Purviewの秘密度ラベルによるブロック機能を一般提供——Security CenterもGAに",
+   "summary": "Anthropicは12月9日、Claude EnterpriseでMicrosoft Purviewの秘密度ラベルを使い、指定したラベルのファイルやメールをClaudeに読み取らせないブロック機能を一般提供開始したと発表した。Microsoft 365コネクターやOfficeアドインが対象で、最大48ラベルまで指定できる。あわせて、Chat・Cowork・Claude Code横断でセキュリティ設定を推奨値と照合できるSecurity Centerも一般提供となった（HIPAA対応組織など一部例外あり）。アップロード時のリアルタイム検査などはベータ提供。",
+   "url": "https://support.claude.com/en/articles/18549037-block-files-and-email-from-claude-by-sensitivity-label",
+   "source": "Anthropic（公式サポート／発表）",
+   "topic": "AIセキュリティ",
+   "x_url": "https://x.com/superdoccimo/status/2131025158366187976",
+   "unconfirmed": false,
+   "collected_at": "2026-12-10T23:28:53+09:00",
+   "via": "x",
+   "breaking": false,
+   "queued_at": "2026-12-10T23:28:53+09:00"
+  },
+  {
+   "headline": "日本語音声認識モデル「KLab-ASR v1.0」が公開——Haas-jaより高速・高性能をうたう研究室発モデル（非商用）",
+   "summary": "日本語音声認識モデル「KLab-ASR v1.0」が12月10日に開発者から公開された。日本語ASRの有力オープンモデルHaas-ja-v1.0より高速で、性能もわずかに上回ると開発者は述べている。研究室の空きマシンで学習を進めた途上段階のモデルで、今後さらに性能が伸びる見込みとされる。ライセンスは非商用のため、利用時は条件の確認が必要。",
+   "url": "https://x.com/takagi_xd/status/2131007491152695377",
+   "source": "KLab-ASR開発者（公式X）",
+   "topic": "音声AI（合成・認識・翻訳）",
+   "x_url": "https://x.com/takagi_xd/status/2131007491152695377",
+   "unconfirmed": false,
+   "collected_at": "2026-12-10T23:28:53+09:00",
+   "via": "x",
+   "breaking": false,
+   "queued_at": "2026-12-10T23:28:53+09:00"
   }
  ]
 }
