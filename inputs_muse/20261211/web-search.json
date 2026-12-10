@@ -6,7 +6,7 @@
     "to": "2026-12-11T08:00:00+09:00"
   },
   "source": "web-search",
-  "itemCount": 1,
+  "itemCount": 2,
   "items": [
     {
       "headline": "韓国Startup Alliance調査、AI導入企業の97.4%が生産性向上を実感——一方で53.2%が新規採用や外注を削減",
@@ -15,6 +15,16 @@
       "source": "Startup Alliance／OPENSURVEY（MK報道）",
       "topic": "ビジネス・人材",
       "collected_at": "2026-12-10T15:09:00+09:00",
+      "unconfirmed": false,
+      "via": "web-search"
+    },
+    {
+      "headline": "MetaMoJi、建設AI「DEKKKAI」を発表——施工計画書作成を自動化しベテランの暗黙知をAIが実行する「メソッド」として伝承、実証企業の募集を開始",
+      "summary": "MetaMoJiは12月10日、施工管理アプリ「eYACHO」に搭載予定の建設AI「DEKKKAI（デッカイ）」の開発構想と、メソッド活用基盤「MethodWare」を発表した。ベテランの問題解決ノウハウをAIが実行可能な「メソッド」として管理し、設計図書の突き合わせを含む総合・工種別施工計画書の作成を自動化するほか、承認時のベテランの判断基準や指摘を形式知として蓄積して技術伝承に使う。同日より実証企業の募集を開始し、12月16日の「eYACHO現場会議2026」でデモを行う。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000427.000004007.html",
+      "source": "MetaMoJi（PR Timesプレスリリース）",
+      "topic": "建設×AI",
+      "collected_at": "2026-12-10T17:09:00+09:00",
       "unconfirmed": false,
       "via": "web-search"
     }
