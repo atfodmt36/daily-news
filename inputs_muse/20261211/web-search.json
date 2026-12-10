@@ -1,0 +1,22 @@
+{
+  "date": "2026/12/11",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-10T08:00:00+09:00",
+    "to": "2026-12-11T08:00:00+09:00"
+  },
+  "source": "web-search",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "韓国Startup Alliance調査、AI導入企業の97.4%が生産性向上を実感——一方で53.2%が新規採用や外注を削減",
+      "summary": "韓国のStartup AllianceとOPENSURVEYが12月10日、創業者・スタートアップ/大企業社員・求職者800人を対象とした「Startup Trends Report 2026」を公表した。会社としてAIを導入した創業者は77%で、その97.4%が全社の生産性向上を実感した。一方、61%がAIが一部の業務を代替したとし、53.2%が新規採用や外注・契約サービスの支出を削減した。従業員の76.5%がほぼ毎日業務でAIを使う一方、55.3%がAI依存によるスキル低下を懸念。創業者が業務で使う外部生成AIはClaudeが65%で首位（ChatGPT 58.2%、Gemini 50.8%）。",
+      "url": "https://www.mk.co.kr/en/business/12230965",
+      "source": "Startup Alliance／OPENSURVEY（MK報道）",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-10T15:09:00+09:00",
+      "unconfirmed": false,
+      "via": "web-search"
+    }
+  ]
+}
