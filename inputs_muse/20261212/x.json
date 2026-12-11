@@ -1,162 +1,192 @@
 {
- "date": "2026/12/12",
- "timezone": "Asia/Tokyo",
- "window": {
-  "from": "2026-12-11T08:00:00+09:00",
-  "to": "2026-12-12T08:00:00+09:00"
- },
- "source": "x",
- "itemCount": 15,
- "items": [
-  {
-   "headline": "Google、Chrome版Geminiの「Skills」を強化——参照ファイル追加、チャットでの作成、保存済みスキルの自動適用を開始",
-   "summary": "Googleは12月10日、Chrome版GeminiのSkillsに3つの更新を順次提供すると発表した。指示と一緒に参照ファイルを追加できるようになり、Geminiとのチャットで新しいスキルを作成でき、保存済みスキルをGeminiが場面に応じて自動で適用するようになる。保存前にはVirusTotalでプロンプトインジェクション等の悪性挙動をスキャンする。更新はGemini in Chrome対応地域・言語のデスクトップ版Chromeへ展開される。",
-   "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
-   "source": "Google（公式ブログ）",
-   "topic": "エージェント",
-   "x_url": "https://x.com/kenken0628/status/2131178759403479452",
-   "unconfirmed": false,
-   "collected_at": "2026-12-11T09:14:16+09:00"
+  "date": "2026/12/12",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-11T08:00:00+09:00",
+    "to": "2026-12-12T08:00:00+09:00"
   },
-  {
-   "headline": "Epic Games、Unreal Engine 5.9を正式リリース——Unreal MCPが自動起動しClaude Code等と連携、Unreal Canvasで素材生成",
-   "summary": "Epic Gamesは12月10日、Unreal Engine 5.9を正式リリースした。実験機能のUnreal MCPはエディタ起動時に自動で立ち上がり再起動後もエージェントセッションを維持する。Unreal Assistant（旧Epic Developer Assistant）経由でClaude Code、Codex、Cursor、OpenCodeをエディタ内で使え、新しいFabToolsetでエージェントがFabカタログを検索してアセットをプロジェクトへ追加できる。画像・動画・3D素材を生成するUnreal CanvasやPythonスクリプト拡張、ブラウザ向けデプロイ（実験）も含む。Epic Games Launcher、GitHub、Linuxページから入手できる。",
-   "url": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available",
-   "source": "Epic Games（Unreal Engine公式）",
-   "topic": "3D生成・制作（クリエイティブ）",
-   "x_url": "https://x.com/UnrealEngine/status/2131064676608077938/photo/1",
-   "unconfirmed": false,
-   "collected_at": "2026-12-11T09:14:16+09:00"
-  },
-  {
-   "headline": "Anthropic、リスクレポートを更新——自動AI研究開発の破滅的リスク評価を「low」から「uncertain」へ引き上げ、次期フロンティアモデルの事前学習を1月まで延期",
-   "summary": "Anthropicは12月10日、2026年8月のRisk Reportへの2件の更新を公表した。ミスアラインメントによる破滅的リスクは「low」のまま据え置いたが8月以降に高まったとし、自動化されたAI研究開発（AI R&D）による破滅的リスクは「low」から「uncertain」へ引き上げた。内部モデル「Model 7」が大幅に高性能化し評価への確信が持てなくなったことや、モデル重み窃取時の影響拡大が主因。同社は次期フロンティアモデルの事前学習を1月まで延期し、必要ならさらに遅らせる方針も示した。",
-   "url": "https://www.anthropic.com/responsible-scaling-policy",
-   "source": "Anthropic（公式）",
-   "topic": "Claude",
-   "x_url": "https://x.com/AnthropicAI/status/2131186019987063040",
-   "unconfirmed": false,
-   "collected_at": "2026-12-11T11:27:50+09:00"
-  },
-  {
-   "headline": "Fireworks、脆弱性修復特化モデル「Forge-cyber-1」を発表——CWE-bench v2で70.1%、Claude Opus 5.5超えを約25分の1のコストで達成",
-   "summary": "Fireworksは、ソフトウェア脆弱性の修復に特化したモデル「Forge-cyber-1」を発表した。DeepSeek V4.1 Flashを強化学習で特化させ、CWE-bench v2の公開100タスクでpass@1 70.1%（ベースモデル58.25%、Claude Opus 5.5を2.8ポイント上回る）を記録し、試行あたりの推定コストは約0.073ドルとOpus 5.5の約25分の1。エージェント群と組み合わせて未知の脆弱性の発見にも寄与したという。デュアルユースの懸念から一般公開はせず、検証を通過した顧客向けの限定プレビューとして提供する。",
-   "url": "https://fireworks.ai/research/hardening-our-codebase-with-forge-cyber-1-a-specialized-model-for-vulnerability-repair",
-   "source": "Fireworks（公式ブログ）",
-   "topic": "AIセキュリティ",
-   "x_url": "https://x.com/lqiao/status/2131174998178177093/photo/2",
-   "unconfirmed": false,
-   "collected_at": "2026-12-11T11:27:50+09:00"
-  },
-  {
-   "headline": "Agnes Video 3.0 Preview、Artificial Analysisの動画生成リーダーボードで首位——前版19位から躍進、APIアクセスを開始",
-   "summary": "シンガポールのAgnes AIが動画生成モデル「Agnes Video 3.0 Preview」のAPIアクセスを開始した。Artificial Analysisのテキスト→動画（音声付き）リーダーボードAA-Video-T2V v2.1でElo 1178を記録し、前版Agnes-Video-2.5の19位から1位へ躍進した。MiniMax H3をベースに、テキストから最長15秒・1080pの音声付き動画を生成でき、価格は1分あたり4.80ドル。音声同期と建築・不動産のカテゴリでも1位だった。",
-   "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-   "source": "Artificial Analysis",
-   "topic": "映像生成・動画AI",
-   "x_url": "https://x.com/ArtificialAnlys/status/2131176054693961987",
-   "unconfirmed": false,
-   "collected_at": "2026-12-11T11:27:50+09:00"
-  },
-  {
-   "headline": "東洋建設、生成AIで粉塵を判定し散水を自動制御する「粉塵判定・抑制システム」を開発——ダンプ走行の現場実証で一連の自動化を確認",
-   "summary": "東洋建設は12月3日、カメラ映像から生成AIが粉塵の発生状況を判定して散水装置を自動制御する「粉塵判定・抑制システム」を開発したと発表した。自社の生成AI映像分析システム「VLモニター」と散水装置を連動させ、マイクロ波センサーによる車両検知を起点に粉塵判定から散水の開始・停止までを自動化する。ダンプトラック走行時の粉塵を対象とした現場実証で一連のプロセスの正常動作を確認し、粉塵対策業務の省人化・省力化が期待される。本技術は特許出願中。",
-   "url": "https://prtimes.jp/main/html/rd/p/000000117.000127007.html",
-   "source": "東洋建設（プレスリリース）",
-   "topic": "建設×AI",
-   "x_url": "https://x.com/ITM_BUILT/status/2131208643211342298",
-   "unconfirmed": false,
-   "collected_at": "2026-12-11T11:27:50+09:00"
-  },
-  {
-   "headline": "EY調査、AI利用者は95%に達するも58%が「AIエージェントの成果物の確認は自分でやるより手間」と回答——業務フローを再設計した組織は35%のみ",
-   "summary": "コンサルティング大手EYが70か国以上・19業種の従業員21,500人を対象とした調査（Work Reimagined）で、業務でAIを使う従業員は95%（2024年の75%から上昇）に達した一方、58%がAIエージェントの成果物を確認する手間は自分で作業するより大きいと回答した。自社のAIビジョン・戦略を理解していると答えたのは46%、業務フローをAIに合わせて再設計した組織は35%にとどまり、EYは「AI導入が進んでも自動的に生産性が上がるわけではない」と指摘した。",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
-   "source": "EY（The Register報道）",
-   "topic": "ビジネス・人材",
-   "x_url": "https://x.com/cpsp_feed/status/2131250003058557352",
-   "unconfirmed": false,
-   "collected_at": "2026-12-11T15:24:39+09:00"
-  },
-  {
-   "headline": "Google、SynthID DetectorがC2PAコンテンツ認証情報の確認に対応——Verify AI APIも画像向けに一般提供開始",
-   "summary": "Googleは12月10日、AI生成コンテンツの透かし検出ツール「SynthID Detector」が、アップロードされた画像・動画・音声についてC2PAのContent Credentials（来歴情報）もあわせて確認できるようになったと発表した。検出対象のSynthID透かしはGoogleのほかOpenAI、NVIDIA、Kakao、Appleと、新規パートナーのHeyGenのものを含む。同日、Google CloudのVerify AI API（C2PA確認とAI画像検出を1つのAPIに統合）も画像向けに一般提供を開始した。",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-   "source": "Google（公式ブログ）",
-   "topic": "画像生成・編集",
-   "x_url": "https://x.com/aiweb_daily/status/2131230415457575030",
-   "unconfirmed": false,
-   "collected_at": "2026-12-11T15:24:39+09:00"
-  },
-  {
-   "headline": "GitHub、Copilotの画像生成機能が一般提供に——GPT Image 2.5 Flareでチャットからプロジェクトへ直接保存",
-   "summary": "GitHubは12月10日、Copilotの画像生成機能の一般提供を開始した。チャットで必要な画像を説明すると、専用モデル「GPT Image 2.5 Flare」が生成して会話内でプレビューし、プロジェクトにファイルとして保存できる。試作のモックアップやREADME用イラストなどが想定用途。VS Code、Copilotアプリ、Copilot CLI、github.com上のCopilotで利用でき、対象はPro／Pro+／Business／Enterpriseプラン。生成はセッションのモデルとは別に課金され、AIクレジットを消費する。",
-   "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
-   "source": "GitHub（公式Changelog）",
-   "topic": "画像生成・編集",
-   "x_url": "https://x.com/ai100news/status/2131246209008635980",
-   "unconfirmed": false,
-   "collected_at": "2026-12-11T15:24:39+09:00"
-  },
-  {
-   "headline": "IBMとRed Hat、AI支援分析の「Lightwell」で未知の脆弱性1,000件超を修正——10月の400件から拡大、250件超を上流へ提出",
-   "summary": "IBMとRed Hatは12月10日、オープンソースのセキュリティプログラム「Lightwell」で、これまで知られていなかった脆弱性1,000件超を特定・修正し、本番Java環境向けにパッケージ化したと発表した。10月に公表した400件超から拡大し、JavaとPythonで10万件超の検証済みパッケージを提供、修正済み脆弱性のうち250件超は上流プロジェクトのメンテナへ提出済みという。AI支援分析と企業のビルドパイプライン、上流エンジニアリングの規律を組み合わせた取り組みとしている。",
-   "url": "https://www.businesswire.com/news/home/20261210194049/en/IBM-and-Red-Hat-Remediate-More-Than-1000-Previously-Unknown-Vulnerabilities-in-Push-to-Secure-Open-Source-Software",
-   "source": "IBM／Red Hat（Business Wire）",
-   "topic": "AIセキュリティ",
-   "x_url": "https://x.com/kazuya_sun/status/2131254363922551071",
-   "unconfirmed": false,
-   "collected_at": "2026-12-11T15:24:39+09:00"
-  },
-  {
-   "headline": "Adobe、MetaのAIエージェント「Muse」向けコネクタを米国で提供開始——PhotoshopやAcrobatをチャットから利用可能に、Claude向け連携も拡充",
-   "summary": "Adobeは12月10日（米国時間）、MetaのパーソナルAIエージェント「Muse」向けに「Adobe for Muse」コネクタの提供を米国で開始した。Museとの会話からAdobe Express、Photoshop、Lightroom、Acrobatのツールを使い、デザインのカスタマイズやPDFの作成・変換などが行える。あわせてMicrosoft Copilot向けコネクタの活用や、AnthropicのClaude向けコネクタにおける画像編集機能の拡充も発表し、外部AIサービスとの連携を広げている。提供地域は順次拡大予定。",
-   "url": "https://ai.watch.impress.co.jp/docs/news/2163985.html",
-   "source": "Adobe（Impress AI Watch報道）",
-   "topic": "画像生成・編集",
-   "x_url": "https://x.com/pronews/status/2131233605846491201",
-   "unconfirmed": false,
-   "collected_at": "2026-12-11T15:24:39+09:00"
-  },
-  {
-   "headline": "完全オープンな数学モデル「FM-Pochi-32B」を公開——重みだけでなく学習データ・コード・中間チェックポイントまで公開し、IMO相当評価で銅メダル水準",
-   "summary": "研究者らは12月10日、Olmo-3.1-32B-Thinkを基盤とする32Bパラメータの完全オープンモデル「FM-Pochi-32B」をarXiv論文とともに公開した。重みだけでなく学習データ、コード、中間チェックポイント、推論トレースや採点記録まで公開する点が特徴で、専門家による採点ではIMO 2026の6題で42点中21点（銅メダル閾値16点を上回る）、IMO 2025では28点（銀メダル相当）を記録したとしている。評価に用いた重みはIMO 2026開始前に公開されており、試験問題での学習（汚染）がないことを検証可能にしたと説明している。",
-   "url": "https://arxiv.org/abs/2612.17241v1",
-   "source": "arXiv（FM-Pochi-32B論文）",
-   "topic": "モデル",
-   "x_url": "https://x.com/anshuman1/status/2131278598216782108",
-   "unconfirmed": false,
-   "collected_at": "2026-12-11T17:13:34+09:00"
-  },
-  {
-   "headline": "日立とSakana AI、サイバーセキュリティとソブリンAIで戦略的アライアンスを締結——セキュリティ特化LLM「Fugu Cyber」で重要インフラの脆弱性発見から修復までを支援",
-   "summary": "日立製作所とSakana AIは12月11日、フィジカルAIの安全な社会実装を見据え、サイバーセキュリティおよびソブリンAI領域で戦略的アライアンスを締結したと発表した。セキュリティ特化のLLM基盤「Sakana Fugu Cyber」と日立のOTシステム知見を組み合わせ、金融や送配電など重要インフラの脆弱性発見から影響分析、修復までの一連の防御プロセスを高度化する。2027年春公開予定で事前学習から独自開発する小規模モデル「Sakana Sawara」を使ったソブリンAI基盤や、耐量子セキュリティ技術の共同評価にも取り組む。あわせて日立はセキュリティ関連売上を2030年代前半に現在の約2倍となる5,000億円へ引き上げる目標を示した。",
-   "url": "https://www.nikkei.com/article/DGXZRSP716610_R11C26A2000000/",
-   "source": "日立製作所・Sakana AI（プレスリリース）",
-   "topic": "AIセキュリティ",
-   "x_url": "https://x.com/AIMIRAI46487/status/2131315868865032555",
-   "unconfirmed": false,
-   "collected_at": "2026-12-11T19:24:40+09:00"
-  },
-  {
-   "headline": "Gradiumのオンデバイス音声合成「Phonon」が15言語に対応——日本語を含む10言語を新たに追加、累計100万ダウンロード超",
-   "summary": "Gradiumは12月10日、端末上で動く小型の音声合成（TTS）モデル「Phonon」について、日本語・韓国語・アラビア語など10言語のモデルを新たに公開し、対応言語が合計15言語になったと発表した。Phononは31M／40Mパラメータのオープンウェイトモデルで、ネットワーク接続なしにスマートフォンやノートPC、ブラウザ上で動作する。Hugging Faceでの累計ダウンロードは100万回を超え、盲検テストでは比較対象のオンデバイスモデルより好まれたとしている。40Mモデルは言語ごとに個別提供され、日本語モデルも含まれている。",
-   "url": "https://huggingface.co/blog/phonon-15-languages",
-   "source": "Hugging Face（Gradiumブログ）",
-   "topic": "音声AI（合成・認識・翻訳）",
-   "x_url": "https://x.com/t1gerxt1ger/status/2131315832492101828",
-   "unconfirmed": false,
-   "collected_at": "2026-12-11T19:24:40+09:00"
-  },
-  {
-   "headline": "ISC2の2026年サイバーセキュリティ人材調査、AIでチームが縮むと見る人は13%のみ——51%がAI出力の確認作業が増えたと回答",
-   "summary": "ISC2は12月9日、世界のサイバーセキュリティ専門家17,332人を対象とした「2026 Cybersecurity Workforce Study」を公表した。AIが今後3〜5年でセキュリティチームを縮小すると予想したのは13%にとどまり、41%は人数に影響なし、32%はむしろ増えると回答した。一方で、汎用AIツールを使う人の51%が出力の確認・検証に費やす時間が増えたとし、33%が将来必要なスキルへの不安を挙げた。最も必要とされるスキルはAI／機械学習（41%）で、AIは人員削減よりも役割とスキルの変化をもたらしているという結果になった。",
-   "url": "https://www.isc2.org/Insights/2026/12/2026-ISC2-Cybersecurity-Workforce-Study",
-   "source": "ISC2",
-   "topic": "ビジネス・人材",
-   "x_url": "https://x.com/TYOBlackHatNews/status/2131316987293044761",
-   "unconfirmed": false,
-   "collected_at": "2026-12-11T19:24:40+09:00"
-  }
- ]
+  "source": "x",
+  "itemCount": 18,
+  "items": [
+    {
+      "headline": "Google、Chrome版Geminiの「Skills」を強化——参照ファイル追加、チャットでの作成、保存済みスキルの自動適用を開始",
+      "summary": "Googleは12月10日、Chrome版GeminiのSkillsに3つの更新を順次提供すると発表した。指示と一緒に参照ファイルを追加できるようになり、Geminiとのチャットで新しいスキルを作成でき、保存済みスキルをGeminiが場面に応じて自動で適用するようになる。保存前にはVirusTotalでプロンプトインジェクション等の悪性挙動をスキャンする。更新はGemini in Chrome対応地域・言語のデスクトップ版Chromeへ展開される。",
+      "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+      "source": "Google（公式ブログ）",
+      "topic": "エージェント",
+      "x_url": "https://x.com/kenken0628/status/2131178759403479452",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T09:14:16+09:00"
+    },
+    {
+      "headline": "Epic Games、Unreal Engine 5.9を正式リリース——Unreal MCPが自動起動しClaude Code等と連携、Unreal Canvasで素材生成",
+      "summary": "Epic Gamesは12月10日、Unreal Engine 5.9を正式リリースした。実験機能のUnreal MCPはエディタ起動時に自動で立ち上がり再起動後もエージェントセッションを維持する。Unreal Assistant（旧Epic Developer Assistant）経由でClaude Code、Codex、Cursor、OpenCodeをエディタ内で使え、新しいFabToolsetでエージェントがFabカタログを検索してアセットをプロジェクトへ追加できる。画像・動画・3D素材を生成するUnreal CanvasやPythonスクリプト拡張、ブラウザ向けデプロイ（実験）も含む。Epic Games Launcher、GitHub、Linuxページから入手できる。",
+      "url": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available",
+      "source": "Epic Games（Unreal Engine公式）",
+      "topic": "3D生成・制作（クリエイティブ）",
+      "x_url": "https://x.com/UnrealEngine/status/2131064676608077938/photo/1",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T09:14:16+09:00"
+    },
+    {
+      "headline": "Anthropic、リスクレポートを更新——自動AI研究開発の破滅的リスク評価を「low」から「uncertain」へ引き上げ、次期フロンティアモデルの事前学習を1月まで延期",
+      "summary": "Anthropicは12月10日、2026年8月のRisk Reportへの2件の更新を公表した。ミスアラインメントによる破滅的リスクは「low」のまま据え置いたが8月以降に高まったとし、自動化されたAI研究開発（AI R&D）による破滅的リスクは「low」から「uncertain」へ引き上げた。内部モデル「Model 7」が大幅に高性能化し評価への確信が持てなくなったことや、モデル重み窃取時の影響拡大が主因。同社は次期フロンティアモデルの事前学習を1月まで延期し、必要ならさらに遅らせる方針も示した。",
+      "url": "https://www.anthropic.com/responsible-scaling-policy",
+      "source": "Anthropic（公式）",
+      "topic": "Claude",
+      "x_url": "https://x.com/AnthropicAI/status/2131186019987063040",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T11:27:50+09:00"
+    },
+    {
+      "headline": "Fireworks、脆弱性修復特化モデル「Forge-cyber-1」を発表——CWE-bench v2で70.1%、Claude Opus 5.5超えを約25分の1のコストで達成",
+      "summary": "Fireworksは、ソフトウェア脆弱性の修復に特化したモデル「Forge-cyber-1」を発表した。DeepSeek V4.1 Flashを強化学習で特化させ、CWE-bench v2の公開100タスクでpass@1 70.1%（ベースモデル58.25%、Claude Opus 5.5を2.8ポイント上回る）を記録し、試行あたりの推定コストは約0.073ドルとOpus 5.5の約25分の1。エージェント群と組み合わせて未知の脆弱性の発見にも寄与したという。デュアルユースの懸念から一般公開はせず、検証を通過した顧客向けの限定プレビューとして提供する。",
+      "url": "https://fireworks.ai/research/hardening-our-codebase-with-forge-cyber-1-a-specialized-model-for-vulnerability-repair",
+      "source": "Fireworks（公式ブログ）",
+      "topic": "AIセキュリティ",
+      "x_url": "https://x.com/lqiao/status/2131174998178177093/photo/2",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T11:27:50+09:00"
+    },
+    {
+      "headline": "Agnes Video 3.0 Preview、Artificial Analysisの動画生成リーダーボードで首位——前版19位から躍進、APIアクセスを開始",
+      "summary": "シンガポールのAgnes AIが動画生成モデル「Agnes Video 3.0 Preview」のAPIアクセスを開始した。Artificial Analysisのテキスト→動画（音声付き）リーダーボードAA-Video-T2V v2.1でElo 1178を記録し、前版Agnes-Video-2.5の19位から1位へ躍進した。MiniMax H3をベースに、テキストから最長15秒・1080pの音声付き動画を生成でき、価格は1分あたり4.80ドル。音声同期と建築・不動産のカテゴリでも1位だった。",
+      "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+      "source": "Artificial Analysis",
+      "topic": "映像生成・動画AI",
+      "x_url": "https://x.com/ArtificialAnlys/status/2131176054693961987",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T11:27:50+09:00"
+    },
+    {
+      "headline": "東洋建設、生成AIで粉塵を判定し散水を自動制御する「粉塵判定・抑制システム」を開発——ダンプ走行の現場実証で一連の自動化を確認",
+      "summary": "東洋建設は12月3日、カメラ映像から生成AIが粉塵の発生状況を判定して散水装置を自動制御する「粉塵判定・抑制システム」を開発したと発表した。自社の生成AI映像分析システム「VLモニター」と散水装置を連動させ、マイクロ波センサーによる車両検知を起点に粉塵判定から散水の開始・停止までを自動化する。ダンプトラック走行時の粉塵を対象とした現場実証で一連のプロセスの正常動作を確認し、粉塵対策業務の省人化・省力化が期待される。本技術は特許出願中。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000117.000127007.html",
+      "source": "東洋建設（プレスリリース）",
+      "topic": "建設×AI",
+      "x_url": "https://x.com/ITM_BUILT/status/2131208643211342298",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T11:27:50+09:00"
+    },
+    {
+      "headline": "EY調査、AI利用者は95%に達するも58%が「AIエージェントの成果物の確認は自分でやるより手間」と回答——業務フローを再設計した組織は35%のみ",
+      "summary": "コンサルティング大手EYが70か国以上・19業種の従業員21,500人を対象とした調査（Work Reimagined）で、業務でAIを使う従業員は95%（2024年の75%から上昇）に達した一方、58%がAIエージェントの成果物を確認する手間は自分で作業するより大きいと回答した。自社のAIビジョン・戦略を理解していると答えたのは46%、業務フローをAIに合わせて再設計した組織は35%にとどまり、EYは「AI導入が進んでも自動的に生産性が上がるわけではない」と指摘した。",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
+      "source": "EY（The Register報道）",
+      "topic": "ビジネス・人材",
+      "x_url": "https://x.com/cpsp_feed/status/2131250003058557352",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T15:24:39+09:00"
+    },
+    {
+      "headline": "Google、SynthID DetectorがC2PAコンテンツ認証情報の確認に対応——Verify AI APIも画像向けに一般提供開始",
+      "summary": "Googleは12月10日、AI生成コンテンツの透かし検出ツール「SynthID Detector」が、アップロードされた画像・動画・音声についてC2PAのContent Credentials（来歴情報）もあわせて確認できるようになったと発表した。検出対象のSynthID透かしはGoogleのほかOpenAI、NVIDIA、Kakao、Appleと、新規パートナーのHeyGenのものを含む。同日、Google CloudのVerify AI API（C2PA確認とAI画像検出を1つのAPIに統合）も画像向けに一般提供を開始した。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google（公式ブログ）",
+      "topic": "画像生成・編集",
+      "x_url": "https://x.com/aiweb_daily/status/2131230415457575030",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T15:24:39+09:00"
+    },
+    {
+      "headline": "GitHub、Copilotの画像生成機能が一般提供に——GPT Image 2.5 Flareでチャットからプロジェクトへ直接保存",
+      "summary": "GitHubは12月10日、Copilotの画像生成機能の一般提供を開始した。チャットで必要な画像を説明すると、専用モデル「GPT Image 2.5 Flare」が生成して会話内でプレビューし、プロジェクトにファイルとして保存できる。試作のモックアップやREADME用イラストなどが想定用途。VS Code、Copilotアプリ、Copilot CLI、github.com上のCopilotで利用でき、対象はPro／Pro+／Business／Enterpriseプラン。生成はセッションのモデルとは別に課金され、AIクレジットを消費する。",
+      "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+      "source": "GitHub（公式Changelog）",
+      "topic": "画像生成・編集",
+      "x_url": "https://x.com/ai100news/status/2131246209008635980",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T15:24:39+09:00"
+    },
+    {
+      "headline": "IBMとRed Hat、AI支援分析の「Lightwell」で未知の脆弱性1,000件超を修正——10月の400件から拡大、250件超を上流へ提出",
+      "summary": "IBMとRed Hatは12月10日、オープンソースのセキュリティプログラム「Lightwell」で、これまで知られていなかった脆弱性1,000件超を特定・修正し、本番Java環境向けにパッケージ化したと発表した。10月に公表した400件超から拡大し、JavaとPythonで10万件超の検証済みパッケージを提供、修正済み脆弱性のうち250件超は上流プロジェクトのメンテナへ提出済みという。AI支援分析と企業のビルドパイプライン、上流エンジニアリングの規律を組み合わせた取り組みとしている。",
+      "url": "https://www.businesswire.com/news/home/20261210194049/en/IBM-and-Red-Hat-Remediate-More-Than-1000-Previously-Unknown-Vulnerabilities-in-Push-to-Secure-Open-Source-Software",
+      "source": "IBM／Red Hat（Business Wire）",
+      "topic": "AIセキュリティ",
+      "x_url": "https://x.com/kazuya_sun/status/2131254363922551071",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T15:24:39+09:00"
+    },
+    {
+      "headline": "Adobe、MetaのAIエージェント「Muse」向けコネクタを米国で提供開始——PhotoshopやAcrobatをチャットから利用可能に、Claude向け連携も拡充",
+      "summary": "Adobeは12月10日（米国時間）、MetaのパーソナルAIエージェント「Muse」向けに「Adobe for Muse」コネクタの提供を米国で開始した。Museとの会話からAdobe Express、Photoshop、Lightroom、Acrobatのツールを使い、デザインのカスタマイズやPDFの作成・変換などが行える。あわせてMicrosoft Copilot向けコネクタの活用や、AnthropicのClaude向けコネクタにおける画像編集機能の拡充も発表し、外部AIサービスとの連携を広げている。提供地域は順次拡大予定。",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2163985.html",
+      "source": "Adobe（Impress AI Watch報道）",
+      "topic": "画像生成・編集",
+      "x_url": "https://x.com/pronews/status/2131233605846491201",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T15:24:39+09:00"
+    },
+    {
+      "headline": "完全オープンな数学モデル「FM-Pochi-32B」を公開——重みだけでなく学習データ・コード・中間チェックポイントまで公開し、IMO相当評価で銅メダル水準",
+      "summary": "研究者らは12月10日、Olmo-3.1-32B-Thinkを基盤とする32Bパラメータの完全オープンモデル「FM-Pochi-32B」をarXiv論文とともに公開した。重みだけでなく学習データ、コード、中間チェックポイント、推論トレースや採点記録まで公開する点が特徴で、専門家による採点ではIMO 2026の6題で42点中21点（銅メダル閾値16点を上回る）、IMO 2025では28点（銀メダル相当）を記録したとしている。評価に用いた重みはIMO 2026開始前に公開されており、試験問題での学習（汚染）がないことを検証可能にしたと説明している。",
+      "url": "https://arxiv.org/abs/2612.17241v1",
+      "source": "arXiv（FM-Pochi-32B論文）",
+      "topic": "モデル",
+      "x_url": "https://x.com/anshuman1/status/2131278598216782108",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T17:13:34+09:00"
+    },
+    {
+      "headline": "日立とSakana AI、サイバーセキュリティとソブリンAIで戦略的アライアンスを締結——セキュリティ特化LLM「Fugu Cyber」で重要インフラの脆弱性発見から修復までを支援",
+      "summary": "日立製作所とSakana AIは12月11日、フィジカルAIの安全な社会実装を見据え、サイバーセキュリティおよびソブリンAI領域で戦略的アライアンスを締結したと発表した。セキュリティ特化のLLM基盤「Sakana Fugu Cyber」と日立のOTシステム知見を組み合わせ、金融や送配電など重要インフラの脆弱性発見から影響分析、修復までの一連の防御プロセスを高度化する。2027年春公開予定で事前学習から独自開発する小規模モデル「Sakana Sawara」を使ったソブリンAI基盤や、耐量子セキュリティ技術の共同評価にも取り組む。あわせて日立はセキュリティ関連売上を2030年代前半に現在の約2倍となる5,000億円へ引き上げる目標を示した。",
+      "url": "https://www.nikkei.com/article/DGXZRSP716610_R11C26A2000000/",
+      "source": "日立製作所・Sakana AI（プレスリリース）",
+      "topic": "AIセキュリティ",
+      "x_url": "https://x.com/AIMIRAI46487/status/2131315868865032555",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T19:24:40+09:00"
+    },
+    {
+      "headline": "Gradiumのオンデバイス音声合成「Phonon」が15言語に対応——日本語を含む10言語を新たに追加、累計100万ダウンロード超",
+      "summary": "Gradiumは12月10日、端末上で動く小型の音声合成（TTS）モデル「Phonon」について、日本語・韓国語・アラビア語など10言語のモデルを新たに公開し、対応言語が合計15言語になったと発表した。Phononは31M／40Mパラメータのオープンウェイトモデルで、ネットワーク接続なしにスマートフォンやノートPC、ブラウザ上で動作する。Hugging Faceでの累計ダウンロードは100万回を超え、盲検テストでは比較対象のオンデバイスモデルより好まれたとしている。40Mモデルは言語ごとに個別提供され、日本語モデルも含まれている。",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "source": "Hugging Face（Gradiumブログ）",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "x_url": "https://x.com/t1gerxt1ger/status/2131315832492101828",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T19:24:40+09:00"
+    },
+    {
+      "headline": "ISC2の2026年サイバーセキュリティ人材調査、AIでチームが縮むと見る人は13%のみ——51%がAI出力の確認作業が増えたと回答",
+      "summary": "ISC2は12月9日、世界のサイバーセキュリティ専門家17,332人を対象とした「2026 Cybersecurity Workforce Study」を公表した。AIが今後3〜5年でセキュリティチームを縮小すると予想したのは13%にとどまり、41%は人数に影響なし、32%はむしろ増えると回答した。一方で、汎用AIツールを使う人の51%が出力の確認・検証に費やす時間が増えたとし、33%が将来必要なスキルへの不安を挙げた。最も必要とされるスキルはAI／機械学習（41%）で、AIは人員削減よりも役割とスキルの変化をもたらしているという結果になった。",
+      "url": "https://www.isc2.org/Insights/2026/12/2026-ISC2-Cybersecurity-Workforce-Study",
+      "source": "ISC2",
+      "topic": "ビジネス・人材",
+      "x_url": "https://x.com/TYOBlackHatNews/status/2131316987293044761",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T19:24:40+09:00"
+    },
+    {
+      "headline": "イオングローバルSCMとTelexistence、物流ロボットで提携——荷降ろしロボ「Phantom」導入と、GENIAC枠組みでの双腕ロボット共同開発",
+      "summary": "イオングローバルSCMとTelexistenceは12月10日、物流構造改革の推進に向けたパートナーシップ契約の締結（契約日9月30日）を発表した。既設の物流拠点にも後付けできるデパレタイズロボット「Phantom」を導入するほか、シュート下での積み付け作業を対象に、ヒューマノイドを含む多用途双腕ロボットとロボット基盤モデルを共同開発する。双腕ロボットの開発は、経済産業省とNEDOが推進する生成AI開発力強化プロジェクト「GENIAC」の枠組みのもと、経産省とも連携して進める。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000046.000027631.html",
+      "source": "Telexistence（PR Timesプレスリリース）",
+      "topic": "政府・政策",
+      "x_url": "https://x.com/TRACKERxMATSURI/status/2131337326995624173",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T23:27:56+09:00"
+    },
+    {
+      "headline": "日本語特化の軽量OCRモデル「Orono Tiny」が公開——約47MBでMac CPUでも1.83頁/秒、重みと推論ライブラリをMITライセンスで配布",
+      "summary": "神山まるごと高専の森川結太氏は12月11日、日本語の縦書き・横書き混在紙面から本文・行の4点座標・読み順をまとめて取り出す軽量OCRモデル「Orono Tiny」を公開した。モデルサイズは合計約47MBで、Mac M2のCPUのみで1.83頁/秒、GPUターボモードではL40Sで最大30.6頁/秒をうたう。実データ18,312行の評価で認識器単体のCERは1.165%だった。推論ライブラリとモデル重みはMITライセンスでGitHubとHugging Faceに公開され、ブラウザ内だけで動くデモも用意されている。",
+      "url": "https://mori-kamiyama.github.io/blog/orono-tiny-release/",
+      "source": "森川結太（開発者ブログ）",
+      "topic": "モデル",
+      "x_url": "https://x.com/mori_kamiyama/status/2131382354073825375",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T23:27:56+09:00"
+    },
+    {
+      "headline": "OpenRouter年次報告「State of AI 2026」——処理トークンは1年で25倍の313京、11月はエージェントがトークンの79%を送信",
+      "summary": "OpenRouterは12月8日、年次レポート「State of AI 2026」を公表した。2025年12月から2026年11月に同社のプラットフォームで処理されたトークンは3.13×10^18（約313京）で前年の25倍に増え、11月にはエージェント系APIキーがトークンの79%（2025年12月は19%）を占めた。オープンウェイトモデルがトークンの73〜78%を処理する一方、支出の約4分の3はクローズドモデルが占めた。有料トークンの平均価格は年初から84%下落し、その主因はプロンプトキャッシュだったと分析している。",
+      "url": "https://appdevelopermagazine.com/ai-token-usage-passes-three-quadrillion/",
+      "source": "OpenRouter",
+      "topic": "ビジネス・人材",
+      "x_url": "https://x.com/emil_zaman/status/2131337162054312194",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T23:27:56+09:00"
+    }
+  ]
 }
