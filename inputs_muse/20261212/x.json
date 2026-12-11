@@ -6,7 +6,7 @@
     "to": "2026-12-12T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 6,
+  "itemCount": 11,
   "items": [
     {
       "headline": "Google、Chrome版Geminiの「Skills」を強化——参照ファイル追加、チャットでの作成、保存済みスキルの自動適用を開始",
@@ -67,6 +67,56 @@
       "x_url": "https://x.com/ITM_BUILT/status/2131208643211342298",
       "unconfirmed": false,
       "collected_at": "2026-12-11T11:27:50+09:00"
+    },
+    {
+      "headline": "EY調査、AI利用者は95%に達するも58%が「AIエージェントの成果物の確認は自分でやるより手間」と回答——業務フローを再設計した組織は35%のみ",
+      "summary": "コンサルティング大手EYが70か国以上・19業種の従業員21,500人を対象とした調査（Work Reimagined）で、業務でAIを使う従業員は95%（2024年の75%から上昇）に達した一方、58%がAIエージェントの成果物を確認する手間は自分で作業するより大きいと回答した。自社のAIビジョン・戦略を理解していると答えたのは46%、業務フローをAIに合わせて再設計した組織は35%にとどまり、EYは「AI導入が進んでも自動的に生産性が上がるわけではない」と指摘した。",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
+      "source": "EY（The Register報道）",
+      "topic": "ビジネス・人材",
+      "x_url": "https://x.com/cpsp_feed/status/2131250003058557352",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T15:24:39+09:00"
+    },
+    {
+      "headline": "Google、SynthID DetectorがC2PAコンテンツ認証情報の確認に対応——Verify AI APIも画像向けに一般提供開始",
+      "summary": "Googleは12月10日、AI生成コンテンツの透かし検出ツール「SynthID Detector」が、アップロードされた画像・動画・音声についてC2PAのContent Credentials（来歴情報）もあわせて確認できるようになったと発表した。検出対象のSynthID透かしはGoogleのほかOpenAI、NVIDIA、Kakao、Appleと、新規パートナーのHeyGenのものを含む。同日、Google CloudのVerify AI API（C2PA確認とAI画像検出を1つのAPIに統合）も画像向けに一般提供を開始した。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google（公式ブログ）",
+      "topic": "画像生成・編集",
+      "x_url": "https://x.com/aiweb_daily/status/2131230415457575030",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T15:24:39+09:00"
+    },
+    {
+      "headline": "GitHub、Copilotの画像生成機能が一般提供に——GPT Image 2.5 Flareでチャットからプロジェクトへ直接保存",
+      "summary": "GitHubは12月10日、Copilotの画像生成機能の一般提供を開始した。チャットで必要な画像を説明すると、専用モデル「GPT Image 2.5 Flare」が生成して会話内でプレビューし、プロジェクトにファイルとして保存できる。試作のモックアップやREADME用イラストなどが想定用途。VS Code、Copilotアプリ、Copilot CLI、github.com上のCopilotで利用でき、対象はPro／Pro+／Business／Enterpriseプラン。生成はセッションのモデルとは別に課金され、AIクレジットを消費する。",
+      "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+      "source": "GitHub（公式Changelog）",
+      "topic": "画像生成・編集",
+      "x_url": "https://x.com/ai100news/status/2131246209008635980",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T15:24:39+09:00"
+    },
+    {
+      "headline": "IBMとRed Hat、AI支援分析の「Lightwell」で未知の脆弱性1,000件超を修正——10月の400件から拡大、250件超を上流へ提出",
+      "summary": "IBMとRed Hatは12月10日、オープンソースのセキュリティプログラム「Lightwell」で、これまで知られていなかった脆弱性1,000件超を特定・修正し、本番Java環境向けにパッケージ化したと発表した。10月に公表した400件超から拡大し、JavaとPythonで10万件超の検証済みパッケージを提供、修正済み脆弱性のうち250件超は上流プロジェクトのメンテナへ提出済みという。AI支援分析と企業のビルドパイプライン、上流エンジニアリングの規律を組み合わせた取り組みとしている。",
+      "url": "https://www.businesswire.com/news/home/20261210194049/en/IBM-and-Red-Hat-Remediate-More-Than-1000-Previously-Unknown-Vulnerabilities-in-Push-to-Secure-Open-Source-Software",
+      "source": "IBM／Red Hat（Business Wire）",
+      "topic": "AIセキュリティ",
+      "x_url": "https://x.com/kazuya_sun/status/2131254363922551071",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T15:24:39+09:00"
+    },
+    {
+      "headline": "Adobe、MetaのAIエージェント「Muse」向けコネクタを米国で提供開始——PhotoshopやAcrobatをチャットから利用可能に、Claude向け連携も拡充",
+      "summary": "Adobeは12月10日（米国時間）、MetaのパーソナルAIエージェント「Muse」向けに「Adobe for Muse」コネクタの提供を米国で開始した。Museとの会話からAdobe Express、Photoshop、Lightroom、Acrobatのツールを使い、デザインのカスタマイズやPDFの作成・変換などが行える。あわせてMicrosoft Copilot向けコネクタの活用や、AnthropicのClaude向けコネクタにおける画像編集機能の拡充も発表し、外部AIサービスとの連携を広げている。提供地域は順次拡大予定。",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2163985.html",
+      "source": "Adobe（Impress AI Watch報道）",
+      "topic": "画像生成・編集",
+      "x_url": "https://x.com/pronews/status/2131233605846491201",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T15:24:39+09:00"
     }
   ]
 }
