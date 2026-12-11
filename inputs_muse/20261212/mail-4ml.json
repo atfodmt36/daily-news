@@ -1,0 +1,102 @@
+{
+  "date": "2026/12/12",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-11T08:00:00+09:00",
+    "to": "2026-12-12T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 9,
+  "items": [
+    {
+      "headline": "Anthropic研究、2028年末にAECI 300超えのシナリオが69%と試算——内部モデル「Model 7」はAECI 186.32でOpus 5.5超え【未確認】",
+      "summary": "Anthropicの研究者が、AIの能力向上を減速させなければ急速に超人的AIへ到達しうるとする論文を公開した。内部モデルModel 7はAECI 186.32でOpus 5.5の177.4を上回り、2028年末にAECI 300を超えるシナリオが69%と試算されている。AIの能力進歩はすでに2.1倍に加速し、Model 7は主要領域の自動R&Dの閾値も超えたとされる。",
+      "url": "https://x.com/scaling01/status/2131159341176692915",
+      "source": "ML_Bear Times",
+      "topic": "AI安全性・能力予測",
+      "collected_at": "2026-12-11T19:34:10+09:00",
+      "unconfirmed": true,
+      "x_url": "https://x.com/scaling01/status/2131159341176692915"
+    },
+    {
+      "headline": "Anthropicの内部モデル「Model 7」、CoTなしで高難度の数学問題を解く能力が話題に【未確認】",
+      "summary": "Anthropicの資料で、内部モデルModel 7が推論（CoT）を書かずに難しい数学問題を解く能力を示したことが話題になっている。Sonnet 5.5が約1万4000推論トークンを要する問題を、Model 7は推論なしで50%の確率で解くとされ、隠れ状態を連鎖させるLooping採用の見方も広がっている。",
+      "url": "https://x.com/scaling01/status/2131205480785514786",
+      "source": "ML_Bear Times",
+      "topic": "モデル能力",
+      "collected_at": "2026-12-11T19:34:10+09:00",
+      "unconfirmed": true,
+      "x_url": "https://x.com/scaling01/status/2131205480785514786"
+    },
+    {
+      "headline": "NVIDIA、Vera Rubinを地域クラウドへ販売せずレンタル提供へ——密輸対策で所有権と定期監査を維持",
+      "summary": "NVIDIAが中国への密輸対策として、Vera Rubinシステムを地域クラウド事業者に販売せずレンタルで提供する方針を示した。Jensen Huang CEOが下院情報委員会の非公開公聴会で表明し、NVIDIAが耐用年数全体で所有し定期監査も行うとされる。密輸や転売は防げる一方、NVIDIAが計算資源の門番になるとの見方も出ている。",
+      "url": "https://x.com/rohanpaul_ai/status/2131131871803404694",
+      "source": "ML_Bear Times",
+      "topic": "GPU・輸出規制",
+      "collected_at": "2026-12-11T19:34:10+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/rohanpaul_ai/status/2131131871803404694"
+    },
+    {
+      "headline": "チューリング、B300とMI355X計1024基の自社GPUクラスタ「Gaggle Cluster 2」を解説——2027年3月末稼働予定",
+      "summary": "チューリングが、2027年3月末稼働予定の自社GPUクラスタ「Gaggle Cluster 2」をテックブログで解説した。NVIDIA B300を120ノード960枚、AMD MI355Xを8ノード64枚備え、FP16の理論性能は2.32 EFLOPSで富岳を上回るとされる。自社専有では国内最大の構成で、ストレージやネットワークも自動運転AI向けに設計されている。",
+      "url": "https://x.com/ymg_aq/status/2131302738130825536",
+      "source": "ML_Bear Times",
+      "topic": "国内AI・GPU基盤",
+      "collected_at": "2026-12-11T19:34:10+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ymg_aq/status/2131302738130825536"
+    },
+    {
+      "headline": "Claude Duet、週$500のプロモクレジットが日本でも付与【続報】",
+      "summary": "AnthropicのプロアクティブAgent「Claude Duet」について、当初US限定とされていた毎週$500のプロモクレジットが日本のユーザーにも付与されたと報告された。Claude Codeと同じ使用枠を圧迫しないため、積極的に試せると歓迎する声が上がっている。",
+      "url": "https://x.com/oikon48/status/2131206188419477520",
+      "source": "ML_Bear Times",
+      "topic": "Claude",
+      "collected_at": "2026-12-11T19:34:10+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/oikon48/status/2131206188419477520"
+    },
+    {
+      "headline": "Claude changelogが公開——アプリ・Code・Platformの更新を1か所で確認、RSS購読と製品別フィルタに対応",
+      "summary": "Claudeの更新情報をまとめた「Claude changelog」が公開された。Claudeアプリ、Claude Code、Claude Platformの新機能を1か所で確認でき、製品やリリース段階での絞り込みやRSS購読に対応する。Claude Codeでは /release-note が /changelog に変わり、ワード検索で特定の変更を探せるようになった。",
+      "url": "https://x.com/claudeai/status/2131062331207569431",
+      "source": "ML_Bear Times",
+      "topic": "Claude",
+      "collected_at": "2026-12-11T19:34:10+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/claudeai/status/2131062331207569431"
+    },
+    {
+      "headline": "NeurIPS 2026の量子化論文37本以上がWikiText-2のperplexityを主評価に使用——指標の妥当性に批判",
+      "summary": "NeurIPS 2026の量子化論文のうち少なくとも37本が、WikiText-2のperplexity（PPL）を主な評価指標にしていると指摘された。PPLは言語生成そのものをテストしておらず、PPLを改善しながらモデルを壊すことも可能だと問題視されている。PPLは補助指標にとどめるべきで、BLEUも同様との意見が出ている。",
+      "url": "https://x.com/bnjmn_marie/status/2131256776330756288",
+      "source": "ML_Bear Times",
+      "topic": "評価・ベンチマーク",
+      "collected_at": "2026-12-11T19:34:10+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/bnjmn_marie/status/2131256776330756288"
+    },
+    {
+      "headline": "コーディングAgentのトークン消費、実装は8%で検証と手戻りが77%——コスト削減の鍵は生成より検証の効率化",
+      "summary": "コーディングAgentのトークン消費を分析した記事が紹介された。実装そのものに使われたトークンはわずか8%で、検証や手戻りに77%が費やされていたとされる。Agentのコスト削減には、生成よりも検証や手戻りの効率化が鍵になることを示す内容となっている。",
+      "url": "https://x.com/Trtd6Trtd/status/2131243561672937752",
+      "source": "ML_Bear Times",
+      "topic": "コーディングAgent",
+      "collected_at": "2026-12-11T19:34:10+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Trtd6Trtd/status/2131243561672937752"
+    },
+    {
+      "headline": "ノーベル物理学賞の対象となったIceCube、2023年のKaggleコンペもニュートリノ解析技術の発展に貢献",
+      "summary": "2026年のノーベル物理学賞の対象となった南極の粒子検出器IceCubeと、Kaggleコンペとの関係が話題になっている。2023年にKaggleでIceCubeのニュートリノ飛来方向を推定するコンペが開かれ、Transformerの有効性が示されるなど、観測データ解析技術の発展に寄与したとされる。",
+      "url": "https://x.com/ITS7171/status/2131163099285815493",
+      "source": "ML_Bear Times",
+      "topic": "Kaggle・科学AI",
+      "collected_at": "2026-12-11T19:34:10+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ITS7171/status/2131163099285815493"
+    }
+  ]
+}
