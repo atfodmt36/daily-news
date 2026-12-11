@@ -1,0 +1,32 @@
+{
+  "date": "2026/12/12",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-11T08:00:00+09:00",
+    "to": "2026-12-12T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 2,
+  "items": [
+    {
+      "headline": "Google、Chrome版Geminiの「Skills」を強化——参照ファイル追加、チャットでの作成、保存済みスキルの自動適用を開始",
+      "summary": "Googleは12月10日、Chrome版GeminiのSkillsに3つの更新を順次提供すると発表した。指示と一緒に参照ファイルを追加できるようになり、Geminiとのチャットで新しいスキルを作成でき、保存済みスキルをGeminiが場面に応じて自動で適用するようになる。保存前にはVirusTotalでプロンプトインジェクション等の悪性挙動をスキャンする。更新はGemini in Chrome対応地域・言語のデスクトップ版Chromeへ展開される。",
+      "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+      "source": "Google（公式ブログ）",
+      "topic": "エージェント",
+      "x_url": "https://x.com/kenken0628/status/2131178759403479452",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T09:14:16+09:00"
+    },
+    {
+      "headline": "Epic Games、Unreal Engine 5.9を正式リリース——Unreal MCPが自動起動しClaude Code等と連携、Unreal Canvasで素材生成",
+      "summary": "Epic Gamesは12月10日、Unreal Engine 5.9を正式リリースした。実験機能のUnreal MCPはエディタ起動時に自動で立ち上がり再起動後もエージェントセッションを維持する。Unreal Assistant（旧Epic Developer Assistant）経由でClaude Code、Codex、Cursor、OpenCodeをエディタ内で使え、新しいFabToolsetでエージェントがFabカタログを検索してアセットをプロジェクトへ追加できる。画像・動画・3D素材を生成するUnreal CanvasやPythonスクリプト拡張、ブラウザ向けデプロイ（実験）も含む。Epic Games Launcher、GitHub、Linuxページから入手できる。",
+      "url": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available",
+      "source": "Epic Games（Unreal Engine公式）",
+      "topic": "3D生成・制作（クリエイティブ）",
+      "x_url": "https://x.com/UnrealEngine/status/2131064676608077938/photo/1",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T09:14:16+09:00"
+    }
+  ]
+}
