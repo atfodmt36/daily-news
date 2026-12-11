@@ -6,7 +6,7 @@
     "to": "2026-12-12T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 20,
+  "itemCount": 21,
   "items": [
     {
       "headline": "Google、Chrome版Geminiの「Skills」を強化——参照ファイル追加、チャットでの作成、保存済みスキルの自動適用を開始",
@@ -207,6 +207,16 @@
       "x_url": "https://x.com/AIatMeta/status/2131450635992412449",
       "unconfirmed": false,
       "collected_at": "2026-12-12T03:21:41+09:00"
+    },
+    {
+      "headline": "OpenAI、新フラッグシップ「GPT-6.3 Astra」を公開——音声・動画を直接理解し、Codexに長時間動く「persistent mode」",
+      "summary": "OpenAIは12月11日、新フラッグシップモデル「GPT-6.3 Astra」を公開した。Terminal-Bench 4.1で67.3%とGemini 4 Neon・Claude Fable 5.2を上回り、タスク単価はFableの10分の1。音声と動画の動きを直接理解する初のAstraで、CodexとResponses APIには数時間〜1日超にわたり自律的に働くpersistent modeを導入した。ChatGPTとCodexのPlus／Pro／Business／Enterprise／EduおよびAPI（gpt-6.3-astra、価格は6.2と据え置き）で提供開始し、Plus／Pro／Businessの利用量は6.2 Astraの3倍に増やした。",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "OpenAI",
+      "topic": "モデル",
+      "x_url": "https://x.com/OpenAI/status/2131466959531442389",
+      "unconfirmed": false,
+      "collected_at": "2026-12-12T05:15:00+09:00"
     }
   ]
 }
