@@ -6,7 +6,7 @@
     "to": "2026-12-12T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 18,
+  "itemCount": 19,
   "items": [
     {
       "headline": "Google、Chrome版Geminiの「Skills」を強化——参照ファイル追加、チャットでの作成、保存済みスキルの自動適用を開始",
@@ -187,6 +187,16 @@
       "x_url": "https://x.com/emil_zaman/status/2131337162054312194",
       "unconfirmed": false,
       "collected_at": "2026-12-11T23:27:56+09:00"
+    },
+    {
+      "headline": "Google DeepMind、送電網の混雑をミリ秒で緩和する物理制約付きAIモデル「CANOS-PST」と「CANOS-Switch」を発表",
+      "summary": "Google DeepMindは12月11日、送電網の混雑緩和に向けた機械学習モデルCANOS-PSTとCANOS-Switchを発表した。両モデルはグラフニューラルネットワークと微分可能な潮流ソルバーを組み合わせ、位相調整変圧器（PST）の設定や変電所スイッチの開閉といった既存設備の制御をミリ秒単位で提示する。1,000超の変電所を持つ合成ネットワークの評価では、CANOS-PSTが線路過負荷の総量を31%削減し、従来の最適化手法と同等ながら2〜3桁高速だった。CANOS-Switchは過負荷を21%削減した。いずれも実系統ではなく合成データでの研究段階の成果。",
+      "url": "https://goo.gle/3Y3LjTb",
+      "source": "Google DeepMind（公式ブログ）",
+      "topic": "モデル",
+      "x_url": "https://x.com/GoogleDeepMind/status/2131403865073274908",
+      "unconfirmed": false,
+      "collected_at": "2026-12-12T01:13:30+09:00"
     }
   ]
 }
