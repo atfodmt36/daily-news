@@ -1,30 +1,48 @@
 {
- "date": "2026/12/12",
- "timezone": "Asia/Tokyo",
- "window": {
-  "from": "2026-12-11T08:00:00+09:00",
-  "to": "2026-12-12T08:00:00+09:00"
- },
- "source": "web-search",
- "itemCount": 2,
- "items": [
-  {
-   "headline": "ハーバード大研究、655社・約72万人を分析——AIエージェント導入でコード行数は44%増もレビュー待ちは56%延び、鍵は「AIのコードレビュー能力」",
-   "summary": "米ハーバード大学の研究者らが、開発分析プラットフォーム「Jellyfish」を利用する655社・約72万人の作業履歴（2021年1月〜2026年8月、計4億4,500万件）を分析した論文「Artificial Intelligence in the Firm」を公表した。導入12カ月後、追加コード行数はAIアシスタントで30.4%増、AIエージェントではさらに44.0%増えた一方、コード提出から承認・統合までの日数は56.1%延び、レビュー待ち時間は59.9%増と、コードレビューがボトルネックになっている。モデル推定では、レビューもAIで高速化した場合、2031年までにソフトウェア生産量は341.4%増となる一方、エンジニア雇用は最大76.2%減というシナリオも示された。",
-   "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
-   "source": "ハーバード大学研究／ITmedia",
-   "topic": "ビジネス・人材",
-   "unconfirmed": false,
-   "collected_at": "2026-12-11T15:24:39+09:00"
+  "date": "2026/12/12",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-11T08:00:00+09:00",
+    "to": "2026-12-12T08:00:00+09:00"
   },
-  {
-   "headline": "JPモルガン・チェース研究所、AIを使い続けた小規模事業者は18カ月後に売上が約7%高い——約12.4万社の取引データで分析",
-   "summary": "JPモルガン・チェース研究所は12月3日、Chaseの法人口座を持つ小規模事業者約12.4万社の匿名化された取引データを分析したレポート「Scaling up」を公表した。AIサービスへの支払いを継続した事業者は、試しただけの事業者と比べて最初の1年で平均約4.7万ドル（年間売上の約4%）売上が多く、18カ月後には売上が約7%高くなっていた。経費もほぼ同じペースで増えており、研究所はコスト削減ではなく事業の拡大が起きているパターンだと説明する。一方、創業8年以上の事業者では統計的に有意な売上増は見られなかった。",
-   "url": "https://www.jpmorganchase.com/institute/all-topics/business-growth-and-entrepreneurship/scaling-up-estimating-small-business-financials-after-ai-use",
-   "source": "JPMorganChase Institute",
-   "topic": "ビジネス・人材",
-   "unconfirmed": false,
-   "collected_at": "2026-12-11T19:24:40+09:00"
-  }
- ]
+  "source": "web-search",
+  "itemCount": 4,
+  "items": [
+    {
+      "headline": "ハーバード大研究、655社・約72万人を分析——AIエージェント導入でコード行数は44%増もレビュー待ちは56%延び、鍵は「AIのコードレビュー能力」",
+      "summary": "米ハーバード大学の研究者らが、開発分析プラットフォーム「Jellyfish」を利用する655社・約72万人の作業履歴（2021年1月〜2026年8月、計4億4,500万件）を分析した論文「Artificial Intelligence in the Firm」を公表した。導入12カ月後、追加コード行数はAIアシスタントで30.4%増、AIエージェントではさらに44.0%増えた一方、コード提出から承認・統合までの日数は56.1%延び、レビュー待ち時間は59.9%増と、コードレビューがボトルネックになっている。モデル推定では、レビューもAIで高速化した場合、2031年までにソフトウェア生産量は341.4%増となる一方、エンジニア雇用は最大76.2%減というシナリオも示された。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
+      "source": "ハーバード大学研究／ITmedia",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T15:24:39+09:00"
+    },
+    {
+      "headline": "JPモルガン・チェース研究所、AIを使い続けた小規模事業者は18カ月後に売上が約7%高い——約12.4万社の取引データで分析",
+      "summary": "JPモルガン・チェース研究所は12月3日、Chaseの法人口座を持つ小規模事業者約12.4万社の匿名化された取引データを分析したレポート「Scaling up」を公表した。AIサービスへの支払いを継続した事業者は、試しただけの事業者と比べて最初の1年で平均約4.7万ドル（年間売上の約4%）売上が多く、18カ月後には売上が約7%高くなっていた。経費もほぼ同じペースで増えており、研究所はコスト削減ではなく事業の拡大が起きているパターンだと説明する。一方、創業8年以上の事業者では統計的に有意な売上増は見られなかった。",
+      "url": "https://www.jpmorganchase.com/institute/all-topics/business-growth-and-entrepreneurship/scaling-up-estimating-small-business-financials-after-ai-use",
+      "source": "JPMorganChase Institute",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "collected_at": "2026-12-11T19:24:40+09:00"
+    },
+    {
+      "headline": "HPE調査、エージェントAIは82%が導入・試行中の一方、本番ワークフローでの自律実行の許可は21%",
+      "summary": "HPEは12月9日、世界2,450人のITリーダーを対象とした第3回年次調査の結果を発表した。エージェントAIを試行・導入中とした組織は82%（前年のユースケース探索48%から上昇）だったが、本番ワークフローで自律的なアクションの実行を許可しているのは21%、完全自律の意思決定まで認めるのは10%にとどまった。測定可能な事業価値を報告したのは60%の一方、コストと価値の関係をend-to-endで把握できているのは20%のみだった。",
+      "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-research-highlights-agentic-ai-deployment-is-moving-faster-than-enterprise-readiness.html",
+      "source": "HPE",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "collected_at": "2026-12-12T03:21:41+09:00"
+    },
+    {
+      "headline": "Dataiku調査、AI意思決定者の91%が「業界特化AIが2027年末までに競争要件になる」と回答",
+      "summary": "Dataikuは12月7日、Harris Pollが9か国・3,151人のAI意思決定者を対象に実施した「Enterprise AI Success Report 2026」を発表した。91%が業界を理解するAI推論が2027年末までに競争要件になると答え、93%は次の主要プラットフォーム選定でモデルサイズより業界適合を重視するとした。一方で51%がAI予算の少なくとも4分の1を、本番に至らなかったプロジェクトで浪費したと答え、62%は2026年のAI投資の真のROIを開示すると信頼を損なうと回答した。測定可能な生産性向上を報告したのは57%だった。",
+      "url": "https://markets.financialcontent.com/kanerepublican/article/bizwire-2026-12-7-dataikus-enterprise-ai-success-report-2026-91-of-ai-decision-makers-say-industry-specific-ai-will-be-a-competitive-requirement-by-2027",
+      "source": "Dataiku",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "collected_at": "2026-12-12T03:21:41+09:00"
+    }
+  ]
 }
