@@ -1,0 +1,495 @@
+{
+  "date": "2026/12/12",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-11T08:00:00+09:00",
+    "to": "2026-12-12T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 28,
+  "items": [
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI、新しいフラッグシップモデル GPT-6.3 Astra を発表",
+      "summary": "ChatGPT と Codex で、Plus・Pro・Business・Edu・Enterprise に順次提供を始めた（Plus・Pro・Business の利用上限は GPT-6.2 Astra の 3 倍）。API（gpt-6.3-astra）は価格据え置きで、100 万トークンあたり入力 $8・出力 $40（272K 入力まで）。文脈長は 1,050,000 トークン、最大出力は 128K。最大 24 時間取り組む Persistent reasoning（ベータ）と、音声・動画の理解も加わった。",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "published_at": "2026-12-12T04:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "model"
+      ],
+      "related_urls": [
+        "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+        "https://developers.openai.com/api/docs/changelog",
+        "https://openai.com/news/rss.xml"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI API に動画理解ツール video_read、Persistent reasoning（ベータ）、医療向け構成、透かし制御を追加",
+      "summary": "Responses API に、見る部分をモデルが選ぶ動画理解ツール video_read と、GPT-6.3 Astra が 1 ターン最大 24 時間取り組む Persistent reasoning（ベータ）が加わった。対象顧客向けの医療用モデル構成（Web 検索は医療情報源の専用インデックス）も加わった。テキスト透かしの利用権がある組織は、Admin API キーで透かしを入れるモデルを設定できる。",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "source": "OpenAI",
+      "published_at": "2026-12-11T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "date-only",
+        "borderline",
+        "api"
+      ],
+      "related_urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI、Mozilla が GPT-6 Cyber で Firefox のバグ 146 件を見つけた事例を公開",
+      "summary": "約 3 週間のテストで、GPT-6 Cyber が Firefox のバグ 146 件の発見を助けた。見つかった問題と修正は、Mozilla のエンジニアがリリース前にレビューしている。",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "published_at": "2026-12-11T09:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "customer-story",
+        "security"
+      ],
+      "related_urls": [
+        "https://openai.com/news/rss.xml"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "Codex",
+      "headline": "Codex CLI 0.177.0〜0.177.2・0.176.1 を公開。Cloud での /plugins 検索などを追加",
+      "summary": "0.177.0 では、Cloud で /plugins を使って ChatGPT プラグインを検索・メンションできるようになった。会話の切り替え時の表示状態の保持、Vim モードの回数指定、マネージドゲートウェイ経由の OpenTelemetry 出力も加わった。0.176.1・0.177.1・0.177.2 には変更点の説明がない。",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+      "source": "OpenAI（GitHub）",
+      "published_at": "2026-12-11T09:33:58+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "release"
+      ],
+      "related_urls": [
+        "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
+        "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+        "https://github.com/openai/codex/releases/tag/rust-v0.177.2"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "Claude Code",
+      "headline": "Claude Code v2.1.346 を公開。Sandbox 内でのリポジトリ作成の許可や、MCP の秘密値の伏せ字表示など",
+      "summary": "macOS で、Sandbox 内でのリポジトリの clone・作成を許可する sandbox.allowNewRepositories が加わった。claude mcp get は秘密のヘッダーと環境変数を [REDACTED] で表示する。Linux の Sandbox はシステムの bwrap・socat を優先して使う（破壊的変更）。自動モードは PreToolUse・PermissionRequest フックのスクリプトの編集も確認するようになった。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "source": "Anthropic（GitHub）",
+      "published_at": "2026-12-12T04:54:56+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "release",
+        "sandbox",
+        "mcp"
+      ],
+      "related_urls": [
+        "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude Cowork の Dispatch を提供終了",
+      "summary": "Dispatch は全ユーザーで提供を終え、メッセージの送信や予約タスクの実行はできなくなった。Claude Desktop の設定から、メモリ・チャット・タスク一覧を少なくとも 30 日間は書き出せる。代わりに、クラウドの Cowork と Projects（ベータ）を案内している。",
+      "url": "https://claude.com/changelog/dispatch-is-now-retired",
+      "source": "Anthropic",
+      "published_at": "2026-12-11T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "deprecated",
+      "tags": [
+        "date-only",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://claude.com/changelog"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude のステータスページ、稼働率をリクエスト成功率から算出する方式に変更",
+      "summary": "稼働率は、5 分ごとのリクエスト成功率から算出するようになった。表示は Claude API のモデルクラスごと、claude.ai、Claude Code に分ける。HTTP 529 などのサーバーエラーは稼働率を下げ、429 を含む 4xx は数えない。SLA は変わらない。",
+      "url": "https://claude.com/changelog/status-page-uptime-from-requests",
+      "source": "Anthropic",
+      "published_at": "2026-12-11T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "borderline"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Compliance API で、新しいプロジェクト機能のプロジェクトとファイルを削除可能に",
+      "summary": "新しいプロジェクト機能のプロジェクトとファイルを、Compliance API で削除できるようになった。プロジェクトを削除すると、そのリモートセッションも削除される。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "source": "Anthropic",
+      "published_at": "2026-12-11T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "borderline",
+        "enterprise"
+      ],
+      "related_urls": [
+        "https://platform.claude.com/docs/en/manage-claude/compliance-content-data#delete-a-project-or-file-in-the-new-projects-experience"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot コネクタがオンプレミスのシステムに対応し、クラウドへ移さずに社内の知識を使えるように",
+      "summary": "ファイル共有、Confluence・Jira の Data Center 版、SharePoint Server、SQL Server・Oracle、GitHub Enterprise Server などを、社内に置く Graph コネクタ エージェント経由で Microsoft Graph に取り込む。通信は外向きの HTTPS だけで、元のシステムの権限がそのまま反映される。記事には提供状態とライセンス条件の記載がない。",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/no-system-left-behind-bring-your-on-premises-knowledge-into/ba-p/4579444",
+      "source": "Microsoft Tech Community（Microsoft Copilot Blog）",
+      "published_at": "2026-12-12T01:28:04+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "connectors"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot コネクタ 11 月の更新：書き込み操作が一般提供、Salesforce 連携の Copilotforce がパブリックプレビュー",
+      "summary": "コネクタの書き込み操作（実行ごとにユーザーが承認）が、Copilot Chat と Cowork で一般提供になった。新しいコネクタ 22 件（法務 17・ソフトウェア 5）も一般提供。Salesforce 連携の Copilotforce は 38 以上の営業スキルを備えてパブリックプレビューになり、カタログは 400 件を超えた。",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/ba-p/4580344",
+      "source": "Microsoft Tech Community（Microsoft Copilot Blog）",
+      "published_at": "2026-12-12T07:05:10+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "borderline",
+        "connectors"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/microsoft-365/roadmap?id=583107"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Microsoft Copilot Code（説明文からアプリ・スクリプトを作る機能）の段階的な展開を開始",
+      "summary": "Microsoft 365 Copilot のライセンスを持ち、支出ポリシーで有効になっているユーザーが対象。標準リリースは 2026 年 12 月中旬から、遅延リリースは 2027 年 1 月中旬から展開する。実行場所、Sandbox、Work IQ によるデータ参照、プラグインのポリシーは、Copilot の管理設定に移る（ロードマップ ID 571887）。",
+      "url": "https://learn.microsoft.com/copilot/code/",
+      "source": "Microsoft（メッセージセンター MC1587361 / Microsoft Learn）",
+      "published_at": "2026-12-11T08:18:25+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "borderline",
+        "secondary",
+        "admin"
+      ],
+      "related_urls": [
+        "https://mc.merill.net/message/MC1587361"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Teams 会議の Copilot・AI 制御の新ポリシー、提供時期を 2027 年 2 月へ延期",
+      "summary": "Copilot 会議ポリシーを MeetingAI と TranscriptionWithMeetingAI の 2 つに分ける変更で、今の設定は自動で引き継がれる。新しい日程は、パブリックプレビューが 2027 年 1 月下旬〜2 月上旬、一般提供が 2 月中旬〜2 月末（従来はどちらも 1 月）。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577399",
+      "source": "Microsoft 365 ロードマップ / メッセージセンター MC1532253",
+      "published_at": "2026-12-12T07:26:28+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "admin",
+        "teams"
+      ],
+      "related_urls": [
+        "https://mc.merill.net/message/MC1532253"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Viva の Copilot Analytics『エージェント ダッシュボード』は一般提供を中止、2027 年 1 月 15 日で提供終了",
+      "summary": "エージェント ダッシュボード（Copilot ライセンスが 50 以上のテナントが対象）とエクスポート機能は一般提供されず、2027 年 1 月 15 日にプレビューごと終わる。それまでにデータのダウンロードを求めている。今後のレポートは、Agent 365 のダッシュボードと Business Analytics アプリに移る。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=506749",
+      "source": "Microsoft 365 ロードマップ / メッセージセンター MC1166852",
+      "published_at": "2026-12-12T06:35:26+09:00",
+      "unconfirmed": false,
+      "status": "deprecated",
+      "tags": [
+        "admin",
+        "analytics"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/microsoft-365/roadmap?id=560538",
+        "https://mc.merill.net/message/MC1166852"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot in SharePoint に、個人スキル、組織承認済みプラグイン、AI 入力ウィジェットが追加（ロードマップで Launched）",
+      "summary": "OneDrive に保存してサイトをまたいで使える個人スキル（567668）と、管理者が承認したプラグインによる拡張（567669）が Launched になった（プレビューと一般提供を併記）。チャットの横にコンテンツのプレビューを出す AI 入力ウィジェット（574106）は、一般提供として Launched。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=567668",
+      "source": "Microsoft 365 ロードマップ",
+      "published_at": "2026-12-11T09:12:21+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "sharepoint"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/microsoft-365/roadmap?id=567669",
+        "https://www.microsoft.com/microsoft-365/roadmap?id=574106"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot アプリで、チャットの依頼から適したモードへ文脈ごと引き継ぐ機能が一般提供",
+      "summary": "Chat に入力したプロンプトに合わせて、より適したモードを Copilot が提案し、会話の文脈を保ったまま切り替えられる。ロードマップでは一般提供の Launched（Worldwide、Web）。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577841",
+      "source": "Microsoft 365 ロードマップ",
+      "published_at": "2026-12-11T09:05:10+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Purview DLP で、Copilot・Cowork 向けのポリシーを管理単位（Admin Units）ごとに任せられるように",
+      "summary": "委任された管理者が、自分の担当範囲の中で Copilot と Cowork の DLP ポリシーを管理できる。ロードマップでは Launched（プレビューと一般提供を併記、Worldwide）。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=575287",
+      "source": "Microsoft 365 ロードマップ",
+      "published_at": "2026-12-11T09:05:32+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "security",
+        "purview"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "Microsoft Foundry",
+      "headline": "Azure Document Intelligence と Content Understanding を Foundry 上で 1 つの製品に統合、CLI もプレビューで登場",
+      "summary": "2 つのサービスが Foundry の Build > Services に 1 つの製品としてまとまり、80 以上の既製アナライザーを持つカタログになった。既存の API・SDK・課金は変わらない。Content Understanding CLI はプレビュー。データゾーン・グローバルでの処理と、対象ワークフローの GPT-6・GPT-6.1 対応は一般提供で、統合した既製アナライザーは 2027 年第 1 四半期に一般提供の見込み。",
+      "url": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
+      "source": "Microsoft Foundry Blog",
+      "published_at": "2026-12-12T02:05:24+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Gemini API、Gemini 4 のプロンプトキャッシュの料金と仕様を 2027 年 1 月 12 日に変更すると予告",
+      "summary": "2027 年 1 月 12 日から、Gemini 4 の全モデルで、キャッシュの書き込みに基本入力単価の 1.25 倍がかかる。代わりに TTL の既定の最小値が 5 分になり、キャッシュの読み出しは 95% 引き（0.05 倍）になる。オプトアウトの方法はドキュメントに載っている。",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "source": "Google（Gemini API changelog）",
+      "published_at": "2026-12-11T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "date-only",
+        "borderline",
+        "pricing"
+      ],
+      "related_urls": [
+        "https://ai.google.dev/gemini-api/docs/changelog"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Gemini Enterprise Agent Platform の Provisioned Throughput が、コンテキストキャッシュと Gemini Embeddings に対応（GA）",
+      "summary": "Provisioned Throughput（PT）で、対応モデルのコンテキストキャッシュが GA になった。キャッシュ済みと未キャッシュのトークンは、同じ PT 枠を消費する。gemini-embedding-2（us・eu のマルチリージョン）と gemini-embedding-001（5 リージョン）の PT も GA。1 リクエストあたり最低 256 トークン分が課金され、global エンドポイントとバッチ処理は対象外。",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+      "source": "Google Cloud（Gemini Enterprise Agent Platform リリースノート）",
+      "published_at": "2026-12-11T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://docs.cloud.google.com/feeds/gemini-enterprise-agent-platform-release-notes.xml"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Gemini Enterprise Agent Platform の Semantic governance policies が GA に。ポリシーエンジンの利用は課金開始",
+      "summary": "AI エージェントとツール呼び出しを自然言語の制約で守るポリシー機能が、一般提供（GA）になった。このリリースから、ポリシーエンジンを稼働させた分が課金される。",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+      "source": "Google Cloud（Gemini Enterprise Agent Platform リリースノート）",
+      "published_at": "2026-12-11T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "国産モデル",
+      "headline": "Sakana AI と日立が戦略的アライアンスを締結。Sakana Sawara の小規模版は 2027 年春に公開予定",
+      "summary": "日立の OT（制御技術）の知見と、Sakana AI のセキュリティ向け LLM 基盤『Sakana Fugu Cyber』を組み合わせ、脆弱性の発見・修正を強化する。ソブリン AI では国内で開発・保守するモデルを使い、Sakana が事前学習中の『Sakana Sawara』は、小規模版を 2027 年春に公開する予定。提供形態と金額は公表されていない。",
+      "url": "https://sakana.ai/hitachi-sakanaai/",
+      "source": "Sakana AI",
+      "published_at": "2026-12-11T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "date-only",
+        "borderline",
+        "提携"
+      ],
+      "related_urls": [
+        "https://sakana.ai/blog/"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "IHI インフラスクエア、キャディの AI データ基盤『CADDi』で橋梁架設計画の熟練者の知見を引き継ぐ仕組みづくりを開始",
+      "summary": "審査会の指摘と判断の経緯を AI が構造化し、若手・中堅は審査の前に、自社の過去案件と指摘を参照して計画を点検できる。橋梁案件は 1 件 3〜5 年かかり、検討開始から導入までは約 3 カ月。今後は維持補修・耐震補強・海外の長大橋にも広げる。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000210.000039886.html",
+      "source": "キャディ株式会社",
+      "published_at": "2026-12-11T10:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "橋梁",
+        "土木",
+        "導入事例"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "EpicAI の図面検図 AI エージェント『匠の検図』、検証企業が製造業・建設業の大手を中心に 20 社を超える",
+      "summary": "図面・仕様書・設計基準・計算書を読み、図面同士の食い違い、指示漏れ、社内ルールとの不整合を洗い出す。熟練者のフィードバックからチェック観点を学ぶ。製造業向けと建設・プラント向けを分けて提供し、検証企業の社名は公表していない。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000020.000136350.html",
+      "source": "株式会社EpicAI",
+      "published_at": "2026-12-11T10:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "図面",
+        "検図",
+        "AIエージェント"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "World Labs、Atlas に画像を生成して 3D 化する『Darkroom』と、スプラット内で撮影する『Splat Lens』を追加（報道ベース）",
+      "summary": "Darkroom は空間の画像を生成・反復してから 3D 化する機能、Splat Lens は Gaussian splat の中で仮想カメラを動かして静止画・動画を撮る機能。ドキュメント・価格は未公開と報じられている。一次情報の X 投稿を開けなかったため、報道だけで確認した。",
+      "url": "https://x.com/theworldlabs/status/2131440807098110165",
+      "source": "World Labs（Radiance Fields 報道）",
+      "published_at": "2026-12-11T00:00:00+09:00",
+      "unconfirmed": true,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "borderline",
+        "secondary",
+        "primary-not-accessible"
+      ],
+      "related_urls": [
+        "https://radiancefields.com/world-labs-adds-darkroom-and-splat-lens-to-atlas"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "Solipsist Studios、4D Gaussian Splat のクリップを Blender 5.3 で再生するアドオン『Cumuli』を発売",
+      "summary": ".sogst・.asog 形式の 4DGS クリップを、Blender 5.3 のネイティブなスプラット点群として読み込み、Scene Time に同期して再生する（EEVEE / Cycles 対応）。価格は 1 席 24 ドル（12 カ月のアップデート込み）で、MIT ライセンスのソースが付く。",
+      "url": "https://superhivemarket.com/products/cumuli-4dgs-importer",
+      "source": "Solipsist Studios",
+      "published_at": "2026-12-11T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "borderline",
+        "4DGS"
+      ],
+      "related_urls": [
+        "https://radiancefields.com/cumuli-plays-4d-gaussian-splat-clips-in-blender-5-3"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "ココナラ、法務 AI エージェント『Nomaris』の Laplas を子会社化し、法人向け AI エージェント事業に参入",
+      "summary": "12/11 の取締役会で決議し、同じ日に株式譲渡契約を結んだ。Nomaris は法務相談から、契約書の作成・レビュー、電子署名、期限管理までを担い、導入は約 70 社。判例約 1.6 万件・条文約 1.3 万条を構造化している。今後は人事・労務、会計、営業にも広げる。取得価額は記載がない。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000132.000045956.html",
+      "source": "株式会社ココナラ",
+      "published_at": "2026-12-11T15:40:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "法務",
+        "M&A",
+        "AIエージェント"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Cresta、カスタマーサポート向けに、AI エージェントで顧客の声の把握から改善までを支援する 3 製品を日本で発表",
+      "summary": "アンケート・インタビューを AI エージェントで置き換える Voice of the Customer、全会話を分析して自動化・コーチングの機会を順位付けする CX Blueprint、自然言語で操作する Conductor for Everything の 3 製品。米国では 12/8（現地）に発表済みで、提供状態の記載はない。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000008.000191836.html",
+      "source": "Cresta AI合同会社",
+      "published_at": "2026-12-11T15:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "カスタマーサポート",
+        "CX"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    },
+    {
+      "topic": "その他",
+      "headline": "米ホワイトハウス、超知能（SI）時代のサイバーセキュリティ強化を指示する NSPM-19 を公表",
+      "summary": "連邦の文民機関に、SI モデルと SI 対応ツールをサイバー防御に使うよう求める大統領覚書。インターネットに面した IT・OT 資産の台帳を 30 日以内に、リスク評価を 90 日以内に終えるよう指示した。日付は米国東部時間の 12/11。",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "source": "The White House",
+      "published_at": "2026-12-11T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "policy",
+      "tags": [
+        "date-only",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://www.whitehouse.gov/presidential-actions/"
+      ],
+      "collected_at": "2026-12-12T21:27:49+09:00"
+    }
+  ]
+}
