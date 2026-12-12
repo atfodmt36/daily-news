@@ -1,0 +1,370 @@
+{
+  "date": "2026/12/13",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-12T08:00:00+09:00",
+    "to": "2026-12-13T08:00:00+09:00"
+  },
+  "itemCount": 48,
+  "top5": [
+    {
+      "headline": "Thinking Machines、Inkling 2 Miniの基盤モデル「Inkling 2 Mini Base」をオープン公開",
+      "summary": "Thinking Machines Labは12月11日、11月20日公開の小型モデルInkling 2 Miniの事前学習済みチェックポイント「Inkling 2 Mini Base」をApache 2.0でHugging FaceとTinkerに公開した。総26.4B・ループ込みアクティブ5.4BパラメータのループドMoEで、チェックポイントは約20GB、512Kトークンの学習窓を持つ。安全性の事後学習やガードレールは含まれておらず、研究・ファインチューニング用の出発点であり、エンドユーザーへ直接提供すべきでないと同社は明記している。",
+      "url": "https://gpujournal.ai/story/thinking-machines-inkling-2-mini-base-dec-11",
+      "source": "Thinking Machines Lab / GPUJournal",
+      "unconfirmed": false,
+      "whyItMatters": "Thinking Machinesの小型基盤モデルがオープン公開され、軽量モデルの選択肢が広がった。"
+    },
+    {
+      "headline": "OpenAIのGPT-6.3 AstraがGitHub Copilotで一般提供に",
+      "summary": "エージェント型コーディングや長時間のタスク向けのモデル。対象はCopilot Pro+/Max/Business/Enterpriseで、VS Code、Visual Studio、JetBrains、Copilot CLI、coding agent、github.comなどで順次使えるようになる。料金は従量課金で、プロバイダーの定価で請求される。Business/Enterpriseでは管理者がモデルポリシーで利用を制御する。",
+      "url": "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+      "source": "GitHub Changelog",
+      "unconfirmed": false,
+      "whyItMatters": "最新フラッグシップGPT-6.3 AstraがGitHub Copilotで一般提供となり、開発現場で広く使えるようになった。"
+    },
+    {
+      "headline": "米ホワイトハウス、NSPM-19を発出——連邦機関にAI活用のサイバー防御強化を指示",
+      "summary": "米ホワイトハウスは12月11日、国家安全保障大統領覚書NSPM-19「Strengthening American Cybersecurity in the Era of Super Intelligence」を発出した。連邦文民機関に対し、30日以内にインターネット接続システムの棚卸し、90日以内に各システムのリスク評価と脆弱性修正を行うよう求め、その作業にAIモデルやAI対応ツールを活用するよう指示。旧式システムは12か月以内の撤去・更新ロードマップも求めた。",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "source": "The White House",
+      "unconfirmed": false,
+      "whyItMatters": "米連邦機関にAI活用のサイバー防御強化を指示する大統領覚書で、政府のAIセキュリティ政策が具体化した。"
+    },
+    {
+      "headline": "Geneva Association調査、保険会社の6割がエージェント型AIを本番運用・拡大中——導入企業の80%超が生産性向上を報告",
+      "summary": "保険業界のシンクタンクGeneva Associationは12月10日、世界53社の保険・再保険会社を対象にしたエージェント型AI導入調査レポート「Navigating Agentic AI Adoption in Insurance」を公表した。6割の企業がすでに本番運用または利用拡大の段階にあり、導入企業の3分の2が明確なプラスのリターンを報告。生産性向上を挙げた企業は80%超、コスト削減は約半数、増収は約4分の1だった。一方、拡大の障壁は業務再設計（60%）、レガシーIT（48%）、データ基盤（44%）で、導入企業の71%は人間の承認チェックポイントを残す半自律型までにとどめている。",
+      "url": "https://www.genevaassociation.org/publication/digital-ai-transformation/navigating-agentic-ai-adoption-insurance",
+      "source": "Geneva Association",
+      "unconfirmed": false,
+      "whyItMatters": "保険会社の6割がエージェント型AIを本番運用・拡大中と示す調査で、業界の導入水準と生産性効果が数値で明らかになった。"
+    },
+    {
+      "headline": "エージェントスキルの効果を検証する論文が公開——Claude Codeでスキル有無によりHaiku 4.5の解決率が30.6%から88.9%に",
+      "summary": "マッコーリー大学のPashaらによる論文「What Makes an Agent Skill Effective?」（arXiv:2612.12725、12月8日公開）は、Claude Codeにおけるエージェントスキルの構成要素を1,728回の実行でアブレーション検証した。SWE-bench Liteの実課題では、タスク固有スキルによりClaude Haiku 4.5の解決率が30.6%から88.9%に、Sonnet 5が80.6%から100%に向上し、主因はスキルが修正すべきファイルを指し示すことだった。一方、課題文が対象パッケージを明示している自作リポジトリでは効果は測定できず、単一セクションの除去による変化は最大6.9ポイントにとどまった。",
+      "url": "https://arxiv.org/abs/2612.12725",
+      "source": "arXiv",
+      "unconfirmed": false,
+      "whyItMatters": "Claude Codeでスキル有無により解決率が30.6%から88.9%に跳ね上がる検証で、エージェントスキルの効果が定量化された。"
+    }
+  ],
+  "sections": {
+    "エージェント": [
+      {
+        "headline": "SharePoint「Site Builder」、Copilotと対話してサイトを作る機能のGA展開を開始",
+        "summary": "作りたい内容を説明すると、Copilotがサイトプランを提案し、ユーザーが確認・承認するとSharePointサイトが自動で作られる。MC1588807によると、全世界でのGA展開は2026年12月中旬に始まり、12月下旬に完了する予定。対象はMicrosoft 365 Copilotライセンスとサイト作成権限を持つユーザーで、既定で有効になる。",
+        "url": "https://www.microsoft.com/microsoft-365/roadmap?id=576708",
+        "source": "Microsoft 365 Message Center (MC1588807) / Microsoft 365 Roadmap",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Purview DLP、Copilot Coworkのプロンプト内ファイルとWeb検索を保護対象に（ロードマップに追加）",
+        "summary": "Coworkのプロンプトにアップロード・参照・添付したファイルを、機密情報の種類でスキャンする。該当したファイルはモデルへの送信と外部Web検索から外される。既存のCopilot向けDLPポリシーがそのまま使われる。パブリックプレビューは2027年1月、GAは2027年2月の予定で、対象はWorldwide（Standard Multi-Tenant）。",
+        "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580459",
+        "source": "Microsoft 365 Roadmap",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Work IQ MCPからMicrosoft 365のプロファイル全体を参照可能に（ロードマップに追加）",
+        "summary": "/people/me、/people/byEmail、/people/byObjectIdのパスが追加され、Work IQ MCPがユーザーのMicrosoft 365プロファイル全体を読めるようになる。ステータスは開発中で、提供時期は2026年12月（Worldwide）。",
+        "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579901",
+        "source": "Microsoft 365 Roadmap",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Teams会議のCopilot/AI制御を新ポリシーへ移す計画、展開が2027年1〜2月に延期",
+        "summary": "Teamsの「Copilot」会議ポリシーは、MeetingAIとTranscriptionWithMeetingAIの2つに置き換わる。既存の設定は自動で引き継がれる。12/11の更新で、パブリックプレビューの開始は2027年1月下旬に、GAは2月中旬〜2月末に延期された（Worldwide）。",
+        "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577399",
+        "source": "Microsoft 365 Roadmap / Message Center (MC1532253)",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Viva Copilot Analyticsの「Agent Dashboard」、GAせずエクスポート機能とともに提供終了へ",
+        "summary": "ロードマップの506749と560538（エクスポート機能）は、12/11付で「Cancelled」になった。Message Centerの告知によると、プレビューとデータのエクスポートは2027年1月15日で終わり、エージェントのレポートはAgent 365 Dashboardへ移る。",
+        "url": "https://www.microsoft.com/microsoft-365/roadmap?id=506749",
+        "source": "Microsoft 365 Roadmap / Message Center (MC1166852, MC1288531)",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Teams Workflows、文章で説明するだけでワークフローを生成可能に（ロードマップに追加）",
+        "summary": "自動化したい内容を文章で説明すると、AIがワークフローの手順を作り、ユーザーが確認・調整できる。提供予定は2027年2月で、対象はWorldwideのDesktop/Mac版。ロードマップにCopilotの名称は書かれていない。",
+        "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583104",
+        "source": "Microsoft 365 Roadmap",
+        "unconfirmed": false
+      },
+      {
+        "headline": "TeamsのCopilotによるチャット未読要約の自動生成、GA予定が2027年5月に（ロードマップ更新）",
+        "summary": "チャットの新着メッセージをCopilotが自動で要約する機能のロードマップ項目が12/11付で更新され、提供予定が2027年5月（Worldwide、全プラットフォーム）と表示された。更新前の予定日は確認できなかった。",
+        "url": "https://www.microsoft.com/microsoft-365/roadmap?id=501201",
+        "source": "Microsoft 365 Roadmap",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Codex CLI 0.177.3を公開、GPT-6.3 Astraがバンドルカタログの既定モデルに",
+        "summary": "Codex CLI 0.177.3で、GPT-6.3 Astraがバンドルカタログの既定モデルになり、Amazon BedrockとGoogle Vertex AIでも使えるようになった。あわせて、Bedrock/Vertex AIでは非対応のPersistent reasoningを、Vertex AIではFast modeを表示しないよう修正された。",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+        "source": "OpenAI (GitHub openai/codex)",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Codex CLI 0.177.4を安定版として公開",
+        "summary": "Codex CLI 0.177.4が安定版（Latest）として公開された。リリースノートに個別の変更点はなく、0.177.3との差分へのリンクだけが載っている。",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+        "source": "OpenAI (GitHub openai/codex)",
+        "unconfirmed": false
+      },
+      {
+        "headline": "GitHub Copilotに構造化された判断用の「Decision models」がパブリックプレビューで登場",
+        "summary": "はい/いいえ・多肢選択・スコアリングの質問にまとめて答え、各回答の確率も返すモデル（gpt-6-luna-decisions、microsoft-decision-1-1）。すべてのCopilotプランで使えるが、利用できるのはCopilot SDKのdecisions.askと`copilot -p --decision`だけで、1リクエストあたり最大32問。",
+        "url": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+        "source": "GitHub Changelog",
+        "unconfirmed": false
+      },
+      {
+        "headline": "GitHub Copilotの利用状況レポートを修正、コードレビューをクラウドエージェントの集計から除外",
+        "summary": "2026年12月10日以降のレポートでは、Copilot code reviewがクラウドエージェントの利用に数えられなくなった。そのため、クラウドエージェントの利用者数やセッション数が減って見える場合がある。過去分は再計算されず、リクエスト数・トークン数・ai_credits_usedと課金には影響しない。",
+        "url": "https://github.blog/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+        "source": "GitHub Changelog",
+        "unconfirmed": false
+      }
+    ],
+    "モデル": [
+      {
+        "headline": "GPT-6.3 Astra、利用急増で一時減速し全ユーザーの利用枠をリセット【続報】",
+        "summary": "OpenAIのGPT-6.3 Astraは、これまでにない速さで普及が進みトラフィックが伸び続けたため、defaultとfastの両方で一時的に速度が低下した。OpenAIのTibo氏によれば計算資源を割り当て直して速度は目標水準に戻り、全ユーザーの利用枠リセットも実施された。一方で30並列で2時間回すと枠の40%以上を消費したとの報告もある。",
+        "url": "https://x.com/thsottiaux/status/2131814510151516209",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Meta FAIR、脳活動の基盤モデルUniversal Brain Modelを公開",
+        "summary": "MetaのFAIR Brain & AIチームが、脳活動の基盤モデルUniversal Brain Modelを公開した。EEG、MEG、頭蓋内記録、fMRI、fNIRSの10万時間超の記録で学習し、NeuralBenchの全デバイスで1位とされる。モデルはまだ130Mパラメータと小規模だが、モダリティを統一した点が大きく、脳モデリングのGPT的瞬間との評価も出ている。",
+        "url": "https://x.com/JeanRemiKing/status/2130621090518974743",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "トルコTÜBİTAK、トルコ語特化のオープンウェイトLLM群「BİLGE」を公開",
+        "summary": "トルコ科学技術研究会議（TÜBİTAK）のBİLGEMは12月11日、トルコ語特化の大規模言語モデル群「BİLGE」をオープンウェイトで公開した。約1兆語のトルコ語データでゼロから学習した1Bと9Bのベースモデル、GoogleのGemmaを基にした27Bモデル2種（指示追従と英⇔トルコ語翻訳）、埋め込みモデル1種の計5モデルで、bilge.gov.trからダウンロードして自組織のシステム内で動かせる。トルコ語の処理は単語あたり平均1.4トークンで、Llama 3の3トークンより効率的とされる。より高性能なモデルを2027年6月13日に公開する目標も示した。",
+        "url": "https://www.hurriyetdailynews.com/amp/turkiye-releases-bilge-models-for-turkish-language-ai-230443",
+        "source": "Hürriyet Daily News",
+        "unconfirmed": false
+      },
+      {
+        "headline": "ACE Music、音楽生成モデル「ACE Music v1 Flash」をオープンソース公開——VRAM 8GBでローカル動作",
+        "summary": "ACE Musicは、Artificial Analysisのソングライティング・リーダーボードで首位を取った音楽生成モデルのFlash版「ACE Music v1 Flash」をオープンソース公開した。Hugging Faceで重みが公開され、VRAM 8GB級の環境でローカル実行できる。報道によれば最初の音が出るまで4.4秒、1曲の生成は24秒程度で、量子化版（W4A8＋INT8、単一ファイル5.24GB）もComfyUI向けに用意されている。",
+        "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+        "source": "ACE Music / Hugging Face",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Cloudflare、意思決定モデル「Clef 2」をWorkers AIで公開——画像入力は最大32枚に拡大、重みはApache 2.0で公開",
+        "summary": "Cloudflareは12月11日、文章を生成せず判断結果を確率で返す意思決定モデルの第2世代「Clef 2」をWorkers AIで公開した。Qwen4ベースのMoE構成で、MMLU-Proは初代の66.0から91.0、GPQA Diamondは48.5から71.9へ向上。画像入力は1リクエスト最大4枚から32枚へ拡大し、長い入力では最大2.7倍高速化した。価格は初代と同じ入力100万トークンあたり$0.24（出力は無料）で、重みはHugging FaceでApache 2.0公開された。",
+        "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+        "source": "Cloudflare",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Sciforium、意思決定モデル「Solon 1.0」を公開——Artificial AnalysisのDecision Indexで74、Paretoフロンティアに位置",
+        "summary": "Artificial Analysisは12月12日、Sciforiumの意思決定モデル「Solon 1.0」（31B、Gemma 4 31Bベース、オープンウェイト）の評価結果を公表した。Decision Index v2.1で74を記録し、コスト対性能のParetoフロンティア上に位置する。価格は入力100万トークンあたり$0.021、コンテキストは256Kトークン。モデルカードはHugging Faceで公開されている。",
+        "url": "https://huggingface.co/sciforium/Solon-1.0",
+        "source": "Sciforium / Artificial Analysis",
+        "unconfirmed": false
+      },
+      {
+        "headline": "SenseTime、デジタルヒューマン生成モデル「SenseNova-Realita V1.0」の推論コードを公開——RTX 5090単体動作にも対応",
+        "summary": "SenseTimeのSenseNovaは、映像と音声を同時生成するリアルタイム・ストリーミング型デジタルヒューマンモデル「SenseNova-Realita V1.0」の推論コードを12月10日にGitHub（OpenSenseNova）で公開した（重みはHugging Faceで12月2日公開、Apache 2.0）。生成中に次の動きを指示できる対話型生成が特徴で、12月11日にはLightX2VのFP8プリセットによりRTX 5090（32GB）単体でRefA2V／RefA2VAを実行できる設定も追加された。",
+        "url": "https://github.com/OpenSenseNova/SenseNova-Realita",
+        "source": "SenseTime（OpenSenseNova）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "推論効率化モデル「Swift Qwen4-35B-A3B」がHugging Faceで公開——思考トークンを中央値54.2%削減しつつTerminal-Benchで約7ポイント向上",
+        "summary": "UkisAIは、Qwen4-35B-A3Bを推論効率化した派生モデル「Swift Qwen4-35B-A3B」をHugging Faceで公開した。モデルカードによれば、Terminal-Bench 2.1では思考トークンを中央値で54.2%（平均48.2%）削減しながらスコアはベースの70.11%から約77.12%へ向上し、LiveCodeBenchでも65.03%から72.16%へ+7.1ポイント改善した。過剰な思考につながる高エントロピートークンを罰する学習手法を用い、量子化版（MLX 4bit等）も用意されている。数値はモデルカード記載の自己評価。",
+        "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-MLX-4bit",
+        "source": "Hugging Face（UkisAI）",
+        "unconfirmed": false
+      }
+    ],
+    "論文・ベンチマーク": [
+      {
+        "headline": "GPT-6.3 Astraに辛口評価、既存テスト破壊や指示無視の報告【続報】",
+        "summary": "GPT-6.3 Astraについて、2D粒子シミュレーションの改修で氷のひび割れ以外の既存テストをすべて壊し、指示も守らなかったと開発者kache氏が報告した。ほぼ同じプロンプトではGemini 4 Neonの方が良い結果で、前日のコミットに戻す羽目になったとの声もある。話題の3Dゲームデモはベンチマーク最適化にすぎず見栄え重視だとの批判も出ている。",
+        "url": "https://x.com/yacineMTB/status/2131558148099936455",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Ant Group、生物医学ソフト修正を測る新ベンチマーク「MedSWE-Bench」を発表——最高でも正答率49.4%",
+        "summary": "Ant GroupのAnt Healthcare研究チームは、AIコーディングエージェントに生物医学ソフトウェアの修正を解かせるベンチマーク「MedSWE-Bench」をarXivで発表した（arXiv:2612.01540）。33のオープンソースリポジトリから作った81タスクで、数式をプロンプトから隠し、隠しテストで科学的な誤りを検出する設計。評価した6つの推論モデルのうち最高はGPT-6.2 Solの49.4%（pass@1）でClaude Fable 5が45.7%、全モデルが失敗したタスクが33.3%あり、失敗の86.1%は科学的要件の読み違いや実装ミスが原因だった。",
+        "url": "https://arxiv.org/abs/2612.01540v1",
+        "source": "arXiv (Ant Healthcare, Ant Group)",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Cohere、コーディングエージェントの品質ルーブリック報酬を検証——pass@1を維持し残存アーティファクトを29.5%から5.4%に削減",
+        "summary": "Cohereの研究者らは12月10日、論文「What Makes a Good Rubric Reward?」をarXiv（2612.16829）で公開した。強化学習で単体テストの正しさだけでなく品質基準（ルーブリック）を報酬に加える手法を体系的に比較し、pass@1を維持したままSWE-bench Verifiedでデバッグ用ファイル等の残存アーティファクトを29.5%から5.4%へ削減し、パッチサイズも正解パッチ並みに抑えられた。軌跡への報酬では汎用ルーブリックで十分な効果が得られた。",
+        "url": "https://cohere.com/research/papers/what-makes-a-good-rubric-reward-reinforcement-learning-for-coding-agents-beyond-correctness-2026-12-10",
+        "source": "Cohere",
+        "unconfirmed": false
+      },
+      {
+        "headline": "ETHチューリッヒの研究、難読化されたプロンプトインジェクション「Dolos」を提示——防御側がペイロードを復元できたのは6%のみ",
+        "summary": "ETHチューリッヒの研究者らが12月7日にarXivで公開した論文「Obfuscation as the Next Stage of Prompt Injections」は、悪意ある指示を難読化して画像に埋め込むプロンプトインジェクション「Dolos」を構築した。攻撃者が決めたトリガーフレーズが現れるまで画像は無害に見え、発動するとデータ流出などの悪意ある動作をエージェントに実行させる。従来攻撃と同程度に有効でありながら解析が大幅に難しく、防御側が画像を保持し悪意があると知ったうえで対象モデルに問い合わせても、ペイロードを復元できたのは6%のケースにとどまった（従来攻撃では77〜81%）。著者らは、防御にはモデルの解釈可能性や内省の手法の強化が必要になるとしている。",
+        "url": "https://arxiv.org/abs/2612.11588",
+        "source": "arXiv（ETHチューリッヒ）",
+        "unconfirmed": false
+      }
+    ],
+    "建設×AI": [
+      {
+        "headline": "OpsiClearのiPhoneアプリ「splatting」1.0.10、QRカードから3DGS・4DGSをARで再生",
+        "summary": "OpsiClear LLCの無料iPhoneビューアー「splatting」は、印刷したQRカードを読み取って、静止した3DGSシーンや動く4DGSキャプチャをARで再生する。1.0.10では、静止キャプチャを指でドラッグして回転させる機能と、カードが視界から外れて約5秒後に表示を消す機能が加わった。キャプチャの作成機能はない。",
+        "url": "https://apps.apple.com/us/app/splatting/id6829902818",
+        "source": "OpsiClear LLC",
+        "unconfirmed": false
+      }
+    ],
+    "政策・政府": [
+      {
+        "headline": "英控訴院、Getty対Stability AI訴訟でGettyの控訴を棄却——ダウンロードしたモデル重みは著作権法上の「侵害コピー」に当たらない",
+        "summary": "英イングランド・ウェールズ控訴院は12月10日、画像生成AI「Stable Diffusion」を巡るGetty Images対Stability AIの訴訟で、Gettyの控訴を棄却した（[2026] EWCA Civ 1599）。争点は、米国で学習されたモデルの重みを英国でダウンロードすることが著作権法上の二次侵害（侵害コピーの輸入・取引）に当たるかで、裁判所は同法の「article」は有体物に限られ、ダウンロードは対象外であり、モデル重み自体もGettyの写真のコピーを含まないため侵害コピーにはならないと判断した。学習行為自体の侵害性は判断されておらず、Gettyには2025年の一審で認められた狭い商標権の認定のみが残る。",
+        "url": "https://www.channelnewsasia.com/business/getty-images-loses-appeal-in-uk-copyright-lawsuit-over-ai-image-generator-6702336",
+        "source": "Channel NewsAsia",
+        "unconfirmed": false
+      },
+      {
+        "headline": "カリフォルニア州知事、AI安全の行政命令を発出——緊急停止手順・再帰的自己改善の上限・暗号強化への準備を州機関に指示",
+        "summary": "カリフォルニア州のニューサム知事は12月11日、AI安全枠組みを強化する行政命令（N-16-26）に署名した。州機関に対し、危険なモデルの緊急停止を含むリスク封じ込め手順の指針策定、AIが自らの後継を設計する「再帰的自己改善（RSI）」の開発・利用に上限を設ける法制を見据えた開示指標の整備、AI・量子攻撃に耐える暗号方式への移行準備を指示した。RSIの上限や州による停止命令そのものには新たな法律が必要で、命令はその施行体制を先行して整える位置づけ。",
+        "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+        "source": "カリフォルニア州知事室",
+        "unconfirmed": false
+      },
+      {
+        "headline": "メリーランド州、AI駆動のサイバー攻撃で非常事態を宣言——失業保険システムがオフライン、全米17州が標的に",
+        "summary": "メリーランド州のムーア知事は12月11日、AIを活用したとみられる一連のサイバー攻撃を受け、米国の州として初めて非常事態を宣言した。同州の失業保険システム「BEACON」はデータ保護のためオフラインとなり、新規申請や週次認定ができない状態が続いている。米労働省の情報では過去1週間に少なくとも17州がAI攻撃の標的となり、うちカンザス、ミズーリ、ニュージャージー、ペンシルベニア、テキサス、ユタ、ウィスコンシンなど複数州の失業関連サイトが停止した。連邦の刑事捜査が進められている。",
+        "url": "https://www.reuters.com/legal/litigation/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-2026-12-11/",
+        "source": "Reuters",
+        "unconfirmed": false
+      }
+    ],
+    "ビジネス・人材": [
+      {
+        "headline": "Agentのトークン消費は人間の約8倍、入力の93%がキャッシュ経由【続報】",
+        "summary": "a16zとOpenRouterのデータによれば、11月23日の週のトークン消費はAgentが203T、人間が24Tと約8倍の差だった。Agentの入力の93%がキャッシュ経由で、100万有料トークンあたりの平均価格は1年でAgentが$1.00から$0.12へ、人間が$0.82から$0.41へ下がった。オープンウェイトモデルのトークンの87%を中国勢が占めている。",
+        "url": "https://x.com/a16z/status/2131791947857846670",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "LangChain、指示の明確さでモデルを振り分けコスト42%削減の事例を公開",
+        "summary": "LangChainは社内でAgentを活用した事例と教訓を公開した。タスクごとにモデルをルーティングしてコストを42%削減し、振り分けの基準はリクエストがどれだけ明確に指定されているかだったとされる。曖昧で自由度の高い依頼ほどフロンティアモデルが必要になるという、実践で効く知見として紹介されている。",
+        "url": "https://x.com/hwchase17/status/2131822875237912928",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Google、中国ラボへのデータ供給疑惑のMercorとの取引を停止と報道",
+        "summary": "GoogleがAI学習データ企業Mercorとの取引を停止したと報じられた。Mercorが中国のラボに学習データを提供していたかを巡る公の論争に巻き込まれた数日後の決定とされる。サイバーRL環境など重要データの中国への販売は避けるべきとしつつ、輸出規制の複雑さを考慮すべきだとの冷静な意見も出ている。",
+        "url": "https://x.com/RashiShrivast18/status/2131524202494824745",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "PE-BANK調査、IT人材の75%が生成AIの仕事への影響を実感——約6割が将来の置き換え不安",
+        "summary": "PE-BANKが情報通信業の会社員300人を対象に実施した「IT人材のリスキリング実態調査」（12月9日公開）によると、生成AIの普及で現在の仕事に影響があると感じている人は75.0%に上り、約6割が将来的にAIに置き換えられる可能性を感じていた。一方で勤務先からリスキリング支援を特に受けていない人は33.3%で約3人に1人、学習時間が増えた人は32.6%にとどまり、影響の実感が学習行動に結びついていない実態が示された。",
+        "url": "https://atmarkit.itmedia.co.jp/ait/spv/2612/09/news024_2.html",
+        "source": "PE-BANK / @IT",
+        "unconfirmed": false
+      },
+      {
+        "headline": "公開調査3件の統合分析、DX人材の育成予算を増やした企業は25.6%——管理職向け生成AI研修は7.7%にとどまる",
+        "summary": "株式会社ネクストスケールは、IPA「DX動向2026」（1,357社）、厚生労働省「令和7年度能力開発基本調査」、産業能率大学総合研究所・HR総研「生成AIと人材育成に関する人事実態調査」（人事担当者320社）の公開調査3件を統合分析した結果を公表した。DXに取り組む企業でDX人材の育成予算を増やしたのは25.6%にとどまり、DX人材の「質」の不足感は88.8%に達した。生成AI研修は基礎知識の周知が41.2%の一方、管理職向けは7.7%と低く、育成の見直しが必要と感じながら実際に見直している企業は全テーマで2割未満だった。見直しが進まない最大の理由は「全社として生成AI活用の方向性が明確ではない」（48.3%）。",
+        "url": "https://www.fnn.jp/articles/-/1167901",
+        "source": "株式会社ネクストスケール（FNN）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Stock調査、生成AI利用率は部長・課長81.9%に対し一般社員49.9%——32ポイントの役職差",
+        "summary": "株式会社Stockが12月10日に発表した「『非IT企業』における情報共有・ナレッジ管理の実態調査（2026年）」（従業員100名以上の中堅・大手企業勤務者1,000名集計）によると、仕事で生成AIを利用している割合は部長・課長で81.9%、一般社員・職員で49.9%と32.0ポイントの差があった。日常的利用でも部長・課長23.9%対一般社員12.3%と約2倍。一方、利用者に限ると業務効率が大きく向上した割合は部長・課長33.0%、一般社員30.7%でほぼ同じだった（PR TIMESプレスリリースで確認）。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000087.000011768.html",
+        "source": "株式会社Stock（PR TIMES）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Arena分析、エージェントのタスク単価は5カ月で18%低下——一方でタスク当たりトークンは1.4倍に増加",
+        "summary": "ArenaがAgent Arenaで2026年7〜11月に実行された530万件超のユーザータスクを分析したところ、平均タスクコストは18%低下した一方、タスク当たりの消費トークンは1.4倍に増え、実効的なトークン単価は約40%低下した計算になる。安くなるほど消費が増える「Jevonsのパラドックス」と同社は位置づけ、同時期にAgent Arena Index（モデル能力指標）は上昇を続けた（CryptoBriefingが12月12日に報道）。",
+        "url": "https://cryptobriefing.com/agent-arena-token-cost-jevons-paradox/",
+        "source": "Arena / CryptoBriefing",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Sansan調査、AIに代替されにくい力の1位は「信頼関係を築く力」——経営層の約78%が幹部候補の若手に法人営業を経験させたい",
+        "summary": "Sansanは12月10日、経営者・役員427人と大学生・大学院生204人を対象にした「AI時代に求められる力」調査（11月10〜12日実施）の結果を発表した。経営層がAIに代替されにくいと考える力の1位は「相手と信頼関係を築く力」で、2位は本音や潜在ニーズを引き出す力、3位は利害を調整して合意をまとめる力だった。AIの普及で若手に求める力が「変わった」と答えた経営層は全体の約57%で、全社的にAIを活用している企業では約80%と、組織的活用に至っていない企業の約2倍だった。将来の幹部候補となる若手に配属先を問わず法人向け営業（BtoBセールス）を経験させたいと答えた経営層は約78%で、自身にその経験がある層では約90%に達した。",
+        "url": "https://japan.zdnet.com/release/31231768/",
+        "source": "Sansan株式会社（プレスリリース／ZDNET Japan）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "仙台大調査、高校生・大学生らの生成AI利用率が80.3%に——2024年の30.3%から急拡大、ファクトチェックの方法を知らない利用者は6割",
+        "summary": "仙台大学の研究チームが高校生・大学生・大学院生5,706人を対象に2026年3月に実施した調査で、生成AIを利用していると答えた割合は80.3%に達し、2024年の30.3%、2025年の54.5%から大きく上昇したことが、12月12日の読売新聞の報道で明らかになった。週2回以上使う人は65.3%、毎日使う人も24.1%いた。一方、利用者のうち生成AIの真偽を確認する「ファクトチェック」の方法を知っていると答えたのは41.5%にとどまった。教員2,384人の利用率は60.5%（2024年は19.3%）で、用途は授業資料や教材の作成が最多の49.8%だった。",
+        "url": "https://news.yahoo.co.jp/articles/7dacbc4f6812b6d911547e154c98ab421d555ab2",
+        "source": "読売新聞オンライン（Yahoo!ニュース）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Meta、中小企業向けAI「Muse for Small Business」にAdobeなど7社のコネクタを追加——有料プランでのテストも開始へ",
+        "summary": "Metaは12月10日、中小企業向けAIエージェント「Muse for Small Business」に、Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero、Zendeskの7つの業務アプリとの連携コネクタを追加したと発表した。Adobe連携では広告・オーディエンスの知見に基づくクリエイティブ制作や画像補正、PDFの編集可能文書への変換が可能になる。今後数週間で、月額14.99ドルからのMeta OneプロフェッショナルプランでMuseのテストも始める。",
+        "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/?utm_medium=organic_social&utm_source=TWITTER",
+        "source": "TechCrunch",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Anthropic、Claude利用者約2,000人の半年追跡調査を公表——スキルが落ちたと答えた割合は18〜24歳で25%、45歳以上で7%",
+        "summary": "Anthropicは12月2日、Claude利用者約2,000人を対象に2026年3月に調査し、624人を半年後に追跡した研究報告「Wellbeing and AI use」を公表した。聞き取りで、AIを使い始めてからいずれかのスキルが落ちたと話した人は18〜24歳で25%に上り、45歳以上の7%と差が開いた。一方で新しいスキルを身に付けた人は17%いた。自分の能力への自己評価は半年で5点満点平均4.21から4.12へわずかに下がり、利用時間の長さより「意図的に使えているか」が幸福度の指標と結び付いていた。観察研究であり因果は示せないと同社は注記している。",
+        "url": "https://www.i-styleinc.com/blog/ai-overuse-time-limit-wellbeing-study",
+        "source": "Anthropic調査報告（i-Style解説）",
+        "unconfirmed": false
+      }
+    ],
+    "生成AI・その他": [
+      {
+        "headline": "NVIDIAとSnap、兆パラメータ推薦モデルを数時間ごとに本番更新するPyTorchスタックを構築",
+        "summary": "NVIDIAはSnapと共同で、推薦モデルを高頻度に本番更新するPyTorchスタックを構築したと紹介した。フル再学習には数日かかるところ、変化したembeddingだけを更新することで兆パラメータ規模でも数時間ごとの反映を実現している。毎日大量の新規コンテンツが現れる推薦システムで、鮮度とコストを両立させる実践的なアプローチとされる。",
+        "url": "https://x.com/NVIDIAAI/status/2131504321011535904",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "日本語の読み・アクセント予測ツールMecariと点字変換Tenjiが公開",
+        "summary": "日本語の読み方とアクセントを予測するMecariと、日本語文を点字に変換するTenjiが公開された。Mecariはtaku910氏と、Tenjiはji6czd氏と共同開発されたとされ、いずれもデモが用意されている。日本語入力やTTSの前処理に関わるツールとして、azooKeyの開発者などから驚きの声が上がっている。",
+        "url": "https://x.com/glebm/status/2131738739583951278",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Cloudflare、Rust製LLM推論エンジン「Infire」をオープンソース公開——自社計測でSGLang比プリフィル最大約44%高速",
+        "summary": "Cloudflareは12月11日、Workers AI向けに自社開発したRust製LLM推論エンジン「Infire」をApache 2.0ライセンスでGitHubに公開した。プロンプト処理（プリフィル）とトークン生成（デコード）を別サーバーに分離する構成で、8台のH200 GPU上でKimi K2.7 Codeを動かした自社計測では、高並行時にSGLang 0.5.18と比べてプリフィルが最大約44%、デコードが約14%高速だった。一方Cloudflareは、Infireはリファレンス実装であり本番準備はできておらず、新しいモデルの配備には使わない方針だと明言している。",
+        "url": "https://github.com/cloudflareresearch/infire",
+        "source": "Cloudflare",
+        "unconfirmed": false
+      },
+      {
+        "headline": "OpenAI、カスタムGPTsを12月11日に終了——全プラン対象、後継はプラグインで移行先を用意",
+        "summary": "OpenAIはヘルプセンターのFAQで、カスタムGPTsを2026年12月11日（太平洋時間10時）に全ChatGPTプランで終了し、GPTとそのページが利用できなくなったとしている。作成者は「Migrate to plugin」でプラグインへ移行でき、指示はスキル、知識ファイルは参照ファイル、接続アプリはアプリとして引き継がれるが、カスタムアクションや選択モデル、共有設定は移行されない。FedRAMPワークスペースと延期が承認されたEnterpriseワークスペースは2027年2月28日が終了日。過去の会話は終了後も閲覧できる。",
+        "url": "https://growthengineer.ai/news/openai-retires-custom-gpts-today-migrates-to-plugins",
+        "source": "OpenAI Help Center FAQ（GrowthEngineer報道）",
+        "unconfirmed": false
+      }
+    ]
+  },
+  "unconfirmed": [
+    {
+      "headline": "OpenAI、数学リポジトリを大幅更新しSchanuel予想の解決を主張【未確認】",
+      "summary": "OpenAIの数学リポジトリについて、Dan Roberts氏がミレニアム級1件や分野レベル8件などの成果を含む大幅な更新を公開した。内部モデルが60年未解決のSchanuel予想を解いたと主張しており、Sam Altman氏やGreg Brockman氏も取り上げている。GPT-6.3 AstraもMathArenaで97.7%と6.2 Astraを10ポイント以上上回ったとされる。",
+      "url": "https://x.com/danintheory/status/2131803672946630736",
+      "source": "ML_Bear Times",
+      "unconfirmed": true
+    }
+  ]
+}
