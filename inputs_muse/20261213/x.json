@@ -6,7 +6,7 @@
     "to": "2026-12-13T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 6,
+  "itemCount": 10,
   "items": [
     {
       "headline": "トルコTÜBİTAK、トルコ語特化のオープンウェイトLLM群「BİLGE」を公開",
@@ -67,6 +67,46 @@
       "x_url": "https://x.com/superdoccimo/status/2131599228065431884",
       "unconfirmed": false,
       "collected_at": "2026-12-12T13:14:10+09:00"
+    },
+    {
+      "headline": "Sciforium、意思決定モデル「Solon 1.0」を公開——Artificial AnalysisのDecision Indexで74、Paretoフロンティアに位置",
+      "summary": "Artificial Analysisは12月12日、Sciforiumの意思決定モデル「Solon 1.0」（31B、Gemma 4 31Bベース、オープンウェイト）の評価結果を公表した。Decision Index v2.1で74を記録し、コスト対性能のParetoフロンティア上に位置する。価格は入力100万トークンあたり$0.021、コンテキストは256Kトークン。モデルカードはHugging Faceで公開されている。",
+      "url": "https://huggingface.co/sciforium/Solon-1.0",
+      "source": "Sciforium / Artificial Analysis",
+      "topic": "モデル",
+      "x_url": "https://x.com/ArtificialAnlys/status/2131582854975160639",
+      "unconfirmed": false,
+      "collected_at": "2026-12-12T15:25:08+09:00"
+    },
+    {
+      "headline": "Stock調査、生成AI利用率は部長・課長81.9%に対し一般社員49.9%——32ポイントの役職差",
+      "summary": "株式会社Stockが12月10日に発表した「『非IT企業』における情報共有・ナレッジ管理の実態調査（2026年）」（従業員100名以上の中堅・大手企業勤務者1,000名集計）によると、仕事で生成AIを利用している割合は部長・課長で81.9%、一般社員・職員で49.9%と32.0ポイントの差があった。日常的利用でも部長・課長23.9%対一般社員12.3%と約2倍。一方、利用者に限ると業務効率が大きく向上した割合は部長・課長33.0%、一般社員30.7%でほぼ同じだった（PR TIMESプレスリリースで確認）。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000087.000011768.html",
+      "source": "株式会社Stock（PR TIMES）",
+      "topic": "ビジネス・人材",
+      "x_url": "https://x.com/ailabonnn/status/2131625509704392901",
+      "unconfirmed": false,
+      "collected_at": "2026-12-12T15:25:08+09:00"
+    },
+    {
+      "headline": "SenseTime、デジタルヒューマン生成モデル「SenseNova-Realita V1.0」の推論コードを公開——RTX 5090単体動作にも対応",
+      "summary": "SenseTimeのSenseNovaは、映像と音声を同時生成するリアルタイム・ストリーミング型デジタルヒューマンモデル「SenseNova-Realita V1.0」の推論コードを12月10日にGitHub（OpenSenseNova）で公開した（重みはHugging Faceで12月2日公開、Apache 2.0）。生成中に次の動きを指示できる対話型生成が特徴で、12月11日にはLightX2VのFP8プリセットによりRTX 5090（32GB）単体でRefA2V／RefA2VAを実行できる設定も追加された。",
+      "url": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "source": "SenseTime（OpenSenseNova）",
+      "topic": "映像生成・動画AI",
+      "x_url": "https://x.com/aiweb_daily/status/2131621061947191746",
+      "unconfirmed": false,
+      "collected_at": "2026-12-12T15:25:08+09:00"
+    },
+    {
+      "headline": "Cohere、コーディングエージェントの品質ルーブリック報酬を検証——pass@1を維持し残存アーティファクトを29.5%から5.4%に削減",
+      "summary": "Cohereの研究者らは12月10日、論文「What Makes a Good Rubric Reward?」をarXiv（2612.16829）で公開した。強化学習で単体テストの正しさだけでなく品質基準（ルーブリック）を報酬に加える手法を体系的に比較し、pass@1を維持したままSWE-bench Verifiedでデバッグ用ファイル等の残存アーティファクトを29.5%から5.4%へ削減し、パッチサイズも正解パッチ並みに抑えられた。軌跡への報酬では汎用ルーブリックで十分な効果が得られた。",
+      "url": "https://cohere.com/research/papers/what-makes-a-good-rubric-reward-reinforcement-learning-for-coding-agents-beyond-correctness-2026-12-10",
+      "source": "Cohere",
+      "topic": "論文・ベンチマーク",
+      "x_url": "https://x.com/claudegptai/status/2131630629641187682",
+      "unconfirmed": false,
+      "collected_at": "2026-12-12T15:25:08+09:00"
     }
   ]
 }
