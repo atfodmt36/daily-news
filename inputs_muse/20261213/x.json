@@ -6,7 +6,7 @@
     "to": "2026-12-13T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 22,
+  "itemCount": 24,
   "items": [
     {
       "headline": "Geneva Association調査、保険会社の6割がエージェント型AIを本番運用・拡大中——導入企業の80%超が生産性向上を報告",
@@ -227,6 +227,26 @@
       "x_url": "https://x.com/saasinsiderjp/status/2131767108224884952",
       "unconfirmed": false,
       "collected_at": "2026-12-13T03:21:10+09:00"
+    },
+    {
+      "headline": "推論効率化モデル「Swift Qwen4-35B-A3B」がHugging Faceで公開——思考トークンを中央値54.2%削減しつつTerminal-Benchで約7ポイント向上",
+      "summary": "UkisAIは、Qwen4-35B-A3Bを推論効率化した派生モデル「Swift Qwen4-35B-A3B」をHugging Faceで公開した。モデルカードによれば、Terminal-Bench 2.1では思考トークンを中央値で54.2%（平均48.2%）削減しながらスコアはベースの70.11%から約77.12%へ向上し、LiveCodeBenchでも65.03%から72.16%へ+7.1ポイント改善した。過剰な思考につながる高エントロピートークンを罰する学習手法を用い、量子化版（MLX 4bit等）も用意されている。数値はモデルカード記載の自己評価。",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-MLX-4bit",
+      "source": "Hugging Face（UkisAI）",
+      "topic": "モデル",
+      "x_url": "https://x.com/WCelewicz/status/2131843996766937586",
+      "unconfirmed": false,
+      "collected_at": "2026-12-13T05:15:49+09:00"
+    },
+    {
+      "headline": "エージェントスキルの効果を検証する論文が公開——Claude Codeでスキル有無によりHaiku 4.5の解決率が30.6%から88.9%に",
+      "summary": "マッコーリー大学のPashaらによる論文「What Makes an Agent Skill Effective?」（arXiv:2612.12725、12月8日公開）は、Claude Codeにおけるエージェントスキルの構成要素を1,728回の実行でアブレーション検証した。SWE-bench Liteの実課題では、タスク固有スキルによりClaude Haiku 4.5の解決率が30.6%から88.9%に、Sonnet 5が80.6%から100%に向上し、主因はスキルが修正すべきファイルを指し示すことだった。一方、課題文が対象パッケージを明示している自作リポジトリでは効果は測定できず、単一セクションの除去による変化は最大6.9ポイントにとどまった。",
+      "url": "https://arxiv.org/abs/2612.12725",
+      "source": "arXiv",
+      "topic": "論文・ベンチマーク",
+      "x_url": "https://x.com/mandarparikh/status/2131844057286553681",
+      "unconfirmed": false,
+      "collected_at": "2026-12-13T05:15:49+09:00"
     }
   ]
 }
