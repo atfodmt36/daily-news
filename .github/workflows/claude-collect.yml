@@ -124,4 +124,18 @@ jobs:
             exit 0
           fi
           git commit -m "claude-collect (GitHub Actions): ${{ steps.collect.outputs.inputs_path }}"
-          git push origin HEAD:main
+          # Other writers (mail / watch runs) push to main while this job
+          # collects, so a plain push can be rejected as non-fast-forward
+          # (this failed the 2026-12-12 morning dispatch and an evening
+          # scheduled run). Rebase onto the latest origin/main and retry.
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              echo "Pushed on attempt ${attempt}."
+              exit 0
+            fi
+            echo "Push rejected (attempt ${attempt}); rebasing onto the latest origin/main and retrying."
+            git fetch origin main
+            git rebase origin/main
+          done
+          echo "::error::Push failed after 3 attempts."
+          exit 1
