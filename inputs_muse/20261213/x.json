@@ -1,192 +1,202 @@
 {
-  "date": "2026/12/13",
-  "timezone": "Asia/Tokyo",
-  "window": {
-    "from": "2026-12-12T08:00:00+09:00",
-    "to": "2026-12-13T08:00:00+09:00"
+ "date": "2026/12/13",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-12T08:00:00+09:00",
+  "to": "2026-12-13T08:00:00+09:00"
+ },
+ "source": "x",
+ "itemCount": 19,
+ "items": [
+  {
+   "headline": "Geneva Association調査、保険会社の6割がエージェント型AIを本番運用・拡大中——導入企業の80%超が生産性向上を報告",
+   "summary": "保険業界のシンクタンクGeneva Associationは12月10日、世界53社の保険・再保険会社を対象にしたエージェント型AI導入調査レポート「Navigating Agentic AI Adoption in Insurance」を公表した。6割の企業がすでに本番運用または利用拡大の段階にあり、導入企業の3分の2が明確なプラスのリターンを報告。生産性向上を挙げた企業は80%超、コスト削減は約半数、増収は約4分の1だった。一方、拡大の障壁は業務再設計（60%）、レガシーIT（48%）、データ基盤（44%）で、導入企業の71%は人間の承認チェックポイントを残す半自律型までにとどめている。",
+   "url": "https://www.genevaassociation.org/publication/digital-ai-transformation/navigating-agentic-ai-adoption-insurance",
+   "source": "Geneva Association",
+   "topic": "ビジネス・人材",
+   "x_url": "https://x.com/Fin_Insurtech/status/2131682937401954508",
+   "unconfirmed": false,
+   "collected_at": "2026-12-12T19:23:30+09:00"
   },
-  "source": "x",
-  "itemCount": 18,
-  "items": [
-    {
-      "headline": "Geneva Association調査、保険会社の6割がエージェント型AIを本番運用・拡大中——導入企業の80%超が生産性向上を報告",
-      "summary": "保険業界のシンクタンクGeneva Associationは12月10日、世界53社の保険・再保険会社を対象にしたエージェント型AI導入調査レポート「Navigating Agentic AI Adoption in Insurance」を公表した。6割の企業がすでに本番運用または利用拡大の段階にあり、導入企業の3分の2が明確なプラスのリターンを報告。生産性向上を挙げた企業は80%超、コスト削減は約半数、増収は約4分の1だった。一方、拡大の障壁は業務再設計（60%）、レガシーIT（48%）、データ基盤（44%）で、導入企業の71%は人間の承認チェックポイントを残す半自律型までにとどめている。",
-      "url": "https://www.genevaassociation.org/publication/digital-ai-transformation/navigating-agentic-ai-adoption-insurance",
-      "source": "Geneva Association",
-      "topic": "ビジネス・人材",
-      "x_url": "https://x.com/Fin_Insurtech/status/2131682937401954508",
-      "unconfirmed": false,
-      "collected_at": "2026-12-12T19:23:30+09:00"
-    },
-    {
-      "headline": "GitHub Copilotの画像生成が正式公開——チャットで指示してプロジェクトに直接保存、GPT Image 2.5 Flare採用",
-      "summary": "GitHubは12月10日、GitHub Copilotの画像生成機能が正式提供（GA）になったとChangelogで発表した。Copilotのチャットで必要な画像を言葉で指示すると、専用モデル「GPT Image 2.5 Flare」が生成して会話内にプレビューを表示し、プロジェクトへ直接保存できる。VS Code、Copilotアプリ、Copilot CLI、github.com上のクラウド版で利用でき、対象はCopilot Pro／Pro+／Business／Enterprise。利用はセッションのモデルとは別にAIクレジットを消費する。",
-      "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
-      "source": "GitHub（Changelog）",
-      "topic": "画像生成・編集",
-      "x_url": "https://x.com/PromptBible_dev/status/2131677551919857751",
-      "unconfirmed": false,
-      "collected_at": "2026-12-12T19:23:30+09:00"
-    },
-    {
-      "headline": "トルコTÜBİTAK、トルコ語特化のオープンウェイトLLM群「BİLGE」を公開",
-      "summary": "トルコ科学技術研究会議（TÜBİTAK）のBİLGEMは12月11日、トルコ語特化の大規模言語モデル群「BİLGE」をオープンウェイトで公開した。約1兆語のトルコ語データでゼロから学習した1Bと9Bのベースモデル、GoogleのGemmaを基にした27Bモデル2種（指示追従と英⇔トルコ語翻訳）、埋め込みモデル1種の計5モデルで、bilge.gov.trからダウンロードして自組織のシステム内で動かせる。トルコ語の処理は単語あたり平均1.4トークンで、Llama 3の3トークンより効率的とされる。より高性能なモデルを2027年6月13日に公開する目標も示した。",
-      "url": "https://www.hurriyetdailynews.com/amp/turkiye-releases-bilge-models-for-turkish-language-ai-230443",
-      "source": "Hürriyet Daily News",
-      "topic": "モデル",
-      "x_url": "https://x.com/QASIOUN_EN/status/2131492180309225978",
-      "unconfirmed": false,
-      "collected_at": "2026-12-12T09:17:03+09:00"
-    },
-    {
-      "headline": "ACE Music、音楽生成モデル「ACE Music v1 Flash」をオープンソース公開——VRAM 8GBでローカル動作",
-      "summary": "ACE Musicは、Artificial Analysisのソングライティング・リーダーボードで首位を取った音楽生成モデルのFlash版「ACE Music v1 Flash」をオープンソース公開した。Hugging Faceで重みが公開され、VRAM 8GB級の環境でローカル実行できる。報道によれば最初の音が出るまで4.4秒、1曲の生成は24秒程度で、量子化版（W4A8＋INT8、単一ファイル5.24GB）もComfyUI向けに用意されている。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "source": "ACE Music / Hugging Face",
-      "topic": "生成AI・その他",
-      "x_url": "https://x.com/Rakel076/status/2131493662844428754",
-      "unconfirmed": false,
-      "collected_at": "2026-12-12T09:17:03+09:00"
-    },
-    {
-      "headline": "Ant Group、生物医学ソフト修正を測る新ベンチマーク「MedSWE-Bench」を発表——最高でも正答率49.4%",
-      "summary": "Ant GroupのAnt Healthcare研究チームは、AIコーディングエージェントに生物医学ソフトウェアの修正を解かせるベンチマーク「MedSWE-Bench」をarXivで発表した（arXiv:2612.01540）。33のオープンソースリポジトリから作った81タスクで、数式をプロンプトから隠し、隠しテストで科学的な誤りを検出する設計。評価した6つの推論モデルのうち最高はGPT-6.2 Solの49.4%（pass@1）でClaude Fable 5が45.7%、全モデルが失敗したタスクが33.3%あり、失敗の86.1%は科学的要件の読み違いや実装ミスが原因だった。",
-      "url": "https://arxiv.org/abs/2612.01540v1",
-      "source": "arXiv (Ant Healthcare, Ant Group)",
-      "topic": "評価",
-      "x_url": "https://x.com/itarutomy/status/2131519396975726677",
-      "unconfirmed": false,
-      "collected_at": "2026-12-12T09:17:03+09:00"
-    },
-    {
-      "headline": "Anthropic Institute、AI能力加速のワーキングペーパーを公開——219シナリオの69%で2028年末に能力指数300超",
-      "summary": "Anthropic Instituteは12月10日、ワーキングペーパー「Recursive Self-Improvement and the Pace of AI Progress」（2026-04）を公開した。経済学者のCharles I. Jonesら6名が、再帰的自己改善の経済モデルで同社の能力指数AECI（現在約186）の推移を分析。219シナリオの69%で、進歩のペース調整がなければ2028年末までにAECIが300（論文の定義する超人的水準）を超え、AIがAnthropic全体の能力進歩の速度をすでに約2倍にしていると推定した。",
-      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
-      "source": "Anthropic Institute",
-      "topic": "論文・ベンチマーク",
-      "x_url": "https://x.com/jpAIlab/status/2131494313477464548",
-      "unconfirmed": false,
-      "collected_at": "2026-12-12T11:30:17+09:00"
-    },
-    {
-      "headline": "米ホワイトハウス、NSPM-19を発出——連邦機関にAI活用のサイバー防御強化を指示",
-      "summary": "米ホワイトハウスは12月11日、国家安全保障大統領覚書NSPM-19「Strengthening American Cybersecurity in the Era of Super Intelligence」を発出した。連邦文民機関に対し、30日以内にインターネット接続システムの棚卸し、90日以内に各システムのリスク評価と脆弱性修正を行うよう求め、その作業にAIモデルやAI対応ツールを活用するよう指示。旧式システムは12か月以内の撤去・更新ロードマップも求めた。",
-      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
-      "source": "The White House",
-      "topic": "AIセキュリティ",
-      "x_url": "https://x.com/kazuya_sun/status/2131518532706025967",
-      "unconfirmed": false,
-      "collected_at": "2026-12-12T11:30:17+09:00"
-    },
-    {
-      "headline": "Cloudflare、意思決定モデル「Clef 2」をWorkers AIで公開——画像入力は最大32枚に拡大、重みはApache 2.0で公開",
-      "summary": "Cloudflareは12月11日、文章を生成せず判断結果を確率で返す意思決定モデルの第2世代「Clef 2」をWorkers AIで公開した。Qwen4ベースのMoE構成で、MMLU-Proは初代の66.0から91.0、GPQA Diamondは48.5から71.9へ向上。画像入力は1リクエスト最大4枚から32枚へ拡大し、長い入力では最大2.7倍高速化した。価格は初代と同じ入力100万トークンあたり$0.24（出力は無料）で、重みはHugging FaceでApache 2.0公開された。",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
-      "source": "Cloudflare",
-      "topic": "モデル",
-      "x_url": "https://x.com/superdoccimo/status/2131599228065431884",
-      "unconfirmed": false,
-      "collected_at": "2026-12-12T13:14:10+09:00"
-    },
-    {
-      "headline": "Sciforium、意思決定モデル「Solon 1.0」を公開——Artificial AnalysisのDecision Indexで74、Paretoフロンティアに位置",
-      "summary": "Artificial Analysisは12月12日、Sciforiumの意思決定モデル「Solon 1.0」（31B、Gemma 4 31Bベース、オープンウェイト）の評価結果を公表した。Decision Index v2.1で74を記録し、コスト対性能のParetoフロンティア上に位置する。価格は入力100万トークンあたり$0.021、コンテキストは256Kトークン。モデルカードはHugging Faceで公開されている。",
-      "url": "https://huggingface.co/sciforium/Solon-1.0",
-      "source": "Sciforium / Artificial Analysis",
-      "topic": "モデル",
-      "x_url": "https://x.com/ArtificialAnlys/status/2131582854975160639",
-      "unconfirmed": false,
-      "collected_at": "2026-12-12T15:25:08+09:00"
-    },
-    {
-      "headline": "Stock調査、生成AI利用率は部長・課長81.9%に対し一般社員49.9%——32ポイントの役職差",
-      "summary": "株式会社Stockが12月10日に発表した「『非IT企業』における情報共有・ナレッジ管理の実態調査（2026年）」（従業員100名以上の中堅・大手企業勤務者1,000名集計）によると、仕事で生成AIを利用している割合は部長・課長で81.9%、一般社員・職員で49.9%と32.0ポイントの差があった。日常的利用でも部長・課長23.9%対一般社員12.3%と約2倍。一方、利用者に限ると業務効率が大きく向上した割合は部長・課長33.0%、一般社員30.7%でほぼ同じだった（PR TIMESプレスリリースで確認）。",
-      "url": "https://prtimes.jp/main/html/rd/p/000000087.000011768.html",
-      "source": "株式会社Stock（PR TIMES）",
-      "topic": "ビジネス・人材",
-      "x_url": "https://x.com/ailabonnn/status/2131625509704392901",
-      "unconfirmed": false,
-      "collected_at": "2026-12-12T15:25:08+09:00"
-    },
-    {
-      "headline": "SenseTime、デジタルヒューマン生成モデル「SenseNova-Realita V1.0」の推論コードを公開——RTX 5090単体動作にも対応",
-      "summary": "SenseTimeのSenseNovaは、映像と音声を同時生成するリアルタイム・ストリーミング型デジタルヒューマンモデル「SenseNova-Realita V1.0」の推論コードを12月10日にGitHub（OpenSenseNova）で公開した（重みはHugging Faceで12月2日公開、Apache 2.0）。生成中に次の動きを指示できる対話型生成が特徴で、12月11日にはLightX2VのFP8プリセットによりRTX 5090（32GB）単体でRefA2V／RefA2VAを実行できる設定も追加された。",
-      "url": "https://github.com/OpenSenseNova/SenseNova-Realita",
-      "source": "SenseTime（OpenSenseNova）",
-      "topic": "映像生成・動画AI",
-      "x_url": "https://x.com/aiweb_daily/status/2131621061947191746",
-      "unconfirmed": false,
-      "collected_at": "2026-12-12T15:25:08+09:00"
-    },
-    {
-      "headline": "Cohere、コーディングエージェントの品質ルーブリック報酬を検証——pass@1を維持し残存アーティファクトを29.5%から5.4%に削減",
-      "summary": "Cohereの研究者らは12月10日、論文「What Makes a Good Rubric Reward?」をarXiv（2612.16829）で公開した。強化学習で単体テストの正しさだけでなく品質基準（ルーブリック）を報酬に加える手法を体系的に比較し、pass@1を維持したままSWE-bench Verifiedでデバッグ用ファイル等の残存アーティファクトを29.5%から5.4%へ削減し、パッチサイズも正解パッチ並みに抑えられた。軌跡への報酬では汎用ルーブリックで十分な効果が得られた。",
-      "url": "https://cohere.com/research/papers/what-makes-a-good-rubric-reward-reinforcement-learning-for-coding-agents-beyond-correctness-2026-12-10",
-      "source": "Cohere",
-      "topic": "論文・ベンチマーク",
-      "x_url": "https://x.com/claudegptai/status/2131630629641187682",
-      "unconfirmed": false,
-      "collected_at": "2026-12-12T15:25:08+09:00"
-    },
-    {
-      "headline": "Arena分析、エージェントのタスク単価は5カ月で18%低下——一方でタスク当たりトークンは1.4倍に増加",
-      "summary": "ArenaがAgent Arenaで2026年7〜11月に実行された530万件超のユーザータスクを分析したところ、平均タスクコストは18%低下した一方、タスク当たりの消費トークンは1.4倍に増え、実効的なトークン単価は約40%低下した計算になる。安くなるほど消費が増える「Jevonsのパラドックス」と同社は位置づけ、同時期にAgent Arena Index（モデル能力指標）は上昇を続けた（CryptoBriefingが12月12日に報道）。",
-      "url": "https://cryptobriefing.com/agent-arena-token-cost-jevons-paradox/",
-      "source": "Arena / CryptoBriefing",
-      "topic": "評価",
-      "x_url": "https://x.com/bnjimng45315188/status/2131645352566509715",
-      "unconfirmed": false,
-      "collected_at": "2026-12-12T17:14:31+09:00"
-    },
-    {
-      "headline": "Thinking Machines、Inkling 2 Miniの基盤モデル「Inkling 2 Mini Base」をオープン公開",
-      "summary": "Thinking Machines Labは12月11日、11月20日公開の小型モデルInkling 2 Miniの事前学習済みチェックポイント「Inkling 2 Mini Base」をApache 2.0でHugging FaceとTinkerに公開した。総26.4B・ループ込みアクティブ5.4BパラメータのループドMoEで、チェックポイントは約20GB、512Kトークンの学習窓を持つ。安全性の事後学習やガードレールは含まれておらず、研究・ファインチューニング用の出発点であり、エンドユーザーへ直接提供すべきでないと同社は明記している。",
-      "url": "https://gpujournal.ai/story/thinking-machines-inkling-2-mini-base-dec-11",
-      "source": "Thinking Machines Lab / GPUJournal",
-      "topic": "モデル",
-      "x_url": "https://x.com/hinsopheap/status/2131699030539522488",
-      "unconfirmed": false,
-      "collected_at": "2026-12-12T21:14:05+09:00"
-    },
-    {
-      "headline": "Sansan調査、AIに代替されにくい力の1位は「信頼関係を築く力」——経営層の約78%が幹部候補の若手に法人営業を経験させたい",
-      "summary": "Sansanは12月10日、経営者・役員427人と大学生・大学院生204人を対象にした「AI時代に求められる力」調査（11月10〜12日実施）の結果を発表した。経営層がAIに代替されにくいと考える力の1位は「相手と信頼関係を築く力」で、2位は本音や潜在ニーズを引き出す力、3位は利害を調整して合意をまとめる力だった。AIの普及で若手に求める力が「変わった」と答えた経営層は全体の約57%で、全社的にAIを活用している企業では約80%と、組織的活用に至っていない企業の約2倍だった。将来の幹部候補となる若手に配属先を問わず法人向け営業（BtoBセールス）を経験させたいと答えた経営層は約78%で、自身にその経験がある層では約90%に達した。",
-      "url": "https://japan.zdnet.com/release/31231768/",
-      "source": "Sansan株式会社（プレスリリース／ZDNET Japan）",
-      "topic": "ビジネス・人材",
-      "x_url": "https://x.com/57658an/status/2131700210413834639",
-      "unconfirmed": false,
-      "collected_at": "2026-12-12T23:26:46+09:00"
-    },
-    {
-      "headline": "仙台大調査、高校生・大学生らの生成AI利用率が80.3%に——2024年の30.3%から急拡大、ファクトチェックの方法を知らない利用者は6割",
-      "summary": "仙台大学の研究チームが高校生・大学生・大学院生5,706人を対象に2026年3月に実施した調査で、生成AIを利用していると答えた割合は80.3%に達し、2024年の30.3%、2025年の54.5%から大きく上昇したことが、12月12日の読売新聞の報道で明らかになった。週2回以上使う人は65.3%、毎日使う人も24.1%いた。一方、利用者のうち生成AIの真偽を確認する「ファクトチェック」の方法を知っていると答えたのは41.5%にとどまった。教員2,384人の利用率は60.5%（2024年は19.3%）で、用途は授業資料や教材の作成が最多の49.8%だった。",
-      "url": "https://news.yahoo.co.jp/articles/7dacbc4f6812b6d911547e154c98ab421d555ab2",
-      "source": "読売新聞オンライン（Yahoo!ニュース）",
-      "topic": "ビジネス・人材",
-      "x_url": "https://x.com/hanaemon/status/2131729445446893781",
-      "unconfirmed": false,
-      "collected_at": "2026-12-12T23:26:46+09:00"
-    },
-    {
-      "headline": "ETHチューリッヒの研究、難読化されたプロンプトインジェクション「Dolos」を提示——防御側がペイロードを復元できたのは6%のみ",
-      "summary": "ETHチューリッヒの研究者らが12月7日にarXivで公開した論文「Obfuscation as the Next Stage of Prompt Injections」は、悪意ある指示を難読化して画像に埋め込むプロンプトインジェクション「Dolos」を構築した。攻撃者が決めたトリガーフレーズが現れるまで画像は無害に見え、発動するとデータ流出などの悪意ある動作をエージェントに実行させる。従来攻撃と同程度に有効でありながら解析が大幅に難しく、防御側が画像を保持し悪意があると知ったうえで対象モデルに問い合わせても、ペイロードを復元できたのは6%のケースにとどまった（従来攻撃では77〜81%）。著者らは、防御にはモデルの解釈可能性や内省の手法の強化が必要になるとしている。",
-      "url": "https://arxiv.org/abs/2612.11588",
-      "source": "arXiv（ETHチューリッヒ）",
-      "topic": "AIセキュリティ",
-      "x_url": "https://x.com/assumebreach/status/2131729281944367293",
-      "unconfirmed": false,
-      "collected_at": "2026-12-12T23:26:46+09:00"
-    },
-    {
-      "headline": "Cloudflare、Rust製LLM推論エンジン「Infire」をオープンソース公開——自社計測でSGLang比プリフィル最大約44%高速",
-      "summary": "Cloudflareは12月11日、Workers AI向けに自社開発したRust製LLM推論エンジン「Infire」をApache 2.0ライセンスでGitHubに公開した。プロンプト処理（プリフィル）とトークン生成（デコード）を別サーバーに分離する構成で、8台のH200 GPU上でKimi K2.7 Codeを動かした自社計測では、高並行時にSGLang 0.5.18と比べてプリフィルが最大約44%、デコードが約14%高速だった。一方Cloudflareは、Infireはリファレンス実装であり本番準備はできておらず、新しいモデルの配備には使わない方針だと明言している。",
-      "url": "https://github.com/cloudflareresearch/infire",
-      "source": "Cloudflare",
-      "topic": "生成AI・その他",
-      "x_url": "https://x.com/superdoccimo/status/2131735610519875906",
-      "unconfirmed": false,
-      "collected_at": "2026-12-12T23:26:46+09:00"
-    }
-  ]
+  {
+   "headline": "GitHub Copilotの画像生成が正式公開——チャットで指示してプロジェクトに直接保存、GPT Image 2.5 Flare採用",
+   "summary": "GitHubは12月10日、GitHub Copilotの画像生成機能が正式提供（GA）になったとChangelogで発表した。Copilotのチャットで必要な画像を言葉で指示すると、専用モデル「GPT Image 2.5 Flare」が生成して会話内にプレビューを表示し、プロジェクトへ直接保存できる。VS Code、Copilotアプリ、Copilot CLI、github.com上のクラウド版で利用でき、対象はCopilot Pro／Pro+／Business／Enterprise。利用はセッションのモデルとは別にAIクレジットを消費する。",
+   "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+   "source": "GitHub（Changelog）",
+   "topic": "画像生成・編集",
+   "x_url": "https://x.com/PromptBible_dev/status/2131677551919857751",
+   "unconfirmed": false,
+   "collected_at": "2026-12-12T19:23:30+09:00"
+  },
+  {
+   "headline": "トルコTÜBİTAK、トルコ語特化のオープンウェイトLLM群「BİLGE」を公開",
+   "summary": "トルコ科学技術研究会議（TÜBİTAK）のBİLGEMは12月11日、トルコ語特化の大規模言語モデル群「BİLGE」をオープンウェイトで公開した。約1兆語のトルコ語データでゼロから学習した1Bと9Bのベースモデル、GoogleのGemmaを基にした27Bモデル2種（指示追従と英⇔トルコ語翻訳）、埋め込みモデル1種の計5モデルで、bilge.gov.trからダウンロードして自組織のシステム内で動かせる。トルコ語の処理は単語あたり平均1.4トークンで、Llama 3の3トークンより効率的とされる。より高性能なモデルを2027年6月13日に公開する目標も示した。",
+   "url": "https://www.hurriyetdailynews.com/amp/turkiye-releases-bilge-models-for-turkish-language-ai-230443",
+   "source": "Hürriyet Daily News",
+   "topic": "モデル",
+   "x_url": "https://x.com/QASIOUN_EN/status/2131492180309225978",
+   "unconfirmed": false,
+   "collected_at": "2026-12-12T09:17:03+09:00"
+  },
+  {
+   "headline": "ACE Music、音楽生成モデル「ACE Music v1 Flash」をオープンソース公開——VRAM 8GBでローカル動作",
+   "summary": "ACE Musicは、Artificial Analysisのソングライティング・リーダーボードで首位を取った音楽生成モデルのFlash版「ACE Music v1 Flash」をオープンソース公開した。Hugging Faceで重みが公開され、VRAM 8GB級の環境でローカル実行できる。報道によれば最初の音が出るまで4.4秒、1曲の生成は24秒程度で、量子化版（W4A8＋INT8、単一ファイル5.24GB）もComfyUI向けに用意されている。",
+   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+   "source": "ACE Music / Hugging Face",
+   "topic": "生成AI・その他",
+   "x_url": "https://x.com/Rakel076/status/2131493662844428754",
+   "unconfirmed": false,
+   "collected_at": "2026-12-12T09:17:03+09:00"
+  },
+  {
+   "headline": "Ant Group、生物医学ソフト修正を測る新ベンチマーク「MedSWE-Bench」を発表——最高でも正答率49.4%",
+   "summary": "Ant GroupのAnt Healthcare研究チームは、AIコーディングエージェントに生物医学ソフトウェアの修正を解かせるベンチマーク「MedSWE-Bench」をarXivで発表した（arXiv:2612.01540）。33のオープンソースリポジトリから作った81タスクで、数式をプロンプトから隠し、隠しテストで科学的な誤りを検出する設計。評価した6つの推論モデルのうち最高はGPT-6.2 Solの49.4%（pass@1）でClaude Fable 5が45.7%、全モデルが失敗したタスクが33.3%あり、失敗の86.1%は科学的要件の読み違いや実装ミスが原因だった。",
+   "url": "https://arxiv.org/abs/2612.01540v1",
+   "source": "arXiv (Ant Healthcare, Ant Group)",
+   "topic": "評価",
+   "x_url": "https://x.com/itarutomy/status/2131519396975726677",
+   "unconfirmed": false,
+   "collected_at": "2026-12-12T09:17:03+09:00"
+  },
+  {
+   "headline": "Anthropic Institute、AI能力加速のワーキングペーパーを公開——219シナリオの69%で2028年末に能力指数300超",
+   "summary": "Anthropic Instituteは12月10日、ワーキングペーパー「Recursive Self-Improvement and the Pace of AI Progress」（2026-04）を公開した。経済学者のCharles I. Jonesら6名が、再帰的自己改善の経済モデルで同社の能力指数AECI（現在約186）の推移を分析。219シナリオの69%で、進歩のペース調整がなければ2028年末までにAECIが300（論文の定義する超人的水準）を超え、AIがAnthropic全体の能力進歩の速度をすでに約2倍にしていると推定した。",
+   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+   "source": "Anthropic Institute",
+   "topic": "論文・ベンチマーク",
+   "x_url": "https://x.com/jpAIlab/status/2131494313477464548",
+   "unconfirmed": false,
+   "collected_at": "2026-12-12T11:30:17+09:00"
+  },
+  {
+   "headline": "米ホワイトハウス、NSPM-19を発出——連邦機関にAI活用のサイバー防御強化を指示",
+   "summary": "米ホワイトハウスは12月11日、国家安全保障大統領覚書NSPM-19「Strengthening American Cybersecurity in the Era of Super Intelligence」を発出した。連邦文民機関に対し、30日以内にインターネット接続システムの棚卸し、90日以内に各システムのリスク評価と脆弱性修正を行うよう求め、その作業にAIモデルやAI対応ツールを活用するよう指示。旧式システムは12か月以内の撤去・更新ロードマップも求めた。",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+   "source": "The White House",
+   "topic": "AIセキュリティ",
+   "x_url": "https://x.com/kazuya_sun/status/2131518532706025967",
+   "unconfirmed": false,
+   "collected_at": "2026-12-12T11:30:17+09:00"
+  },
+  {
+   "headline": "Cloudflare、意思決定モデル「Clef 2」をWorkers AIで公開——画像入力は最大32枚に拡大、重みはApache 2.0で公開",
+   "summary": "Cloudflareは12月11日、文章を生成せず判断結果を確率で返す意思決定モデルの第2世代「Clef 2」をWorkers AIで公開した。Qwen4ベースのMoE構成で、MMLU-Proは初代の66.0から91.0、GPQA Diamondは48.5から71.9へ向上。画像入力は1リクエスト最大4枚から32枚へ拡大し、長い入力では最大2.7倍高速化した。価格は初代と同じ入力100万トークンあたり$0.24（出力は無料）で、重みはHugging FaceでApache 2.0公開された。",
+   "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+   "source": "Cloudflare",
+   "topic": "モデル",
+   "x_url": "https://x.com/superdoccimo/status/2131599228065431884",
+   "unconfirmed": false,
+   "collected_at": "2026-12-12T13:14:10+09:00"
+  },
+  {
+   "headline": "Sciforium、意思決定モデル「Solon 1.0」を公開——Artificial AnalysisのDecision Indexで74、Paretoフロンティアに位置",
+   "summary": "Artificial Analysisは12月12日、Sciforiumの意思決定モデル「Solon 1.0」（31B、Gemma 4 31Bベース、オープンウェイト）の評価結果を公表した。Decision Index v2.1で74を記録し、コスト対性能のParetoフロンティア上に位置する。価格は入力100万トークンあたり$0.021、コンテキストは256Kトークン。モデルカードはHugging Faceで公開されている。",
+   "url": "https://huggingface.co/sciforium/Solon-1.0",
+   "source": "Sciforium / Artificial Analysis",
+   "topic": "モデル",
+   "x_url": "https://x.com/ArtificialAnlys/status/2131582854975160639",
+   "unconfirmed": false,
+   "collected_at": "2026-12-12T15:25:08+09:00"
+  },
+  {
+   "headline": "Stock調査、生成AI利用率は部長・課長81.9%に対し一般社員49.9%——32ポイントの役職差",
+   "summary": "株式会社Stockが12月10日に発表した「『非IT企業』における情報共有・ナレッジ管理の実態調査（2026年）」（従業員100名以上の中堅・大手企業勤務者1,000名集計）によると、仕事で生成AIを利用している割合は部長・課長で81.9%、一般社員・職員で49.9%と32.0ポイントの差があった。日常的利用でも部長・課長23.9%対一般社員12.3%と約2倍。一方、利用者に限ると業務効率が大きく向上した割合は部長・課長33.0%、一般社員30.7%でほぼ同じだった（PR TIMESプレスリリースで確認）。",
+   "url": "https://prtimes.jp/main/html/rd/p/000000087.000011768.html",
+   "source": "株式会社Stock（PR TIMES）",
+   "topic": "ビジネス・人材",
+   "x_url": "https://x.com/ailabonnn/status/2131625509704392901",
+   "unconfirmed": false,
+   "collected_at": "2026-12-12T15:25:08+09:00"
+  },
+  {
+   "headline": "SenseTime、デジタルヒューマン生成モデル「SenseNova-Realita V1.0」の推論コードを公開——RTX 5090単体動作にも対応",
+   "summary": "SenseTimeのSenseNovaは、映像と音声を同時生成するリアルタイム・ストリーミング型デジタルヒューマンモデル「SenseNova-Realita V1.0」の推論コードを12月10日にGitHub（OpenSenseNova）で公開した（重みはHugging Faceで12月2日公開、Apache 2.0）。生成中に次の動きを指示できる対話型生成が特徴で、12月11日にはLightX2VのFP8プリセットによりRTX 5090（32GB）単体でRefA2V／RefA2VAを実行できる設定も追加された。",
+   "url": "https://github.com/OpenSenseNova/SenseNova-Realita",
+   "source": "SenseTime（OpenSenseNova）",
+   "topic": "映像生成・動画AI",
+   "x_url": "https://x.com/aiweb_daily/status/2131621061947191746",
+   "unconfirmed": false,
+   "collected_at": "2026-12-12T15:25:08+09:00"
+  },
+  {
+   "headline": "Cohere、コーディングエージェントの品質ルーブリック報酬を検証——pass@1を維持し残存アーティファクトを29.5%から5.4%に削減",
+   "summary": "Cohereの研究者らは12月10日、論文「What Makes a Good Rubric Reward?」をarXiv（2612.16829）で公開した。強化学習で単体テストの正しさだけでなく品質基準（ルーブリック）を報酬に加える手法を体系的に比較し、pass@1を維持したままSWE-bench Verifiedでデバッグ用ファイル等の残存アーティファクトを29.5%から5.4%へ削減し、パッチサイズも正解パッチ並みに抑えられた。軌跡への報酬では汎用ルーブリックで十分な効果が得られた。",
+   "url": "https://cohere.com/research/papers/what-makes-a-good-rubric-reward-reinforcement-learning-for-coding-agents-beyond-correctness-2026-12-10",
+   "source": "Cohere",
+   "topic": "論文・ベンチマーク",
+   "x_url": "https://x.com/claudegptai/status/2131630629641187682",
+   "unconfirmed": false,
+   "collected_at": "2026-12-12T15:25:08+09:00"
+  },
+  {
+   "headline": "Arena分析、エージェントのタスク単価は5カ月で18%低下——一方でタスク当たりトークンは1.4倍に増加",
+   "summary": "ArenaがAgent Arenaで2026年7〜11月に実行された530万件超のユーザータスクを分析したところ、平均タスクコストは18%低下した一方、タスク当たりの消費トークンは1.4倍に増え、実効的なトークン単価は約40%低下した計算になる。安くなるほど消費が増える「Jevonsのパラドックス」と同社は位置づけ、同時期にAgent Arena Index（モデル能力指標）は上昇を続けた（CryptoBriefingが12月12日に報道）。",
+   "url": "https://cryptobriefing.com/agent-arena-token-cost-jevons-paradox/",
+   "source": "Arena / CryptoBriefing",
+   "topic": "評価",
+   "x_url": "https://x.com/bnjimng45315188/status/2131645352566509715",
+   "unconfirmed": false,
+   "collected_at": "2026-12-12T17:14:31+09:00"
+  },
+  {
+   "headline": "Thinking Machines、Inkling 2 Miniの基盤モデル「Inkling 2 Mini Base」をオープン公開",
+   "summary": "Thinking Machines Labは12月11日、11月20日公開の小型モデルInkling 2 Miniの事前学習済みチェックポイント「Inkling 2 Mini Base」をApache 2.0でHugging FaceとTinkerに公開した。総26.4B・ループ込みアクティブ5.4BパラメータのループドMoEで、チェックポイントは約20GB、512Kトークンの学習窓を持つ。安全性の事後学習やガードレールは含まれておらず、研究・ファインチューニング用の出発点であり、エンドユーザーへ直接提供すべきでないと同社は明記している。",
+   "url": "https://gpujournal.ai/story/thinking-machines-inkling-2-mini-base-dec-11",
+   "source": "Thinking Machines Lab / GPUJournal",
+   "topic": "モデル",
+   "x_url": "https://x.com/hinsopheap/status/2131699030539522488",
+   "unconfirmed": false,
+   "collected_at": "2026-12-12T21:14:05+09:00"
+  },
+  {
+   "headline": "Sansan調査、AIに代替されにくい力の1位は「信頼関係を築く力」——経営層の約78%が幹部候補の若手に法人営業を経験させたい",
+   "summary": "Sansanは12月10日、経営者・役員427人と大学生・大学院生204人を対象にした「AI時代に求められる力」調査（11月10〜12日実施）の結果を発表した。経営層がAIに代替されにくいと考える力の1位は「相手と信頼関係を築く力」で、2位は本音や潜在ニーズを引き出す力、3位は利害を調整して合意をまとめる力だった。AIの普及で若手に求める力が「変わった」と答えた経営層は全体の約57%で、全社的にAIを活用している企業では約80%と、組織的活用に至っていない企業の約2倍だった。将来の幹部候補となる若手に配属先を問わず法人向け営業（BtoBセールス）を経験させたいと答えた経営層は約78%で、自身にその経験がある層では約90%に達した。",
+   "url": "https://japan.zdnet.com/release/31231768/",
+   "source": "Sansan株式会社（プレスリリース／ZDNET Japan）",
+   "topic": "ビジネス・人材",
+   "x_url": "https://x.com/57658an/status/2131700210413834639",
+   "unconfirmed": false,
+   "collected_at": "2026-12-12T23:26:46+09:00"
+  },
+  {
+   "headline": "仙台大調査、高校生・大学生らの生成AI利用率が80.3%に——2024年の30.3%から急拡大、ファクトチェックの方法を知らない利用者は6割",
+   "summary": "仙台大学の研究チームが高校生・大学生・大学院生5,706人を対象に2026年3月に実施した調査で、生成AIを利用していると答えた割合は80.3%に達し、2024年の30.3%、2025年の54.5%から大きく上昇したことが、12月12日の読売新聞の報道で明らかになった。週2回以上使う人は65.3%、毎日使う人も24.1%いた。一方、利用者のうち生成AIの真偽を確認する「ファクトチェック」の方法を知っていると答えたのは41.5%にとどまった。教員2,384人の利用率は60.5%（2024年は19.3%）で、用途は授業資料や教材の作成が最多の49.8%だった。",
+   "url": "https://news.yahoo.co.jp/articles/7dacbc4f6812b6d911547e154c98ab421d555ab2",
+   "source": "読売新聞オンライン（Yahoo!ニュース）",
+   "topic": "ビジネス・人材",
+   "x_url": "https://x.com/hanaemon/status/2131729445446893781",
+   "unconfirmed": false,
+   "collected_at": "2026-12-12T23:26:46+09:00"
+  },
+  {
+   "headline": "ETHチューリッヒの研究、難読化されたプロンプトインジェクション「Dolos」を提示——防御側がペイロードを復元できたのは6%のみ",
+   "summary": "ETHチューリッヒの研究者らが12月7日にarXivで公開した論文「Obfuscation as the Next Stage of Prompt Injections」は、悪意ある指示を難読化して画像に埋め込むプロンプトインジェクション「Dolos」を構築した。攻撃者が決めたトリガーフレーズが現れるまで画像は無害に見え、発動するとデータ流出などの悪意ある動作をエージェントに実行させる。従来攻撃と同程度に有効でありながら解析が大幅に難しく、防御側が画像を保持し悪意があると知ったうえで対象モデルに問い合わせても、ペイロードを復元できたのは6%のケースにとどまった（従来攻撃では77〜81%）。著者らは、防御にはモデルの解釈可能性や内省の手法の強化が必要になるとしている。",
+   "url": "https://arxiv.org/abs/2612.11588",
+   "source": "arXiv（ETHチューリッヒ）",
+   "topic": "AIセキュリティ",
+   "x_url": "https://x.com/assumebreach/status/2131729281944367293",
+   "unconfirmed": false,
+   "collected_at": "2026-12-12T23:26:46+09:00"
+  },
+  {
+   "headline": "Cloudflare、Rust製LLM推論エンジン「Infire」をオープンソース公開——自社計測でSGLang比プリフィル最大約44%高速",
+   "summary": "Cloudflareは12月11日、Workers AI向けに自社開発したRust製LLM推論エンジン「Infire」をApache 2.0ライセンスでGitHubに公開した。プロンプト処理（プリフィル）とトークン生成（デコード）を別サーバーに分離する構成で、8台のH200 GPU上でKimi K2.7 Codeを動かした自社計測では、高並行時にSGLang 0.5.18と比べてプリフィルが最大約44%、デコードが約14%高速だった。一方Cloudflareは、Infireはリファレンス実装であり本番準備はできておらず、新しいモデルの配備には使わない方針だと明言している。",
+   "url": "https://github.com/cloudflareresearch/infire",
+   "source": "Cloudflare",
+   "topic": "生成AI・その他",
+   "x_url": "https://x.com/superdoccimo/status/2131735610519875906",
+   "unconfirmed": false,
+   "collected_at": "2026-12-12T23:26:46+09:00"
+  },
+  {
+   "headline": "英控訴院、Getty対Stability AI訴訟でGettyの控訴を棄却——ダウンロードしたモデル重みは著作権法上の「侵害コピー」に当たらない",
+   "summary": "英イングランド・ウェールズ控訴院は12月10日、画像生成AI「Stable Diffusion」を巡るGetty Images対Stability AIの訴訟で、Gettyの控訴を棄却した（[2026] EWCA Civ 1599）。争点は、米国で学習されたモデルの重みを英国でダウンロードすることが著作権法上の二次侵害（侵害コピーの輸入・取引）に当たるかで、裁判所は同法の「article」は有体物に限られ、ダウンロードは対象外であり、モデル重み自体もGettyの写真のコピーを含まないため侵害コピーにはならないと判断した。学習行為自体の侵害性は判断されておらず、Gettyには2025年の一審で認められた狭い商標権の認定のみが残る。",
+   "url": "https://www.channelnewsasia.com/business/getty-images-loses-appeal-in-uk-copyright-lawsuit-over-ai-image-generator-6702336",
+   "source": "Channel NewsAsia",
+   "topic": "生成AI・その他",
+   "x_url": "https://x.com/TheVentureBlock/status/2131767887832490368",
+   "unconfirmed": false,
+   "collected_at": "2026-12-13T01:13:54+09:00"
+  }
+ ]
 }
