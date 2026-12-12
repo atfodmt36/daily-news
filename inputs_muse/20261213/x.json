@@ -6,7 +6,7 @@
     "to": "2026-12-13T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 5,
+  "itemCount": 6,
   "items": [
     {
       "headline": "トルコTÜBİTAK、トルコ語特化のオープンウェイトLLM群「BİLGE」を公開",
@@ -57,6 +57,16 @@
       "x_url": "https://x.com/kazuya_sun/status/2131518532706025967",
       "unconfirmed": false,
       "collected_at": "2026-12-12T11:30:17+09:00"
+    },
+    {
+      "headline": "Cloudflare、意思決定モデル「Clef 2」をWorkers AIで公開——画像入力は最大32枚に拡大、重みはApache 2.0で公開",
+      "summary": "Cloudflareは12月11日、文章を生成せず判断結果を確率で返す意思決定モデルの第2世代「Clef 2」をWorkers AIで公開した。Qwen4ベースのMoE構成で、MMLU-Proは初代の66.0から91.0、GPQA Diamondは48.5から71.9へ向上。画像入力は1リクエスト最大4枚から32枚へ拡大し、長い入力では最大2.7倍高速化した。価格は初代と同じ入力100万トークンあたり$0.24（出力は無料）で、重みはHugging FaceでApache 2.0公開された。",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "source": "Cloudflare",
+      "topic": "モデル",
+      "x_url": "https://x.com/superdoccimo/status/2131599228065431884",
+      "unconfirmed": false,
+      "collected_at": "2026-12-12T13:14:10+09:00"
     }
   ]
 }
