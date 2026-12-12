@@ -1,0 +1,271 @@
+{
+  "date": "2026/12/13",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-12T08:00:00+09:00",
+    "to": "2026-12-13T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 13,
+  "items": [
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "SharePoint「Site Builder」、Copilotと対話してサイトを作る機能のGA展開を開始",
+      "summary": "作りたい内容を説明すると、Copilotがサイトプランを提案し、ユーザーが確認・承認するとSharePointサイトが自動で作られる。MC1588807によると、全世界でのGA展開は2026年12月中旬に始まり、12月下旬に完了する予定。対象はMicrosoft 365 Copilotライセンスとサイト作成権限を持つユーザーで、既定で有効になる。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=576708",
+      "source": "Microsoft 365 Message Center (MC1588807) / Microsoft 365 Roadmap",
+      "published_at": "2026-12-12T09:50:37+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "SharePoint",
+        "message-center",
+        "secondary"
+      ],
+      "related_urls": [
+        "https://mc.merill.net/message/MC1588807",
+        "https://www.microsoft.com/releasecommunications/api/v1/m365/576708"
+      ],
+      "collected_at": "2026-12-13T08:29:47+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Purview DLP、Copilot Coworkのプロンプト内ファイルとWeb検索を保護対象に（ロードマップに追加）",
+      "summary": "Coworkのプロンプトにアップロード・参照・添付したファイルを、機密情報の種類でスキャンする。該当したファイルはモデルへの送信と外部Web検索から外される。既存のCopilot向けDLPポリシーがそのまま使われる。パブリックプレビューは2027年1月、GAは2027年2月の予定で、対象はWorldwide（Standard Multi-Tenant）。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580459",
+      "source": "Microsoft 365 Roadmap",
+      "published_at": "2026-12-12T08:02:19+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "Purview",
+        "DLP",
+        "Cowork",
+        "security",
+        "roadmap",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/releasecommunications/api/v1/m365/580459"
+      ],
+      "collected_at": "2026-12-13T08:29:47+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Work IQ MCPからMicrosoft 365のプロファイル全体を参照可能に（ロードマップに追加）",
+      "summary": "/people/me、/people/byEmail、/people/byObjectIdのパスが追加され、Work IQ MCPがユーザーのMicrosoft 365プロファイル全体を読めるようになる。ステータスは開発中で、提供時期は2026年12月（Worldwide）。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579901",
+      "source": "Microsoft 365 Roadmap",
+      "published_at": "2026-12-12T08:02:19+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "Work IQ",
+        "MCP",
+        "agents",
+        "roadmap",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/releasecommunications/api/v1/m365/579901"
+      ],
+      "collected_at": "2026-12-13T08:29:47+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Teams会議のCopilot/AI制御を新ポリシーへ移す計画、展開が2027年1〜2月に延期",
+      "summary": "Teamsの「Copilot」会議ポリシーは、MeetingAIとTranscriptionWithMeetingAIの2つに置き換わる。既存の設定は自動で引き継がれる。12/11の更新で、パブリックプレビューの開始は2027年1月下旬に、GAは2月中旬〜2月末に延期された（Worldwide）。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577399",
+      "source": "Microsoft 365 Roadmap / Message Center (MC1532253)",
+      "published_at": "2026-12-12T08:02:19+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "Teams",
+        "admin",
+        "policy",
+        "schedule-change",
+        "borderline",
+        "message-center",
+        "secondary"
+      ],
+      "related_urls": [
+        "https://mc.merill.net/message/MC1532253",
+        "https://www.microsoft.com/releasecommunications/api/v1/m365/577399"
+      ],
+      "collected_at": "2026-12-13T08:29:47+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Viva Copilot Analyticsの「Agent Dashboard」、GAせずエクスポート機能とともに提供終了へ",
+      "summary": "ロードマップの506749と560538（エクスポート機能）は、12/11付で「Cancelled」になった。Message Centerの告知によると、プレビューとデータのエクスポートは2027年1月15日で終わり、エージェントのレポートはAgent 365 Dashboardへ移る。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=506749",
+      "source": "Microsoft 365 Roadmap / Message Center (MC1166852, MC1288531)",
+      "published_at": "2026-12-12T08:02:19+09:00",
+      "unconfirmed": false,
+      "status": "deprecated",
+      "tags": [
+        "Viva",
+        "Copilot Analytics",
+        "agents",
+        "Agent 365",
+        "borderline",
+        "message-center",
+        "secondary"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/releasecommunications/api/v1/m365/506749",
+        "https://www.microsoft.com/microsoft-365/roadmap?id=560538"
+      ],
+      "collected_at": "2026-12-13T08:29:47+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Teams Workflows、文章で説明するだけでワークフローを生成可能に（ロードマップに追加）",
+      "summary": "自動化したい内容を文章で説明すると、AIがワークフローの手順を作り、ユーザーが確認・調整できる。提供予定は2027年2月で、対象はWorldwideのDesktop/Mac版。ロードマップにCopilotの名称は書かれていない。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583104",
+      "source": "Microsoft 365 Roadmap",
+      "published_at": "2026-12-12T08:02:19+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "Teams",
+        "workflows",
+        "AI",
+        "roadmap",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/releasecommunications/api/v1/m365/583104"
+      ],
+      "collected_at": "2026-12-13T08:29:47+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "TeamsのCopilotによるチャット未読要約の自動生成、GA予定が2027年5月に（ロードマップ更新）",
+      "summary": "チャットの新着メッセージをCopilotが自動で要約する機能のロードマップ項目が12/11付で更新され、提供予定が2027年5月（Worldwide、全プラットフォーム）と表示された。更新前の予定日は確認できなかった。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=501201",
+      "source": "Microsoft 365 Roadmap",
+      "published_at": "2026-12-12T08:02:19+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "Teams",
+        "roadmap",
+        "schedule-change",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/releasecommunications/api/v1/m365/501201"
+      ],
+      "collected_at": "2026-12-13T08:29:47+09:00"
+    },
+    {
+      "topic": "Codex",
+      "headline": "Codex CLI 0.177.3を公開、GPT-6.3 Astraがバンドルカタログの既定モデルに",
+      "summary": "Codex CLI 0.177.3で、GPT-6.3 Astraがバンドルカタログの既定モデルになり、Amazon BedrockとGoogle Vertex AIでも使えるようになった。あわせて、Bedrock/Vertex AIでは非対応のPersistent reasoningを、Vertex AIではFast modeを表示しないよう修正された。",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "source": "OpenAI (GitHub openai/codex)",
+      "published_at": "2026-12-12T08:26:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "codex-cli",
+        "release",
+        "gpt-6.3-astra",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://learn.chatgpt.com/docs/changelog"
+      ],
+      "collected_at": "2026-12-13T08:29:47+09:00"
+    },
+    {
+      "topic": "Codex",
+      "headline": "Codex CLI 0.177.4を安定版として公開",
+      "summary": "Codex CLI 0.177.4が安定版（Latest）として公開された。リリースノートに個別の変更点はなく、0.177.3との差分へのリンクだけが載っている。",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+      "source": "OpenAI (GitHub openai/codex)",
+      "published_at": "2026-12-13T06:59:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "codex-cli",
+        "release",
+        "patch"
+      ],
+      "related_urls": [
+        "https://learn.chatgpt.com/docs/changelog"
+      ],
+      "collected_at": "2026-12-13T08:29:47+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "OpsiClearのiPhoneアプリ「splatting」1.0.10、QRカードから3DGS・4DGSをARで再生",
+      "summary": "OpsiClear LLCの無料iPhoneビューアー「splatting」は、印刷したQRカードを読み取って、静止した3DGSシーンや動く4DGSキャプチャをARで再生する。1.0.10では、静止キャプチャを指でドラッグして回転させる機能と、カードが視界から外れて約5秒後に表示を消す機能が加わった。キャプチャの作成機能はない。",
+      "url": "https://apps.apple.com/us/app/splatting/id6829902818",
+      "source": "OpsiClear LLC",
+      "published_at": "2026-12-12T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "borderline",
+        "date-only",
+        "4DGS",
+        "AR"
+      ],
+      "related_urls": [
+        "https://radiancefields.com/opsiclear-splatting-app-plays-4d-splats-from-qr-cards"
+      ],
+      "collected_at": "2026-12-13T08:29:47+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "GitHub Copilotに構造化された判断用の「Decision models」がパブリックプレビューで登場",
+      "summary": "はい/いいえ・多肢選択・スコアリングの質問にまとめて答え、各回答の確率も返すモデル（gpt-6-luna-decisions、microsoft-decision-1-1）。すべてのCopilotプランで使えるが、利用できるのはCopilot SDKのdecisions.askと`copilot -p --decision`だけで、1リクエストあたり最大32問。",
+      "url": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-13T05:14:56+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "models",
+        "CLI",
+        "SDK"
+      ],
+      "collected_at": "2026-12-13T08:29:47+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "OpenAIのGPT-6.3 AstraがGitHub Copilotで一般提供に",
+      "summary": "エージェント型コーディングや長時間のタスク向けのモデル。対象はCopilot Pro+/Max/Business/Enterpriseで、VS Code、Visual Studio、JetBrains、Copilot CLI、coding agent、github.comなどで順次使えるようになる。料金は従量課金で、プロバイダーの定価で請求される。Business/Enterpriseでは管理者がモデルポリシーで利用を制御する。",
+      "url": "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-12T09:36:06+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "models",
+        "OpenAI",
+        "VS Code"
+      ],
+      "collected_at": "2026-12-13T08:29:47+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "GitHub Copilotの利用状況レポートを修正、コードレビューをクラウドエージェントの集計から除外",
+      "summary": "2026年12月10日以降のレポートでは、Copilot code reviewがクラウドエージェントの利用に数えられなくなった。そのため、クラウドエージェントの利用者数やセッション数が減って見える場合がある。過去分は再計算されず、リクエスト数・トークン数・ai_credits_usedと課金には影響しない。",
+      "url": "https://github.blog/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-12T09:11:13+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "metrics",
+        "admin",
+        "enterprise"
+      ],
+      "collected_at": "2026-12-13T08:29:47+09:00"
+    }
+  ]
+}
