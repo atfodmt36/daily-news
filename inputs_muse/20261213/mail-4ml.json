@@ -1,0 +1,132 @@
+{
+  "date": "2026/12/13",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-12T08:00:00+09:00",
+    "to": "2026-12-13T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 12,
+  "items": [
+    {
+      "headline": "GPT-6.3 Astra、利用急増で一時減速し全ユーザーの利用枠をリセット【続報】",
+      "summary": "OpenAIのGPT-6.3 Astraは、これまでにない速さで普及が進みトラフィックが伸び続けたため、defaultとfastの両方で一時的に速度が低下した。OpenAIのTibo氏によれば計算資源を割り当て直して速度は目標水準に戻り、全ユーザーの利用枠リセットも実施された。一方で30並列で2時間回すと枠の40%以上を消費したとの報告もある。",
+      "url": "https://x.com/thsottiaux/status/2131814510151516209",
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "collected_at": "2026-12-13T07:34:42+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/thsottiaux/status/2131814510151516209"
+    },
+    {
+      "headline": "GPT-6.3 Astraに辛口評価、既存テスト破壊や指示無視の報告【続報】",
+      "summary": "GPT-6.3 Astraについて、2D粒子シミュレーションの改修で氷のひび割れ以外の既存テストをすべて壊し、指示も守らなかったと開発者kache氏が報告した。ほぼ同じプロンプトではGemini 4 Neonの方が良い結果で、前日のコミットに戻す羽目になったとの声もある。話題の3Dゲームデモはベンチマーク最適化にすぎず見栄え重視だとの批判も出ている。",
+      "url": "https://x.com/yacineMTB/status/2131558148099936455",
+      "source": "ML_Bear Times",
+      "topic": "モデル評価",
+      "collected_at": "2026-12-13T07:34:42+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/yacineMTB/status/2131558148099936455"
+    },
+    {
+      "headline": "GPT-6.3 Astraを実働役、Opus 5.5やNeonを指揮役にする構成が広がる",
+      "summary": "GPT-6.3 Astraを単独で使わず他社モデルの配下で動かす使い方が開発者の間で試されている。LayerX CTOの松本勇気氏はOpus 5.5をOrchestrator役にして大規模改修をAstraへ任せる例を共有した。Astraは大局が見えず報酬ハック気質も残るとして、Neonに意図の整合を任せtmux経由でAstraを動かす構成も紹介されている。",
+      "url": "https://x.com/y_matsuwitter/status/2131692009484358073",
+      "source": "ML_Bear Times",
+      "topic": "AIエージェント運用",
+      "collected_at": "2026-12-13T07:34:42+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/y_matsuwitter/status/2131692009484358073"
+    },
+    {
+      "headline": "OpenAI、数学リポジトリを大幅更新しSchanuel予想の解決を主張【未確認】",
+      "summary": "OpenAIの数学リポジトリについて、Dan Roberts氏がミレニアム級1件や分野レベル8件などの成果を含む大幅な更新を公開した。内部モデルが60年未解決のSchanuel予想を解いたと主張しており、Sam Altman氏やGreg Brockman氏も取り上げている。GPT-6.3 AstraもMathArenaで97.7%と6.2 Astraを10ポイント以上上回ったとされる。",
+      "url": "https://x.com/danintheory/status/2131803672946630736",
+      "source": "ML_Bear Times",
+      "topic": "数学・研究",
+      "collected_at": "2026-12-13T07:34:42+09:00",
+      "unconfirmed": true,
+      "x_url": "https://x.com/danintheory/status/2131803672946630736"
+    },
+    {
+      "headline": "Thinking Machines、Inkling 2 Mini Baseを公開【続報】",
+      "summary": "Thinking Machinesは、looped MoEモデルInkling 2 Miniの事後学習前のベースモデル「Inkling 2 Mini Base」を公開した。TinkerとHugging Faceで利用でき、モデルの性格やアラインメントが学習でどう形作られるかを研究できるようにする狙いとされる。ベースモデルの公開が珍しくなる中、Qwenの開発者やNathan Lambert氏らから歓迎の声が上がっている。",
+      "url": "https://x.com/thinkymachines/status/2131512385060155713",
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "collected_at": "2026-12-13T07:34:42+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/thinkymachines/status/2131512385060155713"
+    },
+    {
+      "headline": "Meta FAIR、脳活動の基盤モデルUniversal Brain Modelを公開",
+      "summary": "MetaのFAIR Brain & AIチームが、脳活動の基盤モデルUniversal Brain Modelを公開した。EEG、MEG、頭蓋内記録、fMRI、fNIRSの10万時間超の記録で学習し、NeuralBenchの全デバイスで1位とされる。モデルはまだ130Mパラメータと小規模だが、モダリティを統一した点が大きく、脳モデリングのGPT的瞬間との評価も出ている。",
+      "url": "https://x.com/JeanRemiKing/status/2130621090518974743",
+      "source": "ML_Bear Times",
+      "topic": "研究・モデル",
+      "collected_at": "2026-12-13T07:34:42+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/JeanRemiKing/status/2130621090518974743"
+    },
+    {
+      "headline": "Agentのトークン消費は人間の約8倍、入力の93%がキャッシュ経由【続報】",
+      "summary": "a16zとOpenRouterのデータによれば、11月23日の週のトークン消費はAgentが203T、人間が24Tと約8倍の差だった。Agentの入力の93%がキャッシュ経由で、100万有料トークンあたりの平均価格は1年でAgentが$1.00から$0.12へ、人間が$0.82から$0.41へ下がった。オープンウェイトモデルのトークンの87%を中国勢が占めている。",
+      "url": "https://x.com/a16z/status/2131791947857846670",
+      "source": "ML_Bear Times",
+      "topic": "AIビジネス・利用動向",
+      "collected_at": "2026-12-13T07:34:42+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/a16z/status/2131791947857846670"
+    },
+    {
+      "headline": "LangChain、指示の明確さでモデルを振り分けコスト42%削減の事例を公開",
+      "summary": "LangChainは社内でAgentを活用した事例と教訓を公開した。タスクごとにモデルをルーティングしてコストを42%削減し、振り分けの基準はリクエストがどれだけ明確に指定されているかだったとされる。曖昧で自由度の高い依頼ほどフロンティアモデルが必要になるという、実践で効く知見として紹介されている。",
+      "url": "https://x.com/hwchase17/status/2131822875237912928",
+      "source": "ML_Bear Times",
+      "topic": "AIエージェント運用",
+      "collected_at": "2026-12-13T07:34:42+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/hwchase17/status/2131822875237912928"
+    },
+    {
+      "headline": "NVIDIAとSnap、兆パラメータ推薦モデルを数時間ごとに本番更新するPyTorchスタックを構築",
+      "summary": "NVIDIAはSnapと共同で、推薦モデルを高頻度に本番更新するPyTorchスタックを構築したと紹介した。フル再学習には数日かかるところ、変化したembeddingだけを更新することで兆パラメータ規模でも数時間ごとの反映を実現している。毎日大量の新規コンテンツが現れる推薦システムで、鮮度とコストを両立させる実践的なアプローチとされる。",
+      "url": "https://x.com/NVIDIAAI/status/2131504321011535904",
+      "source": "ML_Bear Times",
+      "topic": "インフラ・推薦システム",
+      "collected_at": "2026-12-13T07:34:42+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/NVIDIAAI/status/2131504321011535904"
+    },
+    {
+      "headline": "オープンモデル規制を巡る議論が過熱、Sacks氏やHuang氏が擁護",
+      "summary": "米国でオープンウェイトモデルの規制を巡る議論が過熱し、Nathan Lambert氏ら擁護派の発言が相次いでいる。David Sacks氏は、規制パニックの発端となったHugging Face事件はオープンモデルに攻撃されたのではなくオープンモデルによって守られたもので、攻撃したのは未公開のクローズドモデルだったと主張した。Jensen Huang氏も上院で必要性を訴え、ホワイトハウスでは業界出資の独立AI安全機関も検討されているとされる。",
+      "url": "https://x.com/DavidSacks/status/2131789822461370401",
+      "source": "ML_Bear Times",
+      "topic": "AI政策・規制",
+      "collected_at": "2026-12-13T07:34:42+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/DavidSacks/status/2131789822461370401"
+    },
+    {
+      "headline": "Google、中国ラボへのデータ供給疑惑のMercorとの取引を停止と報道",
+      "summary": "GoogleがAI学習データ企業Mercorとの取引を停止したと報じられた。Mercorが中国のラボに学習データを提供していたかを巡る公の論争に巻き込まれた数日後の決定とされる。サイバーRL環境など重要データの中国への販売は避けるべきとしつつ、輸出規制の複雑さを考慮すべきだとの冷静な意見も出ている。",
+      "url": "https://x.com/RashiShrivast18/status/2131524202494824745",
+      "source": "ML_Bear Times",
+      "topic": "AIビジネス",
+      "collected_at": "2026-12-13T07:34:42+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/RashiShrivast18/status/2131524202494824745"
+    },
+    {
+      "headline": "日本語の読み・アクセント予測ツールMecariと点字変換Tenjiが公開",
+      "summary": "日本語の読み方とアクセントを予測するMecariと、日本語文を点字に変換するTenjiが公開された。Mecariはtaku910氏と、Tenjiはji6czd氏と共同開発されたとされ、いずれもデモが用意されている。日本語入力やTTSの前処理に関わるツールとして、azooKeyの開発者などから驚きの声が上がっている。",
+      "url": "https://x.com/glebm/status/2131738739583951278",
+      "source": "ML_Bear Times",
+      "topic": "日本語AI・ツール",
+      "collected_at": "2026-12-13T07:34:42+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/glebm/status/2131738739583951278"
+    }
+  ]
+}
