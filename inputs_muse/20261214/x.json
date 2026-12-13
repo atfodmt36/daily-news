@@ -6,7 +6,7 @@
     "to": "2026-12-14T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 4,
+  "itemCount": 5,
   "items": [
     {
       "headline": "Kakao、文字・画像・音声を同時に理解するオムニモーダルモデル「Kanana-2-o-1.3b」をオープン公開",
@@ -47,6 +47,16 @@
       "x_url": "https://x.com/Mooooon1949/status/2131921599532298517",
       "unconfirmed": false,
       "collected_at": "2026-12-13T11:24:33+09:00"
+    },
+    {
+      "headline": "Salesforce、中小企業の50%がAIエージェントを利用と報告——一方54%は「設定に必要な技術力が社内にない」",
+      "summary": "Salesforceは12月8日、第7版「中小企業トレンドレポート」を公表した。世界18か国・地域の中小企業（従業員300人以下）のリーダー3,100人への調査で、90%が何らかのAIを利用し、生成AIは73%、AIエージェントは50%が利用していると回答した。2年以内にエージェントを使う見込みまで含めると94%に達する。一方、54%はエージェントの設定に必要な技術力が社内にないと答え、すでに利用している企業でも53%が同じ課題を挙げた。AIを社内チャットにつないだ企業では品質基準を満たす割合が91%で、未接続の79%を上回った。",
+      "url": "https://www.salesforce.com/news/stories/smb-ai-trends/",
+      "source": "Salesforce（公式ニュースルーム）",
+      "topic": "ビジネス・人材",
+      "x_url": "https://x.com/OPHSFPXUjp79087/status/2131957522475221001",
+      "unconfirmed": false,
+      "collected_at": "2026-12-13T15:22:42+09:00"
     }
   ]
 }
