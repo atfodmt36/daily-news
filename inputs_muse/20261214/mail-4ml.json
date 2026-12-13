@@ -1,0 +1,102 @@
+{
+  "date": "2026/12/14",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-13T08:00:00+09:00",
+    "to": "2026-12-14T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 9,
+  "items": [
+    {
+      "headline": "GPT-6.3 Astraの利用枠3倍が恒久化、OpenAIが明言【続報】",
+      "summary": "OpenAIのTibo氏が、GPT-6.3 Astraの有料プランの利用枠が6.2 Astra比で3倍になった件について、この3倍は恒久的なものだと明言した。同氏はPro 100の1か月無料コード500件の配布も告知している。Persistent modeを20時間以上回してもPro 100の枠を50%しか使わなかったとの報告や、Plusへの格下げを考えるほど減らないとの声も出ている。",
+      "url": "https://x.com/thsottiaux/status/2131981965352116608",
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "collected_at": "2026-12-14T07:34:46+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/thsottiaux/status/2131981965352116608"
+    },
+    {
+      "headline": "Google、Neonにも長時間作業モード搭載を予告【続報】",
+      "summary": "GoogleのLogan Kilpatrick氏が、GPT-6.3 AstraのPersistent modeと同様の長時間作業機能をNeonにも近く搭載すると予告し、Antigravityへの追加も有力視されている。ChatGPTとCodexでは外部待ちの間だけ眠るSleepingバッジが付き、眠る直前に次の作業メモを更新する仕組みとされる。条件成立まで待機できる点が/goalとの違いとされ、Persistent modeなしでも数日動き続けたとの報告もある。",
+      "url": "https://x.com/OfficialLoganK/status/2131969954228633668",
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "collected_at": "2026-12-14T07:34:46+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/OfficialLoganK/status/2131969954228633668"
+    },
+    {
+      "headline": "OpenAI、拡張リーマン予想など数学論文12本を公開【未確認】【続報】",
+      "summary": "OpenAIが、拡張リーマン予想やabc予想、Mumford-Tate予想などを証明したとする内部モデルの数学論文12本を公開した。ERHの論文は約150ページで、AI生成の別のプレプリント2本に大きく依存し、新しい理論を使っているとされる。ラボ外でもGPT 6.0〜6.2 Astraとの議論で有限体上のGoldbach・双子素数予想の証明が出る一方、慎重な声もあり、主張は未検証。",
+      "url": "https://x.com/paurooteri/status/2131899278469816831",
+      "source": "ML_Bear Times",
+      "topic": "数学・研究",
+      "collected_at": "2026-12-14T07:34:46+09:00",
+      "unconfirmed": true,
+      "x_url": "https://x.com/paurooteri/status/2131899278469816831"
+    },
+    {
+      "headline": "GPT-6.3 Astra、AHC061でトップ人間の成績を上回る【続報】",
+      "summary": "AtCoder Heuristic Contestの過去問AHC061で、GPT-6.3 Astraが上位入賞者の成績を上回ったと報告された。GPUなし、サブエージェントなし、CPU4コア×8時間という条件で動かした結果とされる。かつて1位だったAHC027とAHC061の両方で負けたとの声もあり、Human only AHCの意義が改めて意識されている。",
+      "url": "https://x.com/wata_orz/status/2132043505468125686",
+      "source": "ML_Bear Times",
+      "topic": "モデル評価",
+      "collected_at": "2026-12-14T07:34:46+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/wata_orz/status/2132043505468125686"
+    },
+    {
+      "headline": "中国ラボのBlackwell学習、Mellanox機器が隠れた要所【続報】",
+      "summary": "モデルの重みの指紋から中国ラボのBlackwell利用が判明した件の続報として、GPU群の協調に欠かせないMellanoxのネットワーク機器が見過ごされたボトルネックだと指摘された。HuaweiのPodでもNVIDIA傘下のMellanoxの機器が使われていたとされ、NVIDIAとHuaweiの混合クラスターは同じscale-outプロトコルが必要なためMellanoxを選んだとの分析も出ている。",
+      "url": "https://x.com/willdepue/status/2131865781931753511",
+      "source": "ML_Bear Times",
+      "topic": "インフラ・輸出規制",
+      "collected_at": "2026-12-14T07:34:46+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/willdepue/status/2131865781931753511"
+    },
+    {
+      "headline": "Anthropic、チップ設計3職種を募集、Claude活用工程も【続報】",
+      "summary": "Anthropicの自社AIチップ開発の続報として、12月4〜10日の1週間にマイクロアーキテクチャとRTL、物理設計、テープアウト前検証の3職種の求人が公式サイトに掲載された。いずれの職種でも設計工程のうちClaudeに任せる部分を定義する役割が求められている。電力が最も希少な資源となる中、各社がワットあたり性能を求めて自社チップを重視しているとThe Informationも報じている。",
+      "url": "https://x.com/mspd4100/status/2131980181569257843",
+      "source": "ML_Bear Times",
+      "topic": "AIビジネス・チップ",
+      "collected_at": "2026-12-14T07:34:46+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/mspd4100/status/2131980181569257843"
+    },
+    {
+      "headline": "Muse Ember 1.1、早期停止とキャッシュ問題を修正【続報】",
+      "summary": "Metaの小型モデルMuse Ember 1.1について、Alexandr Wang氏が開発者の声を受けて早期停止とキャッシュヒット率の問題を修正したと発表された。1プロンプトでレイトレーシング対応のCコンパイラ、アセンブラ、リンカを42分・$0.32で構築したとされ、同氏は長時間タスクでの利用を勧めており、12月15日まで無料で試せる。",
+      "url": "https://x.com/shenbokui/status/2131833521677521108",
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "collected_at": "2026-12-14T07:34:46+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/shenbokui/status/2131833521677521108"
+    },
+    {
+      "headline": "Agent開発は詳細仕様とHTMLモックから始めるべきとの提案",
+      "summary": "Agentで複雑な新規プロジェクトを作る進め方として、AnthropicのThariq氏が、詳細な仕様を書いてモデルに自分をインタビューさせ、主要フローやデザインを網羅するインタラクティブなHTMLモックを納得いくまで作り、その文脈をAgentに渡して作業を分解させる手法を提案し大きな反響を集めた。AIで量産より質を高めるべきとのLogan Kilpatrick氏の主張とも響き合っている。",
+      "url": "https://x.com/trq212/status/2132202069406994826",
+      "source": "ML_Bear Times",
+      "topic": "AIエージェント運用",
+      "collected_at": "2026-12-14T07:34:46+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/trq212/status/2132202069406994826"
+    },
+    {
+      "headline": "Antigravityの並列Agent開発、仕様書をLean 4で事前検証",
+      "summary": "AntigravityのスウォームAgent開発環境にLeanによる形式検証を導入した実践記事が公開された。Agentチームに渡す前に仕様書をLean 4で検証し、Agentが最も困る仕様の抜け穴を事前に見つける仕組みとされる。一方でLeanのソフト開発への活用は数学の証明ほどうまくいかないとの声もあり、適用範囲の見極めが課題とされる。",
+      "url": "https://x.com/kazunori_279/status/2131957244220858591",
+      "source": "ML_Bear Times",
+      "topic": "AIエージェント運用",
+      "collected_at": "2026-12-14T07:34:46+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/kazunori_279/status/2131957244220858591"
+    }
+  ]
+}
