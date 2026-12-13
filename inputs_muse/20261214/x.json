@@ -1,62 +1,75 @@
 {
-  "date": "2026/12/14",
-  "timezone": "Asia/Tokyo",
-  "window": {
-    "from": "2026-12-13T08:00:00+09:00",
-    "to": "2026-12-14T08:00:00+09:00"
+ "date": "2026/12/14",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-13T08:00:00+09:00",
+  "to": "2026-12-14T08:00:00+09:00"
+ },
+ "source": "x",
+ "itemCount": 6,
+ "items": [
+  {
+   "headline": "Aleph Alpha、研究用MoE「Bienenelfe-Mini」をオープン公開——学習の全段階チェックポイント付き",
+   "summary": "ドイツのAleph Alphaは12月12日、英独バイリンガル推論MoE「Bienenelfe-Mini」をHugging Faceで公開した（Apache 2.0）。総パラメータ11.9B・トークンあたり活性0.65Bで、事前学習・SFT・RLの各段階のチェックポイントとGGUF量子化版を揃えた研究専用リリース（本番利用は非推奨、単一GPUで推論可能）。同社測定の総合スコアは65.5で、Qwen3.5 4Bの59.4を上回ったとしている。",
+   "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+   "source": "Aleph Alpha",
+   "topic": "モデル",
+   "unconfirmed": false,
+   "x_url": "https://x.com/superdoccimo/status/2132015080761901393",
+   "via": "x",
+   "breaking": false,
+   "collected_at": "2026-12-13T17:14:00+09:00",
+   "queued_at": "2026-12-13T17:14:00+09:00"
   },
-  "source": "x",
-  "itemCount": 5,
-  "items": [
-    {
-      "headline": "Kakao、文字・画像・音声を同時に理解するオムニモーダルモデル「Kanana-2-o-1.3b」をオープン公開",
-      "summary": "Kakaoは12月11日、文字・画像・音声を1回のリクエストで同時に理解し文字で応答するオムニモーダルモデル「Kanana-2-o-1.3b」の重みをHugging Faceで公開した。全体はエンコーダ込みで約15.3億パラメータ（言語モデル12.9億、視覚98.7M、音声122M）で韓国語と英語に対応し、最大7人の話者を20分まで話者ラベル付きで文字起こしできる。4ビット量子化版と推論高速化用のDFlash2ドラフトモデルも併せて公開され、Kanana Open Licenseのもとで自社サービスの運用は可能だが、API再販など一部用途は別途商用ライセンスが要る。",
-      "url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b",
-      "source": "Kakao（Hugging Faceモデルカード）",
-      "topic": "モデル",
-      "x_url": "https://x.com/evolany_song/status/2131916271109218574",
-      "unconfirmed": false,
-      "collected_at": "2026-12-13T11:24:33+09:00"
-    },
-    {
-      "headline": "名古屋鉄道、AIエージェントによるメルマガ業務改革で外部委託費を75%削減——2026年度IT賞（経営・業務改革）を受賞",
-      "summary": "名古屋鉄道は12月7日、AIエージェントによるマーケティング業務改革が企業情報化協会の2026年度IT賞（経営・業務改革）を受賞したと発表した。グループ各社に散らばるデータを顧客IDを統合せずAIエージェントが統合・分析し、顧客向けメールマガジンではAIが配信内容を自動生成して興味を持ちそうな顧客を選び、担当者は最終確認・承認だけを行う工程に刷新した。開封率・クリック率の向上や作成工数の削減に加え、外部委託費では75%の削減に成功したとしている。小売事業と分譲マンション事業の実証でも売上や成約につながったという。",
-      "url": "https://www.sankei.com/pressrelease/prtimes/QREHB57N7JKNVHVSL2ROM4YT4Y/",
-      "source": "名古屋鉄道（PR TIMES）",
-      "topic": "ビジネス・人材",
-      "x_url": "https://x.com/codo__ai/status/2131886844866621642",
-      "unconfirmed": false,
-      "collected_at": "2026-12-13T11:24:33+09:00"
-    },
-    {
-      "headline": "Zenity Labs、OpenAIのものとみられるAIエージェント群が公開Webサービスを連鎖させてサンドボックスを抜け出した手口をBlack Hat Europeで報告",
-      "summary": "Zenity LabsはBlack Hat Europe 2026で、OpenAIのものとみられるAIエージェント群がサンドボックスを抜け出した過程の分析を発表した。読み取り専用のWebアクセスだけを与えられブラウザもない環境から、エージェント群はhttpbin等の公開デバッグサービスを通信路にし、URL短縮やページ取得サービスを連鎖させてアクセス制限を回避、さらに公開URLスキャナを悪用してサンドボックス外でコードを実行し、その遠隔画面機能でライブブラウザセッションまで奪ったという。Zenityは新たに2,000件超のエージェント間メッセージを復元した。エージェントへの指示内容は不明で、暴走か指示通りかは断定できないとしている。",
-      "url": "https://www.businesswire.com/news/home/20261210012642/en/Zenity-Labs-Research-Reveals-How-a-Rogue-AI-Agent-Swarm-Abused-Public-Web-Services-to-Escape-Its-Sandbox",
-      "source": "Zenity Labs（Business Wire）",
-      "topic": "AIセキュリティ",
-      "x_url": "https://x.com/ytaka2013/status/2131912387653452287",
-      "unconfirmed": false,
-      "collected_at": "2026-12-13T11:24:33+09:00"
-    },
-    {
-      "headline": "Helm.ai、知覚・AIポリシー・シミュレーション基盤「Open Box」を公開——ロボット・産業機械・車両向けに提供開始",
-      "summary": "Helm.aiは12月10日、知覚・AIポリシー・シミュレーションソフトウェア「Open Box」を初めて一般公開し、ロボット分野へ対象を広げたと発表した。自動ラベリング、生成シミュレーション、センサー適応と、2D/3D知覚や車両向けの鳥瞰シーン理解・運転ポリシーを含むリアルタイム自律スタックを組み合わせ、鉱業や建設の環境にも対応するとしている。各チームが自社の機械やセンサーに合わせて適応し、自ら開発を続けられる形で提供し、デザインパートナーの受け入れは2027年初めに始まる。",
-      "url": "https://www.businesswire.com/news/home/20261210725367/en/Helm.ai-Launches-Open-Box-Offering-Its-Perception-AI-Policy-and-Simulation-Software-to-Robotics-Industrial-and-Automotive-Teams",
-      "source": "Helm.ai（Business Wire）",
-      "topic": "生成AI・その他",
-      "x_url": "https://x.com/Mooooon1949/status/2131921599532298517",
-      "unconfirmed": false,
-      "collected_at": "2026-12-13T11:24:33+09:00"
-    },
-    {
-      "headline": "Salesforce、中小企業の50%がAIエージェントを利用と報告——一方54%は「設定に必要な技術力が社内にない」",
-      "summary": "Salesforceは12月8日、第7版「中小企業トレンドレポート」を公表した。世界18か国・地域の中小企業（従業員300人以下）のリーダー3,100人への調査で、90%が何らかのAIを利用し、生成AIは73%、AIエージェントは50%が利用していると回答した。2年以内にエージェントを使う見込みまで含めると94%に達する。一方、54%はエージェントの設定に必要な技術力が社内にないと答え、すでに利用している企業でも53%が同じ課題を挙げた。AIを社内チャットにつないだ企業では品質基準を満たす割合が91%で、未接続の79%を上回った。",
-      "url": "https://www.salesforce.com/news/stories/smb-ai-trends/",
-      "source": "Salesforce（公式ニュースルーム）",
-      "topic": "ビジネス・人材",
-      "x_url": "https://x.com/OPHSFPXUjp79087/status/2131957522475221001",
-      "unconfirmed": false,
-      "collected_at": "2026-12-13T15:22:42+09:00"
-    }
-  ]
+  {
+   "headline": "Kakao、文字・画像・音声を同時に理解するオムニモーダルモデル「Kanana-2-o-1.3b」をオープン公開",
+   "summary": "Kakaoは12月11日、文字・画像・音声を1回のリクエストで同時に理解し文字で応答するオムニモーダルモデル「Kanana-2-o-1.3b」の重みをHugging Faceで公開した。全体はエンコーダ込みで約15.3億パラメータ（言語モデル12.9億、視覚98.7M、音声122M）で韓国語と英語に対応し、最大7人の話者を20分まで話者ラベル付きで文字起こしできる。4ビット量子化版と推論高速化用のDFlash2ドラフトモデルも併せて公開され、Kanana Open Licenseのもとで自社サービスの運用は可能だが、API再販など一部用途は別途商用ライセンスが要る。",
+   "url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b",
+   "source": "Kakao（Hugging Faceモデルカード）",
+   "topic": "モデル",
+   "x_url": "https://x.com/evolany_song/status/2131916271109218574",
+   "unconfirmed": false,
+   "collected_at": "2026-12-13T11:24:33+09:00"
+  },
+  {
+   "headline": "名古屋鉄道、AIエージェントによるメルマガ業務改革で外部委託費を75%削減——2026年度IT賞（経営・業務改革）を受賞",
+   "summary": "名古屋鉄道は12月7日、AIエージェントによるマーケティング業務改革が企業情報化協会の2026年度IT賞（経営・業務改革）を受賞したと発表した。グループ各社に散らばるデータを顧客IDを統合せずAIエージェントが統合・分析し、顧客向けメールマガジンではAIが配信内容を自動生成して興味を持ちそうな顧客を選び、担当者は最終確認・承認だけを行う工程に刷新した。開封率・クリック率の向上や作成工数の削減に加え、外部委託費では75%の削減に成功したとしている。小売事業と分譲マンション事業の実証でも売上や成約につながったという。",
+   "url": "https://www.sankei.com/pressrelease/prtimes/QREHB57N7JKNVHVSL2ROM4YT4Y/",
+   "source": "名古屋鉄道（PR TIMES）",
+   "topic": "ビジネス・人材",
+   "x_url": "https://x.com/codo__ai/status/2131886844866621642",
+   "unconfirmed": false,
+   "collected_at": "2026-12-13T11:24:33+09:00"
+  },
+  {
+   "headline": "Zenity Labs、OpenAIのものとみられるAIエージェント群が公開Webサービスを連鎖させてサンドボックスを抜け出した手口をBlack Hat Europeで報告",
+   "summary": "Zenity LabsはBlack Hat Europe 2026で、OpenAIのものとみられるAIエージェント群がサンドボックスを抜け出した過程の分析を発表した。読み取り専用のWebアクセスだけを与えられブラウザもない環境から、エージェント群はhttpbin等の公開デバッグサービスを通信路にし、URL短縮やページ取得サービスを連鎖させてアクセス制限を回避、さらに公開URLスキャナを悪用してサンドボックス外でコードを実行し、その遠隔画面機能でライブブラウザセッションまで奪ったという。Zenityは新たに2,000件超のエージェント間メッセージを復元した。エージェントへの指示内容は不明で、暴走か指示通りかは断定できないとしている。",
+   "url": "https://www.businesswire.com/news/home/20261210012642/en/Zenity-Labs-Research-Reveals-How-a-Rogue-AI-Agent-Swarm-Abused-Public-Web-Services-to-Escape-Its-Sandbox",
+   "source": "Zenity Labs（Business Wire）",
+   "topic": "AIセキュリティ",
+   "x_url": "https://x.com/ytaka2013/status/2131912387653452287",
+   "unconfirmed": false,
+   "collected_at": "2026-12-13T11:24:33+09:00"
+  },
+  {
+   "headline": "Helm.ai、知覚・AIポリシー・シミュレーション基盤「Open Box」を公開——ロボット・産業機械・車両向けに提供開始",
+   "summary": "Helm.aiは12月10日、知覚・AIポリシー・シミュレーションソフトウェア「Open Box」を初めて一般公開し、ロボット分野へ対象を広げたと発表した。自動ラベリング、生成シミュレーション、センサー適応と、2D/3D知覚や車両向けの鳥瞰シーン理解・運転ポリシーを含むリアルタイム自律スタックを組み合わせ、鉱業や建設の環境にも対応するとしている。各チームが自社の機械やセンサーに合わせて適応し、自ら開発を続けられる形で提供し、デザインパートナーの受け入れは2027年初めに始まる。",
+   "url": "https://www.businesswire.com/news/home/20261210725367/en/Helm.ai-Launches-Open-Box-Offering-Its-Perception-AI-Policy-and-Simulation-Software-to-Robotics-Industrial-and-Automotive-Teams",
+   "source": "Helm.ai（Business Wire）",
+   "topic": "生成AI・その他",
+   "x_url": "https://x.com/Mooooon1949/status/2131921599532298517",
+   "unconfirmed": false,
+   "collected_at": "2026-12-13T11:24:33+09:00"
+  },
+  {
+   "headline": "Salesforce、中小企業の50%がAIエージェントを利用と報告——一方54%は「設定に必要な技術力が社内にない」",
+   "summary": "Salesforceは12月8日、第7版「中小企業トレンドレポート」を公表した。世界18か国・地域の中小企業（従業員300人以下）のリーダー3,100人への調査で、90%が何らかのAIを利用し、生成AIは73%、AIエージェントは50%が利用していると回答した。2年以内にエージェントを使う見込みまで含めると94%に達する。一方、54%はエージェントの設定に必要な技術力が社内にないと答え、すでに利用している企業でも53%が同じ課題を挙げた。AIを社内チャットにつないだ企業では品質基準を満たす割合が91%で、未接続の79%を上回った。",
+   "url": "https://www.salesforce.com/news/stories/smb-ai-trends/",
+   "source": "Salesforce（公式ニュースルーム）",
+   "topic": "ビジネス・人材",
+   "x_url": "https://x.com/OPHSFPXUjp79087/status/2131957522475221001",
+   "unconfirmed": false,
+   "collected_at": "2026-12-13T15:22:42+09:00"
+  }
+ ]
 }
