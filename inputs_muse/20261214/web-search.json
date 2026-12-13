@@ -1,0 +1,24 @@
+{
+  "date": "2026/12/14",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-13T08:00:00+09:00",
+    "to": "2026-12-14T08:00:00+09:00"
+  },
+  "source": "web-search",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "Vertage調査、企業幹部の51%が5〜10年以内のAI起因の人材不足を懸念——19%は初級職の採用をすでに削減",
+      "summary": "人材サービス企業Vertageは12月7日、レポート「The Expertise Premium」を公表した。Opiniumが6市場で実施した調査（企業意思決定者800人、非正規労働者1,200人）では、意思決定者の51%が今後5〜10年にAI起因の人材不足が自社で起きると懸念し、19%がAI導入後に初級職の採用を減らしたと回答した。一方で71%はAIにより処理能力が増えたと答えた。同社は、定型業務の自動化で若手の学習機会が失われ、将来の専門家・管理職のパイプラインが細るリスクを指摘している。",
+      "url": "https://www.businesswire.com/news/home/20261207833246/en/Vertage-Data-Shows-Over-Half-of-Enterprise-Leaders-Fear-AI-Driven-Talent-Shortages-Within-a-Decade",
+      "source": "Vertage（Business Wire）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-13T19:26:28+09:00",
+      "queued_at": "2026-12-13T19:26:28+09:00"
+    }
+  ]
+}

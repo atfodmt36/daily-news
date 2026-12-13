@@ -6,8 +6,34 @@
   "to": "2026-12-14T08:00:00+09:00"
  },
  "source": "x",
- "itemCount": 6,
+ "itemCount": 8,
  "items": [
+  {
+   "headline": "経産省、「デジタルガバナンス・コード4.0（案）」の意見公募を開始——「データ」と「安全安心なAIの活用」を独立の柱に",
+   "summary": "経済産業省は12月9日、「デジタルガバナンス・コード4.0〜AI時代における企業価値向上に向けて〜（案）」を公表し、意見公募を開始した（締切は2027年1月12日）。改訂案はAI時代の経営変革を「AX」と新たに位置付け、「データ」と「サイバーセキュリティ、安全安心なAIの活用」を独立の柱として新設した。各柱の基本的事項はDX認定制度の基準となる。",
+   "url": "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&id=595320129&Mode=0",
+   "source": "経済産業省（e-Govパブリック・コメント）",
+   "topic": "政府・政策",
+   "unconfirmed": false,
+   "x_url": "https://x.com/ailaw_digest/status/2132052917675086316",
+   "via": "x",
+   "breaking": false,
+   "collected_at": "2026-12-13T19:26:28+09:00",
+   "queued_at": "2026-12-13T19:26:28+09:00"
+  },
+  {
+   "headline": "リアルタイムに進む世界でエージェントを測る新ベンチマーク「LiveWorldBench」——最良構成でも通過率は3.7%",
+   "summary": "研究者らは12月5日、実ソフト・実ゲーム・ロボット物理シミュレーションが実時間で進み続ける環境でAIエージェントを評価するベンチマーク「LiveWorldBench」をarXivで公開した。フロンティアモデルとオープンウェイトモデルの18構成を評価した結果、通過した試行は全体の3.7%にとどまり、オープンウェイトモデルは1件も通過しなかった。失敗の主因は判断の遅さで、世界の速度を落とすと通過率は上がった（停止22.9%、半速12.2%、等速7.6%、倍速0.3%）。",
+   "url": "https://arxiv.org/abs/2612.08593",
+   "source": "arXiv",
+   "topic": "論文・ベンチマーク",
+   "unconfirmed": false,
+   "x_url": "https://x.com/TAAFTResearch/status/2132032750257397938",
+   "via": "x",
+   "breaking": false,
+   "collected_at": "2026-12-13T19:26:28+09:00",
+   "queued_at": "2026-12-13T19:26:28+09:00"
+  },
   {
    "headline": "Aleph Alpha、研究用MoE「Bienenelfe-Mini」をオープン公開——学習の全段階チェックポイント付き",
    "summary": "ドイツのAleph Alphaは12月12日、英独バイリンガル推論MoE「Bienenelfe-Mini」をHugging Faceで公開した（Apache 2.0）。総パラメータ11.9B・トークンあたり活性0.65Bで、事前学習・SFT・RLの各段階のチェックポイントとGGUF量子化版を揃えた研究専用リリース（本番利用は非推奨、単一GPUで推論可能）。同社測定の総合スコアは65.5で、Qwen3.5 4Bの59.4を上回ったとしている。",
