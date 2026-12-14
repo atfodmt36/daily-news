@@ -6,7 +6,7 @@
     "to": "2026-12-15T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 5,
+  "itemCount": 9,
   "items": [
     {
       "headline": "GitHub Copilot、判定専用「Decision models」をパブリックプレビュー——最大32問を確率付きで一括判定",
@@ -72,6 +72,58 @@
       "breaking": false,
       "collected_at": "2026-12-14T11:26:15+09:00",
       "queued_at": "2026-12-14T11:26:15+09:00"
+    },
+    {
+      "headline": "PFN、不正アクセスの第2報を公表——顧客情報を含むソースコード等が漏えいした可能性、法人向け2サービスは停止継続",
+      "summary": "Preferred Networks（PFN）は12月14日、12月11日に公表した不正アクセスについて第2報を公表した。第三者が12月8日に開発者向けシステムのアカウントを不正取得したことが発端で、9日に不正アクセス、10日頃に情報の不正取得が始まり、11日朝に異常検知で発覚した。顧客情報を含むソースコードやファイルの一部が漏えいした、または漏えいした可能性があるとしており、侵入が確認された商用サービスはAI開発クラウド「Preferred Computing Platform（PFCP）」とAIローカライズ基盤「PreferredAI Localization（プリロカ）」の2つで、いずれも停止を継続している。影響範囲と漏えいした顧客情報の詳細は調査中。",
+      "url": "https://www.preferred.jp/en/news/pr20261214",
+      "source": "Preferred Networks",
+      "topic": "AIセキュリティ",
+      "unconfirmed": false,
+      "x_url": "https://x.com/100shintaro_miz/status/2132359644852924554",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-14T15:23:50+09:00",
+      "queued_at": "2026-12-14T15:23:50+09:00"
+    },
+    {
+      "headline": "経産省、AI自動運転の安全性を「数百のシナリオ」で評価する指針を年度内にも公表へ——読売新聞報道",
+      "summary": "読売新聞は12月14日、経済産業省がAI自動運転の安全性評価指針を年度内にも公表する方針だと報じた。国内の道路で対応すべき場面を数百のシナリオとして整理し、道路交通法から約190、運転教本から約70の場面を抽出したとされる。自動運転AIが各シナリオで安全に走行できるかを評価する枠組みで、経産省自身の正式発表は未確認。",
+      "url": "https://x.com/Yomiuri_Online/status/2132338435751088310",
+      "source": "読売新聞",
+      "topic": "政府・政策",
+      "unconfirmed": true,
+      "x_url": "https://x.com/Yomiuri_Online/status/2132338435751088310",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-14T15:23:50+09:00",
+      "queued_at": "2026-12-14T15:23:50+09:00"
+    },
+    {
+      "headline": "MCD3、法人向け生成AI「Tachyon AI」が会議起点の機能を拡充——議事録から提案書・報告資料をOfficeファイルで生成、本日提供開始",
+      "summary": "エムシーディースリー（MCD3）は12月14日、法人向け生成AIサービス「Tachyon AI」で会議を起点とする機能拡充の提供を開始した。議事録を指定して頼むだけで、提案書や報告資料を編集可能なOfficeファイルとして生成できるようになり、iPhone向けアプリにも対応した。会議後の資料作成までをAIでつなぐ、業務向けの機能拡張。",
+      "url": "https://x.com/MCD3_inc/status/2132340698250871253",
+      "source": "MCD3",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "x_url": "https://x.com/MCD3_inc/status/2132340698250871253",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-14T15:23:50+09:00",
+      "queued_at": "2026-12-14T15:23:50+09:00"
+    },
+    {
+      "headline": "LeadDev×CodeRabbit「AI Code Review Report 2026」——エンジニアの約7割が十分に理解していないAI生成コードを承認、45%の組織でレビューが最大のボトルネック",
+      "summary": "CodeRabbitとLeadDev Researchが米欧のエンジニア・エンジニアリングリーダー377人を対象に実施した「AI Code Review Report 2026」（2026年9月29日〜10月17日調査、日本語プレスリリースは12月1日公開）によると、AI生成コードを人間が書いたコードと同じ深さで理解できていると強く自信を持てる回答者は26%にとどまり、約7割が十分に理解しきれていないコードを承認している。45%の組織がAI導入後のソフトウェアデリバリーでコードレビューを最大のボトルネックに挙げ、AI生成コードのレビュー基準を一貫して運用できている組織は14%だった。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000006.000194489.html",
+      "source": "CodeRabbit／LeadDev Research（PR TIMES）",
+      "topic": "Claude／Codex",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Coderabbitaija/status/2132319419254579369",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-14T15:23:50+09:00",
+      "queued_at": "2026-12-14T15:23:50+09:00"
     }
   ]
 }
