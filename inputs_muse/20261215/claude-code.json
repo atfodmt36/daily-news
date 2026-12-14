@@ -1,0 +1,443 @@
+{
+  "date": "2026/12/15",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-14T08:00:00+09:00",
+    "to": "2026-12-15T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 26,
+  "items": [
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Microsoft 365 Copilot の予約プロンプトが Copilot ネイティブの「スケジュール済みタスク」へ移行、Power Platform 版は 2027年1月25日に提供終了",
+      "summary": "Power Platform を使う従来の予約プロンプトは 2027年1月25日に提供終了し、以後は実行されません。自動では移行されないため、残したいスケジュールはユーザーが作り直す必要があります。新方式の上限はユーザーあたり有効 10 件・合計 50 件で、全世界への展開は 2026年12月16日に始まります（MC1550533 改訂版）。",
+      "url": "https://learn.microsoft.com/copilot/microsoft-365/scheduled-prompts",
+      "source": "Microsoft Learn / Microsoft 365 メッセージセンター",
+      "published_at": "2026-12-15T02:20:00+09:00",
+      "unconfirmed": false,
+      "status": "deprecated",
+      "tags": [
+        "message-center",
+        "MC1550533",
+        "updated-message"
+      ],
+      "related_urls": [
+        "https://mc.merill.net/message/MC1550533",
+        "https://support.microsoft.com/topic/29dfd5fb-211a-4515-88a6-730b8074e489"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot ダッシュボードの「インテリジェント サマリー」、一般提供の展開完了が2027年2月中旬に延期",
+      "summary": "Copilot ダッシュボード（Viva）で、利用の傾向や改善点を AI が要約する機能です。一般提供（全世界）の展開開始は 2026年11月（以前は 2026年8月中旬）、完了は 2027年2月中旬（以前は 2026年11月末）に変わりました。既定で有効で、管理者は管理設定でオフにできます（MC1266912 v9、ロードマップ ID 557681）。",
+      "url": "https://mc.merill.net/message/MC1266912",
+      "source": "Microsoft 365 メッセージセンター（公開アーカイブ経由）",
+      "published_at": "2026-12-15T02:52:41+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "message-center",
+        "MC1266912",
+        "updated-message",
+        "timeline-change",
+        "secondary"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/microsoft-365/roadmap?id=557681"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "ロードマップの「Agent 365 Business Analytics」項目が更新（プレビュー 2026年11月、一般提供 2027年1月）",
+      "summary": "AI の支出・利用状況・価値をまとめて表示し、サービス・モデル・エージェント・ユーザー別のコストと支出の予測を示す機能です。プレビューは 2026年11月、一般提供は 2027年1月の予定で、対象は Worldwide と GCC（Web）です。12/14 の更新で何が変わったかは、フィードからは分かりませんでした。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=577548",
+      "source": "Microsoft 365 ロードマップ",
+      "published_at": "2026-12-15T02:59:32+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "roadmap",
+        "roadmap-update",
+        "change-unknown"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/releasecommunications/api/v2/m365/rss"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude の Plugins API が一般提供に、ベータヘッダーが不要に",
+      "summary": "Plugins API がベータを終え、ce-plugins-2026-09-01 ヘッダーが不要になりました。Claude Enterprise の組織は、プラグインの一覧化、自社パイプラインからの新版の公開、プラグインごとの利用者の制御ができます。ヘッダーなしの応答では content_scan.reason の値がアンダースコア区切りに変わるため（例: credential-exposure → credential_exposure）、値を比較するコードの確認が必要です。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "source": "Anthropic（Claude Platform release notes）",
+      "published_at": "2026-12-14T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "borderline",
+        "api",
+        "enterprise"
+      ],
+      "related_urls": [
+        "https://claude.com/changelog/plugins-api-is-generally-available"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude Enterprise にモデルルーター「Auto」のベータ、チャットごとにモデルと effort を自動選択",
+      "summary": "対象の Claude Enterprise 組織の管理者が、組織設定の「Models」で Auto を有効にできます（ベータ）。新しいチャットの最初のメッセージから、Claude Haiku 5.5・Sonnet 5.5・Opus 5.5 のどれを使うかと effort レベルを選びます。組織全体か、指定したカスタムロールの既定にでき、料金は選ばれたモデルの標準料金です。",
+      "url": "https://claude.com/changelog/auto-model-router-beta",
+      "source": "Anthropic（Claude changelog）",
+      "published_at": "2026-12-14T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "date-only",
+        "borderline",
+        "enterprise"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude モバイルアプリで、Claude に頼んで個人用のホーム画面ウィジェットを作れるように（ベータ）",
+      "summary": "Pro・Max・Ultra プラン向けのベータで、iOS/iPadOS 26.4 以降と Android 12 以降に対応します。ウィジェットはアプリを閉じていてもコネクタやウェブを使って Claude に問い合わせ、その分は利用上限に計上されます。クレジットを有効にしている場合は、上限を超えた分にクレジットが使われます。",
+      "url": "https://claude.com/changelog/home-screen-widgets-from-claude",
+      "source": "Anthropic（Claude changelog）",
+      "published_at": "2026-12-14T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "date-only",
+        "borderline",
+        "mobile"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude で自分のチャットを個人のプロジェクトへ移動可能に（ベータ）",
+      "summary": "Pro・Max・Ultra プラン向けに、ベータで順次提供しています。チャットのメニューの「Move to project」から移動できますが、新しい Projects が必要で、移動は取り消せません。",
+      "url": "https://claude.com/changelog/move-chats-into-projects",
+      "source": "Anthropic（Claude changelog）",
+      "published_at": "2026-12-14T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "date-only",
+        "borderline"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude の組織設定に「Home」、組織の次の対応を 1 ページで確認",
+      "summary": "Team・Enterprise プランの管理者向けの一般提供で、12 月 14 日から順次展開しています。組織として次に対応すべきことを 1 ページにまとめて表示します。",
+      "url": "https://claude.com/changelog/home-in-organization-settings",
+      "source": "Anthropic（Claude changelog）",
+      "published_at": "2026-12-14T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "borderline",
+        "admin"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "Claude Code",
+      "headline": "Claude Code v2.1.347 公開、/eval-builder（ベータ）、rm の安全チェック、MDM による企業サインインなどを追加",
+      "summary": "/eval-builder（有料プランでベータ）を使うと、過去の PR で /code-review を試し、REVIEW.md の変更が効くかを確かめられます。macOS・Linux・WSL では、ホームフォルダ・ディスク全体・最上位のシステムフォルダへの rm を拒否するチェックが入りました。ほかに、managed settings の inferenceIdpOidc による IdP サインイン、Bedrock・Vertex・Foundry での MCP tasks と MCP サーバー由来の Skills（ベータ。管理者の有効化が必要）、Claude Code on the web の Team/Enterprise 向け Owner 設定が加わりました。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "Anthropic（GitHub anthropics/claude-code）",
+      "published_at": "2026-12-15T04:55:28+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "release",
+        "mcp",
+        "security"
+      ],
+      "related_urls": [
+        "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "Claude Code",
+      "headline": "Claude Code v2.1.347 の破壊的変更、CLAUDE_CONFIG_DIR・TLS 検証・xargs 経由の Bash 許可ルール",
+      "summary": "CLAUDE_CONFIG_DIR を設定すると、~/.claude の指示は読み込まれなくなります。TLS は CA の印がないルート証明書・中間証明書を拒否し、Bash(rm *) などの許可ルールは xargs 経由の実行に適用されなくなりました。Agent SDK アプリと GitHub Actions では、$ や括弧を含む読み取り専用の Bash にも許可が必要です。ゲートウェイや Bedrock・Vertex・Foundry で最初の応答を待つ時間は 5 分に統一されました。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "Anthropic（GitHub anthropics/claude-code）",
+      "published_at": "2026-12-15T04:55:28+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "release",
+        "breaking-change",
+        "permissions"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI、ChatGPT の Mac デスクトップアプリで声や文字で Mac を操作できる「Skydive」を提供開始",
+      "summary": "画面を見ながらクリック・入力・アプリの操作を行う機能です。OpenAI によると、OSWorld 2.1 で精度をほぼ保ったまま、1 タスクあたりの時間が約 11 分から約 2 分に縮みました。提供先は EEA・英国・スイスを除く Pro と、全地域の Business Premium で、順次展開中です。ChatGPT と Codex の共通の利用枠を消費し、枠をすべて使った場合の目安は週 5 時間（Pro 100）〜25 時間（Pro 500 の Default 速度）です。",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "published_at": "2026-12-15T03:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "related_urls": [
+        "https://learn.chatgpt.com/codex/features/skydive",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "ChatGPT で「Chat」と「Work」のタブを統合、ChatGPT と Codex の利用枠も共通に",
+      "summary": "1 つの会話で、回答・ファイル作成・Web 上の操作までできるようになりました。会話は Instant で始まり、複雑な作業では推論レベルが上がります。Plus・Pro・Business（Web・デスクトップ・モバイル）に順次提供中で、Enterprise はベータです。これらのプランでは ChatGPT と Codex の利用枠が共通になり、Instant のテキスト返信は枠を消費しません。",
+      "url": "https://learn.chatgpt.com/codex/whats-new/chat-and-work",
+      "source": "OpenAI",
+      "published_at": "2026-12-14T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://learn.chatgpt.com/docs/changelog",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI、超知能の時代に人間の理解を保つための方針を公表。完全な再帰的自己改善は目指さないと表明",
+      "summary": "Head of Alignment の Kai Chen 氏による投稿です。弱教師学習・可読性・解釈可能性・監督ツールの研究への資金提供、セーフティケースの証明によって人間が責任を持ち続けること、再帰的自己改善を人間の管理下に置くことを掲げました。『RSI』チームを Research Intelligence に改称することにも触れていますが、金額や数値の目標は書かれていません。",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI",
+      "published_at": "2026-12-14T21:00:00+09:00",
+      "unconfirmed": false,
+      "status": "policy",
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI と NORAD、「NORAD Tracks Santa」に ChatGPT を使ったホリデー向け体験を追加",
+      "summary": "NORADSanta.org の NORAD Holiday Workshop に、ChatGPT を使う 3 つの活動（Dress Your Elf、Toy Workshop、Story Creator）が加わりました。前年から続く協業の一環です。",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI",
+      "published_at": "2026-12-15T05:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Gemini Enterprise Agent Platform の CodeMender が v0.28.0 に。レポート機能の強化とサンドボックスのセキュリティ修正",
+      "summary": "`cm report` に絞り込み・グループ化・実行ごとの表示などが加わり、インポート時の除外指定（`--exclude` など）にも対応しました。実行サンドボックスとワークスペースのパス保護が強化されており、Google は v0.28.0 への更新を推奨しています。",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+      "source": "Google Cloud",
+      "published_at": "2026-12-14T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "borderline",
+        "security"
+      ],
+      "related_urls": [
+        "https://docs.cloud.google.com/feeds/gemini-enterprise-agent-platform-release-notes.xml"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "FLIGHTS、シリーズAで累計約12億円を調達し、3次元計測データを使うAIソリューションの開発へ",
+      "summary": "建設向けの3次元計測ツール「ラクソク」を提供するFLIGHTSが、シリーズAのファイナルクローズを完了し、累計調達額は約12億円になりました。資金は、取得した3次元データを活用するAIソリューションの開発、測量・建設に強いエンジニアの採用、販売体制の拡大に使います。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000206.000018381.html",
+      "source": "株式会社FLIGHTS",
+      "published_at": "2026-12-14T15:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "資金調達",
+        "測量"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "シクミ、設備工事会社向けに図面から数量を拾って見積Excelまで作る「図面拾いAI」を発表",
+      "summary": "設備図面のPDFから配管・継手・桝を数え、見積用の数量表をExcelで出力するAIで、2026年12月に提供を始める予定です。会社の発表では、サンプル図面で実際の見積数量と90〜95%一致し、図面10枚を約15分で読み取ります。いずれも自社による数値で第三者の検証はなく、価格は公表されていません。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000077.000187773.html",
+      "source": "株式会社シクミ",
+      "published_at": "2026-12-14T11:23:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "積算",
+        "設備工事"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "tetraface、PointPort ver.261214を公開し、360°動画から3DGS学習用のカメラ位置を推定するSfMツール「Matcher」を搭載",
+      "summary": "3DGSの前処理ツールPointPortの無料β版です。新しい「PointPort Matcher」は、連続画像や360°動画（.insv/.osv）からカメラ位置と疎な点群を推定し、COLMAP形式などで書き出せます。Python/CUDAなしでWindows上で動き、ImagerはVulkanに対応しました。公開日は版番号からの推定です。",
+      "url": "https://tetraface.co.jp/3dgs/point-port/",
+      "source": "tetraface",
+      "published_at": "2026-12-14T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "date-only",
+        "borderline",
+        "SfM",
+        "Windows"
+      ],
+      "related_urls": [
+        "https://radiancefields.com/pointport-adds-structure-from-motion-for-360-video"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "Evercoast、ボリュメトリック撮影データ（Gaussian splat・PLY・ECZ）をMuJoCoの物理シーンで再生するOSS「Mujoco4D」を公開",
+      "summary": "Evercoastの撮影データをMuJoCoのシーンに配置して再生するツールで、ブラウザ版（WebGPU、使えない環境ではWebGL 2）と、RGB・深度・マスクを出力するPythonパッケージがあります。ライセンスはApache 2.0ですが、ECZのデコードは独自コーデックです。リポジトリの作成は12/11で、期間内の12/14 12:00 JST頃に主要なコミットが追加されました。タグ付きのリリースはまだありません。",
+      "url": "https://github.com/Evercoast/Mujoco4D",
+      "source": "Evercoast（GitHub）",
+      "published_at": "2026-12-14T11:59:34+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "borderline",
+        "オープンソース",
+        "ロボティクス"
+      ],
+      "related_urls": [
+        "https://radiancefields.com/evercoast-brings-volumetric-captures-into-mujoco-scenes"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "国産モデル",
+      "headline": "Preferred Networks、社内システムへの不正アクセスの第2報を公表 PFCP とプリロカを一時停止",
+      "summary": "開発者向けシステムのアカウント経由で第三者が侵入し、ソースコードと一部の顧客情報を含むファイルが流出した、または流出したおそれがあるとしています。本番環境への侵入が確認されたAI向けクラウドPFCPとプリロカは一時停止中です。PLaMoへの影響は記載がなく、影響の件数は調査中です。",
+      "url": "https://preferred.jp/ja/news/pr20261214",
+      "source": "Preferred Networks",
+      "published_at": "2026-12-14T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "incident",
+        "scope-check"
+      ],
+      "related_urls": [
+        "https://preferred.jp/ja/news/pr20261211"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "エージェント・スミス「生成AI活用実態白書 2026」を発行 効果測定を実施する上場企業は53.2%",
+      "summary": "上場企業の情報システム部門540名への調査（2026年8月6〜7日実施）では、生成AIを本格活用している企業が57.4%（全社では32.4%）でした。PoC 以上の382名のうち88.5%が効果を実感している一方、効果測定の実施は53.2%（全社的には27.0%）、全社ガイドラインの運用は33.6%にとどまります。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000004.000136579.html",
+      "source": "エージェント・スミス",
+      "published_at": "2026-12-14T16:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "survey",
+        "効果測定"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "エフアンドエム、会計事務所専用AIエージェント「F&M One GeNNect Agent」を提供開始",
+      "summary": "仕訳・試算表・面談記録などを集約し、面談の論点や補助金を提案する会計事務所向けのエージェント基盤です。最初の『決算チェックAgent』は22項目を照合し、約4時間の作業を約36分に短縮したとしています（2026年10月、12事務所での調査）。料金は記載されていません。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000156.000029825.html",
+      "source": "エフアンドエム",
+      "published_at": "2026-12-14T16:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "経理"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "BOTANICO の顧客調査で80%が「AI活用で見積書・請求書業務が効率化」と回答",
+      "summary": "同社の既存顧客40社へのアンケート（2026年11月1〜30日実施）で、32社（80%）が見積書・請求書の業務が効率化したと回答しました。自己評価による結果で、削減時間などの定量指標は測っていないと同社が明記しています。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000337.000110808.html",
+      "source": "BOTANICO",
+      "published_at": "2026-12-14T19:58:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "survey",
+        "経理",
+        "small-sample"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Aurora Mobile の「GPTBots.ai」、南洋紡織グループの全社AI基盤に採用",
+      "summary": "東南アジアの繊維・アパレル企業 Nan Yang Textile Group（14社、従業員1万人超）が、AIガバナンス基盤『N SPACE』の技術基盤として GPTBots.ai を採用し、PoC から本格導入に移りました。事務・生産計画・営業部門で、レポート作成・データ分析・文書の草案作成に使います。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000050.000179486.html",
+      "source": "Aurora Mobile",
+      "published_at": "2026-12-14T19:56:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "組織導入",
+        "営業"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "いえらぶCLOUD、シンカ「カイクラ」と連携 通話履歴とAI要約を顧客管理に自動記録",
+      "summary": "賃貸仲介向けの顧客管理に、カイクラの通話履歴・AI要約・AI感情ラベル・文字起こしを自動で取り込み、通話結果に応じて対応ステータスも更新します。いえらぶCLOUD の利用は5万社超、カイクラの導入は3,400社超です（2026年9月末時点）。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000902.000008550.html",
+      "source": "いえらぶGROUP",
+      "published_at": "2026-12-14T13:30:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "営業",
+        "カスタマーサポート"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Clarra、訴訟業務向けの法務AIアシスタント「AskClarra」を提供開始",
+      "summary": "訴訟の案件管理プラットフォーム Clarra に組み込まれた法務AIアシスタントで、タイムライン作成・調査メモ・利益相反チェックなどに使えます。同社の比較では、MCP 接続の Claude と比べて最大3倍速く、トークン使用量は50〜80%少なく、正答率は96%でした（ベンダー自身の測定です）。",
+      "url": "https://prnewswire.com/news-releases/clarra-launches-askclarra-a-fast-secure-and-token-efficient-legal-ai-assistant-302964837.html",
+      "source": "Clarra",
+      "published_at": "2026-12-14T23:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "法務",
+        "vendor-benchmark"
+      ],
+      "collected_at": "2026-12-15T08:33:01+09:00"
+    }
+  ]
+}
