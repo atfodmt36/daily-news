@@ -1,0 +1,72 @@
+{
+  "date": "2026/12/15",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-14T08:00:00+09:00",
+    "to": "2026-12-15T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 6,
+  "items": [
+    {
+      "headline": "Amodei氏、AIが遺伝子編集の新手法を見つけた可能性に言及",
+      "summary": "AnthropicのDario Amodei氏が60 Minutesなどに出演し、同社のAIが遺伝子の編集・修復の新たな方法を見つけた可能性があると述べた。次世代モデル開発へのAIの寄与も2年前の5%から半年前には20〜30%に高まったとし、公開できないほど危険なモデルは現時点でないとの見方や、AIが人類を滅ぼす確率が10%を超えるとの見方への否定も示した。",
+      "url": "https://x.com/kimmonismus/status/2132378290036060485",
+      "topic": "研究",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-14T19:34:28+09:00",
+      "x_url": "https://x.com/kimmonismus/status/2132378290036060485"
+    },
+    {
+      "headline": "Google、2028年からTPU v9を自社DC優先に、外部供給を縮小か【未確認】",
+      "summary": "GoogleがTPU v9を2028年から自社データセンター構築の主力チップにする計画だと台湾メディアが報じた。Geminiと競合の計算資源の差を縮める狙いで、OpenAIやAnthropicなど外部顧客への出荷に影響が出るとされる。価格が割高なGoogle経由を避け、Anthropicは2027年からBroadcomより直接TPUを購入するとの見方も出ている。",
+      "url": "https://x.com/jukan05/status/2132246616216424590",
+      "topic": "インフラ・チップ",
+      "unconfirmed": true,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-14T19:34:28+09:00",
+      "x_url": "https://x.com/jukan05/status/2132246616216424590"
+    },
+    {
+      "headline": "米国防総省、契約業者にDeepSeekモデルの使用を全面禁止【未確認】",
+      "summary": "米国防総省が、国防契約の元請・下請けに対し、ホストされている場所を問わずDeepSeekモデルの使用を禁止したと報告された。遵守が難しいため、中国製の重み全般を一律禁止する企業も出ているとされ、オープンモデルの採用判断では性能だけでなく出自によるコンプライアンスリスクも考慮が必要になりつつある。",
+      "url": "https://x.com/JordanNanos/status/2132247776037847446",
+      "topic": "政策・規制",
+      "unconfirmed": true,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-14T19:34:28+09:00",
+      "x_url": "https://x.com/JordanNanos/status/2132247776037847446"
+    },
+    {
+      "headline": "LongContextVLA、最大1.4万枚の画像を0.82秒で処理するロボット方策を発表",
+      "summary": "ロボット方策で文脈を圧縮せず、数百フレームをVLAに直接渡すLongContextVLAが発表された。Qwen3.5-4Bベースで最大14,000枚の画像を0.82秒の遅延で扱え、0.5Hzで約8時間分の記憶に相当するとされる。推論と行動の並列デコードやKVキャッシュ再利用に加え、記憶について語り推論するよう学習させた点が鍵とされる。",
+      "url": "https://x.com/chelseabfinn/status/2132297141213393147",
+      "topic": "ロボティクス",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-14T19:34:28+09:00",
+      "x_url": "https://x.com/chelseabfinn/status/2132297141213393147"
+    },
+    {
+      "headline": "Claude ScienceとClaude Design、Claude本体に統合【未確認】",
+      "summary": "Claude Scienceが単独の体験ではなくなり、Claude内でより広く利用可能になったと報告された。研究タスクを自前のGPUクラスタで実行でき、成果物を自分で所有できる点が特徴とされる。Claude Designも本体に移行し、旧サイトは12月14日で閉鎖されるため、プロジェクトがある場合は移行かZIPでの保存が必要とされる。",
+      "url": "https://x.com/testingcatalog/status/2132270204017115215",
+      "topic": "Claude",
+      "unconfirmed": true,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-14T19:34:28+09:00",
+      "x_url": "https://x.com/testingcatalog/status/2132270204017115215"
+    },
+    {
+      "headline": "Google、Linux向けAgent型コードレビュー「Sashiko」を解説",
+      "summary": "GoogleのAI & Infrastructureチームが開発したLinux向けコードレビューシステムSashikoの解説記事が公開された。Geminiを活用したオープンソースのAgent型コードレビューで、その仕組みと開発・運用から得られた教訓がまとめられている。大規模OSSでAIレビューを運用する実例として、レビュー自動化を検討するチームの参考になる。",
+      "url": "https://x.com/googlecloud_jp/status/2132362451022643300",
+      "topic": "AIエージェント運用",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-14T19:34:28+09:00",
+      "x_url": "https://x.com/googlecloud_jp/status/2132362451022643300"
+    }
+  ]
+}
