@@ -1,0 +1,77 @@
+{
+  "date": "2026/12/15",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-14T08:00:00+09:00",
+    "to": "2026-12-15T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 5,
+  "items": [
+    {
+      "headline": "GitHub Copilot、判定専用「Decision models」をパブリックプレビュー——最大32問を確率付きで一括判定",
+      "summary": "GitHubは12月12日、GitHub Copilotの判定専用モデル「Decision models」をパブリックプレビューとして公開した。はい／いいえ・多肢選択・スコアリングの構造化質問に各回答の確率を付けて単一パスで答えるもので、Copilot SDKのdecisions.ask RPC（共有コンテキストで最大32問まで一括）や、Copilot CLIのcopilot -p --decisionによるヘッドレス実行で利用できる。利用可能なモデルにはgpt-6-luna-decisionsとmicrosoft-decision-1-1があり、全Copilotプランでプログラム・ヘッドレス用途向けに提供され、対話型のモデルピッカーには表示されない。",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "source": "GitHub",
+      "topic": "Claude／Codex",
+      "unconfirmed": false,
+      "x_url": "https://x.com/unikoukokun/status/2132283789116420558",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-14T11:26:15+09:00",
+      "queued_at": "2026-12-14T11:26:15+09:00"
+    },
+    {
+      "headline": "Microsoft、「Copilot Code」が正式提供へ——Frontier先行提供から一般提供に移行、12月中旬から段階配信",
+      "summary": "Microsoftは12月11日、自然言語でアプリやダッシュボードを作れる「Copilot Code」を正式提供（GA）に移行すると管理者向けに告知した。Frontier先行プログラムの対象だった法人向けMicrosoft 365 Copilot顧客へ広げ、Standard Releaseは12月中旬から、Deferred Releaseのテナントは2027年1月中旬から順次配信する。利用にはMicrosoft 365 Copilotライセンスと支出ポリシーによる有効化が必要で、コード実行場所やローカルセッションの自動承認、サンドボックス設定が管理者コントロール側に移る。",
+      "url": "https://geroundtable.com/copilot-code-general-availability-rollout/",
+      "source": "Microsoft（GE Roundtable報道）",
+      "topic": "Claude／Codex",
+      "unconfirmed": false,
+      "x_url": "https://x.com/junjun142857/status/2132288430189248735",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-14T11:26:15+09:00",
+      "queued_at": "2026-12-14T11:26:15+09:00"
+    },
+    {
+      "headline": "Alibabaの動画生成モデル「HappyWan」、Artificial Analysisの動画リーダーボード6部門すべてで首位",
+      "summary": "Artificial Analysisは12月14日、Alibabaの動画生成モデル「HappyWan」が同社の動画リーダーボード6部門すべてで1位になったと発表した。HappyWanはAlibabaの動画モデルWanやHappyHorseの後継で、開始・終了フレームを指定した生成、画像・動画・音声を参照にした生成、既存クリップの編集や延長に対応する。モデル自体は12月8日に公開済みで、今回その評価結果が明らかになった形になる。",
+      "url": "https://x.com/ArtificialAnlys/status/2132296942969614590",
+      "source": "Artificial Analysis",
+      "topic": "映像生成・動画AI",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ArtificialAnlys/status/2132296942969614590",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-14T11:26:15+09:00",
+      "queued_at": "2026-12-14T11:26:15+09:00"
+    },
+    {
+      "headline": "RSA調査、組織の40.7%がAIエージェント起因のセキュリティインシデントを経験——約8割は侵害エージェントの権限を1時間以内に止められない",
+      "summary": "RSAが12月7日に公表した「2027 RSA ID IQ Report: AI Agent Security Risks」（9カ国・従業員2,500人以上の組織のIT／セキュリティ／AI／ID管理／コンプライアンス責任者2,551人を対象、2026年9〜10月実施）によると、AIエージェントが原因のセキュリティインシデントを経験した組織は40.7%で、運用するエージェント数が100未満の組織の19%に対し1万超では64%に上る。侵害されたエージェントのアクセス権限を無効化するのに1時間以上かかる、または無効化自体ができない組織は78.6%で、53.3%が「守る体制より速くエージェントを展開している」と答えた。金融サービスはインシデント率が52.1%で最も高かった。",
+      "url": "https://www.rsa.com/resources/blog/zero-trust/ai-agent-security-risks-2027-rsa-id-iq-report/",
+      "source": "RSA",
+      "topic": "AIセキュリティ",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ismsecuritynews/status/2132272420329562551",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-14T11:26:15+09:00",
+      "queued_at": "2026-12-14T11:26:15+09:00"
+    },
+    {
+      "headline": "Tripo、3D生成モデル「H3.5」を正式リリース——テクスチャ生成とリトポロジーを刷新、最大500万面",
+      "summary": "Tripo AIは3D生成モデル「H3.5」の正式版を12月8日に公開した。11月25日のTripo Studioでのプレビュー開始を受けた正式リリースで、参考画像1枚から比率や構造、細部を保ちつつ見えていない部分まで補完した3Dモデルを構築する。テクスチャ生成の刷新、リトポロジーの更新、高ポリメッシュの一部だけを作り直せるローカル再生成が加わり、3Dプリントやハイポリのゲーム素材制作を対象とする。最大で約500万面と8Kテクスチャに対応する。",
+      "url": "https://www.cgw.com/Press-Center/News/2026/Tripo-AI-introduces-H3-5-a-print-ready-true-fide.aspx",
+      "source": "Tripo AI（Computer Graphics World）",
+      "topic": "3D生成・制作（クリエイティブ）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/straygecko/status/2132280990005387700",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-14T11:26:15+09:00",
+      "queued_at": "2026-12-14T11:26:15+09:00"
+    }
+  ]
+}
