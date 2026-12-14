@@ -6,7 +6,7 @@
     "to": "2026-12-15T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 19,
+  "itemCount": 21,
   "items": [
     {
       "headline": "GitHub Copilot、判定専用「Decision models」をパブリックプレビュー——最大32問を確率付きで一括判定",
@@ -254,6 +254,26 @@
       "breaking": false,
       "collected_at": "2026-12-15T05:19:31+09:00",
       "queued_at": "2026-12-15T05:19:31+09:00"
+    },
+    {
+      "headline": "Meta、AIエージェントがコードの安全性を証明する「Leanified Hoare Logic」を公開——関連ツールをオープンソース化",
+      "summary": "Meta AIは12月14日、コードの安全性に関する性質をLean証明支援系で形式化し、AIエージェントが全入力に対して成り立つ証明を構成する研究「Leanified Hoare Logic（LHL）」を公開した。Cert／Flight／Breezeの3手法をオープンソースのCVEパッチや社内プロジェクトへ適用した事例とあわせ、LHLのオープンソースリポジトリや技術レポート、実務者向けのエージェントスキル「code-proof」などの成果物も公開している。",
+      "url": "https://research.meta.ai/blog/code-proof-for-everybody",
+      "x_url": "https://x.com/AIatMeta/status/2132592826097807736",
+      "source": "Meta AI",
+      "topic": "論文・研究",
+      "unconfirmed": false,
+      "collected_at": "2026-12-15T07:19:35.161293+09:00"
+    },
+    {
+      "headline": "Preferred Networks、不正アクセスで顧客情報を含むソースコード等が漏えいの可能性——第2報、PFCPとプリロカは停止継続",
+      "summary": "Preferred Networksは12月14日、システムへの不正アクセスに関する第2報を公表した。12月8日に開発者向けシステムのアカウントが不正取得され、顧客情報を含むソースコードやファイルの一部が漏えいしたか、その可能性がある。法人向けAI計算基盤「PFCP」と「プリロカ」はサービス停止が継続し、影響範囲は調査中。現時点で漏えい情報の不正利用による被害や、決済可能なサービスへの影響は確認されていない。",
+      "url": "https://www.preferred.jp/ja/news/pr20261214",
+      "x_url": "https://x.com/C5h2T1vp2gsH9uf/status/2132575538531487804",
+      "source": "Preferred Networks",
+      "topic": "AIセキュリティ",
+      "unconfirmed": false,
+      "collected_at": "2026-12-15T07:19:35.161293+09:00"
     }
   ]
 }
