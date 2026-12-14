@@ -6,7 +6,7 @@
     "to": "2026-12-15T08:00:00+09:00"
   },
   "source": "web-search",
-  "itemCount": 1,
+  "itemCount": 2,
   "items": [
     {
       "headline": "ウォルターズ・クルワー調査、経理財務リーダーの43%がAIへの信頼の決め手に「データの品質・信頼性」——説明可能性の2倍超",
@@ -19,6 +19,18 @@
       "breaking": false,
       "collected_at": "2026-12-14T11:26:15+09:00",
       "queued_at": "2026-12-14T11:26:15+09:00"
+    },
+    {
+      "headline": "Link-U Technologies、極小AI「Link-U Nano AI」を開発——マンガ画像の容量を約9割削減、2027年の実用化を目指す",
+      "summary": "Link-Uグループは12月14日、連結子会社のLink-U Technologiesが特定用途に特化した極小AI「Link-U Nano AI」を開発したと発表した（PR TIMES）。汎用性をあえて持たせず目的を一点に絞る設計で、高額なGPUなしに一般的なPCで学習でき、一般的なスマートフォンでも推論できる。実証第一弾としてマンガ画像に応用し、画像1枚だけを学習して高精度に再現するAIを生成する仕組みで、実際に配信中の電子書籍マンガで解像度を維持したままデータ容量を約9割削減した（同社テスト結果）。2027年の実用化を目指し、マンガ画像への応用を先行させる。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000138.000038982.html",
+      "source": "Link-Uグループ（PR TIMES）",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-15T03:16:59+09:00",
+      "queued_at": "2026-12-15T03:16:59+09:00"
     }
   ]
 }
