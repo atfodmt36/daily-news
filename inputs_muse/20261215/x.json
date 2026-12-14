@@ -6,7 +6,7 @@
     "to": "2026-12-15T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 15,
+  "itemCount": 19,
   "items": [
     {
       "headline": "GitHub Copilot、判定専用「Decision models」をパブリックプレビュー——最大32問を確率付きで一括判定",
@@ -202,6 +202,58 @@
       "breaking": false,
       "collected_at": "2026-12-15T01:15:15+09:00",
       "queued_at": "2026-12-15T01:15:15+09:00"
+    },
+    {
+      "headline": "OpenAI、ChatGPTの新コンピュータ操作「Skydive」を公開——音声でMacをリアルタイム操作、従来比17倍高速",
+      "summary": "OpenAIは12月14日、ChatGPTデスクトップアプリ（macOS）向けの新機能「Skydive」を発表した。画面のライブ映像をストリーミングし、音声やテキストの指示でクリック・入力・アプリ間の移動をリアルタイムに行うコンピュータ操作で、基盤はGPT-6.1 Terra。反応速度は従来のコンピュータ操作比で標準モード17倍、最速モード26倍（同社測定）、OSWorld 2.1ではタスク所要時間が約11分から約2分に短縮した。ChatGPTとCodexの両デスクトップアプリで使え、対象はEEA・英国・スイスを除くPro利用者と全世界のBusiness Premium利用者。Windows対応は近日予定。",
+      "url": "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315",
+      "source": "OpenAI",
+      "topic": "エージェント",
+      "unconfirmed": false,
+      "x_url": "https://x.com/OpenAI/status/2132557293476823050",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-15T05:19:31+09:00",
+      "queued_at": "2026-12-15T05:19:31+09:00"
+    },
+    {
+      "headline": "Google、新しいGeminiエージェントを公開——1つの継続した会話で先回り支援、Gemini Liveもエージェント化",
+      "summary": "Googleは12月14日、Geminiアプリに新しい「Geminiエージェント」を導入したと発表した（公式ブログ）。クイックな質問・進行中の計画・バックグラウンドの用事が1つの継続した会話に集約され、毎朝のブリーフィングや未払い請求・予定の重複などの先回りの通知を行う。まず米国・カナダ・オーストラリア・韓国で無料提供を開始し、モバイル・Web・macOS・Windowsに対応。同時にGemini Liveにも新モデルGemini 4 Liveによるエージェント機能が入り、会話を終えた後もタスクが継続し、70以上の言語で無料提供される。",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "source": "Google",
+      "topic": "エージェント",
+      "unconfirmed": false,
+      "x_url": "https://x.com/GeminiApp/status/2132521556450701476",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-15T05:19:31+09:00",
+      "queued_at": "2026-12-15T05:19:31+09:00"
+    },
+    {
+      "headline": "Claude、ホーム画面ウィジェット作成機能をベータ公開——言葉で指示するだけでiOS／Android向けに生成",
+      "summary": "Anthropicは12月14日、Claudeにスマートフォンのホーム画面ウィジェットを作成する機能をベータ公開した（Claude公式）。見たい内容を言葉で伝えるだけで、次の会議の要点や発売前タスクなどを表示するウィジェットを生成し、接続したアプリの情報でアプリを閉じていても通常15〜60分ごとに自動更新される。Androidではリストのスクロールや文字入力も可能。対象はPro／Max／Ultraプランで、iOS 26.4以降またはAndroid 12以降が必要。",
+      "url": "https://claude.com/resources/articles/make-widgets",
+      "source": "Anthropic（Claude）",
+      "topic": "Claude",
+      "unconfirmed": false,
+      "x_url": "https://x.com/claudeai/status/2132534213522149429",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-15T05:19:31+09:00",
+      "queued_at": "2026-12-15T05:19:31+09:00"
+    },
+    {
+      "headline": "Perplexity研究、マルチエージェント協調はモデルルーティングを上回る——約12ポイント高くコストは半分以下",
+      "summary": "Perplexityは12月14日、強いモデルが安いモデルへサブタスクを委任するマルチエージェント協調の研究結果を公式ブログで公開した。Gemini 4 NeonがDeepSeek-V4.1-Flashへ委任する構成は、WANDR v1.1・TerminalBench 4.1・TerminalBench Science 0.1の158タスク平均で、同じ2モデルを使うホスト型ルーター2種より11.7〜12.2ポイント高く、コストは47〜48%。単体モデルと同等のスコアを約52%のコストで達成した。委任先のコンテキストを保持する等のハーネス上の工夫も性能とコストに大きく影響したという。",
+      "url": "https://www.perplexity.ai/hub/blog/collaboration-beats-routing",
+      "source": "Perplexity",
+      "topic": "論文・ベンチマーク",
+      "unconfirmed": false,
+      "x_url": "https://x.com/perplexity_ai/status/2132549608811421988",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-15T05:19:31+09:00",
+      "queued_at": "2026-12-15T05:19:31+09:00"
     }
   ]
 }
