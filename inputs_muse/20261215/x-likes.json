@@ -1,0 +1,25 @@
+{
+  "date": "20261215",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "start": "2026-12-14T08:00:00+09:00",
+    "end": "2026-12-15T08:00:00+09:00"
+  },
+  "source": "x-likes",
+  "items": [
+    {
+      "headline": "MOSS、リアルタイム音声・映像対話モデル「MOSS-Live 1.1」を公開——全二重対話でグループ会話の聞き分けを改善",
+      "summary": "MOSS（OpenMOSS／模思智能）は12月14日、全二重のリアルタイム音声・映像対話モデル「MOSS-Live 1.1」を公式に発表した。発話中も聞き取りを続け、自然な割り込みに対応し、カメラや画面共有の内容も理解する。複雑な推論や長時間タスクはバックグラウンドで非同期に実行され、会話は止まらない。1.1ではグループ会話で「AIに向けた発話」と「人同士の雑談」を聞き分ける精度が改善され、公式公表の全二重評価では無関係な発話への誤応答率は2%だった。公式プラットフォーム文書ではモデルID moss-live-1.1（スナップショット2026-12-03）としてWebSocketのリアルタイムAPIで提供され、旧1.0のIDは自動で1.1に割り当てられる。オーナーのいいねが端緒。",
+      "url": "https://platform.moss.cn/en/docs/scenarios/moss-live",
+      "source": "MOSS（公式プラットフォーム文書）",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/MOSS_Global/status/2132424445029728259",
+      "collected_at": "2026-12-15T08:06:24+09:00",
+      "via": "x-likes",
+      "breaking": false,
+      "queued_at": "2026-12-15T08:06:24+09:00"
+    }
+  ],
+  "itemCount": 1
+}
