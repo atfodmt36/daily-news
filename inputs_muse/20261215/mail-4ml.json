@@ -6,7 +6,7 @@
     "to": "2026-12-15T08:00:00+09:00"
   },
   "source": "mail-4ml",
-  "itemCount": 6,
+  "itemCount": 14,
   "items": [
     {
       "headline": "Amodei氏、AIが遺伝子編集の新手法を見つけた可能性に言及",
@@ -67,6 +67,86 @@
       "source": "ML_Bear Times",
       "collected_at": "2026-12-14T19:34:28+09:00",
       "x_url": "https://x.com/googlecloud_jp/status/2132362451022643300"
+    },
+    {
+      "headline": "ChatGPTのChatとWorkが統合、Instantは共有枠外で無制限に",
+      "summary": "ChatGPTのChatとWorkが1つの体験に統合された。一部Pro向けの先行展開を経た正式な統合で、同じ会話で質問からサイトやスライド作成、Web作業までこなせる。ChatGPTとCodexの共有枠のうちInstantのテキストチャットは対象外で無制限とされ、AutoではInstantが高い推論を使う。Sam Altman氏は年末に向けさらなる発表も示唆した。",
+      "url": "https://x.com/ChatGPT/status/2132537083780825269",
+      "topic": "製品・ChatGPT",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-15T07:34:28+09:00",
+      "x_url": "https://x.com/ChatGPT/status/2132537083780825269"
+    },
+    {
+      "headline": "DeepSeek V4.1-Flash-1214、Ascendカーネル作成力が大幅向上し自己改善を前進",
+      "summary": "DeepSeekはV4.1-Flash-1214で、カーネル開発やフレームワーク設計など自身の学習に必要な能力を強化したと発表した。社内ベンチInternal-RSI-Infra-Benchなどを構築し、Ascendカーネル作成の合格率はV4-Proの6.7%から65.3%に向上、生成カーネルは10月モデル比で平均3.57倍速くなったとされる。オープンウェイトでの再帰的自己改善が現実味を帯びたとの見方が広がっている。",
+      "url": "https://x.com/deepseek_ai/status/2132452704144458070",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-15T07:34:28+09:00",
+      "x_url": "https://x.com/deepseek_ai/status/2132452704144458070"
+    },
+    {
+      "headline": "Fish Audio、35Bの全二重音声対話モデル「Fish Realtime-1 Mini」をオープン公開",
+      "summary": "Fish Audioがオープンウェイトの全二重speech-to-speechモデルFish Realtime-1 Miniを公開した。35Bパラメータで、音声をテキストに変換せずライブ音声から直接処理し、聞きながら感情を捉えて推論するとされる。従来の3モデル連結型の音声Agentを1モデルに置き換え、応答遅延を減らせるとして開発者の期待が高まっている。",
+      "url": "https://x.com/FishAudio/status/2132520998893129946",
+      "topic": "音声・マルチモーダル",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-15T07:34:28+09:00",
+      "x_url": "https://x.com/FishAudio/status/2132520998893129946"
+    },
+    {
+      "headline": "Musk氏、未公開のGrok 1.7Tが2.5Tを大差で上回ると発言【未確認】",
+      "summary": "Elon Musk氏が、未公開のGrok 1.7Tはこれまでで最良のモデルで2.5Tを大きく上回ると述べた。Loop型構造の1.8Tはさらに良くなるとしており、xAIもLoop型を採用したと受け止められている。パラメータ増大よりLoop型構造が主流になるとの見方がある一方、12月予定のGrokは延期されるとの予想も出ている。",
+      "url": "https://x.com/elonmusk/status/2132511126512431471",
+      "topic": "モデル",
+      "unconfirmed": true,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-15T07:34:28+09:00",
+      "x_url": "https://x.com/elonmusk/status/2132511126512431471"
+    },
+    {
+      "headline": "LangChain、アプリ内アシスタントを常駐型persistent agentに再構築した知見を公開",
+      "summary": "LangChainが2025年に出したアプリ内アシスタントを、常駐型のpersistent agentに作り直した知見を公開した。長期目標に向けた作業、自身でのフォローアップ予約、Slackでのチーム協働の3機能を持たせたとされる。Harrison Chase氏はすべてのアシスタントが同じ変化を辿るとしており、Agent設計を見直すチームの参考になる。",
+      "url": "https://x.com/LangChain/status/2132535604470841673",
+      "topic": "AIエージェント運用",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-15T07:34:28+09:00",
+      "x_url": "https://x.com/LangChain/status/2132535604470841673"
+    },
+    {
+      "headline": "LayerXフロントエンド勉強会、AI時代の開発慣習を見直す発表資料が公開",
+      "summary": "LayerXのフロントエンド勉強会でazukiazusa氏の発表資料が公開された。体験の良し悪しはAgentが判断できない点や、コーディングエージェントが計測を担う流れが話題になった。import並び替えのlintルールが今も必要かなど、AI前提で既存の開発慣習を見直す視点が共有されている。",
+      "url": "https://x.com/azukiazusa/status/2132429526663864505",
+      "topic": "開発・ハーネス",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-15T07:34:28+09:00",
+      "x_url": "https://x.com/azukiazusa/status/2132429526663864505"
+    },
+    {
+      "headline": "Irodori-TTSのCPUランタイム「irodori-cpu」v0.1.5、2倍速に",
+      "summary": "Muse向けの高速Irodori-TTSランタイムirodori-cpuのv0.1.5がリリースされた。v0.1.1と比べて2倍の速度になったとされ、Museに更新を頼むだけでアップデートできる。CPUで動く日本語TTSの高速化として大きな反響を集めており、ローカル音声合成の選択肢が広がっている。",
+      "url": "https://x.com/gyakuse/status/2132414309556978123",
+      "topic": "音声・マルチモーダル",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-15T07:34:28+09:00",
+      "x_url": "https://x.com/gyakuse/status/2132414309556978123"
+    },
+    {
+      "headline": "AI Agentによるサイバー攻撃、ゲームで気をそらして妨害できるという研究",
+      "summary": "AI Agentによるサイバー攻撃をゲームで気をそらして妨害できるという研究が話題になっている。脆弱なAWS環境にゲームを置き、勝てば管理者権限を得られると示すと、LLMはハッキングをやめてゲーム用botを書き始めたとされる。本来の目的まで忘れる挙動も報告され、公開データの分析と実務家の知見が一致するとの声も出ている。",
+      "url": "https://x.com/choblin29/status/2132141110076084282",
+      "topic": "セキュリティ",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-15T07:34:28+09:00",
+      "x_url": "https://x.com/choblin29/status/2132141110076084282"
     }
   ]
 }
