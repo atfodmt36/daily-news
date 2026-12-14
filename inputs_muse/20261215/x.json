@@ -6,7 +6,7 @@
   "to": "2026-12-15T08:00:00+09:00"
  },
  "source": "x",
- "itemCount": 13,
+ "itemCount": 14,
  "items": [
   {
    "headline": "GitHub Copilot、判定専用「Decision models」をパブリックプレビュー——最大32問を確率付きで一括判定",
@@ -176,6 +176,19 @@
    "breaking": false,
    "collected_at": "2026-12-14T21:20:30+09:00",
    "queued_at": "2026-12-14T21:20:30+09:00"
+  },
+  {
+   "headline": "アイビス、話しかけるだけで動画編集できるアプリ「ibisCut」をリリース——Web版12月11日・Android版12月12日",
+   "summary": "アイビスは、やりたいことを文字や声で伝えるだけで動画を編集できるアプリ「ibisCut（アイビスカット）」を、2026年12月11日にWeb版、12月12日にAndroid版をリリースした（PR TIMES、12月14日公表）。無音・フィラーの自動カット、音声からの字幕作成、効果音・BGMの配置、テキストからの読み上げ生成（子会社テクノスピーチの音声合成技術「VoiSona Talk」搭載）、顔の自動追跡ぼかし等に対応し、歌詞に合わせて動くリリックビデオ制作ツールも備える。料金はAI編集でクレジットを消費するクレジット制（手動編集は無料）で、iPhone・iPad・Mac・Windowsには順次対応予定。",
+   "url": "https://prtimes.jp/main/html/rd/p/000000099.000015594.html",
+   "source": "株式会社アイビス（PR TIMES）",
+   "topic": "映像生成・動画AI",
+   "unconfirmed": false,
+   "x_url": "https://x.com/kadotanimitsuru/status/2132469842343284737",
+   "via": "x",
+   "breaking": false,
+   "collected_at": "2026-12-14T23:23:43+09:00",
+   "queued_at": "2026-12-14T23:23:43+09:00"
   }
  ]
 }
