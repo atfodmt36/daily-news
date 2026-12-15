@@ -6,7 +6,7 @@
     "to": "2026-12-16T08:00:00+09:00"
   },
   "source": "web-search",
-  "itemCount": 5,
+  "itemCount": 6,
   "items": [
     {
       "headline": "システムインテグレータ、製造業の設計業務における生成AI活用調査を公開——業務改善まで進んだ設計部門は約2割",
@@ -71,6 +71,18 @@
       "breaking": false,
       "collected_at": "2026-12-16T03:26:03+09:00",
       "queued_at": "2026-12-16T03:26:03+09:00"
+    },
+    {
+      "headline": "Wipro調査、企業の59%がAIを導入済みでも全社変革に到達したのは4社に1社——生産性向上が最大の成果",
+      "summary": "Wiproは12月15日、9か国の企業幹部1,241人を対象とした調査「AI Proof Research」を公表した。59%の企業が何らかの業務でAIを導入済みだが、全社的な業務変革まで到達したのは4社に1社にとどまる。AI投資のROIが期待以上または期待通りと答えたのは72%で、最大の成果として生産性向上（56%）と意思決定の高速化（52%）が挙がった。44%が役割・ワークフロー・チームの再設計を進めており、4分の3がAI支出を10〜50%増やす計画で、9割超が2027年のAI予算増を見込む。阻害要因はセキュリティとガバナンス、レガシーシステム、スキル不足、データ品質だった。",
+      "url": "https://www.wipro.com/newsroom/press-releases/2026/wipro-ai-proof-research-ai-moves-beyond-pilots-enterprise-transformation-remains-work-in-progress/",
+      "source": "Wipro（公式プレスリリース）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-16T07:21:55+09:00",
+      "queued_at": "2026-12-16T07:21:55+09:00"
     }
   ]
 }
