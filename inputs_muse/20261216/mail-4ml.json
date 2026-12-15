@@ -1,0 +1,102 @@
+{
+  "date": "2026/12/16",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-15T08:00:00+09:00",
+    "to": "2026-12-16T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 9,
+  "items": [
+    {
+      "headline": "OpenAIのSkydive、Business Premiumにも拡大——基盤は6.1 Terraベースと判明【続報】",
+      "summary": "音声でMacを操作するOpenAIのSkydiveが、EEA・英国・スイスを除く全Proユーザーに加え全世界のBusiness Premiumユーザーにも拡大した。6.1 Terraベースの連続ストリーミングモデルで画面映像をWebRTCで送り、Fastモードは毎分約300クリックに達するとされる。Skydiveを使い30分でOSS版Freefallを作った例も出ている。",
+      "url": "https://x.com/ChatGPT/status/2132636472658596060",
+      "topic": "製品・ChatGPT",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-15T19:34:28+09:00",
+      "x_url": "https://x.com/ChatGPT/status/2132636472658596060"
+    },
+    {
+      "headline": "DeepSeek V4.1-Flash-1214、OpenRouterで公開12時間に2Tトークン処理——Unslothが1-bit GGUFを公開【続報】",
+      "summary": "DeepSeek V4.1-Flash-1214がOpenRouterで公開から12時間に2Tトークンを処理し、過去の有料モデル公開時の5倍のペースを記録した。Unslothは515GBから250GBへ縮小し精度約91.2%を保つ1-bit GGUFを公開し、64GB以上のRAMで動作するとされる。Ollamaでも提供が始まり、検索grounding料金の安さも注目されている。",
+      "url": "https://x.com/OpenRouter/status/2132640669696966908",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-15T19:34:28+09:00",
+      "x_url": "https://x.com/OpenRouter/status/2132640669696966908"
+    },
+    {
+      "headline": "KaggleのCASMIコンペが終了——17位チームはPFNの内製チップMN-Core2のみで学習",
+      "summary": "KaggleのCASMIコンペが終了し大きなShake upが起きた。17位チームは学習にPFNの内製チップMN-Core2のみを使い、MN-Core2の運用が実用レベルに達したことの検証も兼ねたとされる。終盤まで高スコアNotebookが公開された状況をAI参入の弊害とみる声もある。",
+      "url": "https://x.com/kakulin_real/status/2132642083362296284",
+      "topic": "コンペ・ベンチマーク",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-15T19:34:28+09:00",
+      "x_url": "https://x.com/kakulin_real/status/2132642083362296284"
+    },
+    {
+      "headline": "Grok Bot、ホスティング・DB・認証込みでアプリを構築・デプロイ可能に",
+      "summary": "Grok Botが、ホスティング・データベース・ユーザーサインインを組み込んだアプリの構築とデプロイに対応した。あわせてOneNoteやMailchimpのコネクタも追加されたと報告されている。生成から公開までGrok Bot内で完結できるため、バックエンド付きアプリの試作が手軽になる。",
+      "url": "https://x.com/bot/status/2132582066567123369",
+      "topic": "製品・エージェント",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-15T19:34:28+09:00",
+      "x_url": "https://x.com/bot/status/2132582066567123369"
+    },
+    {
+      "headline": "Anthropic、Claude Docsの構築過程と自前運用法を公開",
+      "summary": "AnthropicがClaude Docsの構築過程と、自分で運用する方法を解説する記事を公開した。公開3週間前は単一ノードの概念実証だったが、公開後6日で460万件超のドキュメントが作られたとされる。Claudeが2週間ステージング環境に負荷をかけて壊れた箇所を直したとされ、AIによる負荷試験の実例として参考になる。",
+      "url": "https://x.com/ClaudeDevs/status/2132616929240309832",
+      "topic": "Claude",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-15T19:34:28+09:00",
+      "x_url": "https://x.com/ClaudeDevs/status/2132616929240309832"
+    },
+    {
+      "headline": "Kaggle Benchmarks、coding agent向けのFlutter BenchとMaxxBenchを公開",
+      "summary": "KaggleがKaggle Benchmarks上で、FlutterDevと共同で実アプリでのFlutter/Dart開発をAgentがどれだけこなせるか評価するFlutter Benchを公開した。あわせて紹介されたMaxxBenchはDeepSWEに戦略的な編集を加えたもので、飽和せずにフロンティアモデル間の差を均等に広げるとされる。",
+      "url": "https://x.com/kaggle/status/2132604781285790089",
+      "topic": "コンペ・ベンチマーク",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-15T19:34:28+09:00",
+      "x_url": "https://x.com/kaggle/status/2132604781285790089"
+    },
+    {
+      "headline": "Google、未発表のLyria 4とGemini Decision 2がAPIクォータに出現【未確認】",
+      "summary": "Google CloudのGemini APIクォータページに、未発表のlyria-4とgemini-decision-2のモデルIDが現れたとAI Tracker Botが報告した。Lyria 4はGenerateContent、Decision 2はCreateDecisionの枠で提供される見込みで、正体不明のステルスIDも見つかっている。Gemini NotebookではBGM付きのImmersive Audio Overviewsも準備中とされる。",
+      "url": "https://x.com/aitrackerbot/status/2132684413129375906",
+      "topic": "モデル",
+      "unconfirmed": true,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-15T19:34:28+09:00",
+      "x_url": "https://x.com/aitrackerbot/status/2132684413129375906"
+    },
+    {
+      "headline": "NVIDIA Vera Rubinの2ダイHBM構成に合わせ、Modalがカーネルを書き直し",
+      "summary": "NVIDIA Vera Rubinの2ダイ構成に合わせてカーネルを書き直したModalのブログが紹介された。VR200は自ダイのHBMを8.6TB/s、もう一方のダイのHBMを3.6TB/sで読むため、Modalは各SMのデータを自ダイ側のHBMに保持したという。重みやKVキャッシュを近いHBMに明示的に置く必要があり、ダイ数が増えるとさらに問題になるとの指摘も出ている。",
+      "url": "https://x.com/SemiAnalysis_/status/2132264647877087368",
+      "topic": "インフラ・GPU",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-15T19:34:28+09:00",
+      "x_url": "https://x.com/SemiAnalysis_/status/2132264647877087368"
+    },
+    {
+      "headline": "AIにAWS CLIを使わせる際の認証制限の落とし穴を解説するZenn記事が話題に",
+      "summary": "AIにAWS CLIを実行させる際、aws sso loginのprofileを制限するだけでは安全でないと解説するZenn記事が話題になっている。開発環境への不正アクセスが目立ち始める中、知っていても実際に制御まで行う人は少ないとの指摘がある。coding agentに権限を渡す際の認証情報の扱いを見直すきっかけとして参考になる。",
+      "url": "https://x.com/sasaki445/status/2132320781422248242",
+      "topic": "セキュリティ",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-15T19:34:28+09:00",
+      "x_url": "https://x.com/sasaki445/status/2132320781422248242"
+    }
+  ]
+}
