@@ -1,0 +1,38 @@
+{
+  "date": "2026/12/16",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-15T08:00:00+09:00",
+    "to": "2026-12-16T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 2,
+  "items": [
+    {
+      "headline": "Suno、音楽生成モデルv6.1とv6.1-wildを提供開始——歌声の明瞭さと長尺曲の品質低下を改善",
+      "summary": "Sunoは12月14日、音楽生成モデル「v6.1」と派生版「v6.1-wild」を有料加入者向けに提供開始した（公式ブログ）。v6で多かった「音のこもり」と長尺曲の後半での品質低下、プロンプトからの逸脱を改善し、歌声の発音の明瞭さ向上、ステム間の音漏れ低減、より詳細で長いプロンプトや括弧付きの演出指示への追従強化をうたう。v6.1-wildは同じ改善に加え、生成ごとのメロディの多様性を広げた探索向けの版。対象はPro／Premier／Platinumの有料プランで、無料版はv6-miniのまま。ベンチマーク等の客観指標は公表されていない。",
+      "url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+      "source": "Suno",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/NtokozoAI/status/2132625675840377125",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-15T09:17:52+09:00",
+      "queued_at": "2026-12-15T09:17:52+09:00"
+    },
+    {
+      "headline": "OpenAI、「人間の理解の保持」を研究目標に明示——完全な再帰的自己改善は追求せず、理解度を測る指標の開発へ",
+      "summary": "OpenAIは12月14日、アライメント責任者Kai Chen名の公式ポスト「Preserving human understanding in the age of superintelligence」で、超知能時代に人間の理解と主体性を保つ方針を公表した。人間が理解・検証できる範囲を超えた能力拡大には歯止めが必要だとして、より弱い監督下での学習、可読性とコミュニケーション、テスト時計算の透明な拡張、解釈可能性と監視、研究監督ツールの5分野へ投資を拡大する。完全な再帰的自己改善（人間が結果の採否を決めない自己改良ループ）は追求せず、RSIチームをResearch Intelligenceへ改称した。開発を減速・停止すべき水準を判断する「人間の理解度」のベンチマークはまだ存在せず、分野共通の基準作りを呼びかけている。",
+      "url": "https://openai.com/index/preserving-human-understanding/",
+      "source": "OpenAI",
+      "topic": "AI安全・政策",
+      "unconfirmed": false,
+      "x_url": "https://x.com/OpenAI/status/2132612939320553826",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-15T09:17:52+09:00",
+      "queued_at": "2026-12-15T09:17:52+09:00"
+    }
+  ]
+}
