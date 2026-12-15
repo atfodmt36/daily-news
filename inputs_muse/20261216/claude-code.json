@@ -1,0 +1,523 @@
+{
+  "date": "2026/12/16",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-15T08:00:00+09:00",
+    "to": "2026-12-16T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 30,
+  "items": [
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot in Excel に「Review edits」、Copilot による変更を一覧で確認して個別または一括で取り消し可能に",
+      "summary": "Copilot の応答ごとに変更内容の要約を表示し、変更したセル・範囲・オブジェクトへの移動と、変更の個別または一括の取り消しができる。全世界向けの GA 展開で、2026年12月中旬に始まり2027年1月下旬に完了する予定。管理者の対応は不要。",
+      "url": "https://mc.merill.net/message/MC1593033",
+      "source": "Microsoft 365 メッセージセンター（MC1593033、公開アーカイブ経由）",
+      "published_at": "2026-12-15T13:21:25+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "secondary",
+        "excel"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot の利用状況レポートで「ライセンスあり」の判定を変更、Graph グラウンディングのチャット サービスプランが有効なユーザーに限定",
+      "summary": "Microsoft 365 管理センターの利用状況レポート（12/15〜21 に展開）と、Viva Insights の Copilot ダッシュボード（2027/1/15 までに展開）で、Microsoft Copilot with Graph-grounded chat のサービスプランが無効なユーザーは、ライセンスを持っていても未ライセンス（Copilot Chat）として集計される。変わるのはレポートだけで、そうしたユーザーがいる組織ではライセンスありユーザー数などが一度だけ変動する。",
+      "url": "https://mc.merill.net/message/MC1593018",
+      "source": "Microsoft 365 メッセージセンター（MC1593018、公開アーカイブ経由）",
+      "published_at": "2026-12-15T13:15:19+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "secondary",
+        "admin",
+        "reporting"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Teams の明示的な同意を電話（PSTN）参加者の Copilot にも拡大、録音・文字起こしと 1 回の同意で共通化",
+      "summary": "Teams 会議と 1 対 1 通話の電話参加者は、音声案内で 1 を押すと録音・文字起こし・Copilot による音声処理に同意し、2 を押すと拒否して発言できない（ミュートのまま）。展開は全世界向けが2027年1月中旬〜下旬、GCC・GCC High・DoD が1月中旬〜2月中旬の予定で、明示的同意のポリシーが有効な場合に適用される。",
+      "url": "https://mc.merill.net/message/MC1593027",
+      "source": "Microsoft 365 メッセージセンター（MC1593027、公開アーカイブ経由）",
+      "published_at": "2026-12-15T13:18:10+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "teams",
+        "consent",
+        "roadmap-582700"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582700"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Microsoft Purview のコミュニケーション コンプライアンスで、Security Copilot による文脈要約を停止",
+      "summary": "AI が生成した要約のコンテンツ来歴（content provenance）の要件に対応するため、検出されたコミュニケーションを Security Copilot で要約する機能を停止した（停止は2026年11月下旬〜12月上旬に展開済み）。他の機能は引き続き使え、要約機能の再開時期は未定（再開時に告知予定）。",
+      "url": "https://mc.merill.net/message/MC1593030",
+      "source": "Microsoft 365 メッセージセンター（MC1593030、公開アーカイブ経由）",
+      "published_at": "2026-12-15T13:19:26+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "secondary",
+        "security",
+        "purview",
+        "feature-disabled"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "SharePoint と OneDrive の Copilot で、AI モデルと推論の強さを選べるように（ロードマップ 582729）",
+      "summary": "組織が Copilot クレジットを有効にしている場合、ユーザーは Copilot が使うモデルと、推論の強さ（Light〜Max）を選べる。既定の Auto は Microsoft 365 Copilot に含まれ、特定のモデルを選ぶとそのチャットで Copilot クレジットを消費する。利用できるモデル提供元は管理者が制御する。対象は Web・全世界向けで、GA は2027年1月の予定（開発中）。",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582729",
+      "source": "Microsoft 365 ロードマップ",
+      "published_at": "2026-12-15T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "date-only",
+        "sharepoint",
+        "onedrive",
+        "model-choice"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "「AI in SharePoint」を DoD クラウドにも提供予定、自然言語でサイト・ページ・リストを作成・構成（ロードマップ 583088）",
+      "summary": "SharePoint のサイト・ページ・リスト・ライブラリを、自然言語の複数回のやり取りで作成・構成・利用できる機能。この項目の対象クラウドは DoD で、GA は2027年2月の予定（開発中）。",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583088",
+      "source": "Microsoft 365 ロードマップ",
+      "published_at": "2026-12-15T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "date-only",
+        "sharepoint",
+        "government-cloud"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Sales Agent から自然言語で CRM レコードを作成・更新・削除可能に（ロードマップ 579900）",
+      "summary": "営業担当者が Sales Agent との会話から CRM レコードを作成・更新・削除できる。操作は各自の既存の CRM 権限に従い、環境ごとに管理者が有効にする必要がある（既定はオフ）。本文には Dynamics 365 Sales 向けのパブリック プレビューを2026年12月中旬に予定とあるが、メタデータの日付はプレビュー2027年1月、GA 2027年6月で、食い違っている。",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=579900",
+      "source": "Microsoft 365 ロードマップ",
+      "published_at": "2026-12-15T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "date-only",
+        "sales-agent",
+        "dynamics-365"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Anthropic Institute、社内でのエージェント大規模運用のデータを公開：同時稼働は約 4.3 万体で、社員約 5,300 人を大きく上回る",
+      "summary": "2026年10月時点で、社内で最も使われているエージェント基盤では約 43,000 体のエージェントが同時に稼働していた（8月は約 30,000 体）。10 体以上のチームで動くエージェントの割合は 3 月の 1% から 10 月に 72% に、人が 1 週間以上かかる規模の作業が出力トークンに占める割合は 4% から約 70% に増えた。Claude Fable 5.2 での社内の 14 試験では、100 体のチームが 10 体のチームより約 4 倍速く最終スコアの 50% に達した（出力トークンは約 2.5 倍）。",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "source": "Anthropic（The Anthropic Institute）",
+      "published_at": "2026-12-15T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "research",
+        "agents"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI、企業の AI 活用の加速と企業間の差の広がりを分析し、2027年への備えを提言",
+      "summary": "今年の企業での AI 導入の伸び、エージェントの広がり、2027年に向けて企業が準備すべきことをまとめた記事。openai.com が 403 で本文を開けず、内容は公式 RSS の概要だけで確認したため、具体的な数値は確認できていない。",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI",
+      "published_at": "2026-12-15T15:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "rss-only",
+        "enterprise"
+      ],
+      "related_urls": [
+        "https://openai.com/news/rss.xml"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI のセルフサービス型ファインチューニング API とダッシュボードが 12/15 に提供終了",
+      "summary": "2026年5月7日に告知されていた予定どおり、12/15 にセルフサービスのファインチューニング API・ダッシュボードと /v1/fine_tuning エンドポイントが提供終了。終了後は、ジョブの状態や履歴を確認できなくなる。",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "source": "OpenAI",
+      "published_at": "2026-12-15T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "deprecated",
+      "tags": [
+        "date-only",
+        "scheduled-shutdown",
+        "api"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Gemini 4 Argon が 12/15 で選択不可に、リクエストは Gemini 4 Carbon に自動で振り替え",
+      "summary": "12/15 から gemini-4-argon は AI Studio で選べなくなり、API へのリクエストは gemini-4-carbon に Carbon の料金で振り替えられる（スキーマとレート制限は同じ）。Carbon は思考トークンを多く使う場合があるため、thinking_level・max_output_tokens・クライアントのタイムアウトの見直しが推奨されている。12/1 に告知済み。",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "source": "Google（Gemini API Changelog）",
+      "published_at": "2026-12-15T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "deprecated",
+      "tags": [
+        "date-only",
+        "scheduled-shutdown"
+      ],
+      "related_urls": [
+        "https://ai.google.dev/gemini-api/docs/changelog"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Gemini API の Lyria RealTime（lyria-realtime-exp）が 12/15 に提供終了",
+      "summary": "Gemini API と AI Studio で lyria-realtime-exp が使えなくなり、live.music.connect も同日に廃止。リクエストの振り替えは無く、リアルタイム生成の代替も無い。リアルタイムでない生成には lyria-3.5 か lyria-3-clip-preview を使う。12/8 に告知済み。",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "source": "Google（Gemini API Changelog）",
+      "published_at": "2026-12-15T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "deprecated",
+      "tags": [
+        "date-only",
+        "scheduled-shutdown"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "アルダグラム、建設などの現場データを横断して回答する「KANNA AIエージェント」β版を提供開始",
+      "summary": "日報・点検表・チャット・写真などの現場データを横断して、要約・集計・類似事例の検索・出典付きの回答を行う。2026年10〜12月に建設・電力・設備・製造業の約 20 社と実証し（期間中は無償）、2027年1月に正式リリースする予定。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000135.000058603.html",
+      "source": "株式会社アルダグラム",
+      "published_at": "2026-12-15T10:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "ai-agent",
+        "field-management"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "政府の日本成長戦略実行計画案、大規模工事で施工管理への AI 活用と BIM/CIM を段階的に要件化と報道",
+      "summary": "半導体工場やデータセンターなどの大規模工事で、施工管理への AI 活用と BIM/CIM の導入を段階的に求め、建設会社の AI 導入率を2030年までに 50% 以上にする目標を含むと日経クロステックが報じた。政府の一次資料は確認できておらず、12/15 より前に公表済みの可能性もある。",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00142/02860/",
+      "source": "日経クロステック",
+      "published_at": "2026-12-15T00:00:00+09:00",
+      "unconfirmed": true,
+      "status": "policy",
+      "tags": [
+        "date-only",
+        "news-only",
+        "bim-cim",
+        "borderline"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "ローカルで動く 3DGS 再構成アプリ「Spirula Studio」v2026.12.15、360°映像向けの SLAM パスを追加",
+      "summary": "大規模データや 360°カメラ映像の位置合わせ用に SLAM パスを追加し、パノラマのスティッチング、独自のマスク・法線・深度モデル、PLY・SPZ・SOG・GLB 書き出し、HDR 学習の改善も含む（GPL-3.0）。ライセンスが合わないサードパーティのモデルは自動ダウンロードされなくなり、使う場合は重みを自分で用意する。",
+      "url": "https://github.com/harry7557558/spirula-studio/releases/tag/v2026.12.15",
+      "source": "Spirula Studio（GitHub）",
+      "published_at": "2026-12-15T17:09:35+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "open-source",
+        "slam",
+        "360-video"
+      ],
+      "related_urls": [
+        "https://radiancefields.com/spirula-studio-v2026-12-15-adds-a-slam-pass-for-360-footage"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "MLSLabs、Unity 向けの 3DGS／4DGS レンダラー「MLSLabsRenderer-Pro」1.0.1／1.0.2 を公開",
+      "summary": "静的な 3DGS（PLY・SOG・SPZ）の読み込みと、4DGS のボリュメトリック動画の再生（Splat Player または Timeline）に対応。1.0.2 は URP（Unity 2022.3・2021.3）、HDRP（6000.6・2022.3・2021.3）、DirectX 11 に対応した。性能値（RTX 5070、500 万スプラット、4K で URP 80FPS 以上）は Radiance Fields の記事経由で、README では確認できていない。",
+      "url": "https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-Unity/releases/tag/Pro_v1.0.2_Unity6000.6",
+      "source": "MLSLabs（GitHub）",
+      "published_at": "2026-12-15T19:37:53+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "4dgs",
+        "unity",
+        "renderer"
+      ],
+      "related_urls": [
+        "https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-Unity/releases/tag/Pro_v1.0.1_Unity6000.6",
+        "https://radiancefields.com/mlslabsrenderer-pro-brings-gaussian-splats-to-unity"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "Aximmetry、ガウシアンスプラットを背景に使うバーチャルセット製品「Aximmetry Instant」を単体で発売と報道",
+      "summary": "グリーンバック、Windows PC、iPhone（無料アプリ Aximmetry Eye をトラッキングカメラに使う）で、演者をフォトリアルな 3DGS の環境に合成する。Radiance Fields によると月額 59 ユーロ（税別）から、22 シーン付き。公式の製品ページには日付も価格も無く、プレスリリースも見つからない。",
+      "url": "https://aximmetry.com/aximmetry-instant",
+      "source": "Aximmetry",
+      "published_at": "2026-12-15T00:00:00+09:00",
+      "unconfirmed": true,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "virtual-production",
+        "date-from-media"
+      ],
+      "related_urls": [
+        "https://radiancefields.com/aximmetry-launches-instant-for-gaussian-splat-virtual-sets"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "国産モデル",
+      "headline": "Sakana AI、汎用コーディングエージェント「Sakana Code」をアーリーアクセスで公開し、既定モデルの「Fugu Max v2」を API で提供",
+      "summary": "Sakana Code は macOS 向けのデスクトップアプリと macOS/Linux 向けの CLI で、コアと CLI は Apache 2.0 の OSS。アプリと CLI は無料、モデルの利用は従量課金で、12/15〜2027/1/31 に先着 5,000 アカウントへ 10 ドルのクレジットを付与する。Fugu Max v2（fugu-max-v2.0）の API 料金は 100 万トークンあたり入力 1 ドル・出力 4.5 ドル・キャッシュ入力 0.1 ドルで、文脈長によらず一律（Fugu Max v2 の公開日は報道による）。",
+      "url": "https://sakana.ai/code/",
+      "source": "Sakana AI",
+      "published_at": "2026-12-15T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "date-only",
+        "coding-agent",
+        "open-source",
+        "api"
+      ],
+      "related_urls": [
+        "https://sakana.ai/fugu/",
+        "https://news.yahoo.co.jp/articles/e75c2e235015bf0e0af0b1df289d22e1bac5eb12"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "GitHub Copilot がクラウドセッションでコンピューターを操作可能に、クラウドサンドボックスのターミナルやポート転送なども提供",
+      "summary": "Copilot がクラウドのサンドボックスでアプリを実行・テスト・デバッグし、デスクトップアプリやプリインストールのブラウザーを操作して、スクリーンショットや動画を共有する（Copilot アプリ、VS Code、github.com、GitHub Mobile。プレビューか GA かの記載なし）。あわせて、ファイルの閲覧とアップロード・ダウンロード、ターミナル、ポート転送、Tailscale 接続が GA になった。ポート転送は12月中に全 Copilot プランへ段階的に展開する。",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-16T00:42:40+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "computer-use",
+        "cloud-agent"
+      ],
+      "related_urls": [
+        "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "Copilot コードレビューの Adaptive・Max とセキュリティ系スキャンが GA に、Adaptive の自動レビューは年末まで 30% 割引",
+      "summary": "Adaptive・Max のレビュー強度と、Secret Protection AI Scan・依存関係の脆弱性・ライセンス準拠のスキャンが GA に（スキャンは既定でオフ）。12/15〜12/31（米太平洋時間）に実行された Adaptive の自動レビューは 30% 割引。2027/1/14 に既定のレビュー強度が Balanced から Adaptive に変わる。1 回あたりの目安は Lite 約 0.25 ドル、Balanced 約 1.5 ドル、Max 約 10 ドル（AI クレジット）。",
+      "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-16T00:42:40+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "code-review",
+        "pricing"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "クラウドの Agent Merge がレビュー指摘の修正に対応、Copilot Automations は共有とツールを拡充",
+      "summary": "Agent Merge は、失敗したワークフローやコンフリクトに加えて、人や Copilot のレビュー指摘とコードスキャンのアラートも修正できるようになり、プルリクエストのポリシーで自動的に有効化できる（有料の全 Copilot プラン）。Copilot Automations は、他のリポジトリへのコピーやリンクでの共有、issue・PR の成果物（artifacts）の読み書き、ブランチを切り替える新ツールに対応した（private・internal リポジトリ、有料の全プラン）。PR の Artifacts タブもパブリック プレビューで公開。",
+      "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-16T00:42:40+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "agent-merge",
+        "automations"
+      ],
+      "related_urls": [
+        "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+        "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "GitHub、人とコーディングエージェントの共同ワークスペース「GitHub Noodles」をテクニカルプレビューで公開",
+      "summary": "意思決定・プロトタイプ・共有ページ・チェックリスト・ホワイトボードをリポジトリと並べて扱えるワークスペース。ウェイトリストからの招待制のテクニカルプレビューで、Copilot の機能は GitHub AI Credits を使い、別のプランが必要な場合がある。",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-16T00:42:40+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "workspace",
+        "agents"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "日本政府・行政",
+      "headline": "国家サイバー統括室、OpenAI とサイバー防御に関する覚書を締結と報道",
+      "summary": "国家サイバー統括室が 12/15、OpenAI と覚書を締結したと報じられた。内容は、AI の悪用事例や未公開の脆弱性情報の共有、政府職員向けの AI を使ったサイバー教育・訓練、AI の新しい活用手法の検証。cyber.go.jp が 404 で、一次情報は確認できていない。",
+      "url": "https://news.ksb.co.jp/ann/article/17135130",
+      "source": "ANN（KSB）",
+      "published_at": "2026-12-15T18:47:00+09:00",
+      "unconfirmed": true,
+      "status": "policy",
+      "tags": [
+        "news-only",
+        "cybersecurity",
+        "openai"
+      ],
+      "related_urls": [
+        "https://www.nikkei.com/article/DGXZQOUA1593X0V11C26A2000000/"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Anthropic Economic Index 12月レポート「Undercurrents」、AI の影響を受けやすい産業の生産性の伸びが約 6 ポイント速い一方、失業や賃金への影響は見えず",
+      "summary": "2025年以降、AI の影響を最も受けやすい米国の上位 4 分の 1 の産業では、労働生産性の年間の伸びが他の産業より約 6 ポイント速い（データは2026年第2四半期まで）。慎重な推計では、AI が米国の労働生産性の伸びを年 0.3〜1 ポイント押し上げている。Claude 利用者約 650 人への調査（4月と10月）では、AI でできる業務の割合の自己推計が 36% から 44% に上がった。",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "source": "Anthropic",
+      "published_at": "2026-12-15T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "productivity",
+        "survey"
+      ],
+      "related_urls": [
+        "https://www.anthropic.com/research/economic-index-data-release-december-2026"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Google が AI & Economy ATLAS 2.0 を公表、6,000 万件の対話を分析し、AI は世界の雇用の 9 割超の職業で使われていると報告",
+      "summary": "Gemini アプリ・検索の AI モード・Gemini API の匿名化した対話 6,000 万件（151 か国）を分析。AI は世界の雇用の 90% 超を占める職業で使われているが、2,000 超の業務活動のうち 12% が仕事での利用の約 4 分の 3 を占める。18〜34 歳の利用率は 45〜64 歳の 2 倍で、対話の約 9 割は仕事以外。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google",
+      "published_at": "2026-12-15T23:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "survey",
+        "adoption"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Google・Google DeepMind・MIT FutureTech の調査、AI を使う科学者の約 8 割が時間を節約し、平均は週 8 時間",
+      "summary": "Gemini での科学関連の対話 100 万件超、Antigravity での科学ワークフロー 18.5 万件、科学者 1,600 人超への調査を分析。AI を使う科学者のほぼ 5 人に 4 人が平均週 8 時間を節約し、AI は科学の下位分野の約 94%、研究タスクの 54% で使われている。一方、50% が節約した時間の 4 分の 1 超を出力の検証に使っている。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google",
+      "published_at": "2026-12-16T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "productivity",
+        "survey",
+        "science"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Workato、国内企業 5 社の AI 活用事例を公開。サークレイスは IT 部門への問い合わせが約 40% 減",
+      "summary": "サークレイスは月約 3,500 件のコミュニケーションを AI が代行し、Teams から使う AI エージェントの導入直後に IT 部門への問い合わせが約 40% 減った。アクティオは見積依頼・技術問い合わせの約 3 割を AI エージェントが対応し、メルカリは社内一斉配信の自動化で年間数百時間を削減した。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000078.000090265.html",
+      "source": "Workato株式会社",
+      "published_at": "2026-12-15T11:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "case-study",
+        "ai-agent"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Stock の調査、社内での AI 導入率は大手 52.5%・小規模 20.2% で約 2.6 倍の差",
+      "summary": "IT 業界以外の会社員・経営者 1,800 人へのネット調査（2026年9月）。全社・一部・試験導入を合わせた社内の AI 利用は、大手（1,000 人以上）52.5%、中堅 37.7%、小規模（100 人未満）20.2%。全社での利用に限ると大手 20.5%、小規模 3.9%。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000088.000011768.html",
+      "source": "株式会社Stock",
+      "published_at": "2026-12-15T12:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "survey",
+        "adoption"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "MOLTON、法務 BPaaS「クラウドリーガル」に、AI が社内規程に関わる法令を提案して改正を管理する機能を追加",
+      "summary": "登録した社内規程に関わる法令（政令・府省令を含む）をリーガル AI が提案し、e-Gov の法令データと照合する。法令が改正されると施行日付きの確認タスクとメール通知を出し、監査ログも残す。1 人法務や総務・人事向けで、料金はプランにより非公開（販売代理店はリコージャパン）。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000089.000126939.html",
+      "source": "MOLTON株式会社",
+      "published_at": "2026-12-15T10:11:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "legal",
+        "back-office",
+        "product-launch"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "野村総合研究所、Anthropic の Claude Partner Network の正規リセラープログラムに参加",
+      "summary": "Amazon Bedrock 経由で Claude を提供し、業務での活用コンサルティングから導入・運用までを支援する。AI 戦略の策定から環境構築、段階的な全社展開まで企業を支援し、NRI 自身も全社業務に Claude を導入済み（利用者数は非開示）。",
+      "url": "https://www.nri.com/jp/news/info/20261215_1.html",
+      "source": "野村総合研究所",
+      "published_at": "2026-12-15T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "date-only",
+        "enterprise-rollout",
+        "anthropic"
+      ],
+      "related_urls": [
+        "https://www.nikkei.com/article/DGXZQOUC157C70V11C26A2000000/"
+      ],
+      "collected_at": "2026-12-16T01:51:49+09:00"
+    }
+  ]
+}
