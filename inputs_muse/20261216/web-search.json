@@ -1,63 +1,76 @@
 {
- "date": "2026/12/16",
- "timezone": "Asia/Tokyo",
- "window": {
-  "from": "2026-12-15T08:00:00+09:00",
-  "to": "2026-12-16T08:00:00+09:00"
- },
- "source": "web-search",
- "itemCount": 4,
- "items": [
-  {
-   "headline": "システムインテグレータ、製造業の設計業務における生成AI活用調査を公開——業務改善まで進んだ設計部門は約2割",
-   "summary": "システムインテグレータは12月15日、製造業で設計に携わる383名を対象にした「2026年版 製造業の設計業務におけるAI活用実態調査」（全43ページ）を公開した。業務で生成AIを週に1日以上使う設計者は61.9%にのぼる一方、勤め先の設計部門で生成AIの活用が業務の改善（時間短縮・品質向上）につながっていると答えたのは22.7%にとどまった。設計業務で生成AIを試した240名の79.2%が、業務に使える結果に届かない作業を経験していた。",
-   "url": "https://corporate.sint.co.jp/notice/news/20261215",
-   "source": "システムインテグレータ",
-   "topic": "ビジネス・人材",
-   "unconfirmed": false,
-   "via": "web-search",
-   "breaking": false,
-   "collected_at": "2026-12-15T15:27:30+09:00",
-   "queued_at": "2026-12-15T15:27:30+09:00"
+  "date": "2026/12/16",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-15T08:00:00+09:00",
+    "to": "2026-12-16T08:00:00+09:00"
   },
-  {
-   "headline": "Anthropic、Economic Index 12月レポート「Undercurrents」を公開——AI曝露産業の生産性は加速、失業・賃金への目に見える影響はなし",
-   "summary": "Anthropicは12月15日、Economic Indexの12月レポートを公開した。米国の63業種を分析したところ、AI曝露度の高い業種では1時間あたり生産性がChatGPT公開前比で20%超増（低曝露業種は3%）となり、最も曝露度の高い上位4分の1では2025年以降、年率の生産性伸びが他業種より6ポイント速く加速した。同社はAIの寄与を慎重に年0.3〜1ポイントと見積もる一方、失業率（4.0%）や実質賃金には曝露度による目に見える差は出ていないとする。Claude利用者調査では、AIが単独でこなせる業務の割合が4月の36%から10月に44%へ上昇。今後Economic Indexデータは毎月公開される。",
-   "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
-   "source": "Anthropic（公式レポート）",
-   "topic": "ビジネス・人材",
-   "unconfirmed": false,
-   "x_url": "https://x.com/kenken0628/status/2132839169462280528",
-   "via": "web-search",
-   "breaking": false,
-   "collected_at": "2026-12-15T23:30:20+09:00",
-   "queued_at": "2026-12-15T23:30:20+09:00"
-  },
-  {
-   "headline": "Cloudflare、米AI企業と7年・86億ドル超の過去最大契約——AIエージェント向けCPU基盤を専用提供",
-   "summary": "Cloudflareは12月14日（米国時間）、米国の大手AI企業（社名非公表）と7年間で86億ドル超の契約を結んだと発表した。内訳はCPUコンピューティング基盤が79億ドル、クラウドサービスの資金プール拡大が7.5億ドル超で、同社の顧客契約として過去最大。AIエージェントの常時稼働ワークロードはGPUよりCPUが中心だという位置づけで、2027年第2四半期末までに約45%の容量を提供し同年末までに全面展開する計画。追加の設備投資は約23億ドルを見込む。",
-   "url": "https://www.businesswire.com/news/home/20261208189720/en/Cloudflare-Announces-$8.6-Billion-Agreement-with-Leading-AI-Company",
-   "source": "Cloudflare（Business Wire発表）",
-   "topic": "AIインフラ",
-   "unconfirmed": false,
-   "x_url": "https://x.com/kenken0628/status/2132840250791825508",
-   "via": "web-search",
-   "breaking": false,
-   "collected_at": "2026-12-15T23:30:20+09:00",
-   "queued_at": "2026-12-15T23:30:20+09:00"
-  },
-  {
-   "headline": "IBM、GPUカーネル生成のライブベンチマーク「SWE-KERNEL-BENCH」を公開——最良のエージェントでも速度一致は58%",
-   "summary": "IBMの研究者らは12月14日、実在リポジトリにマージされた性能改善PRから課題を定期更新するGPUカーネル最適化ベンチマーク「SWE-KERNEL-BENCH」をarXivで公開した。初回は10リポジトリ・160課題（CUDA／Triton）で、NVIDIA H100上で8つのエージェントシステムを評価。最良のシステムは92%の課題で正しいカーネルを生成した一方、人手の最適化（ゴールド）と同等以上の速度に達したのは58%にとどまり、正しさと速度の間に大きな開きがあることを示した。",
-   "url": "https://github.com/IBM/swe-kernel-bench",
-   "source": "IBM（arXiv論文／GitHub）",
-   "topic": "論文・ベンチマーク",
-   "unconfirmed": false,
-   "x_url": "https://x.com/Devjyoti_D/status/2132835855819792754",
-   "via": "web-search",
-   "breaking": false,
-   "collected_at": "2026-12-15T23:30:20+09:00",
-   "queued_at": "2026-12-15T23:30:20+09:00"
-  }
- ]
+  "source": "web-search",
+  "itemCount": 5,
+  "items": [
+    {
+      "headline": "システムインテグレータ、製造業の設計業務における生成AI活用調査を公開——業務改善まで進んだ設計部門は約2割",
+      "summary": "システムインテグレータは12月15日、製造業で設計に携わる383名を対象にした「2026年版 製造業の設計業務におけるAI活用実態調査」（全43ページ）を公開した。業務で生成AIを週に1日以上使う設計者は61.9%にのぼる一方、勤め先の設計部門で生成AIの活用が業務の改善（時間短縮・品質向上）につながっていると答えたのは22.7%にとどまった。設計業務で生成AIを試した240名の79.2%が、業務に使える結果に届かない作業を経験していた。",
+      "url": "https://corporate.sint.co.jp/notice/news/20261215",
+      "source": "システムインテグレータ",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-15T15:27:30+09:00",
+      "queued_at": "2026-12-15T15:27:30+09:00"
+    },
+    {
+      "headline": "Anthropic、Economic Index 12月レポート「Undercurrents」を公開——AI曝露産業の生産性は加速、失業・賃金への目に見える影響はなし",
+      "summary": "Anthropicは12月15日、Economic Indexの12月レポートを公開した。米国の63業種を分析したところ、AI曝露度の高い業種では1時間あたり生産性がChatGPT公開前比で20%超増（低曝露業種は3%）となり、最も曝露度の高い上位4分の1では2025年以降、年率の生産性伸びが他業種より6ポイント速く加速した。同社はAIの寄与を慎重に年0.3〜1ポイントと見積もる一方、失業率（4.0%）や実質賃金には曝露度による目に見える差は出ていないとする。Claude利用者調査では、AIが単独でこなせる業務の割合が4月の36%から10月に44%へ上昇。今後Economic Indexデータは毎月公開される。",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "source": "Anthropic（公式レポート）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "x_url": "https://x.com/kenken0628/status/2132839169462280528",
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-15T23:30:20+09:00",
+      "queued_at": "2026-12-15T23:30:20+09:00"
+    },
+    {
+      "headline": "Cloudflare、米AI企業と7年・86億ドル超の過去最大契約——AIエージェント向けCPU基盤を専用提供",
+      "summary": "Cloudflareは12月14日（米国時間）、米国の大手AI企業（社名非公表）と7年間で86億ドル超の契約を結んだと発表した。内訳はCPUコンピューティング基盤が79億ドル、クラウドサービスの資金プール拡大が7.5億ドル超で、同社の顧客契約として過去最大。AIエージェントの常時稼働ワークロードはGPUよりCPUが中心だという位置づけで、2027年第2四半期末までに約45%の容量を提供し同年末までに全面展開する計画。追加の設備投資は約23億ドルを見込む。",
+      "url": "https://www.businesswire.com/news/home/20261208189720/en/Cloudflare-Announces-$8.6-Billion-Agreement-with-Leading-AI-Company",
+      "source": "Cloudflare（Business Wire発表）",
+      "topic": "AIインフラ",
+      "unconfirmed": false,
+      "x_url": "https://x.com/kenken0628/status/2132840250791825508",
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-15T23:30:20+09:00",
+      "queued_at": "2026-12-15T23:30:20+09:00"
+    },
+    {
+      "headline": "IBM、GPUカーネル生成のライブベンチマーク「SWE-KERNEL-BENCH」を公開——最良のエージェントでも速度一致は58%",
+      "summary": "IBMの研究者らは12月14日、実在リポジトリにマージされた性能改善PRから課題を定期更新するGPUカーネル最適化ベンチマーク「SWE-KERNEL-BENCH」をarXivで公開した。初回は10リポジトリ・160課題（CUDA／Triton）で、NVIDIA H100上で8つのエージェントシステムを評価。最良のシステムは92%の課題で正しいカーネルを生成した一方、人手の最適化（ゴールド）と同等以上の速度に達したのは58%にとどまり、正しさと速度の間に大きな開きがあることを示した。",
+      "url": "https://github.com/IBM/swe-kernel-bench",
+      "source": "IBM（arXiv論文／GitHub）",
+      "topic": "論文・ベンチマーク",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Devjyoti_D/status/2132835855819792754",
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-15T23:30:20+09:00",
+      "queued_at": "2026-12-15T23:30:20+09:00"
+    },
+    {
+      "headline": "OpenAI、企業AI利用レポートを公開——先行企業と典型企業の利用格差が半年で4.9倍から8.1倍に拡大",
+      "summary": "OpenAIは12月15日、企業のAI利用状況を分析したレポートを公開した。AI利用量の上位10%の「フロンティア企業」と中位の「典型企業」とで、アクティブユーザー1人あたりの出力トークンの差は5月の4.9倍から11月には8.1倍に広がった。企業向け出力トークンに占めるエージェント製品（ChatGPT Work、Codex、Dots）の割合は半年で38%から76%へ倍増した。事例では、BNYが契約レビュー時間をエージェントで75%短縮し、Asanaは5年がかりと見積もられた移行をCodexエージェントの並行実行で2週間に短縮したという。自社の利用状況をフロンティア企業と比較できる「Sign in with ChatGPT」も初めて提供する。",
+      "url": "https://openai.com/index/enterprise-ai-in-2027/",
+      "source": "OpenAI（公式レポート）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "x_url": "https://x.com/superdoccimo/status/2132897424028967366",
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-16T03:26:03+09:00",
+      "queued_at": "2026-12-16T03:26:03+09:00"
+    }
+  ]
 }
