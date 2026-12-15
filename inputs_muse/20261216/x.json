@@ -6,7 +6,7 @@
     "to": "2026-12-16T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 9,
+  "itemCount": 12,
   "items": [
     {
       "headline": "Suno、音楽生成モデルv6.1とv6.1-wildを提供開始——歌声の明瞭さと長尺曲の品質低下を改善",
@@ -124,6 +124,45 @@
       "breaking": false,
       "collected_at": "2026-12-15T11:29:58+09:00",
       "queued_at": "2026-12-15T11:29:58+09:00"
+    },
+    {
+      "headline": "PixVerse、動画生成モデル「V7」を公開——最大60秒を音声つきで一括生成、Artificial Analysisで首位",
+      "summary": "PixVerseは12月15日、動画生成モデル「V7」を公開した。ベータモードでは最大60秒の動画を音声（台詞・効果音・音楽）つきで一度に生成でき、最大2K、カメラワークや台詞のタイミングを0.1秒単位で指定できる。公開前に匿名で出ていた「Kung Fu Santa Preview」がV7であり、Artificial Analysisのテキスト→動画で1位、画像→動画で首位タイだったと明かした。Web／モバイルアプリとAPIで提供開始し、CapCutにも搭載された。",
+      "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+      "source": "PixVerse",
+      "topic": "映像生成・動画AI",
+      "unconfirmed": false,
+      "x_url": "https://x.com/capcutapp/status/2132701238580126050",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-15T15:27:30+09:00",
+      "queued_at": "2026-12-15T15:27:30+09:00"
+    },
+    {
+      "headline": "ドコモFG、「dカード」不正利用調査にAIを導入——10月の調査案件の約75%でAI判定をもとに後続対応",
+      "summary": "NTTドコモ・フィナンシャルグループは12月15日、NTTドコモと協業し、クレジットカード「dカード」の不正利用調査業務の一部にAIを導入したと発表した。利用者から身に覚えのない利用の申告を受けた際、取引情報などをAIが分析して不正利用の可能性を判定する。2026年10月に受け付けた調査案件の約75%で、AIの判定をもとに補償などの後続対応を進められるようになったという。要確認と判定された案件は担当者が追加調査する。",
+      "url": "https://www.chiba-tv.com/plus/detail/amp/2026122322876",
+      "source": "NTTドコモ・フィナンシャルグループ",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "x_url": "https://x.com/aiwatch_jp/status/2132684083696406786",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-15T15:27:30+09:00",
+      "queued_at": "2026-12-15T15:27:30+09:00"
+    },
+    {
+      "headline": "Fairy DevicesのGENIAC「製造業データAI-Ready化」の取り組みに共英製鋼が実証先として参画",
+      "summary": "Fairy Devicesは12月15日、経産省・NEDO主導のGENIACにおける「製造業データ等のAI-Ready化に関する研究開発」で同社が実施する「巡回型作業における実施品質記述データの構築」に、共英製鋼が実証先として参画すると発表した。設備点検・安全巡視などの巡回作業の映像に実施品質をアノテーションして構造化データ化し、AIが作業の良し悪しを学習できる基盤を目指す。共英製鋼の実際の業務環境で収録した映像データに手法を適用し、課題の抽出・改善や他分野への展開に向けた提言を行う。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000163.000042518.html",
+      "source": "Fairy Devices（PR TIMES）",
+      "topic": "建設×AI",
+      "unconfirmed": false,
+      "x_url": "https://x.com/PRTIMES_TECH/status/2132689312101888425",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-15T15:27:30+09:00",
+      "queued_at": "2026-12-15T15:27:30+09:00"
     }
   ]
 }
