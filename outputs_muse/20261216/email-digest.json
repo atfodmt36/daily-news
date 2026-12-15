@@ -1,0 +1,517 @@
+{
+  "date": "2026/12/16",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-15T08:00:00+09:00",
+    "to": "2026-12-16T08:00:00+09:00"
+  },
+  "itemCount": 69,
+  "top5": [
+    {
+      "headline": "Sakana AI、コーディングエージェント「Sakana Code」をアーリーアクセス公開——統括モデル「Fugu Max v2」はTerminal-Bench 4.0で72.2%",
+      "summary": "Sakana AIは12月15日、汎用コーディングエージェント「Sakana Code」をアーリーアクセスで公開し、既定モデルの統括（オーケストレーション）モデル「Fugu Max v2」をAPIで提供開始した。Sakana CodeはmacOS向けデスクトップアプリとmacOS/Linux向けCLIで、コアとCLIはApache 2.0のOSS。アプリとCLIは無料、モデルの利用は従量課金（Fugu Max v2は100万トークンあたり入力1ドル・出力4ドル台）で、12/15〜2027/1/31に先着5,000アカウントへ10ドルのクレジットを付与する。Fugu Max v2は自社測定でTerminal-Bench 4.0で72.2%（xhigh、1タスク1.53ドル）を記録した。",
+      "url": "https://sakana.ai/code/",
+      "source": "Sakana AI",
+      "unconfirmed": false,
+      "whyItMatters": "国産の統括モデルがTerminal-Bench 4.0で72.2%を記録し、コーディングエージェントとモデル編成の国産勢の現在地を示した。"
+    },
+    {
+      "headline": "Google DeepMind、音楽生成モデル「Lyria 4」を公開——自分の録音を土台に曲を組み立て、部分編集や歌詞翻訳が可能に",
+      "summary": "Google DeepMindは12月15日、最新音楽モデル「Lyria 4」を発表した。生成前に曲の構成（テンポ・楽器・歌詞・セクション）を計画し、自分の録音や鼻歌を音声リファレンスとして取り込んで、セクションやジャンル、ステム（楽器パート）単位の編集をやり直しなしで行える。45秒〜5分の楽曲を48kHzで生成し、メロディと声質を保ったまま歌詞の翻訳も可能。生成・編集した音声にはSynthIDの電子透かしが入る。同日からGoogle Flow Music、Gemini API、Google AI Studioで提供開始し、GeminiアプリではGoogle AI Ultra加入者向けに先行プレビュー、Gemini for businessではAPI経由のプライベートプレビュー。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "source": "Google DeepMind（公式ブログ）",
+      "unconfirmed": false,
+      "whyItMatters": "自分の録音を土台にした編集可能な音楽生成が公式モデルとして公開され、音楽生成の実用度が一段上がった。"
+    },
+    {
+      "headline": "Google DeepMind、意思決定モデル「Gemini Decision 2」を公開——Decision Indexで79・首位タイ、レイテンシ120〜170ms",
+      "summary": "Google DeepMindは12月15日、固定した質問への確率スコアを返す意思決定モデル「Gemini Decision 2」を公開した。Artificial Analysis Decision Indexで79を記録して首位タイとなり、前世代から13ポイント向上した。テキスト・画像・音声・動画・PDFにネイティブ対応し、256Kトークンまでの長文脈精度も改善、APIレイテンシは120〜170ms。価格は入力100万トークン0.10ドルで出力は無料、Google AI StudioのDecisions APIで提供され、Gemini for businessではパブリックプレビューとなる。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "Google（公式ブログ）",
+      "unconfirmed": false,
+      "whyItMatters": "意思決定専用モデルがDecision Indexで首位タイ79を記録し、エージェントの判断を担う専用モデルの競争が本格化した。"
+    },
+    {
+      "headline": "Claude Code、音声で会話できるボイスモードをベータ公開——話した内容がそのままセッションへ",
+      "summary": "AnthropicのClaudeDevsは12月15日、Claude Codeに音声会話機能を追加したと発表した。音波ボタンを押して作りたいものや変更したい内容を話すと、Claudeが音声で答え、その内容をセッションへ渡す。Pro、Max、Ultra、Teamプラン向けのベータで、デスクトップとWebで利用できる。",
+      "url": "https://x.com/ClaudeDevs/status/2132951643415367772",
+      "source": "ClaudeDevs（Anthropic公式X）",
+      "unconfirmed": false,
+      "whyItMatters": "Claude Codeに音声会話が入り、話すだけで作業を進める使い方がベータとして実用段階に入った。"
+    },
+    {
+      "headline": "OpenAI「Enterprise Signals」最新版——先行企業と一般企業のAI利用格差が8.1倍に拡大、エージェント製品が企業出力トークンの76%に",
+      "summary": "OpenAIは12月15日、企業のAI利用状況を分析したレポート「Enterprise Signals」最新版を公開した。AI利用量の上位10%の「フロンティア企業」と中位の「典型企業」とで、アクティブユーザー1人あたりの出力トークンの差は5月の4.9倍から11月には8.1倍に広がった。企業向け出力トークンに占めるエージェント製品（ChatGPT Work、Codex、Dots）の割合は半年で38%から76%へ倍増した。事例では、BNYが契約レビュー時間をエージェントで75%短縮した。",
+      "url": "https://openai.com/index/enterprise-ai-in-2027/",
+      "source": "OpenAI（公式レポート）",
+      "unconfirmed": false,
+      "whyItMatters": "先行企業と一般企業のAI利用格差が半年で4.9倍から8.1倍に広がり、企業AI活用の二極化が数字で示された。"
+    }
+  ],
+  "sections": {
+    "エージェント": [
+      {
+        "headline": "Copilot in Excel に「Review edits」、Copilot による変更を一覧で確認して個別または一括で取り消し可能に",
+        "summary": "Copilot の応答ごとに変更内容の要約を表示し、変更したセル・範囲・オブジェクトへの移動と、変更の個別または一括の取り消しができる。全世界向けの GA 展開で、2026年12月中旬に始まり2027年1月下旬に完了する予定。管理者の対応は不要。",
+        "url": "https://mc.merill.net/message/MC1593033",
+        "source": "Microsoft 365 メッセージセンター（MC1593033、公開アーカイブ経由）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Copilot の利用状況レポートで「ライセンスあり」の判定を変更、Graph グラウンディングのチャット サービスプランが有効なユーザーに限定",
+        "summary": "Microsoft 365 管理センターの利用状況レポート（12/15〜21 に展開）と、Viva Insights の Copilot ダッシュボード（2027/1/15 までに展開）で、Microsoft Copilot with Graph-grounded chat のサービスプランが無効なユーザーは、ライセンスを持っていても未ライセンス（Copilot Chat）として集計される。変わるのはレポートだけで、そうしたユーザーがいる組織ではライセンスありユーザー数などが一度だけ変動する。",
+        "url": "https://mc.merill.net/message/MC1593018",
+        "source": "Microsoft 365 メッセージセンター（MC1593018、公開アーカイブ経由）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Teams の明示的な同意を電話（PSTN）参加者の Copilot にも拡大、録音・文字起こしと 1 回の同意で共通化",
+        "summary": "Teams 会議と 1 対 1 通話の電話参加者は、音声案内で 1 を押すと録音・文字起こし・Copilot による音声処理に同意し、2 を押すと拒否して発言できない（ミュートのまま）。展開は全世界向けが2027年1月中旬〜下旬、GCC・GCC High・DoD が1月中旬〜2月中旬の予定で、明示的同意のポリシーが有効な場合に適用される。",
+        "url": "https://mc.merill.net/message/MC1593027",
+        "source": "Microsoft 365 メッセージセンター（MC1593027、公開アーカイブ経由）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Microsoft Purview のコミュニケーション コンプライアンスで、Security Copilot による文脈要約を停止",
+        "summary": "AI が生成した要約のコンテンツ来歴（content provenance）の要件に対応するため、検出されたコミュニケーションを Security Copilot で要約する機能を停止した（停止は2026年11月下旬〜12月上旬に展開済み）。他の機能は引き続き使え、要約機能の再開時期は未定（再開時に告知予定）。",
+        "url": "https://mc.merill.net/message/MC1593030",
+        "source": "Microsoft 365 メッセージセンター（MC1593030、公開アーカイブ経由）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "SharePoint と OneDrive の Copilot で、AI モデルと推論の強さを選べるように（ロードマップ 582729）",
+        "summary": "組織が Copilot クレジットを有効にしている場合、ユーザーは Copilot が使うモデルと、推論の強さ（Light〜Max）を選べる。既定の Auto は Microsoft 365 Copilot に含まれ、特定のモデルを選ぶとそのチャットで Copilot クレジットを消費する。利用できるモデル提供元は管理者が制御する。対象は Web・全世界向けで、GA は2027年1月の予定（開発中）。",
+        "url": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582729",
+        "source": "Microsoft 365 ロードマップ",
+        "unconfirmed": false
+      },
+      {
+        "headline": "「AI in SharePoint」を DoD クラウドにも提供予定、自然言語でサイト・ページ・リストを作成・構成（ロードマップ 583088）",
+        "summary": "SharePoint のサイト・ページ・リスト・ライブラリを、自然言語の複数回のやり取りで作成・構成・利用できる機能。この項目の対象クラウドは DoD で、GA は2027年2月の予定（開発中）。",
+        "url": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583088",
+        "source": "Microsoft 365 ロードマップ",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Sales Agent から自然言語で CRM レコードを作成・更新・削除可能に（ロードマップ 579900）",
+        "summary": "営業担当者が Sales Agent との会話から CRM レコードを作成・更新・削除できる。操作は各自の既存の CRM 権限に従い、環境ごとに管理者が有効にする必要がある（既定はオフ）。本文には Dynamics 365 Sales 向けのパブリック プレビューを2026年12月中旬に予定とあるが、メタデータの日付はプレビュー2027年1月、GA 2027年6月で、食い違っている。",
+        "url": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=579900",
+        "source": "Microsoft 365 ロードマップ",
+        "unconfirmed": false
+      },
+      {
+        "headline": "OpenAI のセルフサービス型ファインチューニング API とダッシュボードが 12/15 に提供終了",
+        "summary": "2026年5月7日に告知されていた予定どおり、12/15 にセルフサービスのファインチューニング API・ダッシュボードと /v1/fine_tuning エンドポイントが提供終了。終了後は、ジョブの状態や履歴を確認できなくなる。",
+        "url": "https://developers.openai.com/api/docs/deprecations",
+        "source": "OpenAI",
+        "unconfirmed": false
+      },
+      {
+        "headline": "GitHub Copilot がクラウドセッションでコンピューターを操作可能に、クラウドサンドボックスのターミナルやポート転送なども提供",
+        "summary": "Copilot がクラウドのサンドボックスでアプリを実行・テスト・デバッグし、デスクトップアプリやプリインストールのブラウザーを操作して、スクリーンショットや動画を共有する（Copilot アプリ、VS Code、github.com、GitHub Mobile。プレビューか GA かの記載なし）。あわせて、ファイルの閲覧とアップロード・ダウンロード、ターミナル、ポート転送、Tailscale 接続が GA になった。ポート転送は12月中に全 Copilot プランへ段階的に展開する。",
+        "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+        "source": "GitHub Changelog",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Copilot コードレビューの Adaptive・Max とセキュリティ系スキャンが GA に、Adaptive の自動レビューは年末まで 30% 割引",
+        "summary": "Adaptive・Max のレビュー強度と、Secret Protection AI Scan・依存関係の脆弱性・ライセンス準拠のスキャンが GA に（スキャンは既定でオフ）。12/15〜12/31（米太平洋時間）に実行された Adaptive の自動レビューは 30% 割引。2027/1/14 に既定のレビュー強度が Balanced から Adaptive に変わる。1 回あたりの目安は Lite 約 0.25 ドル、Balanced 約 1.5 ドル、Max 約 10 ドル（AI クレジット）。",
+        "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+        "source": "GitHub Changelog",
+        "unconfirmed": false
+      },
+      {
+        "headline": "クラウドの Agent Merge がレビュー指摘の修正に対応、Copilot Automations は共有とツールを拡充",
+        "summary": "Agent Merge は、失敗したワークフローやコンフリクトに加えて、人や Copilot のレビュー指摘とコードスキャンのアラートも修正できるようになり、プルリクエストのポリシーで自動的に有効化できる（有料の全 Copilot プラン）。Copilot Automations は、他のリポジトリへのコピーやリンクでの共有、issue・PR の成果物（artifacts）の読み書き、ブランチを切り替える新ツールに対応した（private・internal リポジトリ、有料の全プラン）。PR の Artifacts タブもパブリック プレビューで公開。",
+        "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+        "source": "GitHub Changelog",
+        "unconfirmed": false
+      },
+      {
+        "headline": "GitHub、人とコーディングエージェントの共同ワークスペース「GitHub Noodles」をテクニカルプレビューで公開",
+        "summary": "意思決定・プロトタイプ・共有ページ・チェックリスト・ホワイトボードをリポジトリと並べて扱えるワークスペース。ウェイトリストからの招待制のテクニカルプレビューで、Copilot の機能は GitHub AI Credits を使い、別のプランが必要な場合がある。",
+        "url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/",
+        "source": "GitHub Changelog",
+        "unconfirmed": false
+      },
+      {
+        "headline": "OpenAIのSkydive、Business Premiumにも拡大——基盤は6.1 Terraベースと判明【続報】",
+        "summary": "音声でMacを操作するOpenAIのSkydiveが、EEA・英国・スイスを除く全Proユーザーに加え全世界のBusiness Premiumユーザーにも拡大した。6.1 Terraベースの連続ストリーミングモデルで画面映像をWebRTCで送り、Fastモードは毎分約300クリックに達するとされる。Skydiveを使い30分でOSS版Freefallを作った例も出ている。",
+        "url": "https://x.com/ChatGPT/status/2132636472658596060",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Grok Bot、ホスティング・DB・認証込みでアプリを構築・デプロイ可能に",
+        "summary": "Grok Botが、ホスティング・データベース・ユーザーサインインを組み込んだアプリの構築とデプロイに対応した。あわせてOneNoteやMailchimpのコネクタも追加されたと報告されている。生成から公開までGrok Bot内で完結できるため、バックエンド付きアプリの試作が手軽になる。",
+        "url": "https://x.com/bot/status/2132582066567123369",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "MetaのMuse、Windows版を公開——アニメ声など17種の音声も追加【続報】",
+        "summary": "MetaのパーソナルAI Agent「Muse」のデスクトップアプリがWindowsに対応し、Mark Zuckerberg氏が公開を告知した。Alexandr Wang氏はMuseと一緒に作ったWindows風ピンボールゲームを披露した。あわせて日本からの要望に応える形で、アニメ声など17種類の音声も新たに追加された。",
+        "url": "https://x.com/finkd/status/2132868314942824880",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Anthropic、Claude Codeに過去のPRからコードレビュー評価を作る「/eval-builder」を追加",
+        "summary": "AnthropicのClaude開発者アカウントは12月15日、Claude Codeの新機能「/eval-builder」を発表した。過去のプルリクエストから独自のコードレビュー評価（eval）を自動で作る機能で、既知のバグを含むPRに対して /code-review を実行し、検出できたバグと見逃したバグを示すことで、レビュー品質を測って改善につなげられる。提供範囲や料金などの詳細はポストでは触れられていない。",
+        "url": "https://x.com/ClaudeDevs/status/2132635379463537078",
+        "source": "Anthropic（ClaudeDevs）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Claudeデスクトップアプリ、画面上の機密情報を隠す「Broadcastモード」をベータ公開——メールやAPIキーを自動でマスク",
+        "summary": "AnthropicのClaudeDevsは12月15日、Claudeデスクトップアプリに「Broadcastモード」のベータ提供を開始したと発表した。画面共有や録画の際に、メールアドレス、IPアドレス、請求情報、最近のログイン、チャットに貼り付けたAPIキーなどの機密情報を画面上で自動的に隠す。個人向け全プランで追加料金なしに使え、設定の「Desktop app」から有効化する。ベータのため、形式が通常と異なる認証情報などは検出できない場合があるとしている。",
+        "url": "https://x.com/ClaudeDevs/status/2132911536733602047",
+        "source": "ClaudeDevs（Anthropic公式X）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "OpenAI、ChatGPT／Codex向けプラグインの分析機能を公開——開発者プラグインは2万5,000件超に",
+        "summary": "OpenAIのOpenAIDevsは12月15日、ChatGPTとCodex向けに開発者コミュニティとパートナーが作ったプラグインが2万5,000件超（約2か月前の約5,000件から増加）に達したと発表し、プラグインの分析機能と、拡張・公開・レビューの仕組みの更新を導入した。新しいPlugin Analyticsではインストール数や利用状況、離脱ポイント、継続率、MCPツールごとの利用頻度や速度・信頼性の改善点を確認できる。",
+        "url": "https://x.com/OpenAIDevs/status/2132935810953728406",
+        "source": "OpenAIDevs（OpenAI公式X）",
+        "unconfirmed": false
+      }
+    ],
+    "モデル": [
+      {
+        "headline": "Gemini 4 Argonが12/15で選択不可に（Carbonへ自動振り替え）、Lyria RealTimeも同日提供終了",
+        "summary": "12/15からgemini-4-argonはAI Studioで選べなくなり、APIへのリクエストはgemini-4-carbonにCarbonの料金で自動で振り替えられる（スキーマとレート制限は同じ。Carbonは思考トークンを多く使う場合があるため見直しが推奨）。同日、Gemini APIのLyria RealTime（lyria-realtime-exp）も提供終了し、live.music.connectも廃止された（振り替えなし。リアルタイムでない生成にはlyria-3.5かlyria-3-clip-previewを使う）。",
+        "url": "https://aistudio.google.com/docs/changelog",
+        "source": "Google（Gemini API Changelog）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "DeepSeek V4.1-Flash-1214、OpenRouterで公開12時間に2Tトークン処理——Unslothが1-bit GGUFを公開【続報】",
+        "summary": "DeepSeek V4.1-Flash-1214がOpenRouterで公開から12時間に2Tトークンを処理し、過去の有料モデル公開時の5倍のペースを記録した。Unslothは515GBから250GBへ縮小し精度約91.2%を保つ1-bit GGUFを公開し、64GB以上のRAMで動作するとされる。Ollamaでも提供が始まり、検索grounding料金の安さも注目されている。",
+        "url": "https://x.com/OpenRouter/status/2132640669696966908",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Suno、音楽生成モデルv6.1とv6.1-wildを提供開始——歌声の明瞭さと長尺曲の品質低下を改善",
+        "summary": "Sunoは12月14日、音楽生成モデル「v6.1」と派生版「v6.1-wild」を有料加入者向けに提供開始した（公式ブログ）。v6で多かった「音のこもり」と長尺曲の後半での品質低下、プロンプトからの逸脱を改善し、歌声の発音の明瞭さ向上、ステム間の音漏れ低減、より詳細で長いプロンプトや括弧付きの演出指示への追従強化をうたう。v6.1-wildは同じ改善に加え、生成ごとのメロディの多様性を広げた探索向けの版。対象はPro／Premier／Platinumの有料プランで、無料版はv6-miniのまま。ベンチマーク等の客観指標は公表されていない。",
+        "url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+        "source": "Suno",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Fish Audio、全二重音声エージェントの中核モデル「Realtime1-Mini」のウェイトを公開",
+        "summary": "Fish Audioは12月14日、リアルタイム音声エージェント「Realtime1-Mini」のオープンウェイトをHugging Faceで公開した。公開されたのは推論・応答判断を担う「Realtime1-Mini-Thinker」（総35B・活性3BのMoE、262K文脈、Qwen3.5-35B-A3B初期化）と、320ミリ秒ごとに発話の区切りを判定する話者交替検出器「ATD」で、音声そのものを出すTTSは含まれず別途組み合わせる。ライセンスはFish Audio Community License v1.1で、研究・非商用は無料、商用は年間売上50万ドル未満まで無料（ホスト型サービスは別途許諾）。同社ホスト版はArtificial AnalysisのSpeech-to-Speech指標で84.9（12月11日時点、23件中5位）とされるが、これは公開ウェイト単体の成績ではない。",
+        "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+        "source": "Fish Audio",
+        "unconfirmed": false
+      },
+      {
+        "headline": "NVIDIA、音声つき動画生成モデル「SANA-Video 2.5」のウェイトを公開（遅れて捕捉）",
+        "summary": "NVIDIAのSANAチームは12月7日、テキストから映像と音声を同時に生成する「SANA-Video 2.5」のウェイトと推論・学習コードをGitHubとHugging Faceで公開した（遅れて捕捉）。約16.9Bパラメータ（映像14B＋音声2B）で、1344×768・5〜15秒の動画に台詞・効果音・環境音・音楽を同期生成する。GB200 1基では4ステップ版が5秒クリップを約2.9秒で生成。基本ウェイトはApache 2.0だが、高速版と音声VAEにはMiniMax H3コミュニティライセンスが併用される。実利用には約46GB以上のGPUメモリが要る。",
+        "url": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5",
+        "source": "NVIDIA",
+        "unconfirmed": false
+      },
+      {
+        "headline": "PixVerse、動画生成モデル「V7」を公開——最大60秒を音声つきで一括生成、Artificial Analysisで首位",
+        "summary": "PixVerseは12月15日、動画生成モデル「V7」を公開した。ベータモードでは最大60秒の動画を音声（台詞・効果音・音楽）つきで一度に生成でき、最大2K、カメラワークや台詞のタイミングを0.1秒単位で指定できる。公開前に匿名で出ていた「Kung Fu Santa Preview」がV7であり、Artificial Analysisのテキスト→動画で1位、画像→動画で首位タイだったと明かした。Web／モバイルアプリとAPIで提供開始し、CapCutにも搭載された。",
+        "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+        "source": "PixVerse",
+        "unconfirmed": false
+      },
+      {
+        "headline": "SenseTime、マルチモーダルモデル「SenseNova 6.9 Flash」を公開——編集可能な3Dシーン構築とCode2Videoに対応",
+        "summary": "SenseTime（商湯）は12月15日、軽量マルチモーダルモデル「SenseNova 6.9 Flash」を公開した。理解と生成を統一したアーキテクチャで、テキストや平面図・参考写真からBlenderで編集可能な3Dシーンを構築でき、コードで映像を生成する「Code2Video」にも対応する。API価格は入力100万トークンあたり0.15ドル、出力0.60ドルで、SenseNova Token Planに掲載され登録ユーザーは無料体験できる。中国製GPU（Moore Threads、Cambricon、MetaX）が大規模なオンライン推論を担っているという。",
+        "url": "https://longbridge.com/en/news/308760490",
+        "source": "SenseTime（商湯）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "NVIDIA、意思決定モデル「Nemotron 3.5 Decision 8B」をオープン公開——Decision Indexでオープンウェイト首位タイ（66）",
+        "summary": "NVIDIAは12月15日、エージェントの選択判断に特化した意思決定モデル「Nemotron 3.5 Decision 8B」の重みをHugging Faceで公開した（OpenMDW 1.1ライセンス、8.49Bパラメータ、128Kコンテキスト）。テキスト生成ではなく、状態・質問・選択肢を1回の推論で読み、各選択肢の確率を返す。Artificial AnalysisのDecision Index v2.1では66を記録し、10B未満のオープンウェイトで首位タイ（Elephant 9Bと同点）、平均98ms/タスクと高速だった。NVFP4とBF16の両形式で提供される。",
+        "url": "https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision",
+        "source": "Artificial Analysis／NVIDIA",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Gradium、オンデバイス音声合成「Phonon」の超小型3モデルをオープン公開——最小11.5MBでオフライン動作",
+        "summary": "Gradiumは12月15日、オンデバイス専用の英語音声合成モデル「Phonon 4.5M／6.8M／13M」の3モデルをオープン公開した。コーデック込みのダウンロードサイズは量子化版で11.5MB／14.6MB／22.1MBと、10月公開の従来モデルから5倍超小型化され、サーバーもネットワークもなしに端末上で動く。4.5Mは9種の内蔵音声、6.8Mと13MはGradium Studioで設計・クローンしたカスタム音声に対応する。重みはHugging FaceでCC BY-NC 4.0として公開され、Macの単一コアでは実時間の80倍超で動作するとしている。",
+        "url": "https://gradium.ai/blog/phonon-gets-smaller-dec-2026",
+        "source": "Gradium（公式ブログ）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Sandflow、3Dアセットを編集可能なPythonコードで書く「Dust」2B／4B／9Bをオープン公開",
+        "summary": "Sandflowは12月15日、画像やテキストから3Dアセットを生成するモデル「Dust」（9B／4B／2B、Qwen 3.5のファインチューン）を公開した。メッシュではなく、部品ごとの寸法や材質を持つPythonプログラム（Sand3D）を出力するため、数値を変えるだけでアセットを編集でき、実行するとGLBが得られる。Sand3Dのプログラム集11万件超もデータセットとして公開した。重みはHugging FaceでCC BY-NC 4.0、ComfyUI用のノードパックも用意されている。論文はarXivで公開。",
+        "url": "https://sandflow.ai/press/dust-9b/",
+        "source": "Sandflow（公式発表）",
+        "unconfirmed": false
+      }
+    ],
+    "論文・ベンチマーク": [
+      {
+        "headline": "KaggleのCASMIコンペが終了——17位チームはPFNの内製チップMN-Core2のみで学習",
+        "summary": "KaggleのCASMIコンペが終了し大きなShake upが起きた。17位チームは学習にPFNの内製チップMN-Core2のみを使い、MN-Core2の運用が実用レベルに達したことの検証も兼ねたとされる。終盤まで高スコアNotebookが公開された状況をAI参入の弊害とみる声もある。",
+        "url": "https://x.com/kakulin_real/status/2132642083362296284",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Kaggle Benchmarks、coding agent向けのFlutter BenchとMaxxBenchを公開",
+        "summary": "KaggleがKaggle Benchmarks上で、FlutterDevと共同で実アプリでのFlutter/Dart開発をAgentがどれだけこなせるか評価するFlutter Benchを公開した。あわせて紹介されたMaxxBenchはDeepSWEに戦略的な編集を加えたもので、飽和せずにフロンティアモデル間の差を均等に広げるとされる。",
+        "url": "https://x.com/kaggle/status/2132604781285790089",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "CASMIコンペ、事前学習モデルが評価データで学習済みだったことが大きなShake upの一因か【続報】",
+        "summary": "質量分析から分子構造を予測するKaggleのCASMIコンペについて、MIST、GLACIER、MS-GPTなど多くの事前学習モデルが評価データのenveda-npで学習済みだったとの分析が出た。これによりCOCONUTやPubChemなど外部データからの候補検索の指標が歪み、大きなShake upにつながったとみられている。対策として全モデルをスクラッチから学習し、銅メダルに留まった解法も公開された。",
+        "url": "https://x.com/kagglingdieter/status/2132800533249343813",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "IBM、GPUカーネル生成のライブベンチマーク「SWE-KERNEL-BENCH」を公開——最良のエージェントでも速度一致は58%",
+        "summary": "IBMの研究者らは12月14日、実在リポジトリにマージされた性能改善PRから課題を定期更新するGPUカーネル最適化ベンチマーク「SWE-KERNEL-BENCH」をarXivで公開した。初回は10リポジトリ・160課題（CUDA／Triton）で、NVIDIA H100上で8つのエージェントシステムを評価。最良のシステムは92%の課題で正しいカーネルを生成した一方、人手の最適化（ゴールド）と同等以上の速度に達したのは58%にとどまり、正しさと速度の間に大きな開きがあることを示した。",
+        "url": "https://github.com/IBM/swe-kernel-bench",
+        "source": "IBM（arXiv論文／GitHub）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "GitHub、Copilot Fusion Maxの省エネ分析を公開——Terminal-Bench 4.1で次点より推定41%少ない電力・58%低いコスト",
+        "summary": "GitHubは12月15日、MicrosoftのAI for Good Labと共同で、コーディングエージェント「Copilot Fusion Max」のエネルギーとコストの分析を公開した。Terminal-Bench 4.1（66課題×5回＝330試行）で成功率71.2%（235件）を記録し、1試行あたり平均6.02ドル、推定471Whだった。次点のClaude Code＋Opus 5.5 Max（成功率65.8%、14.30ドル、推定800Wh）と比べ、コスト58%減・推定エネルギー41%減（区間推定36〜46%）。エネルギー値はトークン量からのモデル推定で実測ではない。トークン総量は56%少なく、節減の約3分の2はモデル選択の組み合わせによるという。",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+        "source": "GitHub（公式ブログ）",
+        "unconfirmed": false
+      }
+    ],
+    "建設×AI": [
+      {
+        "headline": "アルダグラム、建設などの現場データを横断して回答する「KANNA AIエージェント」β版を提供開始",
+        "summary": "日報・点検表・チャット・写真などの現場データを横断して、要約・集計・類似事例の検索・出典付きの回答を行う。2026年10〜12月に建設・電力・設備・製造業の約 20 社と実証し（期間中は無償）、2027年1月に正式リリースする予定。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000135.000058603.html",
+        "source": "株式会社アルダグラム",
+        "unconfirmed": false
+      },
+      {
+        "headline": "ローカルで動く 3DGS 再構成アプリ「Spirula Studio」v2026.12.15、360°映像向けの SLAM パスを追加",
+        "summary": "大規模データや 360°カメラ映像の位置合わせ用に SLAM パスを追加し、パノラマのスティッチング、独自のマスク・法線・深度モデル、PLY・SPZ・SOG・GLB 書き出し、HDR 学習の改善も含む（GPL-3.0）。ライセンスが合わないサードパーティのモデルは自動ダウンロードされなくなり、使う場合は重みを自分で用意する。",
+        "url": "https://github.com/harry7557558/spirula-studio/releases/tag/v2026.12.15",
+        "source": "Spirula Studio（GitHub）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "MLSLabs、Unity 向けの 3DGS／4DGS レンダラー「MLSLabsRenderer-Pro」1.0.1／1.0.2 を公開",
+        "summary": "静的な 3DGS（PLY・SOG・SPZ）の読み込みと、4DGS のボリュメトリック動画の再生（Splat Player または Timeline）に対応。1.0.2 は URP（Unity 2022.3・2021.3）、HDRP（6000.6・2022.3・2021.3）、DirectX 11 に対応した。性能値（RTX 5070、500 万スプラット、4K で URP 80FPS 以上）は Radiance Fields の記事経由で、README では確認できていない。",
+        "url": "https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-Unity/releases/tag/Pro_v1.0.2_Unity6000.6",
+        "source": "MLSLabs（GitHub）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Fairy DevicesのGENIAC「製造業データAI-Ready化」の取り組みに共英製鋼が実証先として参画",
+        "summary": "Fairy Devicesは12月15日、経産省・NEDO主導のGENIACにおける「製造業データ等のAI-Ready化に関する研究開発」で同社が実施する「巡回型作業における実施品質記述データの構築」に、共英製鋼が実証先として参画すると発表した。設備点検・安全巡視などの巡回作業の映像に実施品質をアノテーションして構造化データ化し、AIが作業の良し悪しを学習できる基盤を目指す。共英製鋼の実際の業務環境で収録した映像データに手法を適用し、課題の抽出・改善や他分野への展開に向けた提言を行う。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000163.000042518.html",
+        "source": "Fairy Devices（PR TIMES）",
+        "unconfirmed": false
+      }
+    ],
+    "政策・政府": [
+      {
+        "headline": "OpenAI、AI能力に上限を設ける連邦機関の新設を提案【続報】",
+        "summary": "Sam Altman氏とGreg Brockman氏がワシントンを訪れ、AI特化の連邦機関の新設を議会とトランプ政権に提案したとAxiosが報じた。最強モデルの能力上限の設定、ラボへの直接検査、リスクが修正されるまで開発を進ませない権限を想定し、国際機関との連携も求めている。一方でTrump大統領はG20で、超知能を過剰規制するグローバルな体制は全面的に拒否すると表明した。",
+        "url": "https://x.com/andrewkay/status/2132800255116644581",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "総務省、選挙中のSNS偽情報対策で指針を公表——収益化停止やAI生成コンテンツの警告表示を推奨",
+        "summary": "総務省は、2027年3月施行の改正情報流通プラットフォーム対処法に基づき、選挙の公正を害する情報への対応指針を公表した（NHK報道）。大規模SNS事業者（Google、X、LINEヤフーなど13社・個人）に対し、閲覧数に応じた収益化の仕組みの見直し・停止措置、AI生成コンテンツへの警告表示や表示機能の実装、ボット検知や不正アカウントの停止などを推奨例として示し、取り組み状況を年1回公表する義務を課す。具体策は各事業者の判断に委ねられ、行政処分や罰則は設けない。2027年4月の統一地方選からの運用をにらむ。",
+        "url": "https://www.soumu.go.jp/main_content/001097532.pdf",
+        "source": "総務省",
+        "unconfirmed": false
+      },
+      {
+        "headline": "台湾労働部、職場AIの労働権益指針を公表——業務内容が変わらなければAI導入だけを理由に解雇できない",
+        "summary": "台湾の労働部は12月15日、デジタル発展部（MODA）と共同で「雇用主がAIを使う際の労働権益保障指針」を公表した。AI導入で効率が上がっても、業務の実質的内容が変わっていない場合は、それだけを理由に従業員を解雇できないとし、業務性質が実際に変わった場合でも、配置転換や教育訓練などの安置義務を尽くす「解雇は最後の手段」の原則を求める。採用・評価・解雇の最終判断と責任は人間が担うことも明記した。台湾では先月、AI導入を理由とする解雇を違法とした労働者勝訴の判決が2件出ている。",
+        "url": "https://www.cna.com.tw/news/ahel/202612150243.aspx",
+        "source": "中央社（台湾労働部発表）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Anthropic、フロンティアラボへの「組み込み評価者」義務化に向けた7原則を公表——安全性と能力の透明性確保へ",
+        "summary": "Anthropicは12月15日、フロンティアAIラボに独立した評価者を組み込む仕組みについて、政策立案者を支援するための7つの原則を公表した。組み込み評価者はモデルの安全性と能力に関する透明性を提供する手段だとし、評価者を義務付ける法制が実効的になるための条件を示した。",
+        "url": "https://x.com/AnthropicAI/status/2132954170550554648",
+        "source": "Anthropic（公式X）",
+        "unconfirmed": false
+      }
+    ],
+    "ビジネス・人材": [
+      {
+        "headline": "Anthropic Institute、社内でのエージェント大規模運用のデータを公開：同時稼働は約 4.3 万体で、社員約 5,300 人を大きく上回る",
+        "summary": "2026年10月時点で、社内で最も使われているエージェント基盤では約 43,000 体のエージェントが同時に稼働していた（8月は約 30,000 体）。10 体以上のチームで動くエージェントの割合は 3 月の 1% から 10 月に 72% に、人が 1 週間以上かかる規模の作業が出力トークンに占める割合は 4% から約 70% に増えた。Claude Fable 5.2 での社内の 14 試験では、100 体のチームが 10 体のチームより約 4 倍速く最終スコアの 50% に達した（出力トークンは約 2.5 倍）。",
+        "url": "https://www.anthropic.com/institute/scaling-agents",
+        "source": "Anthropic（The Anthropic Institute）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Anthropic、Economic Index 12月レポート「Undercurrents」を公開——AI曝露産業の生産性は加速、失業・賃金への目に見える影響はなし",
+        "summary": "Anthropicは12月15日、Economic Indexの12月レポート「Undercurrents」を公開した。米国の63業種を分析したところ、AI曝露度の高い業種では1時間あたり生産性がChatGPT公開前比で20%超増（低曝露業種は3%）となり、最も曝露度の高い上位4分の1では2025年以降、年率の生産性伸びが他業種より約6ポイント速く加速した。同社はAIの寄与を慎重に年0.3〜1ポイントと見積もる一方、失業率や実質賃金には曝露度による目に見える影響は確認されなかった。Claude利用者約650人への調査では、AIでできる業務の割合の自己推計が36%から44%に上がった。",
+        "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+        "source": "Anthropic",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Google が AI & Economy ATLAS 2.0 を公表、6,000 万件の対話を分析し、AI は世界の雇用の 9 割超の職業で使われていると報告",
+        "summary": "Gemini アプリ・検索の AI モード・Gemini API の匿名化した対話 6,000 万件（151 か国）を分析。AI は世界の雇用の 90% 超を占める職業で使われているが、2,000 超の業務活動のうち 12% が仕事での利用の約 4 分の 3 を占める。18〜34 歳の利用率は 45〜64 歳の 2 倍で、対話の約 9 割は仕事以外。",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+        "source": "Google",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Google・Google DeepMind・MIT FutureTech の調査、AI を使う科学者の約 8 割が時間を節約し、平均は週 8 時間",
+        "summary": "Gemini での科学関連の対話 100 万件超、Antigravity での科学ワークフロー 18.5 万件、科学者 1,600 人超への調査を分析。AI を使う科学者のほぼ 5 人に 4 人が平均週 8 時間を節約し、AI は科学の下位分野の約 94%、研究タスクの 54% で使われている。一方、50% が節約した時間の 4 分の 1 超を出力の検証に使っている。",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+        "source": "Google",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Workato、国内企業 5 社の AI 活用事例を公開。サークレイスは IT 部門への問い合わせが約 40% 減",
+        "summary": "サークレイスは月約 3,500 件のコミュニケーションを AI が代行し、Teams から使う AI エージェントの導入直後に IT 部門への問い合わせが約 40% 減った。アクティオは見積依頼・技術問い合わせの約 3 割を AI エージェントが対応し、メルカリは社内一斉配信の自動化で年間数百時間を削減した。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000078.000090265.html",
+        "source": "Workato株式会社",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Stock の調査、社内での AI 導入率は大手 52.5%・小規模 20.2% で約 2.6 倍の差",
+        "summary": "IT 業界以外の会社員・経営者 1,800 人へのネット調査（2026年9月）。全社・一部・試験導入を合わせた社内の AI 利用は、大手（1,000 人以上）52.5%、中堅 37.7%、小規模（100 人未満）20.2%。全社での利用に限ると大手 20.5%、小規模 3.9%。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000088.000011768.html",
+        "source": "株式会社Stock",
+        "unconfirmed": false
+      },
+      {
+        "headline": "MOLTON、法務 BPaaS「クラウドリーガル」に、AI が社内規程に関わる法令を提案して改正を管理する機能を追加",
+        "summary": "登録した社内規程に関わる法令（政令・府省令を含む）をリーガル AI が提案し、e-Gov の法令データと照合する。法令が改正されると施行日付きの確認タスクとメール通知を出し、監査ログも残す。1 人法務や総務・人事向けで、料金はプランにより非公開（販売代理店はリコージャパン）。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000089.000126939.html",
+        "source": "MOLTON株式会社",
+        "unconfirmed": false
+      },
+      {
+        "headline": "野村総合研究所、Anthropic の Claude Partner Network の正規リセラープログラムに参加",
+        "summary": "Amazon Bedrock 経由で Claude を提供し、業務での活用コンサルティングから導入・運用までを支援する。AI 戦略の策定から環境構築、段階的な全社展開まで企業を支援し、NRI 自身も全社業務に Claude を導入済み（利用者数は非開示）。",
+        "url": "https://www.nri.com/jp/news/info/20261215_1.html",
+        "source": "野村総合研究所",
+        "unconfirmed": false
+      },
+      {
+        "headline": "システムインテグレータ、製造業の設計業務における生成AI活用調査を公開——業務改善まで進んだ設計部門は約2割",
+        "summary": "システムインテグレータは12月15日、製造業で設計に携わる383名を対象にした「2026年版 製造業の設計業務におけるAI活用実態調査」（全43ページ）を公開した。業務で生成AIを週に1日以上使う設計者は61.9%にのぼる一方、勤め先の設計部門で生成AIの活用が業務の改善（時間短縮・品質向上）につながっていると答えたのは22.7%にとどまった。設計業務で生成AIを試した240名の79.2%が、業務に使える結果に届かない作業を経験していた。",
+        "url": "https://corporate.sint.co.jp/notice/news/20261215",
+        "source": "システムインテグレータ",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Wipro調査、企業の59%がAIを導入済みでも全社変革に到達したのは4社に1社——生産性向上が最大の成果",
+        "summary": "Wiproは12月15日、9か国の企業幹部1,241人を対象とした調査「AI Proof Research」を公表した。59%の企業が何らかの業務でAIを導入済みだが、全社的な業務変革まで到達したのは4社に1社にとどまる。AI投資のROIが期待以上または期待通りと答えたのは72%で、最大の成果として生産性向上（56%）と意思決定の高速化（52%）が挙がった。44%が役割・ワークフロー・チームの再設計を進めており、4分の3がAI支出を10〜50%増やす計画で、9割超が2027年のAI予算増を見込む。阻害要因はセキュリティとガバナンス、レガシーシステム、スキル不足、データ品質だった。",
+        "url": "https://www.wipro.com/newsroom/press-releases/2026/wipro-ai-proof-research-ai-moves-beyond-pilots-enterprise-transformation-remains-work-in-progress/",
+        "source": "Wipro（公式プレスリリース）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "INPEX、ClaudeのSkillsで専門家の業務手順を共有——NRIの導入事例で資料作成時間が約7割減",
+        "summary": "野村総合研究所（NRI）の導入事例ページ（Atlax、12月7日付）によると、INPEXは専門家の業務手順をClaudeのSkillsにまとめ、社内様式に合わせた資料の下書きを自動化した。資料作成時間は約7割減り、人の確認・修正を含めてもPowerPoint資料を2時間以内に作れた例があるという。エネルギー企業の専門業務で、属人化した手順をAIスキルとして共有する形の活用事例。",
+        "url": "https://atlax.nri.co.jp/cases/20261207_ai/",
+        "source": "野村総合研究所",
+        "unconfirmed": false
+      },
+      {
+        "headline": "ドコモFG、「dカード」不正利用調査にAIを導入——10月の調査案件の約75%でAI判定をもとに後続対応",
+        "summary": "NTTドコモ・フィナンシャルグループは12月15日、NTTドコモと協業し、クレジットカード「dカード」の不正利用調査業務の一部にAIを導入したと発表した。利用者から身に覚えのない利用の申告を受けた際、取引情報などをAIが分析して不正利用の可能性を判定する。2026年10月に受け付けた調査案件の約75%で、AIの判定をもとに補償などの後続対応を進められるようになったという。要確認と判定された案件は担当者が追加調査する。",
+        "url": "https://www.chiba-tv.com/plus/detail/amp/2026122322876",
+        "source": "NTTドコモ・フィナンシャルグループ",
+        "unconfirmed": false
+      }
+    ],
+    "生成AI・その他": [
+      {
+        "headline": "NVIDIA Vera Rubinの2ダイHBM構成に合わせ、Modalがカーネルを書き直し",
+        "summary": "NVIDIA Vera Rubinの2ダイ構成に合わせてカーネルを書き直したModalのブログが紹介された。VR200は自ダイのHBMを8.6TB/s、もう一方のダイのHBMを3.6TB/sで読むため、Modalは各SMのデータを自ダイ側のHBMに保持したという。重みやKVキャッシュを近いHBMに明示的に置く必要があり、ダイ数が増えるとさらに問題になるとの指摘も出ている。",
+        "url": "https://x.com/SemiAnalysis_/status/2132264647877087368",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Cloudflare、米AI企業と7年・86億ドル超の過去最大契約——AIエージェント向けCPU基盤を専用提供",
+        "summary": "Cloudflareは12月14日（米国時間）、米国の大手AI企業（社名非公表）と7年間で86億ドル超の契約を結んだと発表した。内訳はCPUコンピューティング基盤が79億ドル、クラウドサービスの資金プール拡大が7.5億ドル超で、同社の顧客契約として過去最大。AIエージェントの常時稼働ワークロードはGPUよりCPUが中心だという位置づけで、2027年第2四半期末までに約45%の容量を提供し同年末までに全面展開する計画。追加の設備投資は約23億ドルを見込む。",
+        "url": "https://www.businesswire.com/news/home/20261208189720/en/Cloudflare-Announces-$8.6-Billion-Agreement-with-Leading-AI-Company",
+        "source": "Cloudflare（Business Wire発表）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "OpenAI、「人間の理解の保持」を研究目標に明示——完全な再帰的自己改善は追求せず、理解度を測る指標の開発へ",
+        "summary": "OpenAIは12月14日、アライメント責任者Kai Chen名の公式ポスト「Preserving human understanding in the age of superintelligence」で、超知能時代に人間の理解と主体性を保つ方針を公表した。人間が理解・検証できる範囲を超えた能力拡大には歯止めが必要だとして、より弱い監督下での学習、可読性とコミュニケーション、テスト時計算の透明な拡張、解釈可能性と監視、研究監督ツールの5分野へ投資を拡大する。完全な再帰的自己改善（人間が結果の採否を決めない自己改良ループ）は追求せず、RSIチームをResearch Intelligenceへ改称した。開発を減速・停止すべき水準を判断する「人間の理解度」のベンチマークはまだ存在せず、分野共通の基準作りを呼びかけている。",
+        "url": "https://openai.com/index/preserving-human-understanding/",
+        "source": "OpenAI",
+        "unconfirmed": false
+      },
+      {
+        "headline": "GMOヘルステック、医療向けAI音声入力「AIアシスト byGMO」にブラウザ拡張機能を提供開始",
+        "summary": "GMOヘルステックは、医療機関向けAI音声入力サービス「AIアシスト byGMO」のブラウザ拡張機能の提供を開始した（PR TIMES）。電子カルテを開いたブラウザ上で診察会話を文字起こしし、SOAP形式などへの要約・自動入力まで行える。専用システムへの切り替えなしにカルテ画面上で使える点が特徴で、記録作成の負担軽減を狙う。料金や対応する電子カルテの範囲はリリース本文で確認が必要。",
+        "url": "https://prtimes.jp/main/html/rd/p/000000866.000030257.html",
+        "source": "GMOヘルステック（PR TIMES）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "JPCERT/CC、AIエージェントを用いた.NET Framework脆弱性（CVE-2026-142748）の悪用事例を公開——国内組織でも被害",
+        "summary": "JPCERT/CCは12月14日、AIエージェントを用いた攻撃フレームワーク（AOF）が.NET Frameworkのリモートコード実行脆弱性CVE-2026-142748（CVSS 9.8）を悪用した事例の調査結果を公開し、12月15日に注意喚起を更新した。AOFは脆弱性の探索から悪用、侵入後の操作までを自律的に実行し、国内組織のIISサーバーをFOFA/ZoomEyeなどで自動選別して狙った痕跡が確認された。一部の事例では短時間で内部ネットワークへの侵入や情報窃取に至っており、JPCERT/CCは12月の月例更新の適用と再起動の確認を急ぐよう呼びかけている。",
+        "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+        "source": "JPCERT/CC",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Neurotechnology、音声AI SDK「2027.1」を公開——7言語の音声合成とリアルタイム文字起こし・話者分離をオンプレ対応",
+        "summary": "Neurotechnologyは12月15日、音声文字起こし・話者分離・音声合成を自社サーバー上で構築できる「Neurotechnology AI SDK 2027.1」を公開した。新版では音声合成（20音声、リトアニア語・ラトビア語・エストニア語・英語・ポーランド語・ロシア語・フランス語の7言語）を新たに追加し、音声認識はリアルタイム処理と話者ラベルの自動付与に対応、対応言語も6言語に広げた。音声データを外部クラウドに出さないオンプレミス運用が前提のSDK。",
+        "url": "https://www.neurotechnology.com/press_release_ai_2027_1_sdk.html",
+        "source": "Neurotechnology（プレスリリース）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Anthropic・OpenAI・Meta、ロシアの対ウクライナ戦争に向けた外国人勧誘工作でのAI悪用を共同で摘発・公表",
+        "summary": "Anthropicは12月15日、OpenAI、Metaとともに、ロシアの対ウクライナ戦争を支援するために外国人をだまって勧誘する工作に各社サービスが使われていた活動を検知し、妨害したと公表した。モスクワ登録のソフトウェア企業を装った少なくとも52人のチームが、Claudeを勧誘管理のCRMや勧誘台本の作成、移動経路の計画などに悪用していた。各社は関与アカウントを停止し、Anthropicは欺瞞的な勧誘活動専用のポリシーと検知・審査プロセスを新設した。",
+        "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+        "source": "Anthropic",
+        "unconfirmed": false
+      }
+    ]
+  },
+  "unconfirmed": [
+    {
+      "headline": "政府の日本成長戦略実行計画案、大規模工事で施工管理への AI 活用と BIM/CIM を段階的に要件化と報道",
+      "summary": "半導体工場やデータセンターなどの大規模工事で、施工管理への AI 活用と BIM/CIM の導入を段階的に求め、建設会社の AI 導入率を2030年までに 50% 以上にする目標を含むと日経クロステックが報じた。政府の一次資料は確認できておらず、12/15 より前に公表済みの可能性もある。",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00142/02860/",
+      "source": "日経クロステック",
+      "unconfirmed": true
+    },
+    {
+      "headline": "Aximmetry、ガウシアンスプラットを背景に使うバーチャルセット製品「Aximmetry Instant」を単体で発売と報道",
+      "summary": "グリーンバック、Windows PC、iPhone（無料アプリ Aximmetry Eye をトラッキングカメラに使う）で、演者をフォトリアルな 3DGS の環境に合成する。Radiance Fields によると月額 59 ユーロ（税別）から、22 シーン付き。公式の製品ページには日付も価格も無く、プレスリリースも見つからない。",
+      "url": "https://aximmetry.com/aximmetry-instant",
+      "source": "Aximmetry",
+      "unconfirmed": true
+    },
+    {
+      "headline": "国家サイバー統括室、OpenAI とサイバー防御に関する覚書を締結と報道",
+      "summary": "国家サイバー統括室が 12/15、OpenAI と覚書を締結したと報じられた。内容は、AI の悪用事例や未公開の脆弱性情報の共有、政府職員向けの AI を使ったサイバー教育・訓練、AI の新しい活用手法の検証。cyber.go.jp が 404 で、一次情報は確認できていない。",
+      "url": "https://news.ksb.co.jp/ann/article/17135130",
+      "source": "ANN（KSB）",
+      "unconfirmed": true
+    },
+    {
+      "headline": "OpenAIの内部モデル、33年未解決のBeal予想の証明を生成と発表【未確認】",
+      "summary": "Dan Roberts氏が数学リポジトリを更新し、賞金100万ドルのBeal予想の証明をOpenAIの内部モデルが生成したとされる。あわせてCatalan方程式やErdős–Mollin–Walsh予想の解決も主張され、Sam Altman氏も反応したが、証明の検証はこれからの段階であり未確認。",
+      "url": "https://x.com/danintheory/status/2132744117432033454",
+      "source": "ML_Bear Times",
+      "unconfirmed": true
+    }
+  ]
+}
