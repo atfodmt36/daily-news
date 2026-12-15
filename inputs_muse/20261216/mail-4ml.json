@@ -6,7 +6,7 @@
     "to": "2026-12-16T08:00:00+09:00"
   },
   "source": "mail-4ml",
-  "itemCount": 9,
+  "itemCount": 13,
   "items": [
     {
       "headline": "OpenAIのSkydive、Business Premiumにも拡大——基盤は6.1 Terraベースと判明【続報】",
@@ -97,6 +97,46 @@
       "source": "ML_Bear Times",
       "collected_at": "2026-12-15T19:34:28+09:00",
       "x_url": "https://x.com/sasaki445/status/2132320781422248242"
+    },
+    {
+      "headline": "MetaのMuse、Windows版を公開——アニメ声など17種の音声も追加【続報】",
+      "summary": "MetaのパーソナルAI Agent「Muse」のデスクトップアプリがWindowsに対応し、Mark Zuckerberg氏が公開を告知した。Alexandr Wang氏はMuseと一緒に作ったWindows風ピンボールゲームを披露した。あわせて日本からの要望に応える形で、アニメ声など17種類の音声も新たに追加された。",
+      "url": "https://x.com/finkd/status/2132868314942824880",
+      "topic": "製品・Agent",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-16T07:34:47+09:00",
+      "x_url": "https://x.com/finkd/status/2132868314942824880"
+    },
+    {
+      "headline": "OpenAIの内部モデル、33年未解決のBeal予想の証明を生成と発表【未確認】",
+      "summary": "Dan Roberts氏が数学リポジトリを更新し、賞金100万ドルのBeal予想の証明をOpenAIの内部モデルが生成したとされる。あわせてCatalan方程式やErdős–Mollin–Walsh予想の解決も主張され、Sam Altman氏も反応したが、証明の検証はこれからの段階であり未確認。",
+      "url": "https://x.com/danintheory/status/2132744117432033454",
+      "topic": "研究・数学",
+      "unconfirmed": true,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-16T07:34:47+09:00",
+      "x_url": "https://x.com/danintheory/status/2132744117432033454"
+    },
+    {
+      "headline": "OpenAI、AI能力に上限を設ける連邦機関の新設を提案【続報】",
+      "summary": "Sam Altman氏とGreg Brockman氏がワシントンを訪れ、AI特化の連邦機関の新設を議会とトランプ政権に提案したとAxiosが報じた。最強モデルの能力上限の設定、ラボへの直接検査、リスクが修正されるまで開発を進ませない権限を想定し、国際機関との連携も求めている。一方でTrump大統領はG20で、超知能を過剰規制するグローバルな体制は全面的に拒否すると表明した。",
+      "url": "https://x.com/andrewkay/status/2132800255116644581",
+      "topic": "政策・規制",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-16T07:34:47+09:00",
+      "x_url": "https://x.com/andrewkay/status/2132800255116644581"
+    },
+    {
+      "headline": "CASMIコンペ、事前学習モデルが評価データで学習済みだったことが大きなShake upの一因か【続報】",
+      "summary": "質量分析から分子構造を予測するKaggleのCASMIコンペについて、MIST、GLACIER、MS-GPTなど多くの事前学習モデルが評価データのenveda-npで学習済みだったとの分析が出た。これによりCOCONUTやPubChemなど外部データからの候補検索の指標が歪み、大きなShake upにつながったとみられている。対策として全モデルをスクラッチから学習し、銅メダルに留まった解法も公開された。",
+      "url": "https://x.com/kagglingdieter/status/2132800533249343813",
+      "topic": "コンペ・ベンチマーク",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-16T07:34:47+09:00",
+      "x_url": "https://x.com/kagglingdieter/status/2132800533249343813"
     }
   ]
 }
