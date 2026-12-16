@@ -6,7 +6,7 @@
     "to": "2026-12-17T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 24,
+  "itemCount": 27,
   "items": [
     {
       "headline": "HiDream、動画生成モデル「HiDream-O1-Video」とエージェント型「HiDream-A1」を技術報告で発表——O1-VideoはVBenchで首位89.74",
@@ -319,6 +319,45 @@
       "breaking": false,
       "collected_at": "2026-12-16T19:28:17+09:00",
       "queued_at": "2026-12-16T19:28:17+09:00"
+    },
+    {
+      "headline": "QuiverAI、SVG生成・編集モデル「Arrow 2.5」と「Arrow 2.5 Telos」をVercel AI Gatewayで提供開始——通常版は12月18日まで無料",
+      "summary": "Vercelは12月15日、QuiverAIのSVG生成モデル「Arrow 2.5」と「Arrow 2.5 Telos」がAI Gatewayで利用可能になったと発表した。両モデルともプレビュー版で、テキスト・画像・既存のSVGコードからSVGの生成・編集・ベクター化・アニメーション化ができる。コンテキストは131Kトークンで、ツール呼び出し、プロンプトキャッシュ、推論に対応し、Arrow 2.5は参照SVGに合わせて色や線端・角の形状を揃えたアイコン生成も可能。通常版の最大出力は65,536トークン、Telosは詳細なイラストや精密な形状向けで125,000トークン。Arrow 2.5は2026年12月18日（金）までAI Gateway経由で無料で使える。",
+      "url": "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
+      "source": "Vercel Changelog",
+      "topic": "生成AI・その他",
+      "unconfirmed": false,
+      "x_url": "https://x.com/lightstar119941/status/2133168704443568395",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-16T21:15:08+09:00",
+      "queued_at": "2026-12-16T21:15:08+09:00"
+    },
+    {
+      "headline": "Vapi、自社開発の音声エージェント向けLLM「Sapien」を全顧客に提供開始——初回トークン約240ms、品質はGPT-6.1 Terraと同等を主張",
+      "summary": "音声エージェント基盤のVapiは12月15日、自社開発の言語モデル「Sapien」を発表し、全てのVapi顧客がモデル選択から利用できるようにした。電話通話向けに低遅延と正確なタスク遂行を両立させたモデルで、同社の負荷テスト（約1万トークンのプロンプト）では初回トークンまでの中央値が約240msと同等モデル比で2倍以上高速、価格は同等モデルより15%以上安くワークロードによっては最大50%安いとする。105件の通話シナリオで測る自社品質スイートでは97/105を記録し、GPT-6.1 Terraと同等で遅延は3分の1未満としている（いずれも同社公表値）。独立ベンチマークBluejay CALLMでは全5回合格率50.0%で遅延対精度のパレートフロンティアに位置した。",
+      "url": "https://vapi.ai/blog/introducing-vapi-sapien",
+      "source": "Vapi公式ブログ",
+      "topic": "生成AI・その他",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ZaGo0o0/status/2133148370373874059",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-16T21:15:08+09:00",
+      "queued_at": "2026-12-16T21:15:08+09:00"
+    },
+    {
+      "headline": "Moonshot AIのオープンウェイトモデル「Kimi K3.1 Pro」がGitHub Copilotで一般提供開始",
+      "summary": "GitHubは12月15日、Moonshot AIのマルチステップなコーディング作業向けオープンウェイトモデル「Kimi K3.1 Pro」がGitHub Copilotで一般提供（GA）になったと発表した。ホスティングはFireworks AIが担い、利用量はMoonshot AIのトークン単価に基づくGitHub AI Creditsで課金される。対象は使用量課金のCopilot Pro、Pro+、Max、Business、Enterpriseで、VS Code、Visual Studio、Copilot CLI、クラウドエージェント、JetBrains IDE、Xcodeなどから選択できる。BusinessとEnterpriseではデフォルトで無効のため、管理者がポリシー設定で有効化する必要がある。",
+      "url": "https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+      "source": "GitHub Changelog",
+      "topic": "Claude／Codex",
+      "unconfirmed": false,
+      "x_url": "https://x.com/f3rn4ndoluiz/status/2133155336882413960",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-16T21:15:08+09:00",
+      "queued_at": "2026-12-16T21:15:08+09:00"
     }
   ]
 }
