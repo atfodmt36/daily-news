@@ -1,0 +1,62 @@
+{
+  "date": "2026/12/17",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-16T08:00:00+09:00",
+    "to": "2026-12-17T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 5,
+  "items": [
+    {
+      "collected_at": "2026-12-16T19:34:30+09:00",
+      "headline": "OpenAI、GPT-6 Cyberの実行中に適応するExploit手法「dynamic weird machine programming」を公開",
+      "source": "ML_Bear Times",
+      "summary": "OpenAIは、GPT-6 Cyberによる新しいエクスプロイト手法「dynamic weird machine programming」を公開した。高負荷のNGINXテストサーバーで、元のスクリプトが失敗する条件でも実行中に攻撃を適応させ、安定してコード実行に成功したとされる。Greg Brockman氏は防御側も攻撃者の能力を理解すべきと述べ、専門家が数週間かける作業の自動化だとの指摘も出ている。",
+      "topic": "セキュリティ",
+      "unconfirmed": false,
+      "url": "https://x.com/OpenAI/status/2132963443158511930",
+      "x_url": "https://x.com/OpenAI/status/2132963443158511930"
+    },
+    {
+      "collected_at": "2026-12-16T19:34:30+09:00",
+      "headline": "OpenAIの推論チップJalapeño、AgentXでVera Rubin比最大17倍の電力効率を記録",
+      "source": "ML_Bear Times",
+      "summary": "SemiAnalysisによると、OpenAI初の自社AIチップJalapeñoがAgent推論ベンチマークAgentXに提出され、NVIDIA Vera Rubin NVL72比で最大17倍のワットあたり性能を示した。汎用性を示すためMetaのMuse Sparkで計測され、HBM4とデータを局所配置する特化型ASIC設計が効いていると分析されている。一方でGroq LPXはまだ量産推論には程遠いとされ、推論ASICの間でも実力差が出ている。",
+      "topic": "インフラ・GPU",
+      "unconfirmed": false,
+      "url": "https://x.com/SemiAnalysis_/status/2132922319513239687",
+      "x_url": "https://x.com/SemiAnalysis_/status/2132922319513239687"
+    },
+    {
+      "collected_at": "2026-12-16T19:34:30+09:00",
+      "headline": "チューリングの日本語VLMデータセット「MOMIJI」論文が学会誌『自然言語処理』に掲載",
+      "source": "ML_Bear Times",
+      "summary": "チューリングのインターンで構築された日本語大規模視覚言語インターリーブデータセット「MOMIJI」の論文が、学会誌『自然言語処理』に掲載された。Common Crawlから約56M文書・250M画像の日本語Interleaveデータを構築した研究で、査読論文として手法がまとまり、データセットなどのリソース情報もあわせて共有されている。",
+      "topic": "日本・国産モデル",
+      "unconfirmed": false,
+      "url": "https://x.com/onely7_deep/status/2133076161735659981",
+      "x_url": "https://x.com/onely7_deep/status/2133076161735659981"
+    },
+    {
+      "collected_at": "2026-12-16T19:34:30+09:00",
+      "headline": "判定モデルの位置バイアスを推論回数を増やさず解消する研究が公開",
+      "source": "ML_Bear Times",
+      "summary": "選択肢の並び順で判定モデルの答えが変わる「位置バイアス」を、推論回数を増やさずに解消したとする研究が公開された。選択肢を隔離した学習が有効だが、Qwen3.5等のハイブリッド型ではAttentionマスクだけでは再帰層から情報が漏れ、さらにGPUの丸め誤差対策まで必要と突き止めている。LLM-as-a-judgeや分類用途での実装上の注意点として参考になる。",
+      "topic": "研究・評価",
+      "unconfirmed": false,
+      "url": "https://x.com/deliprao/status/2132555537170739480",
+      "x_url": "https://x.com/deliprao/status/2132555537170739480"
+    },
+    {
+      "collected_at": "2026-12-16T19:34:30+09:00",
+      "headline": "Salesforce in Claudeが一般提供開始——Marketing等の新スキルも追加",
+      "source": "ML_Bear Times",
+      "summary": "Claude内でSalesforceのデータを直接扱える「Salesforce in Claude」が、9月からのベータ版を終えてTeam・Enterpriseプラン向けに一般提供が始まった。従来のSales向けに加え、Marketing、Revenue Cloud、B2B Commerce向けの新スキルが追加され、商談準備やパイプライン管理に加え、マーケティングや販売管理の業務もClaudeの会話内で進めやすくなる。",
+      "topic": "Claude",
+      "unconfirmed": false,
+      "url": "https://x.com/claudeai/status/2132962348159676551",
+      "x_url": "https://x.com/claudeai/status/2132962348159676551"
+    }
+  ]
+}
