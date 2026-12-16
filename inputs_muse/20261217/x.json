@@ -6,7 +6,7 @@
     "to": "2026-12-17T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 21,
+  "itemCount": 24,
   "items": [
     {
       "headline": "HiDream、動画生成モデル「HiDream-O1-Video」とエージェント型「HiDream-A1」を技術報告で発表——O1-VideoはVBenchで首位89.74",
@@ -280,6 +280,45 @@
       "breaking": false,
       "collected_at": "2026-12-16T17:15:08+09:00",
       "queued_at": "2026-12-16T17:15:08+09:00"
+    },
+    {
+      "headline": "Meta、パーソナルAIエージェント「Muse」をインドで提供開始——WhatsApp内から登録・利用でき、現地ブランド約20社が連携",
+      "summary": "Metaは12月16日、パーソナルAIエージェント「Muse」をインドで提供開始したと発表した。Museアプリのほか、追加アプリなしでWhatsApp内から登録してそのままチャットでき、Museが見られるのは利用者がそのチャットで共有した内容に限られる。現地の連携パートナーはZomato、Swiggy、Blinkit、BigBasket、MakeMyTrip、BookMyShow、Urban Companyなど約20ブランドで、パーソナライズ機能「Spaces」もインドに同時投入された。当面はiOS向けで、Android版は近日提供予定。大半の用途は無料で、より多く使う人向けに有料プランも用意される。",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+      "source": "Meta（about.fb.com）",
+      "topic": "生成AI・その他",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ZaGo0o0/status/2133140719262933493",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-16T19:28:17+09:00",
+      "queued_at": "2026-12-16T19:28:17+09:00"
+    },
+    {
+      "headline": "北京智源（BAAI）、結晶構造なしで創薬判断を行うオープンソースエンジン「OCDDE v0.1」を公開",
+      "summary": "北京智源人工智能研究院（BAAI）は12月15日、OpenComplexチーム（OCXLabs）が開発した創薬エンジン「OCDDE v0.1（OpenComplex Drug Design Engine）」をオープンソースで公開したと発表した。基盤モデルOpenComplex 2.5（OC-Sampler）の上に構築され、タンパク質の配列と化合物のSMILES文字列から、隠れた結合ポケットの探索、標的の同定、姿勢の物理的妥当性チェック、化合物シリーズの効力ランキングの4タスクを行う。結晶構造を必要としない点が特徴で、回顧的ベンチマークではOpenFEの効力ランキングでグループ相関0.731、PoseBusters v2で物理的に妥当な複合体86.0%、1,718件の薬物-タンパク質ペアで既知標的の55.9%を上位10件に回復した。対象は550アミノ酸以下の可溶性単量体タンパク質に限られ、重み・推論コード・4つのハーネスはGitHubとHugging Faceで公開されるとしている。",
+      "url": "https://www.eznewswire.com/newsroom/baai-open-sources-ocdde-generative-ai-drug-discovery",
+      "source": "BAAI発表（EZ Newswire）",
+      "topic": "生成AI・その他",
+      "unconfirmed": false,
+      "x_url": "https://x.com/heyshrutimishra/status/2133129226161102937",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-16T19:28:17+09:00",
+      "queued_at": "2026-12-16T19:28:17+09:00"
+    },
+    {
+      "headline": "TCS・AMD調査、AIを生産現場で使う製造業の86%が営業利益率の改善を報告——75%は労働時間あたり生産量が5%以上向上",
+      "summary": "タタ・コンサルタンシー・サービシズ（TCS）は12月16日、AMDと共同で実施した「Future-Ready Manufacturing Study 2026」の結果を発表した。8市場の製造業幹部302人を対象とした調査で、AIを業務で既に使っている製造業の86%が過去1年で営業利益率が少なくとも1ポイント改善したと回答し、うち60%は3ポイント以上の改善をAIに帰属させた。生産現場でAIを使う企業の75%は労働時間あたりの生産量が少なくとも5%向上したとし、68%が今後24カ月で製造業向けAI支出が増えると見込む。一方で、技術的には使えるツールの拡大を想定リターンの低さから止めた企業が70%に上るなど、スケール時のコストが課題として残る。",
+      "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains",
+      "source": "TCSプレスリリース",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ETEnterpriseAI_/status/2133104348070916351",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-16T19:28:17+09:00",
+      "queued_at": "2026-12-16T19:28:17+09:00"
     }
   ]
 }
