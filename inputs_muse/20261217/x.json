@@ -6,7 +6,7 @@
     "to": "2026-12-17T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 15,
+  "itemCount": 20,
   "items": [
     {
       "headline": "HiDream、動画生成モデル「HiDream-O1-Video」とエージェント型「HiDream-A1」を技術報告で発表——O1-VideoはVBenchで首位89.74",
@@ -202,6 +202,71 @@
       "breaking": false,
       "collected_at": "2026-12-16T13:14:07+09:00",
       "queued_at": "2026-12-16T13:14:07+09:00"
+    },
+    {
+      "headline": "丸紅情報システムズ、2D図面をAIで3Dモデル化する「theia」の国内販売を開始——最短1時間で製造レベル3Dモデルを生成",
+      "summary": "丸紅情報システムズは12月14日、フランスのSpare Parts 3D（SP3D）と国内販売代理店契約を締結し、AI自動3Dデータ変換サービス「theia（ティア）」のサブスクリプション販売を開始した。クラウド上の専用サイトへ2D図面（PDF／TIF／PNG）をアップロードすると、AIが投影図や寸法を自動認識し、最短1時間で製造レベルの3Dモデルを自動生成する。依頼前に図面の複雑さに応じた見積と納期を提示し、生成後は画面上で2D図面と3D CADモデルを照合できる。STEP形式に加え、各種パラメトリック3D CADのネイティブ形式でも取得でき、自動車・輸送機器、産業機械、重工業、電機・精密機器など製造業向けに展開する。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000088.000145332.html",
+      "source": "丸紅I-DIGIOホールディングス（PR TIMES発表）",
+      "topic": "建設×AI",
+      "unconfirmed": false,
+      "x_url": "https://x.com/SYNCONJP/status/2133082427946119173",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-16T15:24:39+09:00",
+      "queued_at": "2026-12-16T15:24:39+09:00"
+    },
+    {
+      "headline": "ByteDance、リアルタイム対話型ワールドモデル「Seed-World 1.0 Preview」を発表——1枚の画像から操作できる仮想世界を生成",
+      "summary": "ByteDanceは12月16日、上海で開催中のVolcano Engine FORCEカンファレンスで、初のリアルタイム対話型ワールドモデル「Doubao Seed-World 1.0 Preview」を発表した。場面の説明文や最初のフレーム画像を入力すると、720p・24fpsで音声と映像が同期した仮想世界をリアルタイムに生成し、キーボードとマウスでの移動・視点回転、自然言語による環境の変更、画面上のドラッグによる移動軌跡の指定で操作できる。生成した世界の初期状態はサーバーに7日間保持される。現在はVolcano Arkで招待制テストの段階で、1回の対話は最長60秒、同時ストリームは1本までなどの制限がある。",
+      "url": "https://en.theblockbeats.news/flash/383116",
+      "source": "BlockBeats（ByteDance FORCE発表報道）",
+      "topic": "映像生成・動画AI",
+      "unconfirmed": false,
+      "x_url": "https://x.com/vansinhu/status/2133053549378764812",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-16T15:24:39+09:00",
+      "queued_at": "2026-12-16T15:24:39+09:00"
+    },
+    {
+      "headline": "ByteDance、動画生成モデル「Seedance 2.6」をFORCEで正式発表——3.0は来年初頭予定",
+      "summary": "ByteDanceのVolcano Engineは12月16日、上海のFORCEカンファレンスで動画生成モデルSeedance 2.6を正式に発表したと複数メディアが報じた。アップグレードはマルチモーダルなタスク処理（参照・編集・動画延長）、動きの安定性や指示追従などの基礎性能、演技・編集・カメラワーク等の専門的な映像品質、生成過程での自律的な創造性の4点が柱とされる。次期メジャーバージョンSeedance 3.0は来年初頭の公開予定とされた。なお本稿時点でVolcano Arkのモデル一覧や価格表には2.6の詳細仕様やAPI提供時期は掲載されておらず、Dreaminaにはプレビューページがあるのみ。",
+      "url": "https://coincamps.ai/flash/e383112",
+      "source": "CoinCamps／PANews（ByteDance FORCE発表報道）",
+      "topic": "映像生成・動画AI",
+      "unconfirmed": false,
+      "x_url": "https://x.com/vansinhu/status/2133060436828590389",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-16T15:24:39+09:00",
+      "queued_at": "2026-12-16T15:24:39+09:00"
+    },
+    {
+      "headline": "Gartner調査、AIを使う組織は92%でも体系化されたAIガバナンス体制があるのは41%——最大の障壁は専門人材不足44%",
+      "summary": "Gartnerは12月14日（日本版は12月16日）、AIガバナンスに関する調査結果を発表した。2026年7〜8月に世界のAIガバナンス責任者697人を対象とした調査で、少なくとも1つの業務プロセスでAIを利用している組織は92%に上る一方、体系化されたガバナンス・フレームワークを整備している組織は41%にとどまった。効果的なガバナンスの最大の障壁として「ガバナンス・プログラムの設計・運用・改善を担う専門人材の不足」を挙げた組織が44%で最多だった。役割に応じたAIリテラシー・リスク研修を義務化していない組織も44%、事業部門内にガバナンス推進役を置いていない組織が43%に上る。",
+      "url": "https://www.gartner.co.jp/ja/newsroom/press-releases/2026-12-16-gartner-survey-finds-only-41-percent-of-organizations-have-a-formal-ai-governance-framework",
+      "source": "Gartner（公式プレスリリース）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ailabonnn/status/2133073942772629619",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-16T15:24:39+09:00",
+      "queued_at": "2026-12-16T15:24:39+09:00"
+    },
+    {
+      "headline": "Figma、エージェントの更新9件を発表——ファイル単位の記憶、動画添付、コメントからの指示、フレームからプロトタイプ生成",
+      "summary": "Figmaは12月15日、Figmaエージェントの更新9件を発表した。ファイルごとにプロジェクトの目標やデザインの好みをチャットをまたいで保持するメモリ、画面録画などの動画をプロンプトに添付して参照させる機能、コメントで@Figmaをメンションしてスレッドから直接修正を指示する機能が含まれる。あわせて、フレームをつないでプロトタイプを構築・編集する機能、モデルの選択や作業キューの管理なども加わった。メモリや動画添付、コメントメンション、モデルピッカーなどは今後数週間かけて順次展開され、利用できるタイミングはユーザーごとに異なる。",
+      "url": "https://forum.figma.com/product-updates-3/9-updates-to-the-figma-agent-61059",
+      "source": "Figma（公式フォーラム発表）",
+      "topic": "生成AI・その他",
+      "unconfirmed": false,
+      "x_url": "https://x.com/awesh/status/2133059273647394982",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-16T15:24:39+09:00",
+      "queued_at": "2026-12-16T15:24:39+09:00"
     }
   ]
 }
