@@ -6,7 +6,7 @@
     "to": "2026-12-17T08:00:00+09:00"
   },
   "source": "mail-4ml",
-  "itemCount": 5,
+  "itemCount": 9,
   "items": [
     {
       "collected_at": "2026-12-16T19:34:30+09:00",
@@ -57,6 +57,46 @@
       "unconfirmed": false,
       "url": "https://x.com/claudeai/status/2132962348159676551",
       "x_url": "https://x.com/claudeai/status/2132962348159676551"
+    },
+    {
+      "collected_at": "2026-12-17T07:34:37+09:00",
+      "headline": "Axiom、AI Agent群でOpenSSLのTLS 1.3クライアント経路をLeanで形式検証——実際のバグも発見",
+      "source": "ML_Bear Times",
+      "summary": "数学AIのAxiomはOpenSSL Foundationと提携し、AI Agent群がOpenSSLのTLS 1.3の一般的な構成のクライアント経路を、Leanで書いた簡潔な仕様に対して形式検証することに成功したと発表した。検証の過程で実際のバグも見つかったとされる。数学を訓練の場としてソフトウェア検証へ応用範囲を広げた事例だが、現実のシステムと形式モデルの完全な接地は難しいとの指摘も出ている。",
+      "topic": "研究・検証",
+      "unconfirmed": false,
+      "url": "https://x.com/axiommathai/status/2133246736760242215",
+      "x_url": "https://x.com/axiommathai/status/2133246736760242215"
+    },
+    {
+      "collected_at": "2026-12-17T07:34:37+09:00",
+      "headline": "Claudeが発見した遺伝子編集パターン、新モデルでは再現率95%——Anthropicがポッドキャストで詳細を公開",
+      "source": "ML_Bear Times",
+      "summary": "Anthropicはポッドキャストで、Claudeが見つけたCRISPRに似たDNAパターン（遺伝子編集の新手法候補）の詳細を語った。記憶を消して数千回再試行させたところ、旧モデルの発見率は約5%だったのに対し、FableとMythosでは95%が再現したとされる。Amodei氏が言及していた事例の続報で、偶然ではなく新モデルで再現性が大きく高まったことを示す、AIによる科学的発見の実力を測る事例となっている。",
+      "topic": "Claude・科学",
+      "unconfirmed": false,
+      "url": "https://x.com/AnthropicAI/status/2133219165183918547",
+      "x_url": "https://x.com/AnthropicAI/status/2133219165183918547"
+    },
+    {
+      "collected_at": "2026-12-17T07:34:37+09:00",
+      "headline": "DeNA、PDD蒸留でIrodori-TTSを高速化し蒸留モデルを公開——speech.cpp v0.19.0も対応",
+      "source": "ML_Bear Times",
+      "summary": "DeNAの新卒エンジニアが、動画生成で使われるPDD（Progressive Distillation）をTTSに適用し、日本語音声合成モデルIrodori-TTSを高速化した。ステップ数とデコーダーの両面で高速化し、4ステップ・2ステップの蒸留モデルと蒸留デコーダーを公開している。speech.cpp v0.19.0も既に対応しており、ローカルでの高速な日本語音声合成を試しやすくなっている。",
+      "topic": "日本・音声",
+      "unconfirmed": false,
+      "url": "https://x.com/gyakuse/status/2133207107877138551",
+      "x_url": "https://x.com/gyakuse/status/2133207107877138551"
+    },
+    {
+      "collected_at": "2026-12-17T07:34:37+09:00",
+      "headline": "Uber、コーディングAgent評価「UberBench」を紹介——首位7モデルでもタスク単価に5倍超の差",
+      "source": "ML_Bear Times",
+      "summary": "Uber Engineeringは、マージ済みPRをコーディングAgentの評価に変換する社内ベンチマークUberBenchを紹介した。Go言語のベンチマークでは7モデルが首位に並んだ一方、社内のタスクあたりコストは5倍以上異なったとされる。精度が拮抗する中、コストを含めた計測に基づくモデル選定が重要になることを示す事例。",
+      "topic": "評価",
+      "unconfirmed": false,
+      "url": "https://x.com/UberEng/status/2133247173173408237",
+      "x_url": "https://x.com/UberEng/status/2133247173173408237"
     }
   ]
 }
