@@ -6,7 +6,7 @@
     "to": "2026-12-17T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 35,
+  "itemCount": 39,
   "items": [
     {
       "headline": "Google DeepMind、サイバー防御専用のフロンティアモデル「Gemini Titanium」を発表——承認済みパートナー向けの新階層Fairwind Beaconで提供開始",
@@ -462,6 +462,58 @@
       "breaking": false,
       "collected_at": "2026-12-17T03:34:00+09:00",
       "queued_at": "2026-12-17T03:34:00+09:00"
+    },
+    {
+      "headline": "Google、「Gemini Live Duplex 1」と「Gemini Live 1」を発表——Duplex 1は見て・聞いて・話す全二重モデル、Live 1は70超言語・2000超の声に対応",
+      "summary": "Googleは12月16日、リアルタイム音声対話モデルの新世代「Gemini Live 1」と、初の全二重モデル「Gemini Live Duplex 1」を発表した。Duplex 1は映像を見ながら聞き、同時に話せるリアルタイムの協働相手として設計され、割り込みや相づち、背景の雑談への対応を測るFull-Duplex-Bench v1.5で平均88.4%を記録した。Live 1は本番の音声エージェント向けで、70超の言語と2000超の声に対応する。Artificial AnalysisのSpeech-to-Speech指数ではDuplex 1が総合1位、Live 1が3位にデビューした。両モデルともGoogle AI Studioで試用でき、音声出力にはSynthIDの電子透かしが入る（数値はいずれもGoogle公表値）。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source": "Google公式ブログ",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/GoogleDeepMind/status/2133291643482599751",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-17T05:16:43+09:00",
+      "queued_at": "2026-12-17T05:16:43+09:00"
+    },
+    {
+      "headline": "Perplexity、セキュリティ検出専用の判断モデル「Guardian 1 Decider」を公開——ログとエージェントセッションを1回の推論で審査、入力100万トークンあたり0.02ドル",
+      "summary": "Perplexityは12月16日、サイバーセキュリティ向けの判断モデル「Guardian 1 Decider」を公開した。大量のログやエージェントのセッション記録を1回のフォワードパスで審査し、平易な英語で書かれたポリシーへの違反確率を返す。自社ベンチマークSecDetectではAUPRC 0.923を記録し、前世代Decider v1.3の0.874を上回った（同社公表値）。Decisions APIと新しいBatch API、OpenRouterで提供され、価格は入力100万トークンあたり0.02ドルで出力は無料。あわせてツール呼び出しをルール照合するNumbat等のツールもオープンソース化した。",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity",
+      "source": "Perplexity公式ブログ",
+      "topic": "AIセキュリティ",
+      "unconfirmed": false,
+      "x_url": "https://x.com/perplexity_ai/status/2133285745096085539",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-17T05:16:43+09:00",
+      "queued_at": "2026-12-17T05:16:43+09:00"
+    },
+    {
+      "headline": "LangChainの軌跡評価モデル「Raven 1」、Vercel AI Gatewayで提供開始——500万トークンのエージェント実行記録を丸ごと判定、12月31日まで無料",
+      "summary": "Vercelは12月16日、LangChainの判断モデル「Raven 1」がAI Gatewayで利用可能になったと発表した。Raven 1はエージェントの実行記録全体（メッセージ、ツール呼び出し、ツール結果）を評価する軌跡モデルで、500万トークンの文脈に長い実行記録を切り捨てずに取り込み、はい／いいえ・多肢選択・スコアの質問に確率で答え、根拠となった箇所も示す。モデル名はlangchain/raven-1で、AI SDKやOpenAI互換のDecisions APIから呼べる。AI Gatewayでは12月31日まで無料で提供される。",
+      "url": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
+      "source": "Vercel（変更履歴）",
+      "topic": "エージェント",
+      "unconfirmed": false,
+      "x_url": "https://x.com/vercel_dev/status/2133276923715375259",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-17T05:16:43+09:00",
+      "queued_at": "2026-12-17T05:16:43+09:00"
+    },
+    {
+      "headline": "Anthropic、公式Rust SDKをパブリックベータで公開——Messages APIとClaude Managed Agentsに型付きで対応、`cargo add anthropic`で導入",
+      "summary": "Anthropicの開発者向け公式アカウントClaudeDevsは12月16日、公式Rust SDKのパブリックベータ公開を発表した。RustからMessages APIの全機能とClaude Managed Agentsを利用でき、型付きのリクエスト／レスポンス、ストリーミング、構造化出力、再試行やページング、OpenTelemetryトレーシングに対応する。crates.ioのanthropicクレートはコミュニティ版から公式版へ引き継がれ、バージョン0.1.0としてApache 2.0で公開された。Rust 1.94.1以降が必要で、1.0まではマイナー更新で破壊的変更が入りうるとしている。",
+      "url": "https://x.com/ClaudeDevs/status/2133275978743087178",
+      "source": "Anthropic（ClaudeDevs公式X）",
+      "topic": "Claude／Codex",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ClaudeDevs/status/2133275978743087178",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-17T05:16:43+09:00",
+      "queued_at": "2026-12-17T05:16:43+09:00"
     }
   ]
 }
