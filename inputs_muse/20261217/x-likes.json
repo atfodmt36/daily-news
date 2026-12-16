@@ -1,0 +1,25 @@
+{
+ "date": "20261217",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "start": "2026-12-16T08:00:00+09:00",
+  "end": "2026-12-17T08:00:00+09:00"
+ },
+ "source": "x-likes",
+ "items": [
+  {
+   "headline": "Loyal AI、27B三値モデル「Loyal 6GB」をオープン公開——6.16GBの単一ファイルでローカル実行可能",
+   "summary": "Loyal AI（Conway Research）は12月16日、Qwen 3.8 27Bを基にした三値モデル「Loyal 6GB」を公開した。重みの大半を-1／0／+1の三値で表し、16ビット時の53.8GBから約8.7分の1となる6.16GBの単一GGUFファイルに収め、手持ちのデバイスで動く個人アシスタント向けと位置づける。262Kコンテキストと思考・ツール呼び出しに対応し、Apache 2.0でHugging Faceに公開された。同社測定のベンチマークでは、個人アシスタント系タスクで原モデルを上回るとする。初回チェックポイントで学習は継続中であり、実行には同社のパッチを適用したllama.cppビルドが必要。オーナーのいいねが端緒。",
+   "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+   "source": "Loyal AI（Hugging Faceモデルカード）",
+   "topic": "モデル",
+   "unconfirmed": false,
+   "x_url": "https://x.com/loyal/status/2133032083480355182",
+   "collected_at": "2026-12-17T08:10:24+09:00",
+   "via": "x-likes",
+   "breaking": false,
+   "queued_at": "2026-12-17T08:10:24+09:00"
+  }
+ ],
+ "itemCount": 1
+}
