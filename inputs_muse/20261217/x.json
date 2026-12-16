@@ -6,7 +6,7 @@
     "to": "2026-12-17T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 20,
+  "itemCount": 21,
   "items": [
     {
       "headline": "HiDream、動画生成モデル「HiDream-O1-Video」とエージェント型「HiDream-A1」を技術報告で発表——O1-VideoはVBenchで首位89.74",
@@ -267,6 +267,19 @@
       "breaking": false,
       "collected_at": "2026-12-16T15:24:39+09:00",
       "queued_at": "2026-12-16T15:24:39+09:00"
+    },
+    {
+      "headline": "AI解釈可能性のGoodfire、シリーズCで2億ドルを調達——評価額21億ドル、累計調達は4億ドル超",
+      "summary": "AIモデルの内部挙動を解釈する「メカニスティック・インタープリタビリティ」を手がけるGoodfireは12月15日、NEA主導のシリーズCで2億ドルを調達したと発表した。Semaforによれば評価額は21億ドルで、2月のシリーズB（1億5,000万ドル、評価額12億5,000万ドル）から大きく上昇し、累計調達額は4億ドルを超えた。新規投資家としてBattery Ventures、Sound Ventures、Zanbatoが参加し、Lightspeed、Menlo Ventures、Salesforce Venturesなどが継続した。資金は計算資源と人材に充て、LLM全体のリバースエンジニアリングを目指すほか、AlibabaのQwenオープンウェイトモデルの完全な解析に1,000万ドル以上を投じる計画とされる。",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch（Goodfire発表／Semafor報道）",
+      "topic": "生成AI・その他",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Akshayi3iw/status/2133112332675162353",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-16T17:15:08+09:00",
+      "queued_at": "2026-12-16T17:15:08+09:00"
     }
   ]
 }
