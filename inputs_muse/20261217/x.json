@@ -6,7 +6,7 @@
     "to": "2026-12-17T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 39,
+  "itemCount": 42,
   "items": [
     {
       "headline": "Google DeepMind、サイバー防御専用のフロンティアモデル「Gemini Titanium」を発表——承認済みパートナー向けの新階層Fairwind Beaconで提供開始",
@@ -514,6 +514,34 @@
       "breaking": false,
       "collected_at": "2026-12-17T05:16:43+09:00",
       "queued_at": "2026-12-17T05:16:43+09:00"
+    },
+    {
+      "headline": "Meta、新メディアモデル「Muse Video 2」と「Muse Image 2」を公開——最大30秒の音声付き動画生成と画像編集、API提供も開始",
+      "summary": "Metaは12月16日、メディア生成モデルMuse Video 2とMuse Image 2を公開し、MuseとMeta AI、Instagram等への展開とMeta Model APIでの提供を開始した。Video 2は最大30秒のクリップ生成（画面に同期した音声付き）、複数ショット生成、動画の延長、自然言語による動画編集に対応する。Image 2はテキストからの画像生成の写実性や単一画像の精密編集、複数ターンでの同一性保持を強化した。API価格はVideo 2が入出力動画1秒あたり0.08ドル、Image 2が1枚0.01ドル。",
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+      "x_url": "https://x.com/AIatMeta/status/2133323393197887676",
+      "source": "Meta AI Research",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "collected_at": "2026-12-17T07:20:43.496273+09:00"
+    },
+    {
+      "headline": "Google、Geminiアプリの新エージェントが対象ユーザー全員に無料提供開始——Googleアプリ横断で先回りしてタスクを処理",
+      "summary": "GoogleはGeminiアプリの新しいGeminiエージェントについて、対象ユーザー全員への無料提供が始まったと発表した（当初発表は12月14日）。1つの会話の中でGmailやカレンダーなどGoogleアプリ横断で重要な情報を先回りして知らせ、タスクを引き受ける。提供地域は米国、カナダ、オーストラリア、韓国で、対象ユーザー向けに無料で利用できる。",
+      "url": "https://x.com/GeminiApp/status/2133298338791645281",
+      "source": "GeminiApp",
+      "topic": "エージェント",
+      "unconfirmed": false,
+      "collected_at": "2026-12-17T07:20:43.496273+09:00"
+    },
+    {
+      "headline": "OpenAI、Codexデスクトップアプリの既定の承認設定を「Approve for me」に——別AIレビュアーが承認を代行",
+      "summary": "OpenAI Developersは12月16日、Codexデスクトップアプリで「Approve for me」（自動レビュー）を既定の承認設定にしたと発表した。すでに自分やChatGPT Business/Enterprise管理者が承認設定を選んでいる場合は変わらない。サンドボックス境界を越える操作は別のAIレビュアーがリクエストとワークスペースのポリシーに照らして確認し、承認されれば作業を続け、却下されれば安全な方法を試すか入力を待つ。ChatGPTでサインインしている場合、自動レビューは利用量制限に数えられない。",
+      "url": "https://x.com/OpenAIDevs/status/2133268232807358505",
+      "source": "OpenAI Developers",
+      "topic": "Codex",
+      "unconfirmed": false,
+      "collected_at": "2026-12-17T07:20:43.496273+09:00"
     }
   ]
 }
