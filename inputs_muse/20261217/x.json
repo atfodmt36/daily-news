@@ -6,7 +6,7 @@
     "to": "2026-12-17T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 28,
+  "itemCount": 35,
   "items": [
     {
       "headline": "Google DeepMind、サイバー防御専用のフロンティアモデル「Gemini Titanium」を発表——承認済みパートナー向けの新階層Fairwind Beaconで提供開始",
@@ -371,6 +371,97 @@
       "breaking": false,
       "collected_at": "2026-12-16T21:15:08+09:00",
       "queued_at": "2026-12-16T21:15:08+09:00"
+    },
+    {
+      "headline": "Perplexity、オープンウェイトの調査モデル「Hydra 1 Flash」を公開——非同期マルチエージェント強化学習で学習し、Legal Research Bench v2でオープンウェイト首位",
+      "summary": "Perplexityは12月16日、オープンウェイトの調査モデル「Hydra 1 Flash」を公開した。GLM-5.3-Flash（321BパラメータのMoE、活性化は8/288エキスパート）を基盤に、非同期マルチエージェント強化学習（200Bトークン超）で学習し、最大4エージェントのチームでWeb調査を行わせる設計。追加学習なしで法務調査に汎化し、Vals AIの独立評価（Legal Research Bench v2）ではオープンウェイトモデルで首位となり、正答率55.8%（基盤モデル47.6%）、タスクあたりコストは0.23ドルから0.09ドルへ半減、平均所要時間も1時間弱から5分未満に短縮した。重みはMITライセンスでHugging Faceに公開され、ハーネスと対話CLIもオープンソース化された（いずれもPerplexity／Vals AI公表値）。",
+      "url": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research",
+      "source": "Perplexity公式ブログ",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "x_url": "https://x.com/perplexity_ai/status/2133248476440117552",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-17T03:34:00+09:00",
+      "queued_at": "2026-12-17T03:34:00+09:00"
+    },
+    {
+      "headline": "Replit、オープンソースのAIコーディングエージェント「Cline」を買収——同社最大の買収、ClineはApache 2.0でオープンソースを継続",
+      "summary": "Replitは12月16日、オープンソースのAIコーディングエージェントを開発するClineの買収を発表した。同社にとって4件目で最大の買収となる。Clineはダウンロード数1,500万超で、Samsung、SAP、Oracleなどのエンジニアリングチームが利用している。創業者Saoud Rizwan氏を含むClineの全チームが直ちにReplitに合流し、Clineのオンプレミス技術でReplitのクラウド基盤を補完して企業向け展開を広げる。Clineは買収後もApache 2.0ライセンスでオープンソースを継続する。買収額は非公開（The Informationは株式でClineの評価額約1億1,000万ドルに近い水準と報じた）。",
+      "url": "https://www.prnewswire.com/news-releases/replit-acquires-cline-to-accelerate-enterprise-ai-software-development-302968607.html",
+      "source": "Replit発表（PR Newswire）",
+      "topic": "エージェント",
+      "unconfirmed": false,
+      "x_url": "https://x.com/vsachar/status/2133252601370263765",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-17T03:34:00+09:00",
+      "queued_at": "2026-12-17T03:34:00+09:00"
+    },
+    {
+      "headline": "米4州の司法長官、主要AI企業を提訴——独立した安全性検証が済むまで「高リスクAI」の学習・公開の差し止めを請求",
+      "summary": "ロードアイランド、ケンタッキー、ニューメキシコ、ニューハンプシャーの4州の司法長官は12月16日、OpenAI、Anthropic、Google、Meta、SpaceXと、中国のAlibaba、DeepSeek、Moonshot AI、Z.aiを被告として、ロードアイランド州の連邦地裁に提訴した。金銭賠償は求めず、高リスクAIモデルについて、独立した第三者の安全性検証で「合理的に安全」と示されるまで学習と公開を止めること、安全インシデントやニアミスの公開、裁判所承認のモニターへの内部アクセスなどを求めている。あわせて米企業5社を対象に迅速な仮差し止めも申し立てた。訴状の主張であり、裁判所の判断はまだ出ていない。",
+      "url": "https://www.usatoday.com/story/tech/2026/12/16/attorneys-general-sue-ai-companies/93259977007/",
+      "source": "USA Today",
+      "topic": "政府・政策",
+      "unconfirmed": false,
+      "x_url": "https://x.com/News4SA/status/2133258979186782214",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-17T03:34:00+09:00",
+      "queued_at": "2026-12-17T03:34:00+09:00"
+    },
+    {
+      "headline": "Anthropic、Claude for Microsoft 365を拡充——Outlookは全有料プランで一般提供、Wordにリドライン機能、PowerPointに高速な資料作成",
+      "summary": "Anthropicは12月16日、Claude for Microsoft 365の更新を発表した。Claude for Outlookが全有料プランで一般提供となり、Excel、PowerPoint、Wordと合わせて4つのアドインがそろった（Outlookの一般提供自体は11月17日付）。今回の更新ではWordに新しいリドライン（赤入れ）機能が加わり、PowerPointでは資料作成が高速化された。管理者はMicrosoft 365管理センターからアドインを導入でき、Amazon Bedrock、Google Cloud Vertex AI、Microsoft Foundry経由で利用する顧客はEnterprise Admin Console（ベータ）からアドインを管理できるようになった。",
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "source": "Anthropic（claude.com）",
+      "topic": "Claude／Codex",
+      "unconfirmed": false,
+      "x_url": "https://x.com/claudeai/status/2133249367868092649",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-17T03:34:00+09:00",
+      "queued_at": "2026-12-17T03:34:00+09:00"
+    },
+    {
+      "headline": "Anthropic、Claude PlatformでOpenTelemetryトレーシングを一般提供——AWS版とGoogle Cloud版（Anthropic Managed）にも対応",
+      "summary": "Anthropicの開発者向け公式アカウントClaudeDevsは12月16日、Claude PlatformでOpenTelemetryトレーシングが一般提供になったと発表した。対象にはClaude Platform on AWSと、Google Cloud上のClaude Models（Anthropic Managed）も含まれる。Messages API、Claude Managed Agents、Claude Codeから送られるトレースを、既に使っている監視ツールへ送れるようになる。",
+      "url": "https://platform.claude.com/docs/en/manage-claude/opentelemetry?sdk_languages=go",
+      "source": "Anthropic（Claude Platformドキュメント）",
+      "topic": "Claude／Codex",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ClaudeDevs/status/2133260745257234890",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-17T03:34:00+09:00",
+      "queued_at": "2026-12-17T03:34:00+09:00"
+    },
+    {
+      "headline": "米労働省とホワイトハウス、AIの雇用影響を測る「SI Workforce Hub」を開始——初回分析ではAIインフラ関連の求人が2023年以降約370万件",
+      "summary": "米労働省とホワイトハウスのSuper Intelligence Forceは12月16日、AIが米国の労働市場をどう変えているかを継続的に測る「SI Workforce Hub」を開始した。政府の雇用統計と、Anthropic、Google、Microsoft、Nvidia、OpenAI、Walmartなど民間40社超の創設パートナーの知見を組み合わせる。APが独占的に伝えられた初回分析では、AIはこれまでのところ仕事を消すよりも変えているとし、データセンターや半導体工場の建設を含むAIインフラ関連の求人が2023年以降で約370万件に上った。Microsoftのデータでは、職種のAI曝露度と雇用水準の間に統計的な関連は見られなかった一方、AIスキルを求める求人は増え、提示給与も高い傾向があった。若年層への影響などは今後の課題としている。",
+      "url": "https://isp.netscape.com/pf/story/0001/20261216/278819ecc55d96fa621cc0d75a5e80cc",
+      "source": "AP通信",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Crypto_Briefing/status/2133255790651715969",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-17T03:34:00+09:00",
+      "queued_at": "2026-12-17T03:34:00+09:00"
+    },
+    {
+      "headline": "Google、Geminiデスクトップアプリを更新——Mac版のコンピュータ操作が無料化（日本含む4カ国）、Windows版にAlt+Gのミニチャット",
+      "summary": "GoogleはGeminiアプリのリリースノート（12月15日付）でデスクトップ版の更新を公表し、12月16日にかけて展開が進んでいる。Mac版では、アプリやWebをバックグラウンドで操作するコンピュータ操作（computer use）が有料プラン限定から無料ユーザーにも広がり、英語・個人アカウント・18歳以上で米国、インド、日本、韓国の4カ国が対象となった。Mac版はAppleのメール、メッセージ、カレンダー、メモ、リマインダーとの連携も始まった（米国先行）。Windows版ではAlt+Gでどのアプリの上にも呼び出せるミニチャットとウィンドウ共有が全世界（Workspace含む）で展開される。",
+      "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/",
+      "source": "9to5Google",
+      "topic": "生成AI・その他",
+      "unconfirmed": false,
+      "x_url": "https://x.com/GeminiApp/status/2133238511910396355",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-17T03:34:00+09:00",
+      "queued_at": "2026-12-17T03:34:00+09:00"
     }
   ]
 }

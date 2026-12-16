@@ -6,7 +6,7 @@
     "to": "2026-12-17T08:00:00+09:00"
   },
   "source": "web-search",
-  "itemCount": 1,
+  "itemCount": 2,
   "items": [
     {
       "headline": "WorkX調査、大手・中堅企業はAI導入が9割超の一方で約3割が成果に課題——最大の壁は「専門人材の不足」53.3%",
@@ -19,6 +19,18 @@
       "breaking": false,
       "collected_at": "2026-12-16T19:28:17+09:00",
       "queued_at": "2026-12-16T19:28:17+09:00"
+    },
+    {
+      "headline": "OpenAI、企業向け利用分析「Enterprise Signals」最新版を公開——先進企業と一般企業のAI利用格差は半年で4.9倍から8.1倍に拡大",
+      "summary": "OpenAIは12月15日、ChatGPT Enterpriseの利用データに基づく分析「Enterprise Signals」の最新版を公開した。一般企業でもAI利用量は過去1年で2倍以上に増えた一方、アクティブユーザーあたりの出力トークン量で比べた先進企業（上位10%）と一般企業（中央付近10%）の格差は、5月の4.9倍から11月には8.1倍へと半年で約3分の2広がった。製品別では、Codex、ChatGPT Work、Dotsといったエージェント型製品が企業向け出力トークンの76%を占めるようになり、半年前の38%から倍増した。同社は法人向けプラン顧客向けに「Sign in with ChatGPT」で自社の位置をベンチマークと比較できる機能も案内している（いずれもOpenAIの自社データに基づく分析）。",
+      "url": "https://openai.com/signals/enterprise-data/",
+      "source": "OpenAI（Enterprise Signals）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-17T03:34:00+09:00",
+      "queued_at": "2026-12-17T03:34:00+09:00"
     }
   ]
 }
