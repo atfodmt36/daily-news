@@ -1,0 +1,350 @@
+{
+  "date": "2026/12/17",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-16T08:00:00+09:00",
+    "to": "2026-12-17T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 20,
+  "items": [
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot Studio のエージェントトリガーが一般提供に（メッセージセンター）",
+      "summary": "エージェントがイベントに応じて動いたり、スケジュールで実行したりできるエージェントトリガーが、2026年12月15日に GA になったと MC1595428 が伝えた。管理者の対応は不要だが、自動実行の権限・監視・利用コストの管理を勧めている。",
+      "url": "https://mc.merill.net/message/MC1595428",
+      "source": "Microsoft 365 メッセージセンター（mc.merill.net の公開アーカイブ）",
+      "published_at": "2026-12-16T18:35:38+09:00",
+      "unconfirmed": true,
+      "status": "ga",
+      "tags": [
+        "secondary",
+        "copilot-studio",
+        "agents"
+      ],
+      "related_urls": [
+        "https://aka.ms/MCRP22788"
+      ],
+      "collected_at": "2026-12-17T08:30:35+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot Cowork が送る社外メールに、管理者の制限設定を追加（メッセージセンター）",
+      "summary": "MC1583195 によると、Microsoft 365 管理センターの Copilot > Settings に、Cowork がユーザーに代わって社外へメールを送るときの設定が加わる。選択肢は Allow（既定。送信前にユーザーが確認）・Require approval（毎回承認）・Restrict（下書きに保存し、例外ドメインを指定可能）の3つ。GA は全世界で2026年12月中旬から下旬にかけて展開する。",
+      "url": "https://mc.merill.net/message/MC1583195",
+      "source": "Microsoft 365 メッセージセンター（mc.merill.net の公開アーカイブ）",
+      "published_at": "2026-12-16T09:48:26+09:00",
+      "unconfirmed": true,
+      "status": "ga",
+      "tags": [
+        "secondary",
+        "admin",
+        "security",
+        "cowork"
+      ],
+      "collected_at": "2026-12-17T08:30:35+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Microsoft Agent 365 に、エージェントの価値を測る FinOps 指標を追加予定（ロードマップ）",
+      "summary": "ロードマップ ID 583100 として新たに載った。管理センターでエージェントの AI 価値とタスク完了の指標を表示し、新しい Cost タブを追加する。状態は開発中（In development）。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583100",
+      "source": "Microsoft 365 ロードマップ",
+      "published_at": "2026-12-16T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "date-only",
+        "agent-365",
+        "admin",
+        "roadmap"
+      ],
+      "collected_at": "2026-12-17T08:30:35+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Entra のエージェント ID を Dataverse のユーザーとして作成できるように（プレビュー）",
+      "summary": "ロードマップ ID 581894。企業が管理するエージェント ID を最小権限のロールで Dataverse ユーザーとして作成し、操作を監査できる。プレビューとして提供済み（Launched）で、GA は2027年3月の予定。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581894",
+      "source": "Microsoft 365 ロードマップ",
+      "published_at": "2026-12-16T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "date-only",
+        "agents",
+        "identity",
+        "roadmap"
+      ],
+      "collected_at": "2026-12-17T08:30:35+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Anthropic・Arm・HHMI Janelia、AI エージェントが物理デバイスを操作するための Model Hardware Standard を拡大",
+      "summary": "Model Hardware Standard（MHS）は、AI エージェントがデバイスごとの安全上の制限のもとで物理デバイスを操作するための仕様。Arm が共同開発者として加わり、対象をセンサーからロボット、デバイス群まで広げた。Infineon・NXP・Universal Robots・AWS（Strands Agents）・Oracle が対応や検討を進めている。現在はリサーチプレビューで、オープンソース化を準備中（時期は未定）。",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "source": "Anthropic",
+      "published_at": "2026-12-16T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "date-only",
+        "agents",
+        "hardware"
+      ],
+      "collected_at": "2026-12-17T08:30:35+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude API の Rust SDK がパブリックベータに",
+      "summary": "`cargo add anthropic` で導入する。型付きのリクエスト/レスポンス、ストリーミング、構造化出力、リトライ、ページング、OpenTelemetry トレースに対応する。認証は API キー、Workload Identity Federation、ant CLI プロファイルのいずれか。Amazon Bedrock、Claude Platform on AWS、Google Cloud、Microsoft Foundry でも使える。1.0 までは、マイナーリリースでも互換性のない変更が入ることがある。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "source": "Anthropic（Claude Platform リリースノート）",
+      "published_at": "2026-12-16T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "date-only",
+        "sdk",
+        "api"
+      ],
+      "related_urls": [
+        "https://claude.com/changelog"
+      ],
+      "collected_at": "2026-12-17T08:30:35+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude Platform の OpenTelemetry エクスポートが一般提供に、トレース対象も拡大",
+      "summary": "telemetry destinations API でベータヘッダーが不要になった。対象は Claude Platform と Claude Managed Agents。advisor ツールの各モデル呼び出しと、Managed Agents のコンパクションもスパンに記録されるようになった。また Compliance API のアクティビティでは、送信先 URL のうちスキーム・ホスト・ポートだけを記録するように変わった。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "source": "Anthropic（Claude Platform リリースノート）",
+      "published_at": "2026-12-16T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "observability",
+        "api"
+      ],
+      "related_urls": [
+        "https://claude.com/changelog"
+      ],
+      "collected_at": "2026-12-17T08:30:35+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "『Sign in with Claude』がベータ提供、外部のアプリやサイトで Claude アカウントを使ってログイン可能に",
+      "summary": "コネクタ・アプリ・Web サイトで、Claude アカウントを使ったサインアップ/サインインを提供できる。サインインアプリはアクセス申請なしで Claude Console から作成でき、最大10人のテストユーザーで試してから公開審査に出す。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "source": "Anthropic（Claude Platform リリースノート）",
+      "published_at": "2026-12-16T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "date-only",
+        "auth",
+        "identity"
+      ],
+      "related_urls": [
+        "https://claude.com/changelog"
+      ],
+      "collected_at": "2026-12-17T08:30:35+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude Enterprise で MCP トンネルが一般提供に、社内ネットワークの MCP サーバーにも接続可能に",
+      "summary": "プライベートネットワーク内の MCP サーバーに Claude を接続できる MCP トンネルが、Claude Enterprise で GA になった。同じ日に、サードパーティ（3P）環境の Claude Desktop で、管理対象の HTTP MCP サーバーとのファイル送受信にも対応した。",
+      "url": "https://claude.com/changelog",
+      "source": "Anthropic（Claude リリースノート）",
+      "published_at": "2026-12-16T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "mcp",
+        "enterprise"
+      ],
+      "collected_at": "2026-12-17T08:30:35+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude for Microsoft 365 を更新: PowerPoint でスライドを並列に作成、Word で修正履歴を一覧に",
+      "summary": "Claude for PowerPoint は複数のスライドを同時に作れるようになった（GA）。Claude for Word は、相手方のマークアップに対する編集を変更履歴として一覧にまとめ、1件ずつ承認・却下できる。Claude Enterprise の管理者は、セキュリティセンターで Excel・Word・PowerPoint・Outlook 向け Claude のセキュリティ制御を確認できるようになった。",
+      "url": "https://claude.com/changelog",
+      "source": "Anthropic（Claude リリースノート）",
+      "published_at": "2026-12-16T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "microsoft-365",
+        "enterprise"
+      ],
+      "collected_at": "2026-12-17T08:30:35+09:00"
+    },
+    {
+      "topic": "Claude Code",
+      "headline": "Claude Code v2.1.349〜v2.1.350: MCP イベント購読ベータ、サブエージェントの同時実行数の既定値を20から64に",
+      "summary": "v2.1.349: MCP サーバーのイベントを購読するオプトインのベータ（Pro・Max・Ultra）、Claude API のドキュメントを検索する Claude Platform 組み込みプラグイン、ツール実行中に認証を求められたときのサインイン表示を追加した。同時に動かせるサブエージェントの既定値を20から64に変えた（メモリ4GB以下では32。CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS で変更可）。Sandbox のネットワーク許可プロンプトは即時失敗にして、ターン後にカードで確認する方式に変えた。v2.1.350 はバグ修正のみ。",
+      "url": "https://github.com/anthropics/claude-code/releases.atom",
+      "source": "Anthropic（GitHub Releases）",
+      "published_at": "2026-12-17T03:15:07+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "mcp",
+        "subagents",
+        "sandbox",
+        "permissions"
+      ],
+      "related_urls": [
+        "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
+      ],
+      "collected_at": "2026-12-17T08:30:35+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Google、サイバー防御向けのフロンティアモデル『Gemini Titanium』を発表",
+      "summary": "新設した審査付きの Fairwind Beacon 枠で、承認されたパートナー（重要インフラ事業者・同盟国政府・認定レッドチームなど）に提供する。API による提供も順次広げる。価格は入力100万トークンあたり6ドル、出力100万トークンあたり30ドル。SEC-bench Pro で pass@1 92.2%。GA かプレビューかは明記されていない。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google",
+      "published_at": "2026-12-17T01:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "model",
+        "security",
+        "limited-access"
+      ],
+      "collected_at": "2026-12-17T08:30:35+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Gemini API で Gemini Live 1 が一般提供、全二重対話の Gemini Live Duplex 1 も公開",
+      "summary": "gemini-live-1 は無料枠・有料枠の両方で GA。70以上の言語と2,000以上のプリセット音声に対応する。gemini-live-duplex-1 は v1beta の Live Interactions API（WebRTC/WebSocket）で公開され、1 FPS のカメラ/画面映像を処理し、相づちや割り込みを含む全二重で話す。同時セッション数には枠ごとの上限がある。Live Interactions API は WebRTC/WebSocket のストリーミングにも対応した。",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "source": "Google（Gemini API changelog）",
+      "published_at": "2026-12-16T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "model",
+        "api",
+        "realtime"
+      ],
+      "collected_at": "2026-12-17T08:30:35+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Gemini Enterprise Agent Platform、セマンティックガバナンスのポリシーを個別にドライランできるように",
+      "summary": "ドライランにしたポリシーは、評価とログ記録だけを行い、操作をブロックしない。ポリシーに該当したツール呼び出しの応答ごとに、judge 評価1回分の課金が発生する。負荷が高いと評価はサンプリングされる。同じ日に、クロスクラウド向け Agent Gateway 0.1.3-preview で14件の CVE を修正した。",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+      "source": "Google Cloud",
+      "published_at": "2026-12-16T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "governance",
+        "agents"
+      ],
+      "related_urls": [
+        "https://docs.cloud.google.com/feeds/gemini-enterprise-agent-platform-release-notes.xml"
+      ],
+      "collected_at": "2026-12-17T08:30:35+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "ダップルス、AI による外構プラン・見積もりから施工店との直接契約までをつなぐ『外構ラボ』を全国展開",
+      "summary": "無料の『外構AI見積もり』は、希望と予算から外構プランと税込の概算費用を示す。費用は自社施工800件超のデータを使った独自の積算で算出し、生成 AI だけで見積もる仕組みではないとしている。専門家の確認を経て、地域の施工店と直接契約する。契約額は専門家が確認した見積もりの約±5%以内に収める保証がある。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000007.000110445.html",
+      "source": "株式会社ダップルス（PR TIMES）",
+      "published_at": "2026-12-16T10:30:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "exterior",
+        "estimation"
+      ],
+      "collected_at": "2026-12-17T08:30:35+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "セルバ調査: 会社員の96.3%に『なくしたい業務』があるが、その業務に生成 AI を使ったのは36.1%",
+      "summary": "国内企業で週1日以上 PC を使う20〜59歳の会社員299人（有効回答）が対象。2026年11月19〜24日にネットで調査した。なくしたい業務の最多は『同じ情報の複数入力』（29.8%）。その業務に直近3カ月で生成 AI を使わなかった人は63.9%で、理由は『必要性を感じない』23.3%、『職場で許可されていない』18.9%など。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000131.000070711.html",
+      "source": "株式会社セルバ（PR TIMES）",
+      "published_at": "2026-12-16T10:10:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "survey"
+      ],
+      "related_urls": [
+        "https://news.mynavi.jp/techplus/article/20261216-5555649/"
+      ],
+      "collected_at": "2026-12-17T08:30:35+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "GitHub Copilot アプリで MCP Apps が使えるように（パブリックプレビュー）",
+      "summary": "グラフ・ダッシュボード・フォームなどの対話型 MCP Apps を、Copilot アプリの会話の中やセッションのサイドパネルで使える。対象プランは記載されていない。",
+      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-17T01:50:08+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "mcp"
+      ],
+      "collected_at": "2026-12-17T08:30:35+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "Code scanning のアラートを REST API でエージェント型 autofix に割り当て可能に",
+      "summary": "新しい REST エンドポイントで、同じリポジトリのアラートを最大25件まとめて、1つのエージェント型 autofix セッションに割り当てられる。対象は GitHub Enterprise Cloud（データレジデンシーを含む）の Code Security / Advanced Security の顧客で、GitHub Enterprise Server は対象外。",
+      "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-17T04:42:21+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "security",
+        "agents"
+      ],
+      "collected_at": "2026-12-17T08:30:35+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "オンデマンドのシークレットスキャンが VS Code Chat（Copilot）に対応（パブリックプレビュー）",
+      "summary": "VS Code 1.149 の Copilot セッションで、形式を持たないパスワードなどの認証情報も検出する。2027年1月29日まではオプトインで、同日以降は security-review のときに既定で実行される（GA）。組織でプレビュー機能を許可している必要がある。",
+      "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-16T11:12:13+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "security",
+        "vscode"
+      ],
+      "collected_at": "2026-12-17T08:30:35+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "GitHub の AI Scan をリポジトリ全体に毎週自動で実行可能に（パブリックプレビュー）",
+      "summary": "既定ブランチに対して AI Scan を週1回自動で実行できる。リポジトリ設定か REST API で有効にする。スキャンごとに Code Security の AI クレジットと GitHub Actions の実行時間を消費する。対象は GitHub Team と GitHub Enterprise Cloud で、GitHub Enterprise Server は対象外。",
+      "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-16T20:50:25+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "security",
+        "ai-scan"
+      ],
+      "collected_at": "2026-12-17T08:30:35+09:00"
+    }
+  ]
+}
