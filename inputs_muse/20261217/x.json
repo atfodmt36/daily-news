@@ -6,7 +6,7 @@
     "to": "2026-12-17T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 13,
+  "itemCount": 15,
   "items": [
     {
       "headline": "HiDream、動画生成モデル「HiDream-O1-Video」とエージェント型「HiDream-A1」を技術報告で発表——O1-VideoはVBenchで首位89.74",
@@ -176,6 +176,32 @@
       "breaking": false,
       "collected_at": "2026-12-16T11:31:26+09:00",
       "queued_at": "2026-12-16T11:31:26+09:00"
+    },
+    {
+      "headline": "Apple、Apple Intelligenceを中国本土で初提供——iOS 27.3でAlibabaのQwenと連携",
+      "summary": "Appleは12月14日にリリースしたiOS 27.3／iPadOS 27.3／macOS 27.3で、Apple Intelligenceを中国本土で初めて提供開始した。中国版ではSiriやWriting Tools、Visual Intelligenceの一部リクエストをAlibabaのQwenへ任意で接続できる（QwenアカウントまたはSign in with Appleでサインイン）。中核機能はApple自社モデルで動作し、次世代Siri AIは中国版には含まれない。対応はiPhone 15 Pro以降などで、端末とSiriの言語を簡体字中国語または英語に設定する必要がある。",
+      "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
+      "source": "MacRumors（Apple公式サポートに基づく）",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "x_url": "https://x.com/eigenradar/status/2133051456705950002",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-16T13:14:07+09:00",
+      "queued_at": "2026-12-16T13:14:07+09:00"
+    },
+    {
+      "headline": "Alibaba、リアルタイム世界モデル「HappyOyster 1.5」を公開——テキスト指示に約1秒で応答、720pを3分超連続生成",
+      "summary": "AlibabaのATH部門は12月15日、リアルタイム動画生成の世界モデル「HappyOyster 1.5」を公開し、公式サイトで体験提供を開始した。新版では生成中の動画に対してテキスト指示でキャラクターの行動や場面を変えられるリアルタイム指示制御を追加し、指示から画面応答まで約1秒、移動・視点操作は約0.5秒としている。テキスト・画像・音声入力に対応し、音声つき720p動画を3分超連続生成できる。3D強化した時空間メモリで、視点を戻した際の場面構造や対象の一貫性を保つという。",
+      "url": "https://newshot.cc/article/20261215/alibaba-releases-world-model-happyoyster-1-5-with-real-time-text-command",
+      "source": "Alibaba ATH（QbitAI経由）",
+      "topic": "映像生成・動画AI",
+      "unconfirmed": false,
+      "x_url": "https://x.com/calark2020/status/2133050682047643690",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-16T13:14:07+09:00",
+      "queued_at": "2026-12-16T13:14:07+09:00"
     }
   ]
 }
