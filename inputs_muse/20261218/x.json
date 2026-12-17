@@ -6,8 +6,17 @@
     "to": "2026-12-18T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 28,
+  "itemCount": 29,
   "items": [
+    {
+      "headline": "Anthropic、Claude Codeデスクトップ版が作業中でもメッセージに返信可能に——処理を止めずに進捗確認や追加依頼ができる",
+      "summary": "ClaudeDevsは12月17日、Claude Codeのデスクトップ版が、タスク実行中でもユーザーのメッセージに返信できるようになったと発表した。進捗を尋ねたり追加の依頼を送ったりしても作業は中断されず、Claudeが素早く応答する。提供は開始済みで、利用にはアプリのアップデートが必要。",
+      "url": "https://x.com/ClaudeDevs/status/2133656801111679125",
+      "source": "ClaudeDevs",
+      "topic": "Claude",
+      "unconfirmed": false,
+      "collected_at": "2026-12-18T07:22:50.567245+09:00"
+    },
     {
       "headline": "Mistral、新オープンウェイトモデル「Mistral 5 Nano／Flash」を公開——Nanoは95B（活性7B）、Flashは422B（活性24B）、MXFP4量子化でトレント配布",
       "summary": "Mistral AIは12月17日、新モデルMistral 5 Nano（総95B・活性7B）とFlash（総422B・活性24B）を公開した。公式Xアカウントが重みのBitTorrentマグネットリンク（ファイル名NemoChonk.2026、MXFP4量子化）を投稿する形で配布を開始し、APIでもmistral-5-flash／mistral-5-nanoとして提供が始まっている（OpenRouter掲載値ではコンテキスト1Mトークン、Flashは入力$0.105／出力$0.30 per 1M）。ブログ記事やベンチマークの同時公表はなく、詳細は今後の公表待ち。",
