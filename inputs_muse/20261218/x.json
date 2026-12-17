@@ -6,7 +6,7 @@
     "to": "2026-12-18T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 4,
+  "itemCount": 7,
   "items": [
     {
       "headline": "Physical Intelligence、ロボット向け新モデル「Pi 1」を発表——15億ドルの新規調達も、連続作業時間は8か月前のモデルの39秒から約7分に",
@@ -47,6 +47,36 @@
       "unconfirmed": false,
       "x_url": "https://x.com/softbrain_jp/status/2133381668606193797",
       "collected_at": "2026-12-17T11:27:23+09:00"
+    },
+    {
+      "headline": "Speechify、口述モデル「Homer 1.0」を公開——話し終えてから中央値69msで整形済みテキスト、Voice Arena口述ベンチで22モデル中1位",
+      "summary": "Speechifyは12月16日、口述（ディクテーション）専用モデルHomer 1.0を公開し、Speechify APIと開発者コンソールで提供開始した。話し終えてから整形済みテキストが返るまでの待ち時間は中央値69msで、Voice ArenaのDictation Bench（12月16日時点）では無編集で送れる割合（Zero Edit Rate）85.5%など2指標で22モデル中1位。当初は英語のみ対応。",
+      "url": "https://speechify.ai/blog/homer",
+      "source": "Speechify",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "collected_at": "2026-12-17T13:13:10+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/jackliu575117/status/2133396748928508115"
+    },
+    {
+      "headline": "Metacognition、家庭用ロボットのマルチタスク評価ベンチ「HERA」を公開——最良のフロンティアエージェントでも80課題中34件、安全ルール違反37.5%",
+      "summary": "豪スタートアップMetacognitionは12月16日、家庭内ロボットAIのマルチタスク能力を測る公開ベンチマークHERA（Household Event-Driven Reasoning and Action）を発表した。NVIDIA Isaac Sim上の4,000超の課題を598のチェックポイントで採点し、最良のGemini 4 Carbonでも80エピソード中34件（42.5%）の完了にとどまり、37.5%で必須の安全・前提ルールに違反した。データセットはCC BY 4.0で公開される。",
+      "url": "https://markets.financialcontent.com/thepilotnews/article/bizwire-2026-12-16-no-robot-can-yet-run-a-household-metacognition-built-the-test-that-proves-why",
+      "source": "Business Wire（Metacognition発表）",
+      "topic": "論文・ベンチマーク",
+      "collected_at": "2026-12-17T13:13:10+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/MetacogAI/status/2133391231812251654"
+    },
+    {
+      "headline": "Google、FTCと10億ドルで和解——学校・保護者が検索のAI機能をオフにできる版を選択可能に、COPPA史上最大の制裁金",
+      "summary": "Googleは12月16日、13歳未満へのGemini提供を保護者の同意なくデフォルト有効化した等とする米連邦取引委員会（FTC）の主張について、10億ドル（COPPA史上最大）を支払い和解した。今後数カ月で、K-12の学校管理者はAI Overviews・AI Mode・Lensを含まない検索版を全世界で選択でき、保護者もFamily Linkで同様の設定やGeminiのオン/オフが可能になる。",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "source": "Reuters",
+      "topic": "AI安全・政策",
+      "collected_at": "2026-12-17T13:13:10+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/vsachar/status/2133407317060399527"
     }
   ]
 }
