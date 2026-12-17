@@ -1,48 +1,60 @@
 {
- "date": "2026/12/18",
- "timezone": "Asia/Tokyo",
- "window": {
-  "from": "2026-12-17T08:00:00+09:00",
-  "to": "2026-12-18T08:00:00+09:00"
- },
- "source": "web-search",
- "itemCount": 3,
- "items": [
-  {
-   "headline": "PwC「希望と不安」2026、従業員の3分の2がAIを使う一方で中核層56%は学習機会に恵まれず——世界49,364人調査",
-   "summary": "PwCは12月17日、グローバル従業員意識調査「希望と不安」2026を公表した。48の国と地域・49,364人の回答では、この1年で従業員の約3分の2がAIを実際に使い、毎日使う割合は前年比で1.5倍超に増えた。一方で組織の中核を担う「エンジンルーム」層（56%）はAIの学習や成長の機会に恵まれておらず、AIを駆使する層との二極化が進んでいる。PwCは、ツールの導入だけでは収益につながらず、役割分担や業務フローの抜本的な再設計が不可欠だとしている。",
-   "url": "https://www.pwc.com/jp/ja/knowledge/thoughtleadership/hopes-and-fears2026.html",
-   "source": "PwC Japan",
-   "topic": "ビジネス・人材",
-   "unconfirmed": false,
-   "via": "web-search",
-   "breaking": false,
-   "collected_at": "2026-12-17T23:43:40+09:00",
-   "queued_at": "2026-12-17T23:43:40+09:00"
+  "date": "2026/12/18",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-17T08:00:00+09:00",
+    "to": "2026-12-18T08:00:00+09:00"
   },
-  {
-   "headline": "Microsoft「New Future of Work Report 2026」、経営層の見積もりではAIの生産性押し上げは年0.2%にとどまる——定型オフィス作業200件では最良モデルでも初回36.6%",
-   "summary": "Microsoft Researchは年次レポート「New Future of Work Report 2026」を公開した。経営層はAIが過去3年の労働生産性の伸びを年0.2%押し上げたと見積もるにとどまり、今後3年は年0.6%への上昇を期待している。Word・Excel・PowerPointを使う200件の作業評価では、最良のAIモデルでも初回の得点率は36.6%で、誤りの自己修正を許すと68.8%、人の解法は95.5%だった。若年層のスキル形成がAIへの依存で損なわれる懸念も示し、作業の過程に人が関与し続ける重要性を訴えている（いずれもレポート公表値）。",
-   "url": "https://www.microsoft.com/en-us/research/publication/new-future-of-work-report-2026/",
-   "source": "Microsoft Research",
-   "topic": "ビジネス・人材",
-   "unconfirmed": false,
-   "via": "web-search",
-   "breaking": false,
-   "collected_at": "2026-12-17T23:43:40+09:00",
-   "queued_at": "2026-12-17T23:43:40+09:00"
-  },
-  {
-   "headline": "Strada調査、AIを積極活用する雇用主の6割超が初級職の採用を増やした——減らしたのは12%、米3,510社調査",
-   "summary": "Strada Institute for the Future of Workは12月17日、米国の雇用主3,510社を対象とした調査結果を発表した。AIを中程度以上活用している雇用主の60%超が、AIによって初級（エントリー）レベルの採用が増えたと答え、減ったと答えたのは12%だった。採用増の理由では事業成長や生産性向上（54%）、AIツールを使える人材の必要性（49%）が多く、今後2年では53%がAIによる顧客基盤の拡大を期待している。",
-   "url": "https://investor.wedbush.com/wedbush/article/gnwcq-2026-12-17-new-survey-results-ai-driven-growth-and-demand-for-ai-skills-fuel-entry-level-hiring-even-as-employers-rethink-job-responsibilities",
-   "source": "Strada Institute for the Future of Work（Globe Newswire）",
-   "topic": "ビジネス・人材",
-   "unconfirmed": false,
-   "via": "web-search",
-   "breaking": false,
-   "collected_at": "2026-12-17T23:43:40+09:00",
-   "queued_at": "2026-12-17T23:43:40+09:00"
-  }
- ]
+  "source": "web-search",
+  "itemCount": 4,
+  "items": [
+    {
+      "headline": "PwC「希望と不安」2026、従業員の3分の2がAIを使う一方で中核層56%は学習機会に恵まれず——世界49,364人調査",
+      "summary": "PwCは12月17日、グローバル従業員意識調査「希望と不安」2026を公表した。48の国と地域・49,364人の回答では、この1年で従業員の約3分の2がAIを実際に使い、毎日使う割合は前年比で1.5倍超に増えた。一方で組織の中核を担う「エンジンルーム」層（56%）はAIの学習や成長の機会に恵まれておらず、AIを駆使する層との二極化が進んでいる。PwCは、ツールの導入だけでは収益につながらず、役割分担や業務フローの抜本的な再設計が不可欠だとしている。",
+      "url": "https://www.pwc.com/jp/ja/knowledge/thoughtleadership/hopes-and-fears2026.html",
+      "source": "PwC Japan",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-17T23:43:40+09:00",
+      "queued_at": "2026-12-17T23:43:40+09:00"
+    },
+    {
+      "headline": "Microsoft「New Future of Work Report 2026」、経営層の見積もりではAIの生産性押し上げは年0.2%にとどまる——定型オフィス作業200件では最良モデルでも初回36.6%",
+      "summary": "Microsoft Researchは年次レポート「New Future of Work Report 2026」を公開した。経営層はAIが過去3年の労働生産性の伸びを年0.2%押し上げたと見積もるにとどまり、今後3年は年0.6%への上昇を期待している。Word・Excel・PowerPointを使う200件の作業評価では、最良のAIモデルでも初回の得点率は36.6%で、誤りの自己修正を許すと68.8%、人の解法は95.5%だった。若年層のスキル形成がAIへの依存で損なわれる懸念も示し、作業の過程に人が関与し続ける重要性を訴えている（いずれもレポート公表値）。",
+      "url": "https://www.microsoft.com/en-us/research/publication/new-future-of-work-report-2026/",
+      "source": "Microsoft Research",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-17T23:43:40+09:00",
+      "queued_at": "2026-12-17T23:43:40+09:00"
+    },
+    {
+      "headline": "Strada調査、AIを積極活用する雇用主の6割超が初級職の採用を増やした——減らしたのは12%、米3,510社調査",
+      "summary": "Strada Institute for the Future of Workは12月17日、米国の雇用主3,510社を対象とした調査結果を発表した。AIを中程度以上活用している雇用主の60%超が、AIによって初級（エントリー）レベルの採用が増えたと答え、減ったと答えたのは12%だった。採用増の理由では事業成長や生産性向上（54%）、AIツールを使える人材の必要性（49%）が多く、今後2年では53%がAIによる顧客基盤の拡大を期待している。",
+      "url": "https://investor.wedbush.com/wedbush/article/gnwcq-2026-12-17-new-survey-results-ai-driven-growth-and-demand-for-ai-skills-fuel-entry-level-hiring-even-as-employers-rethink-job-responsibilities",
+      "source": "Strada Institute for the Future of Work（Globe Newswire）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-17T23:43:40+09:00",
+      "queued_at": "2026-12-17T23:43:40+09:00"
+    },
+    {
+      "headline": "HFS Research調査、AIにIT予算の1割超を投じる企業が1年で14%→40%に急増——大半のパイロットを本番化できたのは9%のみ",
+      "summary": "HFS ResearchがSonata Softwareと共同で米英アイルランドの企業幹部505人を対象に実施した調査によると、IT予算の10%超をAIに配分する企業の割合は12か月で14%から40%へ3倍近くに増えた一方、大半のパイロットを本番運用できている企業は9%にとどまった。5つの基盤（データ、基盤・プラットフォーム、アプリケーション資産、ワークフロー設計、人材・文化）の成熟度を示すOperational Agent Readiness Indexは市場平均49／100。成果指標のうち、エージェントが収益に与える影響を追跡する企業だけが本番化率で他を引き離した（20%対7%）。",
+      "url": "https://www.hfsresearch.com/research/workflow-end-to-end-co-ai-pilot/",
+      "source": "HFS Research",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-18T03:21:32+09:00",
+      "queued_at": "2026-12-18T03:21:32+09:00"
+    }
+  ]
 }
