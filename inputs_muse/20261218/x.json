@@ -1,0 +1,52 @@
+{
+  "date": "2026/12/18",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-17T08:00:00+09:00",
+    "to": "2026-12-18T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 4,
+  "items": [
+    {
+      "headline": "Physical Intelligence、ロボット向け新モデル「Pi 1」を発表——15億ドルの新規調達も、連続作業時間は8か月前のモデルの39秒から約7分に",
+      "summary": "ロイターは12月16日、米ロボティクス企業Physical Intelligenceが新しいロボット向けAIモデル「Pi 1」を発表したと報じた。言語・視覚情報・動画・ロボットの動きを組み合わせて指示を理解し、計画や推論を要する長時間の複数工程タスクを実行できる。最新システムの連続作業時間（タスクホライズン）は約7分で、8か月前のモデルの39秒から大きく延びた（同社公表値）。料理や洗濯物の折り畳み、電子部品の組み立てのほか、学習していないロボットの操作にも成功したという。同社はAvenirとLux Capital主導で15億ドル超を調達し、評価額は206億ドルに達したと関係者が明かした。",
+      "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/",
+      "source": "Reuters",
+      "topic": "ロボティクス",
+      "unconfirmed": false,
+      "x_url": "https://x.com/rN1oO71GTPiEMks/status/2133358096869433400",
+      "collected_at": "2026-12-17T11:27:23+09:00"
+    },
+    {
+      "headline": "デジタル庁、「AI駆動開発実践ガイドブック」を公表——政府情報システム開発で「作業の多くはAIに任せ、判断と責任は人間が担う」指針",
+      "summary": "デジタル庁は12月17日、政府情報システムの開発に携わる行政機関の職員や受託事業者向けに「AI駆動開発実践ガイドブック」を公表した。作業の多くはAIに任せ、判断と責任は人間が担うという考え方のもと、AIを活用した開発の実践方法をまとめた指針で、同庁の報道発表ページから公開されている。",
+      "url": "https://digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+      "source": "デジタル庁",
+      "topic": "政府・政策",
+      "unconfirmed": false,
+      "x_url": "https://x.com/digital_jpn/status/2133384922350199072",
+      "collected_at": "2026-12-17T11:27:23+09:00"
+    },
+    {
+      "headline": "Bain調査、AI向けに組織を全面的に作り替えた企業は成果が強いのに実施は9%だけ——採用でAIスキルを重視する企業は74%でも、入社者にエージェントとの協働を教えるのは39%",
+      "summary": "Bain & Companyは12月16日、AIを導入済みの従業員5,000人超の企業の経営幹部600人超を対象とした「People & Organization Survey on AI and the Workforce」の結果を発表した。仕事・人材・業務運営モデルを全面的に再設計した企業は収益・効率・スピード・競争優位で強い成果を報告したが、そこまで実施した企業は9%にとどまる。人材面では、採用時にAIスキルを重視する企業が74%に上る一方、新入社員にAIエージェントとの協働を教えているのは39%、人材育成の仕組みをAIに合わせて再設計しているのは35%だった。",
+      "url": "https://www.prnewswire.com/news-releases/companies-rethinking-work-talent-and-operating-model-fully-report-stronger-ai-results-yet-only-9-have-done-so---bain--co-survey-302967668.html",
+      "source": "Bain & Company（PR Newswire）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "x_url": "https://x.com/nuevolabceo/status/2133366696911991157",
+      "collected_at": "2026-12-17T11:27:23+09:00"
+    },
+    {
+      "headline": "ソフトブレーン「esm sales report 2026」、営業部門の課題トップは「人材育成・採用」でAI導入率は63.9%——管理職の48.5%が「AIを教えられない」",
+      "summary": "ソフトブレーンは営業担当者500人を対象とした調査「esm sales report 2026」を公開した。営業部門の課題のトップは「人材育成・採用」で、営業現場のAI導入率は63.9%に達した一方、管理職の48.5%が部下にAIの使い方を教えられない実態も明らかになった。若手育成へのAIの影響についても調査している。",
+      "url": "https://e-sales.jp/eigyo-labo/esm-sales-report-2026-24864",
+      "source": "ソフトブレーン（eセールスマネージャー）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "x_url": "https://x.com/softbrain_jp/status/2133381668606193797",
+      "collected_at": "2026-12-17T11:27:23+09:00"
+    }
+  ]
+}
