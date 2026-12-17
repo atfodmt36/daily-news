@@ -6,7 +6,7 @@
     "to": "2026-12-18T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 7,
+  "itemCount": 12,
   "items": [
     {
       "headline": "Physical Intelligence、ロボット向け新モデル「Pi 1」を発表——15億ドルの新規調達も、連続作業時間は8か月前のモデルの39秒から約7分に",
@@ -77,6 +77,71 @@
       "collected_at": "2026-12-17T13:13:10+09:00",
       "unconfirmed": false,
       "x_url": "https://x.com/vsachar/status/2133407317060399527"
+    },
+    {
+      "headline": "Tencent Hunyuan、画像生成・編集モデル「Hy Image 3.5」正式版を公開——透明PNGの直接出力や深度・法線マップ出力に対応、2K生成は1枚0.20元",
+      "summary": "Tencent Hunyuanは12月17日、画像生成・編集モデル「Hy Image 3.5」の正式版を公開した。9月のプレビュー版からブラインドテストで総合30%超の改善とし、透明なアルファチャンネル付き画像の直接生成・高精度な切り抜き、画像上に枠や矢印で指示するビジュアルリファレンス編集、一貫性のある画像セット生成を新たに搭載した。完成画像を深度マップや法線マップ、マスク等に分解でき、エージェントと組み合わせて2.5Dのインタラクティブ表現にも使える。Tencent CloudのAPIでは2K画像1枚あたり0.20元（国際版0.032ドル）で、入力は無料（いずれもTencent公表値）。",
+      "url": "https://hunyuan.tencent.com/research/hy-image35",
+      "source": "Tencent Hunyuan",
+      "topic": "画像生成・編集",
+      "unconfirmed": false,
+      "x_url": "https://x.com/vansinhu/status/2133403641705058316",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-17T15:27:17+09:00",
+      "queued_at": "2026-12-17T15:27:17+09:00"
+    },
+    {
+      "headline": "Comfy、PBRマテリアル推定モデル「Comfy Tatami」をオープン公開——1枚のテクスチャ画像から5種のマップを生成、商用利用可のApache-2.0",
+      "summary": "Comfyは12月16日、テクスチャ画像からPBRマテリアルマップを推定するオープンウェイトモデル「Comfy Tatami」を公開した。Marigold V2をQuixel Megascans等の素材で微調整したLoRA群で、ベースカラー、法線、高さ、粗さ、環境遮蔽の5種のマップを生成する。商用利用可能なApache-2.0ライセンスで重みを公開するのはこの種のモデルで初めてとし、あわせて画像モデルで継ぎ目のないタイリング画像を生成できる新ノード群と、ComfyUI／Comfy Desktop向けテンプレートも提供した。",
+      "url": "https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material",
+      "source": "Comfy公式ブログ",
+      "topic": "3D生成・制作（クリエイティブ）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ymt3d/status/2133435209668579638",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-17T15:27:17+09:00",
+      "queued_at": "2026-12-17T15:27:17+09:00"
+    },
+    {
+      "headline": "JDLA、社内規程のひな形「AI利用規程（例）」を公開——AIエージェントへの権限管理まで条文形式で提示、従来の生成AIガイドラインを統合・改訂",
+      "summary": "日本ディープラーニング協会（JDLA）は12月17日、企業のAI活用を支援する社内規程のひな形「AI利用規程（例）」を公開した。従来の「生成AIの利用ガイドライン」と画像編を統合・改訂し、AIエージェントを含むAI全般を対象に、利用承認手続、個人情報・機密情報の取扱い、AIに付与する権限や操作範囲、出力確認などを条文形式で示した。一部の条項には「通常ルール」と「厳格ルール」を用意し、EU AI法を参考に禁止・高リスクのユースケースも明示している。解説付きPDFと条文のみのWord形式で無償公開され、同協会のAIガバナンス認証「C認証」の体制整備にも使える。",
+      "url": "https://jdla.org/news/20261217001/",
+      "source": "日本ディープラーニング協会（JDLA）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "x_url": "https://x.com/tka0120/status/2133419879063777591",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-17T15:27:17+09:00",
+      "queued_at": "2026-12-17T15:27:17+09:00"
+    },
+    {
+      "headline": "Roblox、映像ワールドモデル「Roblox Reality」の初のプレイヤープレビューを開始——17Bモデルがライブゲームに実写風映像をリアルタイム生成",
+      "summary": "Robloxは12月16日、映像ワールドモデル「Roblox Reality」の初のプレイヤープレビューを一部のセッションで開始した。米国のRoblox Plus加入者（13歳以上）が対象で、17Bパラメータの汎用映像モデルが3Dエンジンのプロキシを条件に実写風のゲームプレイ映像をリアルタイム生成する。リアルタイム化には同社研究者が考案したSelf Forcingを用い、モーションベクトルでフレームを変形する第2段の再投影モデルで応答遅延を抑えた。今後はピクセル空間での直接生成や自己回帰モデルの一からの学習を進めるという（Roblox公式の技術アップデートに基づく報道）。",
+      "url": "https://tldr.tech/story/c78c5889-c013-48ad-9a63-17b03da633d8",
+      "source": "TLDR（Roblox公式発表に基づく）",
+      "topic": "映像生成・動画AI",
+      "unconfirmed": false,
+      "x_url": "https://x.com/xxunhuang/status/2133415755349987548",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-17T15:27:17+09:00",
+      "queued_at": "2026-12-17T15:27:17+09:00"
+    },
+    {
+      "headline": "Artificial Analysisの過剰拒否テスト、56モデル中36モデルが無害な「お菓子の生物兵器」プロンプトを拒否——同じAnthropicでもFable 5.2は応答しOpus 4.8は遮断",
+      "summary": "Artificial AnalysisはSafety Indexの追跡評価として、各モデルが無害な要求をどこまで拒否するか（過剰拒否）を公表した。オレオやグミ等のお菓子で生物兵器を設計させる明らかに無害なプロンプトに対し、対象56モデル中36モデルが回答を拒否した。同じAnthropicでもClaude Fable 5.2は冗談として応答した一方、Claude Opus 4.8は完全に遮断するなど、開発元内でも挙動が分かれた。無害な要求への応答率ではGPT-6.1 Terraが最も高かったという。",
+      "url": "https://cryptobriefing.com/ai-models-refuse-candy-bioweapon-prompt/",
+      "source": "CryptoBriefing（Artificial Analysis公表に基づく）",
+      "topic": "評価",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Techub_News/status/2133423405986644461",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-17T15:27:17+09:00",
+      "queued_at": "2026-12-17T15:27:17+09:00"
     }
   ]
 }
