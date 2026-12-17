@@ -6,7 +6,7 @@
     "to": "2026-12-18T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 24,
+  "itemCount": 28,
   "items": [
     {
       "headline": "Mistral、新オープンウェイトモデル「Mistral 5 Nano／Flash」を公開——Nanoは95B（活性7B）、Flashは422B（活性24B）、MXFP4量子化でトレント配布",
@@ -298,6 +298,58 @@
       "breaking": false,
       "collected_at": "2026-12-18T03:21:32+09:00",
       "queued_at": "2026-12-18T03:21:32+09:00"
+    },
+    {
+      "headline": "Claude Platform、構築企業が自社顧客へゼロデータ保持（ZDR）を提供可能に——Enterprise Frontier Safeguardsで公開ベータ",
+      "summary": "Anthropicは12月17日、Claude Platform上で製品を構築する企業が、適格な自社顧客に対してEnterprise Frontier Safeguards（EFS）によるゼロデータ保持（ZDR）を提供できるようになったと発表した（公開ベータ）。顧客側が用意したストレージにデータを書き込み、Anthropicもクラウド事業者もデータを保持せず、自動化された安全監視のみがアクセスする。ネイティブのClaude Platform、Claude Platform on AWS、Amazon Bedrock、Claude on Google Cloudで提供し、Microsoft Foundry対応は近日予定。",
+      "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "source": "Anthropic（公式）",
+      "topic": "Claude",
+      "unconfirmed": false,
+      "x_url": "https://x.com/claudeai/status/2133640163351777650",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-18T05:18:20+09:00",
+      "queued_at": "2026-12-18T05:18:20+09:00"
+    },
+    {
+      "headline": "Meta、音声対話モデル「Muse Realtime Voice」を開発者向けに公開——Meta Model APIで提供、200超の音声と11言語対応",
+      "summary": "Metaは12月17日、Museアプリの音声機能を担う音声対話（speech-to-speech）モデル「Muse Realtime Voice」をMeta Model API経由で開発者に公開した。会話そのものは音声モデルが担い、ツール利用や深い推論が必要な依頼は開発者自身のエージェントまたはMuseテキストモデルへ非同期に委譲する。200超のプリセット音声と11言語（日本語含む）に対応し、料金はセッション時間1分あたり0.02ドル＋委譲先モデルのトークン料金。Artificial AnalysisのSpeech-to-Speech Indexでは87点を記録し、入力音声1時間あたり1.41ドルとされる。LiveKit／Pipecat経由でも利用可能。",
+      "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice",
+      "source": "Meta（公式開発者ブログ）",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "x_url": "https://x.com/AIatMeta/status/2133626130967965841",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-18T05:18:20+09:00",
+      "queued_at": "2026-12-18T05:18:20+09:00"
+    },
+    {
+      "headline": "HeyGen、本人の同意なしに顔アバターを作れない仕組み「Identity Vault」を発表——2027年1月から認証済み本人を保護",
+      "summary": "HeyGenは12月17日、認証済みの本人の顔を他アカウントが無断で使えないようにする「Identity Vault」を発表した。本人が同意動画で本人確認を済ませると、別のアカウントがその顔の写真・動画を使おうとした際に通知が届き、相手側にも短い動画による本人確認が求められる。ヘルプセンターによれば保護は2027年1月から始まり、同意動画のあるリアルなPersonal Avatarが対象（写真のみのアバターや音声は対象外）。アバター業界で初の試みとしている。",
+      "url": "https://help.heygen.com/en/articles/18991470-identity-vault-how-we-protect-your-identity-on-heygen",
+      "source": "HeyGen（公式ヘルプセンター）",
+      "topic": "AIセキュリティ",
+      "unconfirmed": false,
+      "x_url": "https://x.com/joshua_xu_/status/2133631472120860844",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-18T05:18:20+09:00",
+      "queued_at": "2026-12-18T05:18:20+09:00"
+    },
+    {
+      "headline": "Google、GeminiプラットフォームでHarborによるエージェント評価をPublic Preview——自社プロジェクト内のサンドボックスで結果と軌跡を採点",
+      "summary": "Googleは12月16日、Geminiプラットフォームの評価サービスで、Terminal-Bench作者らによるオープンソースのエージェント評価フレームワーク「Harbor」をマネージドに実行できる機能をPublic Previewとして公開した。各タスクは顧客自身のGoogle Cloudプロジェクト内のgVisorサンドボックス（短命なCompute Engine VM）で実行され、最終状態（test.sh）と実行軌跡（ATIF形式）の両方を採点する。Previewではハーネスはantigravity-cli、モデルはGeminiおよびModel Garden経由のClaude、デフォルト16 vCPU VMで最大10タスク並列。",
+      "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+      "source": "Google Developers Blog（公式）",
+      "topic": "評価",
+      "unconfirmed": false,
+      "x_url": "https://x.com/rseroter/status/2133645910496436310",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-18T05:18:20+09:00",
+      "queued_at": "2026-12-18T05:18:20+09:00"
     }
   ]
 }
