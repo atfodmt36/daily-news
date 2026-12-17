@@ -6,7 +6,7 @@
     "to": "2026-12-18T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 29,
+  "itemCount": 31,
   "items": [
     {
       "headline": "Anthropic、Claude Codeデスクトップ版が作業中でもメッセージに返信可能に——処理を止めずに進捗確認や追加依頼ができる",
@@ -359,6 +359,32 @@
       "breaking": false,
       "collected_at": "2026-12-18T05:18:20+09:00",
       "queued_at": "2026-12-18T05:18:20+09:00"
+    },
+    {
+      "headline": "Morgan Stanley初の米企業AI調査、トークン支出は来年基本ケースで約30%増・強気ケースで倍増の見通し——オープンウェイト採用は8割超",
+      "summary": "Morgan Stanleyは初の「U.S. Enterprise AI Survey」（2026年9月実施、売上5億ドル以上の米企業でAI支出に関わる意思決定者103人）を公表した。従量課金トークン支出は現在340億〜460億ドルと推計され、今後12カ月で基本ケース約30%増（460億〜590億ドル）、強気ケースでは750億〜900億ドルへ倍増しうる。AI利用はコーディング以外へ広がり、オープンウェイトモデルの採用は回答企業の80%超・トークンの33%に達した。AIユーザー1人あたりの月間トークン支出の中央値は現在の175ドルから約200ドルへ上昇する見通し。",
+      "url": "https://www.morganstanley.com/insights/articles/enterprise-ai-adoption-increase-survey-2027",
+      "source": "Morgan Stanley（公式）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "x_url": "https://x.com/KerryZimmMS/status/2133646595308519898",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-18T07:29:41+09:00",
+      "queued_at": "2026-12-18T07:29:41+09:00"
+    },
+    {
+      "headline": "AWS、Deadline CloudがComfyUIに対応——生成AIの画像・動画ワークフローをクラウドで並列実行可能に",
+      "summary": "AWSは12月17日、レンダリング基盤Deadline Cloudが生成AIワークフロー構築ツールComfyUIに対応したと発表した。新しいサブミッターにより、ComfyUIの画像・動画生成ワークフローをそのままレンダージョブとして送信でき、使用するモデルファイルや入力素材は自動で収集されジョブ添付としてアップロードされる。ローカル端末を占有せず大規模バッチを並列処理でき、Deadline Cloudが利用可能な全リージョンで提供される。",
+      "url": "https://aws-news.com/article/2026-12-17-aws-deadline-cloud-now-supports-comfyui",
+      "source": "AWS（公式発表）",
+      "topic": "映像生成・動画AI",
+      "unconfirmed": false,
+      "x_url": "https://x.com/kmotohas/status/2133681795405414695",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-18T07:29:41+09:00",
+      "queued_at": "2026-12-18T07:29:41+09:00"
     }
   ]
 }
