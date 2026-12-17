@@ -1,0 +1,72 @@
+{
+  "date": "2026/12/18",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-17T08:00:00+09:00",
+    "to": "2026-12-18T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 6,
+  "items": [
+    {
+      "headline": "Meta、1月から正社員ごとに月次AIトークン予算を設定へ——上限到達時は組織プールから自動補填【未確認】",
+      "summary": "The Informationによると、Metaは急増する社内AIコストを抑えるため、2027年1月から正社員ごとに職種別の月次AIトークン予算を設ける。CTOのAndrew Bosworth氏のメモで説明されたもので、上限に達しても業務は止まらず、InstagramやReality Labsなど組織単位のプールから自動で補填される仕組みという。AI利用量を社員単位で予算管理する大手テックの動きとして注目される（報道ベースのため未確認）。",
+      "url": "https://x.com/rohanpaul_ai/status/2133320290704986281",
+      "x_url": "https://x.com/rohanpaul_ai/status/2133320290704986281",
+      "source": "ML_Bear Times",
+      "topic": "ビジネス・コスト",
+      "unconfirmed": true,
+      "collected_at": "2026-12-17T19:33:55+09:00"
+    },
+    {
+      "headline": "OpenAI、早ければ2月にもIPO申請書類を公開か——今春の上場も視野【未確認】",
+      "summary": "The Informationによると、OpenAIの一部幹部がIPO申請書類を早ければ2027年2月に公開することを議論しており、実現すれば今春の上場も視野に入る。一方でFortuneは、評価額1.25兆ドルでの200億ドルの調達目標に対し約110億ドルしか集まっておらず、約90億ドルが未充足のままだと報じており、資金面の課題も残る（報道ベースのため未確認）。",
+      "url": "https://x.com/theinformation/status/2133331439680700451",
+      "x_url": "https://x.com/theinformation/status/2133331439680700451",
+      "source": "ML_Bear Times",
+      "topic": "ビジネス・IPO",
+      "unconfirmed": true,
+      "collected_at": "2026-12-17T19:33:55+09:00"
+    },
+    {
+      "headline": "Anthropic、Claude Codeのベストプラクティスを刷新——公式長文記事と大規模プロンプトを公開",
+      "summary": "AnthropicはClaude Codeの最新ベストプラクティスをまとめた長文記事を公開した。人間が細かく指示・承認・確認していた従来の使い方から、なぜベストプラクティスが変わったのかを解説している。記事末尾には大規模な公式プロンプトが添付されており、Claudeに記事を読ませて試す使い方が勧められている。",
+      "url": "https://x.com/oikon48/status/2133473522454585388",
+      "x_url": "https://x.com/oikon48/status/2133473522454585388",
+      "source": "ML_Bear Times",
+      "topic": "Claude Code",
+      "unconfirmed": false,
+      "collected_at": "2026-12-17T19:33:55+09:00"
+    },
+    {
+      "headline": "Sabi、層ループ採用の27Bオープンモデル「Noema-1.5」を公開——脳信号での操作を想定",
+      "summary": "Sabiは、脳信号での操作を想定した27BのオープンウェイトモデルNoema-1.5を公開した。推論効率を高めるため中間の32層をLoopRes戦略で2回ループさせ、トークンごとの逐次深度を増やしている。11ベンチマーク中8つでGPT-6 Lunaを上回るとされ、ローカルで動かせる点も評価されている（ベンチマーク値は公表ベース）。",
+      "url": "https://x.com/sabi/status/2133358799587250428",
+      "x_url": "https://x.com/sabi/status/2133358799587250428",
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "collected_at": "2026-12-17T19:33:55+09:00"
+    },
+    {
+      "headline": "SpaceXがBroadcomとAIチップ開発中とのReuters報道、Musk氏が「事実ではない」と否定【未確認】",
+      "summary": "ReutersはSpaceXがBroadcomと自社AIチップを開発中でTSMCで製造予定、2028年中頃の生産目標と報じたが、Elon Musk氏は「Not true」と否定した。外部顧客が多いSpaceXでは推論特化ASICよりNVIDIAのVera RubinとLPUの方が汎用性とコストで有利との見方も出ている（報道と否定が対立しているため未確認）。",
+      "url": "https://x.com/elonmusk/status/2133389870076936305",
+      "x_url": "https://x.com/elonmusk/status/2133389870076936305",
+      "source": "ML_Bear Times",
+      "topic": "半導体・チップ",
+      "unconfirmed": true,
+      "collected_at": "2026-12-17T19:33:55+09:00"
+    },
+    {
+      "headline": "fukabori.fm後編（ep.144）、Sakana AI秋葉氏がLLMの事前・事後学習を解説",
+      "summary": "Sakana AIの秋葉拓哉氏がゲスト出演したfukabori.fmの後編ep.144が公開された。事前学習のデータ選びや合成データの活用、Perplexityの再評価、DeepSeek R1以降のGRPOなどの強化学習の仕組み、コーディングAgentの強化学習の難しさ、計算資源の配分までを扱い、前編のモデル構造とあわせてLLM学習の全体像をつかめる内容となっている。",
+      "url": "https://x.com/iwashi86/status/2133336382227788008",
+      "x_url": "https://x.com/iwashi86/status/2133336382227788008",
+      "source": "ML_Bear Times",
+      "topic": "日本・学習",
+      "unconfirmed": false,
+      "collected_at": "2026-12-17T19:33:55+09:00"
+    }
+  ]
+}
