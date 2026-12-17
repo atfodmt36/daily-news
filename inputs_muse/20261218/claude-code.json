@@ -1,0 +1,541 @@
+{
+  "date": "2026/12/18",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-17T08:00:00+09:00",
+    "to": "2026-12-18T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 29,
+  "items": [
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Microsoft 365 CopilotがEdgeの閲覧データで回答をパーソナライズ（ロードマップ新規）",
+      "summary": "Microsoft 365 CopilotがMicrosoft Edgeの閲覧データを使い、より関連性の高い回答を返す機能がロードマップに追加された（ID 583238）。既定はオフで、管理者ポリシーで有効にする必要がある。InPrivateとゲストでの閲覧は対象外。ワールドワイド（標準マルチテナント）向けで、GAは2027年2月の予定。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583238",
+      "source": "Microsoft 365 Roadmap",
+      "published_at": "2026-12-17T09:15:34+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "roadmap",
+        "edge",
+        "admin-policy",
+        "privacy"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/releasecommunications/api/v2/m365/rss"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Work IQからDynamics 365のERPデータを取得可能に（ロードマップ新規）",
+      "summary": "Dynamics 365 Finance and Operationsでよく使われるエンティティのデータを、Copilot Chat、Copilot Cowork、エージェントから自然言語で取得できるようにする機能（アクセス制御付き）がロードマップに追加された（ID 580466）。ワールドワイド向けで、プレビューは2026年11月、GAは2027年1月の予定。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580466",
+      "source": "Microsoft 365 Roadmap",
+      "published_at": "2026-12-17T09:01:09+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "roadmap",
+        "work-iq",
+        "dynamics-365",
+        "cowork"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/releasecommunications/api/v2/m365/rss"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot Workspacesにスキルとプラグインを追加（MC1596389）",
+      "summary": "Copilot Workspacesのチャットで、「@」からスキルを実行できるようになる。Finance、Accounting、PowerPoint、Data and Analysisの組み込みスキルは既定で有効で、ユーザー独自のスキル（OneDriveに保存）や管理者が許可したプラグインも使える。Microsoft 365 Copilotライセンスが必要。Frontier向けには2026年12月下旬まで、ワールドワイドのGAは2027年1月中旬の予定。",
+      "url": "https://mc.merill.net/message/MC1596389",
+      "source": "Microsoft 365 Message Center（mc.merill.net アーカイブ）",
+      "published_at": "2026-12-17T08:52:38+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "message-center",
+        "secondary",
+        "borderline",
+        "workspaces",
+        "plugins",
+        "skills",
+        "frontier"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "モバイル版・Mac版OutlookのCopilotが、会議招待から事前準備のブリーフを生成（MC1596388）",
+      "summary": "iOS・Android・Mac版のOutlookで、会議招待の上部に出るCopilotカードをタップすると、関連するメール・文書・チャットから要点3〜4点の会議ブリーフを作る。Microsoft 365 Copilotライセンスが必要。ワールドワイド・GCC・GCC High向けに、2027年1月中旬〜2月上旬に展開する予定（ロードマップID 582703）。",
+      "url": "https://mc.merill.net/message/MC1596388",
+      "source": "Microsoft 365 Message Center（mc.merill.net アーカイブ）",
+      "published_at": "2026-12-17T08:50:46+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "message-center",
+        "secondary",
+        "borderline",
+        "outlook",
+        "mobile",
+        "mac"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/microsoft-365/roadmap?id=582703"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "ロードマップのCopilot関連項目を更新：Work IQのメモリ・プロファイル連携、Facilitatorのスライド生成など。Outlook for AndroidのCopilot Pagesは中止",
+      "summary": "Work IQ MCPでは、許可したエージェントがユーザーのメモリにアクセスできる機能（578869、プレビューは12月・GAは2027年1月）と、エンタープライズプロファイルの読み取り（579901、GAは2027年1月）が予定されている。TeamsのFacilitatorが会議からPowerPointを作る機能（571296、GAは2027年3月）と、外部通話をAIで分析するボイスフィッシング検出（580443、プレビューは2027年1月）も更新された。Outlook for AndroidのCopilot Pages対応（559389）は中止された。",
+      "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss",
+      "source": "Microsoft 365 Roadmap",
+      "published_at": "2026-12-17T09:01:35+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "roadmap",
+        "grouped",
+        "update",
+        "work-iq",
+        "teams",
+        "facilitator",
+        "cancelled"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/microsoft-365/roadmap?id=578869",
+        "https://www.microsoft.com/microsoft-365/roadmap?id=579901",
+        "https://www.microsoft.com/microsoft-365/roadmap?id=571296",
+        "https://www.microsoft.com/microsoft-365/roadmap?id=580443",
+        "https://www.microsoft.com/microsoft-365/roadmap?id=559389"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Anthropic、Claudeのエージェントが見つけた生物学の候補数百件をまとめた「Claude Conjectures」を公開",
+      "summary": "Claudeのエージェントチームが約2か月かけて、公開されているゲノムとタンパク質構造のデータを分析した。数万件の候補から数百件を選び、カタログとして公開している。検証研究には最大1億ドルを助成し、1件あたり現金12万ドルとClaudeクレジット10万ドルを支給する。応募するには学術機関か非営利団体への所属と、Claude EnterpriseかTeamの利用が必要。",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "Anthropic",
+      "published_at": "2026-12-17T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "date-only",
+        "research",
+        "science"
+      ],
+      "related_urls": [
+        "https://www.anthropic.com/research"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Enterprise Frontier Safeguards、Claude上で製品を作る企業が自社顧客にゼロデータ保持を提供可能に（ベータ）",
+      "summary": "承認された企業は、自社の対象顧客にEFSのゼロデータ保持（ZDR）と自動の不正利用監視を提供できるようになった。Claude Platform、Claude Platform on AWS、Amazon Bedrock、Claude on Google Cloudでベータとして提供中で、Microsoft Foundryにも近く対応する。",
+      "url": "https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta",
+      "source": "Anthropic",
+      "published_at": "2026-12-17T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "date-only",
+        "enterprise",
+        "security",
+        "api"
+      ],
+      "related_urls": [
+        "https://platform.claude.com/docs/en/release-notes/overview"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude Dataの認定クエリとライブ共有が一般提供に",
+      "summary": "Team・Enterpriseプランで、Web版・デスクトップ版・モバイル版を対象に一般提供が始まった。データコネクタが必要。Teamでは両方の機能が既定でオン。Enterpriseでは、認定クエリが2027年1月6日に多くの組織で既定オンになり、ライブ共有は既定でオフのまま。",
+      "url": "https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga",
+      "source": "Anthropic",
+      "published_at": "2026-12-17T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "team",
+        "enterprise"
+      ],
+      "related_urls": [
+        "https://claude.com/changelog"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude Enterpriseの管理者向けに「Smart Reports MCP」をベータ公開",
+      "summary": "Enterpriseの管理者が、組織内のClaudeの利用状況をチャットで質問し、CRMなど自社コネクタのデータと突き合わせられる。対象のClaude Enterprise組織だけで使え、既定はオフ。オーナーが有効にしたうえで、ユーザーごとにも有効にする必要がある。",
+      "url": "https://claude.com/changelog/smart-reports-mcp",
+      "source": "Anthropic",
+      "published_at": "2026-12-17T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "date-only",
+        "enterprise",
+        "admin",
+        "mcp"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude Desktopに、ほかのアプリへ音声で入力できる「Quick write」がベータ登場",
+      "summary": "右Command（macOS）か右Ctrl（Windows・Linux）を押しながら話すと、整えた文章がカーソル位置に入力される。Free・Pro・Max・Ultraプランを対象に、macOS・Windows・Linux（X11のみ）のClaude Desktopで順次提供している。デバイスポリシーのある端末では、管理者が有効にする必要がある。",
+      "url": "https://claude.com/changelog/dictate-with-quick-write",
+      "source": "Anthropic",
+      "published_at": "2026-12-17T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "date-only",
+        "voice",
+        "desktop"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "Claude Code",
+      "headline": "Claude Code v2.1.351〜2.1.352：`/code-review --stack`、MCPツールのパラメータ単位の許可ルールなどを追加",
+      "summary": "2.1.352では次の機能を追加した。スタックしたブランチをまとめてレビューする`/code-review --stack`、MCPツールの個別パラメータに対するdeny／askルールの設定、検証済みのプラグインへ誘導する管理設定`pluginRedirects`、macOSの`sandbox.network.allowLocalPorts`、Claude Models on Google Cloudでの高速モード（`/fast`）。2.1.351はバグ修正のみ。",
+      "url": "https://github.com/anthropics/claude-code/releases",
+      "source": "Anthropic（GitHub）",
+      "published_at": "2026-12-18T03:35:15+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "release",
+        "mcp",
+        "permissions",
+        "sandbox",
+        "plugins"
+      ],
+      "related_urls": [
+        "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "Claude Code",
+      "headline": "Claude Code v2.1.352の破壊的変更：プロキシ経由の有料サブスクは`/v1/messages/`配下のパスを使用、EnterWorktreeも制限",
+      "summary": "2027年1月5日以降、プロキシや独自CAの背後で使う有料サブスクリプションでは、一部のリクエストが`/v1/messages/`配下のパスに送られる。プロキシのルールは前方一致にする必要がある。`EnterWorktree`は、セッション開始時と別のリポジトリやサブモジュールを拒否するようになった。auto modeで危険と判定された再帰削除は常にブロックされ、実験的な`CLAUDE_CODE_ENABLE_XAA`は廃止された。",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "source": "Anthropic（GitHub）",
+      "published_at": "2026-12-18T03:35:15+09:00",
+      "unconfirmed": false,
+      "status": "policy",
+      "tags": [
+        "breaking-change",
+        "auth",
+        "permissions"
+      ],
+      "related_urls": [
+        "https://github.com/anthropics/claude-code/releases.atom"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI、2026年の世界各国の選挙をふり返る「Global post-election report」を公開",
+      "summary": "Democracy Worksと提携し、有権者登録や投票手続きに関する2,000万件以上の質問にChatGPTで回答した。選挙妨害や関連するサイバー活動で約1万アカウントを停止し、生成した画像と音声にはSynthIDとC2PAを付けた。米国とブラジルでは、選挙インフラへの信頼できるリスクや侵害は確認されなかったとしている。",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI",
+      "published_at": "2026-12-18T02:00:00+09:00",
+      "unconfirmed": false,
+      "status": "policy",
+      "tags": [
+        "elections",
+        "safety"
+      ],
+      "related_urls": [
+        "https://openai.com/news/rss.xml"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "Codex",
+      "headline": "Codex CLI 0.179.0を公開：サイドバーを隠すショートカット、クラウドタスクのピン留め、`/mcp login`の補完など",
+      "summary": "Ctrl+X→oで両方のサイドバーを隠せるようになり、Vim風の操作でトランスクリプトをコピーできる。クラウドタスクのピン留めと、`/mcp login`でのサーバー名の補完も加わった。サンドボックス外で再実行するときは別途承認が必要になり、シンボリックリンク経由でも読み取り専用が保たれるよう修正した。",
+      "url": "https://github.com/openai/codex/releases",
+      "source": "OpenAI（GitHub）",
+      "published_at": "2026-12-18T07:54:28+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "release",
+        "borderline",
+        "sandbox",
+        "mcp"
+      ],
+      "related_urls": [
+        "https://github.com/openai/codex/releases.atom",
+        "https://learn.chatgpt.com/docs/changelog"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "日本政府・行政",
+      "headline": "デジタル庁、政府情報システム向けの「AI駆動開発実践ガイドブック」（DS-930）を公表",
+      "summary": "「AIに開発作業の多くを担わせ、判断と責任は人間が負う」ことを前提にしたガイドブック。4つの基本方針、AIツールへの入力データの扱い、発注者と受託者の役割分担・契約要件、工程別のプロンプト例22件、チェックリスト5種をまとめている。デジタル社会推進標準ガイドライン群の一つとして公開された。",
+      "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+      "source": "デジタル庁",
+      "published_at": "2026-12-17T09:59:35+09:00",
+      "unconfirmed": false,
+      "status": "policy",
+      "tags": [
+        "guideline",
+        "government-it",
+        "ai-driven-development"
+      ],
+      "related_urls": [
+        "https://www.digital.go.jp/rss/news.xml"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Google、医療向けのオープンなマルチモーダル埋め込みモデル「EmbeddingGemma for Biomedicine」を公開",
+      "summary": "医用画像、臨床テキスト、単一細胞の遺伝子発現データを、共通の埋め込み空間に写すモデル。パラメータ数はテキストのみで270M、画像を含むと440Mで、8,192トークンのコンテキストに対応する。Hugging Face、Kaggle、Gemini platform（Model Garden）で提供される。Googleは、主要な医療ベンチマーク33件のうち32件でベースラインを上回ったとしている。",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google（The Keyword）",
+      "published_at": "2026-12-18T02:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "gemma",
+        "open-model",
+        "health",
+        "embedding"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "AI CROSS、長崎の建設会社・亮の生成AI導入支援を開始。施工計画書・見積・安全書類から着手",
+      "summary": "AI CROSSは、長崎県諫早市の土木・舗装会社「亮」の生成AI導入支援を2026年12月に始める。施工計画書・見積・安全書類などの書類業務から着手し、全社での活用を目指す。十八親和銀行との顧客紹介契約に基づく最初の案件。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000314.000021834.html",
+      "source": "AI CROSS株式会社（PR TIMES）",
+      "published_at": "2026-12-17T15:30:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "建設DX",
+        "生成AI",
+        "中小建設業"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "Stock調査：建設・不動産業で生成AIを仕事に使う人は58.9%、67.6%が「情報が埋もれて見つからない」を経験",
+      "summary": "Stockが非IT企業の1,800人を対象に調査した（2026年9月実施）。建設・不動産（n=219）では、仕事で生成AIを使う人が58.9%（他業種は50.8%）、社内AIの導入が40.6%（同32.2%）だった。一方で「情報が埋もれて見つからない」経験は67.6%（同59.3%）だった。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000091.000011768.html",
+      "source": "株式会社Stock（PR TIMES）",
+      "published_at": "2026-12-17T12:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "調査",
+        "ナレッジ管理",
+        "建設・不動産"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "Software Mansionの「TypeGPU Kit 0.2.0」、WebGPU向けにGPUでソートする3DGSモジュールを追加",
+      "summary": "WebGPUライブラリTypeGPU Kitのv0.2.0で、ガウシアンスプラットのモジュール（@typegpu/kit/splats、unstable扱い）が加わった。静的・手続き生成・ストリーミング型マルチLODの表示に対応し、PLY・SPZ・SOGとPlayCanvasのLODデータを読み込める。MITライセンス。",
+      "url": "https://github.com/software-mansion/typegpu-kit/releases/tag/v0.2.0",
+      "source": "Software Mansion（GitHub）",
+      "published_at": "2026-12-18T00:10:33+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "WebGPU",
+        "オープンソース",
+        "ライブラリ"
+      ],
+      "related_urls": [
+        "https://radiancefields.com/software-mansions-typegpu-kit-0-2-adds-gaussian-splats"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "SmartHR、配置・育成の判断を支援する「タレントマネジメントAI」を提供開始",
+      "summary": "SmartHRに蓄積された評価・経歴・スキルの情報から、配置や登用の候補を根拠付きで示し、育成プランのたたき台をチャットで相談できる有償オプション。12月に一部の顧客への販売を始め、2027年1月から本格的に展開する。閲覧権限に沿って表示する情報を制御し、顧客データはAIの学習に使わない。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000479.000015987.html",
+      "source": "株式会社SmartHR（PR TIMES）",
+      "published_at": "2026-12-17T12:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "人事",
+        "タレントマネジメント"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "PR TIMESのCSツール「Tayori」、AIによる返信案の作成と、Webサイトを巡回するAIチャットボットを提供開始",
+      "summary": "12月17日に2つの機能を始めた。過去の返信やFAQから返信案を作る「AIアシスト返信」（担当者が確認してから送信）と、登録したWebサイトを1日1回巡回してチャットボットの回答に反映する機能。2027年2月にPDFを参照元に加え、3月にFAQ候補を提案する機能を追加する予定。",
+      "url": "https://prtimes.jp/main/html/rd/p/000001722.000000112.html",
+      "source": "株式会社PR TIMES",
+      "published_at": "2026-12-17T15:30:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "カスタマーサポート",
+        "チャットボット"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "ラクス「楽楽精算」の伝票作成AIエージェント、カード明細を分割して伝票にひも付ける機能などに対応",
+      "summary": "税率や勘定科目が異なる品目を含むカード明細をAIが分割し、別々の伝票にひも付ける機能を12月17日から提供する。1件のカード明細への複数の領収書のひも付けと、金額の差異チェックにも対応した。2026年6月に投入した経理向けAIエージェントの機能強化。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000260.000017058.html",
+      "source": "株式会社ラクス（PR TIMES）",
+      "published_at": "2026-12-17T10:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "経理",
+        "AIエージェント",
+        "経費精算"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "ソフトブレーン「esm sales report 2026」：営業部門のAI導入率は63.9%、管理職の48.5%が部下にAIの使い方を教えられない",
+      "summary": "営業職500人への調査（2026年11月実施）で、営業部門のAI導入率は63.9%だった。営業部門の最大の課題は、新規開拓から「人材育成・採用」に移った。部下にAIの使い方を教えられない管理職は48.5%。若手の育成への悪影響では、31.0%が「試行錯誤の経験が減る」と答えた。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000090.000022585.html",
+      "source": "ソフトブレーン株式会社（PR TIMES）",
+      "published_at": "2026-12-17T11:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "営業",
+        "調査",
+        "人材育成"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "マイナビの入社半年後調査：26卒の新入社員の44.1%が「ほぼ毎日」業務でAIを利用",
+      "summary": "2026年卒で入社半年後の社員515人に調査した（10月26〜31日）。業務でAIを「ほぼ毎日」使う人は44.1%、使わない人は16.7%だった。ほぼ毎日使う人のうち勤務先への満足度が高い人は82.4%で、月数回以下の人（62.4%）を20.0ポイント上回った。",
+      "url": "https://career-research.mynavi.jp/reserch/20261217_117732/",
+      "source": "マイナビキャリアリサーチLab",
+      "published_at": "2026-12-17T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "新卒",
+        "調査"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "米Strada調査：AIを活用する雇用主の6割以上が「AIでエントリーレベルの採用が増えた」",
+      "summary": "Strada Instituteが米国の雇用主3,510社に調査した（2026年9〜10月）。AIを中程度以上に活用する雇用主のうち、60%以上がAIによってエントリーレベルの採用が増えたと答え、減ったと答えたのは12%だった。採用を増やした理由は、「成長・生産性の向上」が54%、「AIツールを使える人材が必要」が49%。",
+      "url": "https://www.strada.org/news-insights/new-survey-results-ai-driven-growth-and-demand-for-ai-skills-fuel-entry-level-hiring-even-as-employers-rethink-job-responsibilities",
+      "source": "Strada Institute for the Future of Work",
+      "published_at": "2026-12-17T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "採用",
+        "調査",
+        "米国"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "GitHub CopilotがXcodeで一般提供に。ベータ版のXcodeは不要",
+      "summary": "Xcode 27.3以降で、Xcode内蔵のコーディングアシスタントからGitHub Copilotを使えるようになった。すべてのCopilotプランが対象で、Settings > Intelligenceから設定する。複数ファイルにまたがるエージェント型のコーディングに対応する。従来の拡張機能「GitHub Copilot for Xcode」も引き続き使える。",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-17T10:09:56+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "xcode",
+        "ide"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "GitHub Copilotのクラウドセッションに、dotfilesで個人設定を同期可能に",
+      "summary": "dotfilesリポジトリの`.copilot`ディレクトリに置いた個人スキル、カスタムエージェント、カスタム指示が、クラウドセッションをどこから始めても（github.com、GitHub Mobileなど）適用されるようになった。github.comとGitHub Enterprise Cloudで使え、GitHub Enterprise Serverは3.25で対応する予定。",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-18T02:45:23+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "cloud-agent",
+        "customization",
+        "skills"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "Gemini CLI",
+      "headline": "Gemini CLI v0.74.1を公開。拡張機能の改ざんを検知するパッチ",
+      "summary": "v0.74.0へのパッチで、拡張機能ディレクトリの内容をSHA-256署名で検証し、改ざんを検知する機能を追加した。インストールや更新のときに、.envなどCLIが管理するファイルはコピーしない。検証できない拡張機能は、警告を出して読み込まない。",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
+      "source": "GitHub（google-gemini/gemini-cli）",
+      "published_at": "2026-12-18T05:49:21+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "release",
+        "security",
+        "extensions"
+      ],
+      "related_urls": [
+        "https://github.com/google-gemini/gemini-cli/pull/30864"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    },
+    {
+      "topic": "エージェント",
+      "headline": "MCP公式のSwift SDKが1.0.0のリリースとともにTier 1に昇格",
+      "summary": "2026-07-28版の仕様に完全に対応し、適合テストの合格率は100%。Linuxとすべての Apple プラットフォームで動き、Windowsには対応していない。新しい仕様には公開当日に対応し、Issueは2営業日以内に確認し、重大なバグは1週間以内に修正するとしている。",
+      "url": "https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1/",
+      "source": "Model Context Protocol Blog",
+      "published_at": "2026-12-17T18:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "mcp",
+        "sdk"
+      ],
+      "related_urls": [
+        "https://blog.modelcontextprotocol.io/index.xml"
+      ],
+      "collected_at": "2026-12-18T08:34:01+09:00"
+    }
+  ]
+}
