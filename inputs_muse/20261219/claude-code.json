@@ -1,0 +1,484 @@
+{
+  "date": "2026/12/19",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-18T08:00:00+09:00",
+    "to": "2026-12-19T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 28,
+  "items": [
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot の Researcher レポートの閲覧・エクスポート方法の変更、展開を 2027 年 1 月に延期（MC1584662 更新）",
+      "summary": "Researcher のレポートは専用ビューアーをやめて会話の中に直接表示し、「Convert to」は「… > Export to」に統合されます。展開の開始は 2026 年 12 月中旬から 2027 年 1 月へ、完了は 2027 年 1 月末へ延期されました。対象は Microsoft 365 Copilot ライセンスの Web とデスクトップ（Worldwide・GCC・GCC High）で、モバイルは含まれません。管理者の操作は不要です。",
+      "url": "https://mc.merill.net/message/MC1584662",
+      "source": "Microsoft 365 メッセージセンター（mc.merill.net の公開アーカイブ）",
+      "published_at": "2026-12-19T02:37:54+09:00",
+      "unconfirmed": true,
+      "status": "announced",
+      "tags": [
+        "secondary",
+        "message-center",
+        "update"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Power Apps Premium の自動割り当てポリシーを Copilot Managed Runtime 上のアプリにも適用（MC1598761）",
+      "summary": "Microsoft 365 管理センターで自動割り当て（auto-claim）ポリシーを有効にしている環境では、ライセンスを持たないユーザーが Copilot Managed Runtime 上のアプリを起動すると、Power Apps Premium ライセンスが自動で割り当てられます。2027 年 2 月 1 日から展開し、数週間後に GA になる予定です。支出ポリシーの対象ユーザーは、既定では引き続き Copilot Credits を消費します。",
+      "url": "https://mc.merill.net/message/MC1598761",
+      "source": "Microsoft 365 メッセージセンター（mc.merill.net の公開アーカイブ）",
+      "published_at": "2026-12-19T05:27:40+09:00",
+      "unconfirmed": true,
+      "status": "announced",
+      "tags": [
+        "secondary",
+        "message-center",
+        "licensing"
+      ],
+      "related_urls": [
+        "https://aka.ms/22820/auto-claim-policies"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude API の MCP コネクタで、MCP ツールが返す画像の受け取りがベータ提供に",
+      "summary": "MCP コネクタで、ツールが返した画像を Claude が受け取れるようになりました。ベータヘッダー mcp-client-2026-11-21 を付けると、画像は応答の mcp_tool_result ブロックにも含まれます。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "source": "Anthropic（Claude Platform リリースノート）",
+      "published_at": "2026-12-18T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "date-only",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector#mcp-tool-images"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude API・Console・claude.ai の TLS 証明書を P-384 鍵に切り替え、将来は TLS 1.3 を必須に",
+      "summary": "Claude API・Claude Console・claude.ai の TLS 証明書が P-384 鍵に変わります。ほとんどのクライアントは変更不要です。P-384 に対応しない TLS 1.2 のクライアントやプロキシは、TLS 1.3（推奨）か P-384 を有効にする必要があり、証明書をピン留めしている場合はピンの確認が要ります。Claude API は将来 TLS 1.3 を必須にする予定です。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "source": "Anthropic（Claude Platform リリースノート）",
+      "published_at": "2026-12-18T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "date-only",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://platform.claude.com/docs/en/api/errors#tls-handshake-errors"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "組織所有プラグインの Git 同期による更新を、内容スキャンの完了まで配信保留に",
+      "summary": "組織所有のプラグインを Git 同期で更新したとき、内容スキャンが終わるまで、メンバーは手元の版を使い続けられるようになりました。組織へは順次展開されます。Plugins API で最新版を配信中の版として扱っているコードは、修正が必要です。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "source": "Anthropic（Claude Platform リリースノート）",
+      "published_at": "2026-12-18T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://platform.claude.com/docs/en/manage-claude/plugins-api#versions-and-the-served-version"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude のクラウドブラウザでログイン情報を保存し、自動でサインインできるように（ベータ）",
+      "summary": "ブラウザタスクで一度保存したログインを使って、Claude のクラウドブラウザがサインインします。対象は米国の Pro・Max・Ultra プランで、Web・Mac・iOS の Claude と Claude Duet に順次展開されるベータです。既定では保存したパスワードがパスキーでロックされ、サインインのたびに承認が要ります。「Always allow」にした場合は、Anthropic が暗号鍵を持ちます。多くの銀行や SSO のログインは保存できません。",
+      "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+      "source": "Anthropic（Claude changelog）",
+      "published_at": "2026-12-18T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "date-only",
+        "borderline"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude のブラウザタスク：PIN・API キーを安全なフォームで入力可能に、2 段階認証コードの入力は Team プランでも提供開始",
+      "summary": "Claude Cowork の内蔵ブラウザ・Claude in Chrome・クラウドブラウザで、PIN や API キーをチャットではなく専用のフォームから入力できるようになりました。Pro・Max・Ultra と、対象となる Team・Enterprise に順次展開されます（Team・Enterprise はクラウドブラウザを除く）。また、メールなどに届いた 2 段階認証のコードを Claude が探し、承認後に入力する機能が Team プランで一般提供になりました。既定でオンで、管理者がオフにできます。Enterprise プランでは 2027-01-19 に既定でオンになります。",
+      "url": "https://claude.com/changelog/secure-form-pins-and-api-keys",
+      "source": "Anthropic（Claude changelog）",
+      "published_at": "2026-12-18T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://claude.com/changelog/claude-finds-verification-codes"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude Enterprise のプロジェクトタグが一般提供に、タグ別に利用額を把握可能",
+      "summary": "対象となる Claude Enterprise の組織で、プロジェクト・チャット・セッションに費用コードや案件番号などのタグを付け、利用額の大部分をタグ別に組織設定や API で確認できます。機能は自動で有効になりますが、Owner がタグを作るまでは何も変わりません。タグ名と値は組織の全メンバーが見られます。",
+      "url": "https://claude.com/changelog/project-tags-is-now-generally-available",
+      "source": "Anthropic（Claude changelog）",
+      "published_at": "2026-12-18T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags/chat-and-session-tags"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "Claude Code",
+      "headline": "Claude Code v2.1.353 を公開：MCP サーバーが提供する Skills が一般提供に、Opus 4.1 の提供終了警告も追加",
+      "summary": "MCP サーバーが提供する Skills が一般提供になりました。ほかに、claude -p の JSON 出力への earlier_results の追加、ブロックされたサイトやコマンドを拒否して先へ進む ctrl+x d、Claude Opus 4.1 の提供終了警告（Bedrock では 2027-01-08 に終了）、claude doctor の Sandbox・ポリシー検査の追加があります。auto mode が設定の拒否ルールを参照するようになり、self-hosted runner での Claude Tag への対応（パブリックベータ、Linux）も加わりました。Sandbox・rewind・MCP 接続・auto mode の不具合も多数修正されています。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "source": "Anthropic（GitHub anthropics/claude-code）",
+      "published_at": "2026-12-19T05:34:55+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "related_urls": [
+        "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "Claude Code",
+      "headline": "self-hosted 版 Claude Code 向けの Agent Proxy がベータ提供に",
+      "summary": "自社ネットワーク内で動く Linux 用のプロキシです。セルフホストのランナー上のセッションは、サービスの認証情報を渡されないまま社内の API やツールを使えます（許可された要求にプロキシが認証情報を付けます）。対象は条件を満たす Team・Enterprise の組織で、事前に Claude Tag の設定が必要です。要求の詳細など、一部のデータは Anthropic に送られます。",
+      "url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
+      "source": "Anthropic（Claude changelog）",
+      "published_at": "2026-12-18T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "date-only",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "Claude Code",
+      "headline": "2027 年 2 月 16 日から auto mode はサーバー側の安全確認が必須に、Claude Code 2.1.345 以降への更新が必要",
+      "summary": "2027-02-16 以降、auto mode ではサーバー側の安全確認が必須になり、クライアント側の確認は機能しなくなります。引き続き使うには、Claude Code 2.1.345 以降、Claude Desktop 19.9903.1 以降、Agent SDK は TypeScript 0.3.345 以降・Python 0.2.192 以降、GitHub Actions は @v1 または v1.0.298 以降が必要です。LLM ゲートウェイは要求と応答をそのまま通す必要があります。",
+      "url": "https://claude.com/changelog/auto-mode-changes-february-16",
+      "source": "Anthropic（Claude changelog）",
+      "published_at": "2026-12-18T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "deprecated",
+      "tags": [
+        "date-only",
+        "borderline"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI、全二重のビデオに対応した GPT-Live-1.2 を ChatGPT と API で公開",
+      "summary": "GPT-Live-1.2 は、音声会話の途中で共有された映像を見ながら、聞くことと応答することを同時に行えます。API では Live エンドポイント（v1/live/sessions）で gpt-live-1.2 を指定します。料金は音声セッションが $0.05/分、ビデオ共有中が $0.07/分、待機中が $0.02/分です（バックエンドのモデルとツールの利用は別料金）。声 10 種と speech_eagerness の設定も追加されました。ChatGPT で使えるプランと地域は、確認できた範囲には書かれていません。",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "published_at": "2026-12-18T17:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "related_urls": [
+        "https://developers.openai.com/api/docs/changelog",
+        "https://developers.openai.com/api/docs/models/gpt-live-1.2"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "ChatGPT にマーケティング用プラグイン、顧客調査からキャンペーン案や広告素材を作成",
+      "summary": "OpenAI が ChatGPT 用の Marketing プラグインを紹介しました。顧客調査をもとに、キャンペーンの企画書や、ブランドに沿ったメール・広告・動画を作れるとしています。対象プランなどの提供条件は、RSS の説明文には書かれていません（記事本文は 403 で開けませんでした）。",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "borderline",
+        "rss-only"
+      ],
+      "related_urls": [
+        "https://openai.com/business/solutions/marketing/"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI、AI エージェントが進める研究への人間の監督の度合いを測った研究を公開",
+      "summary": "Codex が実験を設計するときに下した判断を追い、研究者がそれをどのくらい把握できているかを測った研究記事です。エージェントが進める AI 研究を、人間がどれだけ監督できているかを評価しています。内容は RSS の説明文で確かめました（記事本文は 403 で開けませんでした）。",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "published_at": "2026-12-18T20:30:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "rss-only"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "日本政府・行政",
+      "headline": "内閣府、AI 法の見直しを扱う制度 WG のとりまとめ案で意見募集を開始",
+      "summary": "人工知能戦略専門調査会の「制度の在り方検討ワーキンググループ」のとりまとめ（案）について、内閣府が意見募集を始めました（2026 年 12 月 18 日〜2027 年 1 月 17 日 11 時、e-Gov 案件番号 095261000）。報道によると、案には高性能 AI サービスの提供事業者に対し、重大な悪影響の評価と防止措置、国への報告を義務付け、違反に罰則を科すことなどが含まれます（案の PDF は暗号化されていて読めず、この部分は報道からの補足です）。",
+      "url": "https://www8.cao.go.jp/cstp/stmain/20261218ai.html",
+      "source": "内閣府 科学技術・イノベーション推進事務局",
+      "published_at": "2026-12-18T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "policy",
+      "tags": [
+        "date-only",
+        "public-comment"
+      ],
+      "related_urls": [
+        "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&Mode=0&id=095261000",
+        "https://dempa-digital.com/article/732182"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Google、Gemini Helium（gemini-helium）を Gemini API と Agent Platform で一般提供",
+      "summary": "Gemini API では無料枠と有料枠の両方で GA になりました。gemini-4-hydrogen の後継で、大量処理・並列のサブエージェント・コンピューター操作・コーディング向けです。文脈長は 1M トークン（リクエストごとの既定は 64K）、思考レベルは 5 段階です。有料の Standard の料金は 100 万トークンあたり入力 $1.50・出力 $7.50 で、Batch/Flex はその半額です。Gemini Enterprise Agent Platform では、検証済みの企業顧客向けに一部のリージョンで GA になりました。",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "source": "Google",
+      "published_at": "2026-12-18T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "borderline"
+      ],
+      "related_urls": [
+        "https://aistudio.google.com/docs/pricing",
+        "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Gemini API に動画処理の自動モード（AUTO）を追加",
+      "summary": "generateContent で media_processing=\"AUTO\" を指定すると、短い動画は静的処理に、長い動画はエージェント型の処理にサーバーが振り分けます。対応する Google GenAI SDK では、gemini-helium の既定が auto になります。それ以前のエージェント型処理に対応したモデルでも、明示して指定すれば使えます。",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "source": "Google",
+      "published_at": "2026-12-18T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "borderline"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Gemini Enterprise Agent Platform、CEL で書く意味的ガバナンスのポリシーをプレビュー提供",
+      "summary": "Common Expression Language（CEL）の式で決定的なポリシールールを書き、MCP のツール呼び出しごとに引数を検査できる機能がプレビューになりました。ドライランでも動かせます。",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+      "source": "Google Cloud",
+      "published_at": "2026-12-18T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "date-only",
+        "borderline"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "スペースデータのシンギュラボ、旅館や古民家などの空間を AI で再設計する「空間知能プロジェクト」を始動",
+      "summary": "旅館・古民家・工場などの間取り・寸法・素材・意匠を計測して仮想空間に再現し（Real2Sim）、リノベーション案とロボットの配置をシミュレーションで検証してから現実の空間に実装する（Sim2Real）共創プロジェクトです。12 月 18 日に始動しました。対象は建設・工事・インフラを含む地域産業 10 分野と、伝統建築を含む伝統工芸 10 分野です。提供開始の時期や数値目標は示されていません。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000319.000080352.html",
+      "source": "株式会社スペースデータ（PR TIMES）",
+      "published_at": "2026-12-18T10:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "デジタルツイン",
+        "リノベーション"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "Gaussian Splat を表示する WordPress プラグイン「SoftIcon Splat Viewer」1.1.0 を公開",
+      "summary": "無料の WordPress プラグインの更新で、ホットスポットを順に巡るガイドツアー、実寸で校正するルーラー（mm・cm・m・inch・feet）、スキャンの一部を隠すクロップボックス、読み込み後のフライイン演出が加わりました。4 機能とも初期設定はオフで、ショートコードの属性で有効にします。WordPress.org の最終更新日は 2026 年 12 月 18 日です。",
+      "url": "https://wordpress.org/plugins/softicon-splat-viewer/",
+      "source": "SoftIcon（WordPress.org プラグインディレクトリ）",
+      "published_at": "2026-12-18T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "borderline",
+        "ツール"
+      ],
+      "related_urls": [
+        "https://radiancefields.com/softicon-splat-viewer-1-1-adds-measuring-to-wordpress"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "写真・動画から 3D Gaussian Splat を作るオープンソースアプリ「Aertak Reality Studio」が v0.5.0〜v0.5.3 を連続公開",
+      "summary": "v0.5.0（日本時間 12/18 07:17）で、360° 動画の入力（Insta360 の .insv を含む）とライトテーマが加わりました。続く v0.5.1〜v0.5.3（同日 19:21〜翌 07:59）では、動画のトリミングとフレーム抽出ができる取り込み画面、macOS 版の DMG、学習時の VRAM 使用量の約 110MB 削減、大規模シーン向けプリセットの改善が入っています。",
+      "url": "https://github.com/MiroRavaProj/Aertak-Reality-Studio/releases",
+      "source": "Aertak Reality Studio（GitHub）",
+      "published_at": "2026-12-18T19:21:33+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "borderline",
+        "オープンソース",
+        "ツール"
+      ],
+      "related_urls": [
+        "https://radiancefields.com/aertak-reality-studio-0-5-0-adds-360-video-input"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "国産モデル",
+      "headline": "Noetra、FRONTia 初の成果としてフルスクラッチの国産 LLM「Noetra-110B」「Noetra-226B-A20B」を発表",
+      "summary": "経済産業省・NEDO の FRONTia プロジェクトで開発した、約 1,100 億パラメータの標準モデル Noetra-110B と、約 2,260 億パラメータ（推論時に約 200 億を使用）の MoE モデル Noetra-226B-A20B です。重みは、審査を経た国内の法人・団体に限って非商用で提供し、12 月 18 日に利用申請の受付を始めました。8 つのベンチマークによる自社評価では、日本語の指示追従と安全性が比較対象の中で最も高いとしています。",
+      "url": "https://www.noetra.co.jp/news/press/20261218_01/",
+      "source": "Noetra / NEDO",
+      "published_at": "2026-12-18T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "borderline",
+        "limited-availability",
+        "non-commercial"
+      ],
+      "related_urls": [
+        "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
+        "https://www.meti.go.jp/press/2026/12/20261218004.html",
+        "https://www.techno-edge.net/article/2026/12/18/6064.html"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "矢野経済研究所、2026 年の国内生成 AI／AI エージェント市場を 1,790 億 3,000 万円と推計",
+      "summary": "ユーザー企業の投資額で見た 2026 年の国内生成 AI／AI エージェント市場を、前年比 175.9% の 1,790 億 3,000 万円と推計しました。2027 年は 2,414 億円、2030 年は 3,869 億円になると予測しています。企業 408 社へのアンケート（2026 年 7〜8 月）では、生成 AI の利用率が 72.8%（全社 30.4%、一部部門 42.4%）で、2025 年の 43.4% から上がりました。AI エージェントの利用率は 12.0% です。",
+      "url": "https://www.yano.co.jp/press-release/show/press_id/4276",
+      "source": "矢野経済研究所",
+      "published_at": "2026-12-18T14:30:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "survey"
+      ],
+      "related_urls": [
+        "https://www.dreamnews.jp/press/0000372429"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "SmartHR 調査：配置・登用・育成で生成 AI を使う人事の 67.6% が情報の整理・要約に利用",
+      "summary": "従業員 51 人以上の企業の経営層・人事担当者へのネット調査です（2026 年 11 月 20〜24 日、本調査 1,032 人。配置・登用・育成で生成 AI を使ったことがある人が対象）。工程別では「判断に必要な情報の整理・要約」が 67.6%、「候補・選択肢の洗い出し」が 57.2% でした。AI の出力を実務に使った人のうち、47.1% が検討時間の短縮を、36.3% がそれまで考えていなかった候補の発見を挙げています。",
+      "url": "https://prtimes.com/main/html/rd/p/000000481.000015987.html",
+      "source": "SmartHR",
+      "published_at": "2026-12-18T11:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "survey",
+        "hr"
+      ],
+      "related_urls": [
+        "https://smarthr.jp/know-how/ebook/ebook_493-10"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "Google の Gemini Helium が GitHub Copilot で一般提供",
+      "summary": "エージェント型の多段階コーディング向けの Gemini Helium が GA になりました。Copilot Pro・Pro+・Max・Business・Enterprise では従量課金で、プロバイダーの定価で請求されます。premium requests 制の年額プランには含まれません。VS Code、Visual Studio、Copilot CLI、cloud agent、JetBrains、Xcode、Eclipse、GitHub Mobile などのモデルピッカーに順次展開されます。",
+      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-19T03:58:43+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "model"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "GitHub Copilot で Kimi K3 と MAI-Code-1.1-Flash を廃止",
+      "summary": "2026 年 12 月 18 日付で、Kimi K3 と MAI-Code-1.1-Flash を Copilot の全機能で廃止しました。代わりのモデルは Kimi K3.1 Pro と MAI Code 2 Flash で、利用者側の作業は要りません。",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-19T04:18:01+09:00",
+      "unconfirmed": false,
+      "status": "deprecated",
+      "tags": [
+        "model"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "GitHub Mobile の Copilot を個別に制御できるポリシーが一般提供",
+      "summary": "管理者は「Copilot in the cloud」ポリシーの下で、GitHub Mobile の Copilot を GitHub.com とは別に制御できるようになりました（GA）。モバイル用のサブポリシーは、オフにするまで親ポリシーの値を引き継ぎます。",
+      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-18T22:32:36+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "admin"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "Copilot 利用状況メトリクスの更新：VS Code のエージェント編集の二重計上を修正、ユーザーごとのアプリのバージョンを API で取得可能に",
+      "summary": "新しいフィールド totals_by_copilot_app.last_known_app_version で、ユーザーごとに、各日最後に確認されたアプリのバージョンが分かるようになりました（GA。過去分の遡及はありません）。また、VS Code のエージェント編集が二重に数えられていた不具合を、2026 年 12 月 11 日以降のレポートで修正しました。9 月中旬〜12 月 10 日のデータは二重計上のまま残ります。課金への影響はありませんが、追加・削除の行数などの値は下がります。",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-18T09:46:43+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "admin",
+        "metrics"
+      ],
+      "related_urls": [
+        "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/"
+      ],
+      "collected_at": "2026-12-19T08:33:23+09:00"
+    }
+  ]
+}
