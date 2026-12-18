@@ -1,0 +1,24 @@
+{
+  "date": "2026/12/19",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-18T08:00:00+09:00",
+    "to": "2026-12-19T08:00:00+09:00"
+  },
+  "source": "web-search",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "Boost Healthと専修大学大学院の共同研究、AIとコーチの9週間の伴走で生産性指標が74.3点から78.9点に改善——8社67名で検証",
+      "summary": "Boost Healthは12月13日、人材育成学会第24回年次大会で、タレントサクセスサービス「BOOST」の効果検証を発表した。2025年に導入した8社の社員67名を対象に、週1回のAIセルフセッションと専門コーチの伴走を9週間続けた前後を比較したところ、ストレス対処の「継続的対処」などが向上し、生産性指標の平均は74.3点から78.9点へ統計的に有意に改善した。利用前にストレスが高かった25名ではストレス指標が9.8点から7.0点へ約3割低下した。統制群のない前後比較で、AIとコーチそれぞれの効果は分けて検証されていない。",
+      "url": "https://www.sankei.com/pressrelease/prtimes/PUS5PKW5IBO4NCW2FB3S6MOMS4/",
+      "source": "Boost Health（PR TIMES／産経ニュース）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-18T11:28:13+09:00",
+      "queued_at": "2026-12-18T11:28:13+09:00"
+    }
+  ]
+}

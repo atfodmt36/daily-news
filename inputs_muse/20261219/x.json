@@ -1,0 +1,90 @@
+{
+  "date": "2026/12/19",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-18T08:00:00+09:00",
+    "to": "2026-12-19T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 6,
+  "items": [
+    {
+      "headline": "Pika、3Dモデル生成に対応——テキストや画像からSeed 3D 3.0・Tripo H3.5・Meshy 7.5でテクスチャ付き3Dオブジェクトを作成可能に",
+      "summary": "Pikaは12月18日、アプリとAPIで3Dモデル生成に対応したと発表した。テキスト、画像、最大6枚のマルチビュー写真から3Dオブジェクトを生成でき、対応モデルはSeed 3D 3.0、Tripo H3.5、Meshy 7.5の3系統。生成物はテクスチャ付きでそのままシーンへ配置でき、GLB形式で書き出せる。Pika公式の3D Studioページでは、モデルごとに詳細度やテクスチャ解像度（最大8K）を選べることも案内されている。",
+      "url": "https://pika.art/apps/create-3d",
+      "source": "Pika（公式）",
+      "topic": "3D生成・制作（クリエイティブ）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/pika_labs/status/2133714247112949844",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-18T11:28:13+09:00",
+      "queued_at": "2026-12-18T11:28:13+09:00"
+    },
+    {
+      "headline": "Amazon Pollyの生成エンジンに6言語・11音声を追加——うち4言語はPolly初対応、東京リージョンでも利用可能",
+      "summary": "AWSは12月17日、音声合成サービスAmazon PollyのGenerativeエンジンで6言語・11音声を一般提供したと発表した。新言語はスロバキア語、ガリシア語、ハンガリー語、バスク語、トルコ語、カタルーニャ語で、うちスロバキア語など4言語はPolly自体への初追加。残り5音声は英国英語で、米国英語の対応音声と同じ声の同一性を保てる。東京を含む11リージョンで利用できる。",
+      "url": "https://aws-news.com/article/2026-12-17-amazon-polly-adds-6-new-languages-and-eleven-new-voices-to-the-generative-engine",
+      "source": "AWS（公式発表）",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/kmotohas/status/2133697112965783772",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-18T11:28:13+09:00",
+      "queued_at": "2026-12-18T11:28:13+09:00"
+    },
+    {
+      "headline": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにできる設定を追加——1月以降はIllustrator等にも拡大",
+      "summary": "Adobeは12月16日（米国時間）、PhotoshopとLightroomに生成AI機能をまとめて無効化できる環境設定を追加した。対象はPhotoshop（デスクトップ／Web）、Lightroom（デスクトップ／Classic／Web）で、Photoshop 28.1、Lightroom 10.1、Lightroom Classic 16.1への更新が必要。オフにすると生成塗りつぶしや生成拡張、生成AI削除などが使えなくなる一方、被写体選択やマスキングなど生成AIを使わないAI機能は引き続き使える。1月にIllustratorとInDesign、春にPremiere等へ拡大する予定。",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2165870.html",
+      "source": "PC Watch（Adobe公式発表）",
+      "topic": "画像生成・編集",
+      "unconfirmed": false,
+      "x_url": "https://x.com/foorce_studio/status/2133698757455737302",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-18T11:28:13+09:00",
+      "queued_at": "2026-12-18T11:28:13+09:00"
+    },
+    {
+      "headline": "Google、VidsでAI動画を最大25本まで無料生成可能に——通常月4本から拡大、2027年1月31日までの期間限定",
+      "summary": "Googleは12月16日、動画作成ツールGoogle VidsでAI動画を最大25本まで無料で生成できる季節限定オファーを発表した。対象は個人のGoogleアカウントとGoogle Workspaceアカウントの全ユーザーで、通常の月4本から大幅に拡大する。動画生成にはOmni 2.1 Flash、音楽生成にはLyria 3.5が使われ、vids.newから利用できる。期間は2027年1月31日まで。",
+      "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+      "source": "Google（公式ブログ）",
+      "topic": "映像生成・動画AI",
+      "unconfirmed": false,
+      "x_url": "https://x.com/madonomori/status/2133708590963957841",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-18T11:28:13+09:00",
+      "queued_at": "2026-12-18T11:28:13+09:00"
+    },
+    {
+      "headline": "Artificial Analysis、カスタムベンチマークをターミナルから構築・実行できる「Optima CLI」を公開",
+      "summary": "Artificial Analysisは12月17日、評価基盤Optimaの機能をターミナルへ持ち込むOptima CLIを公開した。自分のファイルやフォルダ、エージェントの実行トレースからカスタムベンチマークを作成し、複数モデルのスコアとタスクあたりコストを比較できる。optima skill installでClaude CodeやCodexなどのコーディングエージェントからも作成・実行・監視が可能で、結果はWeb版Optimaと共有される。macOS、Linux、Windowsに対応する。",
+      "url": "https://artificialanalysis.ai/articles/optima-cli",
+      "source": "Artificial Analysis（公式）",
+      "topic": "評価",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ArtificialAnlys/status/2133704785593614661",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-18T11:28:13+09:00",
+      "queued_at": "2026-12-18T11:28:13+09:00"
+    },
+    {
+      "headline": "ElevenLabs、初のリップシンクモデル「Eleven Lipsync」を公開——新しい音声に合わせて話者の口の動きだけを同期",
+      "summary": "ElevenLabsは12月17日、同社初のリップシンクモデルEleven Lipsyncを公開した。元の動画と新しい音声トラックを渡すと、実際に話している人の口の動きだけを新しい音声に合わせ、聞き手など他の人物の表情は元のままに保つ。吹き替え基盤Eleven Dubbing v2.5と組み合わせることで、音声と映像の両面でローカライズできる。ElevenAPI、ElevenCreative、同社のホスト型MCPで利用可能で、新しい音声は元のセリフと同じ長さに収める必要がある。",
+      "url": "https://elevenlabs.io/blog/eleven-lipsync",
+      "source": "ElevenLabs（公式ブログ）",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/AsteaZD/status/2133744183437320632",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-18T11:28:13+09:00",
+      "queued_at": "2026-12-18T11:28:13+09:00"
+    }
+  ]
+}
