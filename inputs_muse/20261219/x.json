@@ -6,7 +6,7 @@
     "to": "2026-12-19T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 9,
+  "itemCount": 10,
   "items": [
     {
       "headline": "Pika、3Dモデル生成に対応——テキストや画像からSeed 3D 3.0・Tripo H3.5・Meshy 7.5でテクスチャ付き3Dオブジェクトを作成可能に",
@@ -124,6 +124,19 @@
       "breaking": false,
       "collected_at": "2026-12-18T15:28:38+09:00",
       "queued_at": "2026-12-18T15:28:38+09:00"
+    },
+    {
+      "headline": "OpenAI、音声モデル「GPT-Live-1.2」を発表——全二重ビデオ対応でChatGPTが聞く・話す・見るを同時に",
+      "summary": "OpenAIは12月18日、音声モデルGPT-Live-1.2を発表した。聞く・話すに加えてライブビデオ（カメラ映像と画面共有）を全二重でネイティブに扱え、ChatGPTではPlus／Pro／Business／Enterpriseのデフォルト音声モデルとなり、Free／Go向けには軽量版GPT-Live-1.2 Quipが提供される。CodexやDotの通話も担い、開発者はAPIでも利用できる。ChatGPTに15の新しい声が追加され全41声・11言語となり、音声ベンチマーク5件中4件、ビデオベンチマーク5件中4件で他モデル以上または同等とされる（OpenAI公式）。",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source": "OpenAI",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "x_url": "https://x.com/TechCrunch/status/2133956223443607589",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-19T01:16:23+09:00",
+      "queued_at": "2026-12-19T01:16:23+09:00"
     }
   ]
 }
