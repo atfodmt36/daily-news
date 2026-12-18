@@ -6,7 +6,7 @@
     "to": "2026-12-19T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 10,
+  "itemCount": 14,
   "items": [
     {
       "headline": "Pika、3Dモデル生成に対応——テキストや画像からSeed 3D 3.0・Tripo H3.5・Meshy 7.5でテクスチャ付き3Dオブジェクトを作成可能に",
@@ -137,6 +137,58 @@
       "breaking": false,
       "collected_at": "2026-12-19T01:16:23+09:00",
       "queued_at": "2026-12-19T01:16:23+09:00"
+    },
+    {
+      "headline": "Google、新モデル「Gemini Helium」を発表——Hydrogenの後継、Intelligence Index v5.1で55を記録し出力トークン40%超削減",
+      "summary": "Googleは12月18日、Geminiファミリーの新モデル「Gemini Helium」を発表した。高ボリュームなワークロード、並列サブエージェント、複雑な日常タスク向けに速度と効率を両立させ、Gemini Hydrogenの後継と位置づけられる。Artificial Analysis Intelligence Index v5.1で55（Hydrogenは50）を記録し、デフォルトの思考設定ではHydrogenの最高スコアと同等ながら出力トークンを40%超削減。価格は入力100万トークンあたり$1.50／出力$7.50、コンテキストは100万トークンで、Gemini API、AI Studio、Antigravity、Geminiアプリ等へ同日から展開。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "Google",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "x_url": "https://x.com/GoogleAI/status/2133964671229026316",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-19T03:38:00+09:00",
+      "queued_at": "2026-12-19T03:38:00+09:00"
+    },
+    {
+      "headline": "Anthropic、検証可能な推論プロトタイプ「FlashProve」を更新——証明スループット最大30倍、セーフガード実行の証明とアーキテクチャ秘匿に対応",
+      "summary": "Anthropicは、モデル提供者が申告どおりのモデルで応答していることを暗号学的に証明できるオープンソースの研究プロトタイプ「FlashProve」の更新を発表した。証明スループットは1,000トークンリクエストでH100あたり110トークン/秒から最大3,680トークン/秒へ最大約30倍に向上し、対応コンテキストも8K（短文脈）／256K（長文脈）へ拡大。新たに、セーフガードが実行されたことの証明と、モデルアーキテクチャ自体を秘匿する機能が加わった。研究プロトタイプであり独立したセキュリティ監査は未実施。",
+      "url": "https://x.com/AnthropicAI/status/2133985631860846733",
+      "source": "Anthropic",
+      "topic": "生成AI・その他",
+      "unconfirmed": false,
+      "x_url": "https://x.com/AnthropicAI/status/2133985631860846733",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-19T03:38:00+09:00",
+      "queued_at": "2026-12-19T03:38:00+09:00"
+    },
+    {
+      "headline": "OpenAI、ChatGPTの新応答システム「Intelligent UI」の構築を解説——回答ごとに専用UIを生成する新フォーマット",
+      "summary": "OpenAIは12月18日のエンジニアリング記事で、ChatGPTが回答ごとに最適な対話的インターフェースを生成する新応答システム「Intelligent UI」を解説した。Markdown・JSX・JavaScriptを組み合わせた新しい表現力の高い応答フォーマットが何を見せどう操作できるかを決め、サーバー側コンパイラ、クライアントランタイム、各プラットフォームのネイティブレンダラーを応答スタックに新設した。Codexエージェントによる並列プロファイリングと最適化で、初期テストで2倍超だったサーバーCPU増分を低く抑えたとしている。",
+      "url": "https://x.com/OpenAIDevs/status/2133972228052074998",
+      "source": "OpenAI",
+      "topic": "生成AI・その他",
+      "unconfirmed": false,
+      "x_url": "https://x.com/OpenAIDevs/status/2133972228052074998",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-19T03:38:00+09:00",
+      "queued_at": "2026-12-19T03:38:00+09:00"
+    },
+    {
+      "headline": "Artificial Analysis、Intelligence Index v5.1を発表——FrontierPhysicsを追加しスコア全体が平均約3ポイント低下",
+      "summary": "Artificial Analysisは12月18日、モデル知能の総合指標「Intelligence Index v5.1」を発表した。新規のFrontierPhysicsを追加し、AutomationBench-AAとGDP関連スコアを更新。指標の改定によりモデル全体のスコアは平均で約3ポイント低下し、上位3モデルは拮抗している。Gemini Heliumはxhigh思考レベルで55を記録し、Claude Opus 5.5と同等ながらタスクあたりコストは約3分の1とされた。",
+      "url": "https://x.com/ArtificialAnlys/status/2133923479317524905",
+      "source": "Artificial Analysis",
+      "topic": "論文・ベンチマーク",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ArtificialAnlys/status/2133923479317524905",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-19T03:38:00+09:00",
+      "queued_at": "2026-12-19T03:38:00+09:00"
     }
   ]
 }
