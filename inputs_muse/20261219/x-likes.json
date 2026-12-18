@@ -1,0 +1,22 @@
+{
+ "date": "20261219",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "start": "2026-12-18T08:00:00+09:00",
+  "end": "2026-12-19T08:00:00+09:00"
+ },
+ "source": "x-likes",
+ "itemCount": 1,
+ "items": [
+  {
+   "headline": "Niantic Spatial、単眼動画を2D地図に接地してメートル精度の3Dマップを構築する「MoM」を発表——水平ドリフトなしで大規模再構成SOTA",
+   "summary": "Niantic Spatialの研究者らは12月18日、単眼動画の3D再構成を一般的な2D街路地図に接地することで、オンライン・大規模・重力整合・メートルスケール・地理参照付きの密な3Dマッピングを実現するフレームワーク「MoM（Metric World Mapping on Maps）」のプレプリント（arXiv:2612.28885）とプロジェクトページを公開した。世界50超の都市・60時間超・100万フレーム超・300km超の軌跡で検証し、LaMAriaベンチマークの3D ATE平均は2.07mと、LoopMap（46.87m）等の従来手法を大きく上回り、ループ閉合なしで水平ドリフトを排除したとしている。オーナーのいいねが端緒。",
+   "url": "https://nianticspatial.github.io/mom/",
+   "source": "Niantic Spatial（プロジェクトページ）",
+   "topic": "建設×AI",
+   "unconfirmed": false,
+   "x_url": "https://x.com/Hengyi1999/status/2133902437484319019",
+   "collected_at": "2026-12-19T08:04:09+09:00"
+  }
+ ]
+}
