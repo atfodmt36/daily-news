@@ -6,7 +6,7 @@
     "to": "2026-12-19T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 6,
+  "itemCount": 9,
   "items": [
     {
       "headline": "Pika、3Dモデル生成に対応——テキストや画像からSeed 3D 3.0・Tripo H3.5・Meshy 7.5でテクスチャ付き3Dオブジェクトを作成可能に",
@@ -85,6 +85,45 @@
       "breaking": false,
       "collected_at": "2026-12-18T11:28:13+09:00",
       "queued_at": "2026-12-18T11:28:13+09:00"
+    },
+    {
+      "headline": "Noetra、ゼロから学習した国産日本語LLM2種を公開——110Bと226B MoE、8種ベンチでQwen3-235Bを上回る",
+      "summary": "NEDOと経済産業省のFRONTiaプロジェクトで国産マルチモーダル基盤モデルを開発するNoetraは12月18日、最初の開発成果として大規模言語モデル2種を公開した。ゼロから学習した1100億パラメータの「Noetra-110B」（最大256Kトークン入力）と、2260億パラメータのMoE型推論モデル「Noetra-226B-A20B」。8種類のベンチマークで指示追従性能や安全性、日本の文化・知識、エージェント性能などを測り、両モデルとも総合スコアでQwen3-235B-A22B-Thinking-2507を上回った。学習済みの重みは日本国内の法人・団体に国内での非商用利用に限って無償提供し、同日から利用申請の受け付けを始めた。",
+      "url": "https://it.impress.co.jp/articles/-/30140",
+      "source": "IT Leaders（Noetra発表）",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "x_url": "https://x.com/itleaders_jp/status/2133790150370976225",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-18T15:28:38+09:00",
+      "queued_at": "2026-12-18T15:28:38+09:00"
+    },
+    {
+      "headline": "Artificial Analysisの音声リーダーボード、MOSS-TTS-2.0-Pro-PreviewがQwenAudio4-TTS-Previewと首位タイに",
+      "summary": "Artificial Analysisは12月18日、MOSS AIの「MOSS-TTS-2.0-Pro-Preview」が同社の英語Controlled VoiceリーダーボードでQwenAudio4-TTS-Previewと首位タイになったと発表した。米国英語と英国英語の両方の声でQwenと互角の評価で、プロバイダ提供の音声でもトップ10に入った。StepAudio 3 TTSもトップ10圏内に入っている。",
+      "url": "https://x.com/ArtificialAnlys/status/2133769301299752990",
+      "source": "Artificial Analysis（公式）",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ArtificialAnlys/status/2133769301299752990",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-18T15:28:38+09:00",
+      "queued_at": "2026-12-18T15:28:38+09:00"
+    },
+    {
+      "headline": "ドン・キホーテのAI社員「近藤あい」、販促物の制作を1か月から1週間前後へ短縮——修正対応は1週間から10分程度に",
+      "summary": "PPIHが11月23日に正式デビューさせた宣伝担当のAI社員「近藤あい」について、ITmediaが12月15日に舞台裏を報じた。タレント起用では最低1か月程度かかっていた販促ボードやポスターの制作が1週間前後に短縮され、広告の軽微な修正も従来の約1週間から10分程度で対応できるようになった。試験運用開始の7月以降、9つの企画で起用されPOPや動画など約73種類の販促物に登場、SNS31投稿の再生数・表示数は合計310万回を超えた（11月26日時点）。",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/15/news034.html",
+      "source": "ITmedia（PPIH事例）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "x_url": "https://x.com/vanistabunny/status/2133762350239162634",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-18T15:28:38+09:00",
+      "queued_at": "2026-12-18T15:28:38+09:00"
     }
   ]
 }
