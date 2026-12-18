@@ -1,60 +1,72 @@
 {
-  "date": "2026/12/19",
-  "timezone": "Asia/Tokyo",
-  "window": {
-    "from": "2026-12-18T08:00:00+09:00",
-    "to": "2026-12-19T08:00:00+09:00"
+ "date": "2026/12/19",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-18T08:00:00+09:00",
+  "to": "2026-12-19T08:00:00+09:00"
+ },
+ "source": "web-search",
+ "itemCount": 5,
+ "items": [
+  {
+   "headline": "Boost Healthと専修大学大学院の共同研究、AIとコーチの9週間の伴走で生産性指標が74.3点から78.9点に改善——8社67名で検証",
+   "summary": "Boost Healthは12月13日、人材育成学会第24回年次大会で、タレントサクセスサービス「BOOST」の効果検証を発表した。2025年に導入した8社の社員67名を対象に、週1回のAIセルフセッションと専門コーチの伴走を9週間続けた前後を比較したところ、ストレス対処の「継続的対処」などが向上し、生産性指標の平均は74.3点から78.9点へ統計的に有意に改善した。利用前にストレスが高かった25名ではストレス指標が9.8点から7.0点へ約3割低下した。統制群のない前後比較で、AIとコーチそれぞれの効果は分けて検証されていない。",
+   "url": "https://www.sankei.com/pressrelease/prtimes/PUS5PKW5IBO4NCW2FB3S6MOMS4/",
+   "source": "Boost Health（PR TIMES／産経ニュース）",
+   "topic": "ビジネス・人材",
+   "unconfirmed": false,
+   "via": "web-search",
+   "breaking": false,
+   "collected_at": "2026-12-18T11:28:13+09:00",
+   "queued_at": "2026-12-18T11:28:13+09:00"
   },
-  "source": "web-search",
-  "itemCount": 4,
-  "items": [
-    {
-      "headline": "Boost Healthと専修大学大学院の共同研究、AIとコーチの9週間の伴走で生産性指標が74.3点から78.9点に改善——8社67名で検証",
-      "summary": "Boost Healthは12月13日、人材育成学会第24回年次大会で、タレントサクセスサービス「BOOST」の効果検証を発表した。2025年に導入した8社の社員67名を対象に、週1回のAIセルフセッションと専門コーチの伴走を9週間続けた前後を比較したところ、ストレス対処の「継続的対処」などが向上し、生産性指標の平均は74.3点から78.9点へ統計的に有意に改善した。利用前にストレスが高かった25名ではストレス指標が9.8点から7.0点へ約3割低下した。統制群のない前後比較で、AIとコーチそれぞれの効果は分けて検証されていない。",
-      "url": "https://www.sankei.com/pressrelease/prtimes/PUS5PKW5IBO4NCW2FB3S6MOMS4/",
-      "source": "Boost Health（PR TIMES／産経ニュース）",
-      "topic": "ビジネス・人材",
-      "unconfirmed": false,
-      "via": "web-search",
-      "breaking": false,
-      "collected_at": "2026-12-18T11:28:13+09:00",
-      "queued_at": "2026-12-18T11:28:13+09:00"
-    },
-    {
-      "headline": "Wrikeの4か国調査の日本分析、日本のリーダーはAI投資に自信87%も「非常に自信」は28%で最低——そのまま使える出力は41%",
-      "summary": "Wrikeは12月18日、グローバル調査「Wrike AI Performance Index 2026」（Sapio Research実施、米仏独日の上級意思決定者700名、日本は100名、2026年9〜10月）の日本分析を発表した。日本のリーダーの87%が自社のAI投資が成果を生み続けられる状態になりつつあると自信を持つ一方、「非常に自信がある」は28%で4か国最低だった。大幅な手直しなしに使えるAIアウトプットの割合は平均41%で4か国最低、AIで削減できた時間の平均36%が成果物の確認・修正に使われている。AI活用前にガバナンスや管理体制を整備していた組織は16%にとどまった。",
-      "url": "https://prtimes.jp/main/html/rd/p/000000026.000041519.html",
-      "source": "Wrike（PR TIMES）",
-      "topic": "ビジネス・人材",
-      "unconfirmed": false,
-      "via": "web-search",
-      "breaking": false,
-      "collected_at": "2026-12-18T15:28:38+09:00",
-      "queued_at": "2026-12-18T15:28:38+09:00"
-    },
-    {
-      "headline": "SmartHR調査、人事部門の生成AI活用は情報整理・要約が67.6%で最多——実務利用者の47.1%が検討時間の減少を実感",
-      "summary": "SmartHRは12月18日、「人事部門の生成AI活用と人材判断の実態調査」（2026年11月20〜24日、従業員51名以上の企業の経営・役員および人事部門の責任者・担当者対象）を発表した。人材の配置・登用・育成の過程で勤務先の人事部門が生成AIを使う用途は「判断に必要な情報を整理・要約する」が67.6%で最も高く、「候補者や育成方法など選択肢を洗い出す」が57.2%。生成AIの出力を実務で使った人の47.1%が検討にかかる時間の減少を、36.3%がこれまで候補に挙がらなかった人や選択肢の発見を実感した。一方、配置・登用・育成の課題は「社員の経験やスキルが把握できていない」が34.1%で最多だった。",
-      "url": "https://prtimes.jp/main/html/rd/p/000000481.000015987.html",
-      "source": "SmartHR（PR TIMES）",
-      "topic": "ビジネス・人材",
-      "unconfirmed": false,
-      "via": "web-search",
-      "breaking": false,
-      "collected_at": "2026-12-18T19:21:16+09:00",
-      "queued_at": "2026-12-18T19:21:16+09:00"
-    },
-    {
-      "headline": "Steelcaseの9か国調査、AIでオフィスの使い方が変わった日本の利用者は12%でAPAC平均47%を大きく下回る",
-      "summary": "日本スチールケースは12月18日、世界9か国のオフィスワーカー5,438人を対象とした「Steelcase WorkSpace Futures, Global User Survey 2026」の調査レポートを発表した。AIの利用によってオフィスの使い方が変わったと回答した日本のAI利用者は12%にとどまり、APAC平均47%（中国61%、インド58%）を大きく下回った。一方、APACではオフィス内で用途の異なる3種類以上のスペースを利用できる従業員は、利用できるスペースが限られる従業員と比べて生産性が14%、ウェルビーイングが20%高い結果となった。",
-      "url": "https://prtimes.jp/main/html/rd/p/000000001.000196668.html",
-      "source": "Steelcase（PR TIMES）",
-      "topic": "ビジネス・人材",
-      "unconfirmed": false,
-      "via": "web-search",
-      "breaking": false,
-      "collected_at": "2026-12-18T19:21:16+09:00",
-      "queued_at": "2026-12-18T19:21:16+09:00"
-    }
-  ]
+  {
+   "headline": "Wrikeの4か国調査の日本分析、日本のリーダーはAI投資に自信87%も「非常に自信」は28%で最低——そのまま使える出力は41%",
+   "summary": "Wrikeは12月18日、グローバル調査「Wrike AI Performance Index 2026」（Sapio Research実施、米仏独日の上級意思決定者700名、日本は100名、2026年9〜10月）の日本分析を発表した。日本のリーダーの87%が自社のAI投資が成果を生み続けられる状態になりつつあると自信を持つ一方、「非常に自信がある」は28%で4か国最低だった。大幅な手直しなしに使えるAIアウトプットの割合は平均41%で4か国最低、AIで削減できた時間の平均36%が成果物の確認・修正に使われている。AI活用前にガバナンスや管理体制を整備していた組織は16%にとどまった。",
+   "url": "https://prtimes.jp/main/html/rd/p/000000026.000041519.html",
+   "source": "Wrike（PR TIMES）",
+   "topic": "ビジネス・人材",
+   "unconfirmed": false,
+   "via": "web-search",
+   "breaking": false,
+   "collected_at": "2026-12-18T15:28:38+09:00",
+   "queued_at": "2026-12-18T15:28:38+09:00"
+  },
+  {
+   "headline": "SmartHR調査、人事部門の生成AI活用は情報整理・要約が67.6%で最多——実務利用者の47.1%が検討時間の減少を実感",
+   "summary": "SmartHRは12月18日、「人事部門の生成AI活用と人材判断の実態調査」（2026年11月20〜24日、従業員51名以上の企業の経営・役員および人事部門の責任者・担当者対象）を発表した。人材の配置・登用・育成の過程で勤務先の人事部門が生成AIを使う用途は「判断に必要な情報を整理・要約する」が67.6%で最も高く、「候補者や育成方法など選択肢を洗い出す」が57.2%。生成AIの出力を実務で使った人の47.1%が検討にかかる時間の減少を、36.3%がこれまで候補に挙がらなかった人や選択肢の発見を実感した。一方、配置・登用・育成の課題は「社員の経験やスキルが把握できていない」が34.1%で最多だった。",
+   "url": "https://prtimes.jp/main/html/rd/p/000000481.000015987.html",
+   "source": "SmartHR（PR TIMES）",
+   "topic": "ビジネス・人材",
+   "unconfirmed": false,
+   "via": "web-search",
+   "breaking": false,
+   "collected_at": "2026-12-18T19:21:16+09:00",
+   "queued_at": "2026-12-18T19:21:16+09:00"
+  },
+  {
+   "headline": "Steelcaseの9か国調査、AIでオフィスの使い方が変わった日本の利用者は12%でAPAC平均47%を大きく下回る",
+   "summary": "日本スチールケースは12月18日、世界9か国のオフィスワーカー5,438人を対象とした「Steelcase WorkSpace Futures, Global User Survey 2026」の調査レポートを発表した。AIの利用によってオフィスの使い方が変わったと回答した日本のAI利用者は12%にとどまり、APAC平均47%（中国61%、インド58%）を大きく下回った。一方、APACではオフィス内で用途の異なる3種類以上のスペースを利用できる従業員は、利用できるスペースが限られる従業員と比べて生産性が14%、ウェルビーイングが20%高い結果となった。",
+   "url": "https://prtimes.jp/main/html/rd/p/000000001.000196668.html",
+   "source": "Steelcase（PR TIMES）",
+   "topic": "ビジネス・人材",
+   "unconfirmed": false,
+   "via": "web-search",
+   "breaking": false,
+   "collected_at": "2026-12-18T19:21:16+09:00",
+   "queued_at": "2026-12-18T19:21:16+09:00"
+  },
+  {
+   "headline": "Coursera「Global Skills Report 2026」、新指標で日本が世界3位・アジア太平洋1位——AIセキュリティ受講761%増",
+   "summary": "Courseraは「Global Skills Report 2026」（第8版）を発表し、新指標「AI-Human Skills Synergy Index」（98カ国、学習者3億人超のデータとOxford InsightsのGovernment AI Readiness Indexを統合）で日本が世界3位、アジア太平洋1位となった。日本のAIコース受講登録は前年比84%増（世界67%増）、AIマイクロクレデンシャルは152%増。AIセキュリティの受講登録は761%増、エージェント型ワークフローは397%増、ヒューマンスキルでは複雑な問題解決が550%増と、AIスキルと人間スキルの同時学習が進んでいる。",
+   "url": "https://prtimes.jp/main/html/rd/p/000000002.000139287.html",
+   "source": "Coursera（PR TIMES）",
+   "topic": "ビジネス・人材",
+   "unconfirmed": false,
+   "via": "web-search",
+   "breaking": false,
+   "collected_at": "2026-12-18T23:21:00+09:00",
+   "queued_at": "2026-12-18T23:21:00+09:00"
+  }
+ ]
 }
