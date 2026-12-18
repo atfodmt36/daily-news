@@ -1,62 +1,102 @@
 {
-  "date": "2026/12/19",
-  "timezone": "Asia/Tokyo",
-  "window": {
-    "from": "2026-12-18T08:00:00+09:00",
-    "to": "2026-12-19T08:00:00+09:00"
+ "date": "2026/12/19",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-18T08:00:00+09:00",
+  "to": "2026-12-19T08:00:00+09:00"
+ },
+ "source": "mail-4ml",
+ "itemCount": 9,
+ "items": [
+  {
+   "collected_at": "2026-12-18T19:34:16+09:00",
+   "headline": "Micron決算、HBMは2027年分まで完売——売上・EPSとも市場予想を上回る",
+   "source": "ML_Bear Times",
+   "summary": "Micronが四半期決算を発表し、売上$63.6B・EPS $39.93でいずれも市場予想を上回り、次四半期ガイダンスも$68.0B±$1.5Bと強気だった。AIチップ向けHBMは2027年分の価格と数量がすでに確定済みで、大手顧客とのカスタムHBM5プログラムも発表された。一方でDRAMが非常にタイトな一方、NANDは短期需要に影響が出ているとして二極化を指摘する声もある。",
+   "topic": "AIインフラ",
+   "unconfirmed": false,
+   "url": "https://x.com/StockMKTNewz/status/2133677986368901127",
+   "x_url": "https://x.com/StockMKTNewz/status/2133677986368901127"
   },
-  "source": "mail-4ml",
-  "itemCount": 5,
-  "items": [
-    {
-      "collected_at": "2026-12-18T19:34:16+09:00",
-      "headline": "Micron決算、HBMは2027年分まで完売——売上・EPSとも市場予想を上回る",
-      "source": "ML_Bear Times",
-      "summary": "Micronが四半期決算を発表し、売上$63.6B・EPS $39.93でいずれも市場予想を上回り、次四半期ガイダンスも$68.0B±$1.5Bと強気だった。AIチップ向けHBMは2027年分の価格と数量がすでに確定済みで、大手顧客とのカスタムHBM5プログラムも発表された。一方でDRAMが非常にタイトな一方、NANDは短期需要に影響が出ているとして二極化を指摘する声もある。",
-      "topic": "AIインフラ",
-      "unconfirmed": false,
-      "url": "https://x.com/StockMKTNewz/status/2133677986368901127",
-      "x_url": "https://x.com/StockMKTNewz/status/2133677986368901127"
-    },
-    {
-      "collected_at": "2026-12-18T19:34:16+09:00",
-      "headline": "Meta、Muse for Enterpriseを2027年前半に投入へ——Accentureなどと組み法人販売を構築",
-      "source": "ML_Bear Times",
-      "summary": "The Informationによると、Metaは法人向けのMuse for Enterpriseを2027年前半に投入する計画で、社内メモでは営業チームを構築中とされる。Accenture、Deloitte、IBMなどと組んで大企業への販売・導入を進める見通しで、法人市場ではAnthropicとOpenAIに加えMetaも主要な競合になるとの見方が出ている（報道ベースのため未確認）。",
-      "topic": "ビジネス・人材",
-      "unconfirmed": true,
-      "url": "https://x.com/theinformation/status/2133676131924500583",
-      "x_url": "https://x.com/theinformation/status/2133676131924500583"
-    },
-    {
-      "collected_at": "2026-12-18T19:34:16+09:00",
-      "headline": "PFNチーム、KaggleのCASMIコンペで世界9位の金メダル——自社チップMN-Core 2のみのソロチームも17位で金圏",
-      "source": "ML_Bear Times",
-      "summary": "質量分析スペクトルから分子構造を予測するKaggleコンペ「Enveda CASMI 2026」で、Preferred Networksのチームが7,275チーム中世界9位に入り金メダルを獲得した。別のソロチームも自社AI半導体MN-Core 2のみを使って17位でトップ20入りし、PFN関係者が2つの金メダルを得た。大きなShake upが起きたコンペで上位を確保した点が評価されている。",
-      "topic": "論文・ベンチマーク",
-      "unconfirmed": false,
-      "url": "https://x.com/PreferredNetJP/status/2133790966788284530",
-      "x_url": "https://x.com/PreferredNetJP/status/2133790966788284530"
-    },
-    {
-      "collected_at": "2026-12-18T19:34:16+09:00",
-      "headline": "Gemini APIのManaged Agents、Google AI Studioで管理・観測可能に",
-      "source": "ML_Bear Times",
-      "summary": "Gemini APIのManaged AgentsをGoogle AI Studio上で管理・観測できるようになった。1回のAPI呼び出しでホスト型Linuxサンドボックスが起動し、コードの作成・実行、ファイル管理、Web検索、トリガー作成やスケジュール実行が可能で、エージェント実行基盤を自前で用意せずに構築から運用・観測まで一貫して扱える点が開発者にとっての利点とされる。",
-      "topic": "エージェント",
-      "unconfirmed": false,
-      "url": "https://x.com/GoogleAIStudio/status/2133673008145498177",
-      "x_url": "https://x.com/GoogleAIStudio/status/2133673008145498177"
-    },
-    {
-      "collected_at": "2026-12-18T19:34:16+09:00",
-      "headline": "日本語ASRモデル「Haas-ja-v1.5」公開——ストリーミング認識と特定話者フォーカスを追加",
-      "source": "ML_Bear Times",
-      "summary": "10月末にOSSとして公開された日本語音声認識モデルHaas-jaの新バージョンv1.5が公開された。v1.0から認識精度がさらに改善され、フィラー書き起こしの制御、ノイズ耐性強化、ストリーミング認識、特定の話者にフォーカスするモードが加わった。オンデバイスモデルも公開されており、手元の環境で実用的に試せる点が評価されている。",
-      "topic": "音声AI（合成・認識・翻訳）",
-      "unconfirmed": false,
-      "url": "https://x.com/tatsunari_m/status/2133776570133467338",
-      "x_url": "https://x.com/tatsunari_m/status/2133776570133467338"
-    }
-  ]
+  {
+   "collected_at": "2026-12-18T19:34:16+09:00",
+   "headline": "Meta、Muse for Enterpriseを2027年前半に投入へ——Accentureなどと組み法人販売を構築",
+   "source": "ML_Bear Times",
+   "summary": "The Informationによると、Metaは法人向けのMuse for Enterpriseを2027年前半に投入する計画で、社内メモでは営業チームを構築中とされる。Accenture、Deloitte、IBMなどと組んで大企業への販売・導入を進める見通しで、法人市場ではAnthropicとOpenAIに加えMetaも主要な競合になるとの見方が出ている（報道ベースのため未確認）。",
+   "topic": "ビジネス・人材",
+   "unconfirmed": true,
+   "url": "https://x.com/theinformation/status/2133676131924500583",
+   "x_url": "https://x.com/theinformation/status/2133676131924500583"
+  },
+  {
+   "collected_at": "2026-12-18T19:34:16+09:00",
+   "headline": "PFNチーム、KaggleのCASMIコンペで世界9位の金メダル——自社チップMN-Core 2のみのソロチームも17位で金圏",
+   "source": "ML_Bear Times",
+   "summary": "質量分析スペクトルから分子構造を予測するKaggleコンペ「Enveda CASMI 2026」で、Preferred Networksのチームが7,275チーム中世界9位に入り金メダルを獲得した。別のソロチームも自社AI半導体MN-Core 2のみを使って17位でトップ20入りし、PFN関係者が2つの金メダルを得た。大きなShake upが起きたコンペで上位を確保した点が評価されている。",
+   "topic": "論文・ベンチマーク",
+   "unconfirmed": false,
+   "url": "https://x.com/PreferredNetJP/status/2133790966788284530",
+   "x_url": "https://x.com/PreferredNetJP/status/2133790966788284530"
+  },
+  {
+   "collected_at": "2026-12-18T19:34:16+09:00",
+   "headline": "Gemini APIのManaged Agents、Google AI Studioで管理・観測可能に",
+   "source": "ML_Bear Times",
+   "summary": "Gemini APIのManaged AgentsをGoogle AI Studio上で管理・観測できるようになった。1回のAPI呼び出しでホスト型Linuxサンドボックスが起動し、コードの作成・実行、ファイル管理、Web検索、トリガー作成やスケジュール実行が可能で、エージェント実行基盤を自前で用意せずに構築から運用・観測まで一貫して扱える点が開発者にとっての利点とされる。",
+   "topic": "エージェント",
+   "unconfirmed": false,
+   "url": "https://x.com/GoogleAIStudio/status/2133673008145498177",
+   "x_url": "https://x.com/GoogleAIStudio/status/2133673008145498177"
+  },
+  {
+   "collected_at": "2026-12-18T19:34:16+09:00",
+   "headline": "日本語ASRモデル「Haas-ja-v1.5」公開——ストリーミング認識と特定話者フォーカスを追加",
+   "source": "ML_Bear Times",
+   "summary": "10月末にOSSとして公開された日本語音声認識モデルHaas-jaの新バージョンv1.5が公開された。v1.0から認識精度がさらに改善され、フィラー書き起こしの制御、ノイズ耐性強化、ストリーミング認識、特定の話者にフォーカスするモードが加わった。オンデバイスモデルも公開されており、手元の環境で実用的に試せる点が評価されている。",
+   "topic": "音声AI（合成・認識・翻訳）",
+   "unconfirmed": false,
+   "url": "https://x.com/tatsunari_m/status/2133776570133467338",
+   "x_url": "https://x.com/tatsunari_m/status/2133776570133467338"
+  },
+  {
+   "collected_at": "2026-12-19T07:34:41+09:00",
+   "headline": "Anthropic、LLMがコードを書く時代向けの新言語「Rattle」をGitHubで公開か",
+   "source": "ML_Bear Times",
+   "summary": "Anthropicが、LLMがコードの大半を書く未来を想定した新言語RattleをGitHubで公開したと話題になっている。生成コードが機械語レベルまで正しく動くことをAIが数学的に証明できる設計で、デバッグビルド10倍高速を目指すとされ、依存型を持つ独特な言語だとの指摘もある。公式発表の一次投稿は確認できておらず、紹介投稿ベースのため未確認。",
+   "topic": "開発ツール",
+   "unconfirmed": true,
+   "url": "https://x.com/LuminaBench/status/2133947048709722115",
+   "x_url": "https://x.com/LuminaBench/status/2133947048709722115"
+  },
+  {
+   "collected_at": "2026-12-19T07:34:41+09:00",
+   "headline": "Capy、数百のコーディングAgentを並列実行する「Capy Swarms」を公開",
+   "source": "ML_Bear Times",
+   "summary": "Capyが、1つの目標をクラウドVM上の数百のコーディングエージェントに分担させるCapy Swarmsを公開した。Captainエージェントが作業を並列VMに振り分け、公開前には990件の脆弱性をエクスプロイト付きで検証したとされる。付随レポートではエージェント群の協調がボトルネックと指摘し、構造化された協調と良い検証器で解決したと紹介されている。",
+   "topic": "エージェント",
+   "unconfirmed": false,
+   "url": "https://x.com/capydotai/status/2133972355907309693",
+   "x_url": "https://x.com/capydotai/status/2133972355907309693"
+  },
+  {
+   "collected_at": "2026-12-19T07:34:41+09:00",
+   "headline": "Epoch AI、中国モデルが米国モデルから蒸留した可能性を文体分析で示唆",
+   "source": "ML_Bear Times",
+   "summary": "Epoch AIが131のAIモデルの文体パターンを比較し、複数の中国モデルが米国モデルから学んだ可能性を示した。Kimi-K3やGLM-5.3の出力は自社の前世代よりFable 5の出力に近いという分析が共有されている。中国の蒸留が終わりつつある中、Kimi K3.2 Flashなど今後のリリースで品質を保てるかに注目が集まっている。",
+   "topic": "論文・ベンチマーク",
+   "unconfirmed": false,
+   "url": "https://x.com/EpochAIResearch/status/2133993589546140079",
+   "x_url": "https://x.com/EpochAIResearch/status/2133993589546140079"
+  },
+  {
+   "collected_at": "2026-12-19T07:34:41+09:00",
+   "headline": "Neel Nanda氏がGoogleを退職——解釈可能性チームを3年率い、AI開発の減速と安全性研究の加速を訴え",
+   "source": "ML_Bear Times",
+   "summary": "Googleで3年間解釈可能性チームを率いたNeel Nanda氏が退職を発表した。同氏は解釈可能性やAI安全性の研究が間に合う軌道にないとし、開発の減速と安全性研究の加速を訴えている。ラボの外で自由に発言できる人材が増えるのは良いことだとして、Nathan Lambert氏らが歓迎している。",
+   "topic": "ビジネス・人材",
+   "unconfirmed": false,
+   "url": "https://x.com/NeelNanda5/status/2134011578966216936",
+   "x_url": "https://x.com/NeelNanda5/status/2134011578966216936"
+  }
+ ]
 }
