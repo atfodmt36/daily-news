@@ -1,0 +1,62 @@
+{
+  "date": "2026/12/19",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-18T08:00:00+09:00",
+    "to": "2026-12-19T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 5,
+  "items": [
+    {
+      "collected_at": "2026-12-18T19:34:16+09:00",
+      "headline": "Micron決算、HBMは2027年分まで完売——売上・EPSとも市場予想を上回る",
+      "source": "ML_Bear Times",
+      "summary": "Micronが四半期決算を発表し、売上$63.6B・EPS $39.93でいずれも市場予想を上回り、次四半期ガイダンスも$68.0B±$1.5Bと強気だった。AIチップ向けHBMは2027年分の価格と数量がすでに確定済みで、大手顧客とのカスタムHBM5プログラムも発表された。一方でDRAMが非常にタイトな一方、NANDは短期需要に影響が出ているとして二極化を指摘する声もある。",
+      "topic": "AIインフラ",
+      "unconfirmed": false,
+      "url": "https://x.com/StockMKTNewz/status/2133677986368901127",
+      "x_url": "https://x.com/StockMKTNewz/status/2133677986368901127"
+    },
+    {
+      "collected_at": "2026-12-18T19:34:16+09:00",
+      "headline": "Meta、Muse for Enterpriseを2027年前半に投入へ——Accentureなどと組み法人販売を構築",
+      "source": "ML_Bear Times",
+      "summary": "The Informationによると、Metaは法人向けのMuse for Enterpriseを2027年前半に投入する計画で、社内メモでは営業チームを構築中とされる。Accenture、Deloitte、IBMなどと組んで大企業への販売・導入を進める見通しで、法人市場ではAnthropicとOpenAIに加えMetaも主要な競合になるとの見方が出ている（報道ベースのため未確認）。",
+      "topic": "ビジネス・人材",
+      "unconfirmed": true,
+      "url": "https://x.com/theinformation/status/2133676131924500583",
+      "x_url": "https://x.com/theinformation/status/2133676131924500583"
+    },
+    {
+      "collected_at": "2026-12-18T19:34:16+09:00",
+      "headline": "PFNチーム、KaggleのCASMIコンペで世界9位の金メダル——自社チップMN-Core 2のみのソロチームも17位で金圏",
+      "source": "ML_Bear Times",
+      "summary": "質量分析スペクトルから分子構造を予測するKaggleコンペ「Enveda CASMI 2026」で、Preferred Networksのチームが7,275チーム中世界9位に入り金メダルを獲得した。別のソロチームも自社AI半導体MN-Core 2のみを使って17位でトップ20入りし、PFN関係者が2つの金メダルを得た。大きなShake upが起きたコンペで上位を確保した点が評価されている。",
+      "topic": "論文・ベンチマーク",
+      "unconfirmed": false,
+      "url": "https://x.com/PreferredNetJP/status/2133790966788284530",
+      "x_url": "https://x.com/PreferredNetJP/status/2133790966788284530"
+    },
+    {
+      "collected_at": "2026-12-18T19:34:16+09:00",
+      "headline": "Gemini APIのManaged Agents、Google AI Studioで管理・観測可能に",
+      "source": "ML_Bear Times",
+      "summary": "Gemini APIのManaged AgentsをGoogle AI Studio上で管理・観測できるようになった。1回のAPI呼び出しでホスト型Linuxサンドボックスが起動し、コードの作成・実行、ファイル管理、Web検索、トリガー作成やスケジュール実行が可能で、エージェント実行基盤を自前で用意せずに構築から運用・観測まで一貫して扱える点が開発者にとっての利点とされる。",
+      "topic": "エージェント",
+      "unconfirmed": false,
+      "url": "https://x.com/GoogleAIStudio/status/2133673008145498177",
+      "x_url": "https://x.com/GoogleAIStudio/status/2133673008145498177"
+    },
+    {
+      "collected_at": "2026-12-18T19:34:16+09:00",
+      "headline": "日本語ASRモデル「Haas-ja-v1.5」公開——ストリーミング認識と特定話者フォーカスを追加",
+      "source": "ML_Bear Times",
+      "summary": "10月末にOSSとして公開された日本語音声認識モデルHaas-jaの新バージョンv1.5が公開された。v1.0から認識精度がさらに改善され、フィラー書き起こしの制御、ノイズ耐性強化、ストリーミング認識、特定の話者にフォーカスするモードが加わった。オンデバイスモデルも公開されており、手元の環境で実用的に試せる点が評価されている。",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "url": "https://x.com/tatsunari_m/status/2133776570133467338",
+      "x_url": "https://x.com/tatsunari_m/status/2133776570133467338"
+    }
+  ]
+}
