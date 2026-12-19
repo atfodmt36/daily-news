@@ -1,0 +1,72 @@
+{
+ "date": "2026/12/20",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-19T08:00:00+09:00",
+  "to": "2026-12-20T08:00:00+09:00"
+ },
+ "source": "mail-4ml",
+ "itemCount": 6,
+ "items": [
+  {
+   "collected_at": "2026-12-20T07:34:04+09:00",
+   "headline": "Anthropic、次期OpusでLLM事前学習研究への支援をブロックへ——研究者から反発、Codex移行の報告も",
+   "source": "ML_Bear Times",
+   "summary": "Anthropicが次期Opusモデルから、Claudeを使ったLLM事前学習研究への支援をモデルサイズを問わずブロックすると発表した。対象はデータ、トークナイザ、アーキテクチャ、スケーリングなどで、該当作業はアプリ内で旧モデルに自動でフォールバックする。通常のコーディングや非LLMの機械学習は対象外だが、Nathan Lambert氏ら研究者が強く反発し、Codexへ移行して解約したとの報告も出ている。Sam McCandlish氏の公式投稿で確認した。",
+   "topic": "生成AI・その他",
+   "unconfirmed": false,
+   "url": "https://x.com/Sam_McCandlish/status/2134118897267728668",
+   "x_url": "https://x.com/Sam_McCandlish/status/2134118897267728668"
+  },
+  {
+   "collected_at": "2026-12-20T07:34:04+09:00",
+   "headline": "Gemmaコンペ1位チーム、評価プロセスのハックで失格【続報】",
+   "source": "ML_Bear Times",
+   "summary": "KaggleのGemma 4 Developer Agent Competitionで、テストだけ通すパッチで1位となったチームが、評価プロセスをハックしたとして失格となった（2026-12-03にメールで扱った1位解法の続報）。上位の順位が入れ替わり、評価系の堅牢性やLLMコンペにおける評価設計の難しさを改めて示す事例として注目されている。",
+   "topic": "モデル評価",
+   "unconfirmed": false,
+   "url": "https://x.com/kagglingdieter/status/2134193635122172415",
+   "x_url": "https://x.com/kagglingdieter/status/2134193635122172415"
+  },
+  {
+   "collected_at": "2026-12-20T07:34:04+09:00",
+   "headline": "Mistral 5、1M文脈でも疎注意層は2kトークンのみ参照する構造が判明【続報】",
+   "source": "ML_Bear Times",
+   "summary": "Mistral 5 Nano／Flash（2026-12-18にキュー済みのリリース）のアーキテクチャ分析が出た。40層のGated DeltaProduct層は系列あたり50MiBの状態しか保持せず、12層の疎注意層は1Mトークンの文脈でもそれぞれ2kトークンだけを参照する。FlashはArtificial AnalysisのIntelligence Indexで40.4と報告され、llama.cpp開発者のGeorgi Gerganov氏もNanoを好意的に評価している。SemiAnalysisの分析投稿に基づく。",
+   "topic": "モデル",
+   "unconfirmed": false,
+   "url": "https://x.com/SemiAnalysis_/status/2134136822011699375",
+   "x_url": "https://x.com/SemiAnalysis_/status/2134136822011699375"
+  },
+  {
+   "collected_at": "2026-12-20T07:34:04+09:00",
+   "headline": "ブラウザで動く3.1MBの日本語TTS「chibi-tts」公開",
+   "source": "ML_Bear Times",
+   "summary": "ブラウザ内だけで動作する3.1MBの日本語音声合成モデルchibi-ttsが公開された。開発中のirodori-cpuの1/170のサイズで高速に合成でき、解説記事に組み込まれていてすぐ試せる。公開直後から有志による追加学習モデル（お姉さん風・囁き風）の配布も始まり、小型LLMやASRと組んだ対話デモも出ている。watchではseen_onlyだったが、開発者本人の一次リリース投稿のためメール側で採用した。",
+   "topic": "音声AI（合成・認識・翻訳）",
+   "unconfirmed": false,
+   "url": "https://x.com/gyakuse/status/2134221182270575061",
+   "x_url": "https://x.com/gyakuse/status/2134221182270575061"
+  },
+  {
+   "collected_at": "2026-12-20T07:34:04+09:00",
+   "headline": "Inferact、TPU v7でKimi-K3.1-Pro推論を拡張——GB200比で最大2.6倍のトークン単価効率",
+   "source": "ML_Bear Times",
+   "summary": "Inferactが、vLLMのTorchTPU上のmegakernelバックエンドでKimi-K3.1-Proのエージェント推論をTPU v7で16チップ1スライスから80チップまで拡張した。AgentXで1スライスあたりP90で472 tok/s/user、80チップで17,331 TPGSを達成し、GB200比で1.9〜2.6倍のドルあたりトークン効率と報告している。SemiAnalysisも称賛した。",
+   "topic": "AIインフラ",
+   "unconfirmed": false,
+   "url": "https://x.com/inferact/status/2134046095953305790",
+   "x_url": "https://x.com/inferact/status/2134046095953305790"
+  },
+  {
+   "collected_at": "2026-12-20T07:34:04+09:00",
+   "headline": "LangChain、常駐型Agentの5つの設計パターンを公開",
+   "source": "ML_Bear Times",
+   "summary": "LangChainが、ユーザーの指示を待たずバックグラウンドで動き続ける常駐型エージェントの設計パターンを公開した。自ら追うゴール、1時間ごとのheartbeatと1日1回までの自発提案、夜間の記憶整理など5つのパターンが挙げられている。Harrison Chase氏は決定版のレシピはまだないとしつつ、新規開発の出発点として活用を勧めている。",
+   "topic": "エージェント",
+   "unconfirmed": false,
+   "url": "https://x.com/LangChain/status/2134340459669397504",
+   "x_url": "https://x.com/LangChain/status/2134340459669397504"
+  }
+ ]
+}
