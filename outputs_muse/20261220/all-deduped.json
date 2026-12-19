@@ -1,0 +1,379 @@
+{
+  "date": "2026/12/20",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-19T08:00:00+09:00",
+    "to": "2026-12-20T08:00:00+09:00"
+  },
+  "itemCount": 22,
+  "items": [
+    {
+      "headline": "Edge の Copilot がブラウザーのタブごとに別々の会話を保持へ（ロードマップに追加）",
+      "summary": "Edge の Copilot がタブごとに別の会話を持つようになる。タブを切り替えるとそのタブの会話が表示され、既存のタブや会話から開いた新しいタブは元の会話を引き継ぐ。ページの文脈を使う機能は変わらない。開発中で、GA は 2027年1月の予定（Worldwide 標準マルチテナント、Web）。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583361",
+      "otherUrls": [],
+      "source": "Microsoft 365 ロードマップ",
+      "topic": "Microsoft 365 Copilot",
+      "section": "エージェント",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-20T08:27:22+09:00",
+      "published_at": "2026-12-19T08:15:16+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Power Apps Premium の自動割り当てポリシーを Copilot Managed Runtime のアプリ起動にも適用へ",
+      "summary": "自動割り当てポリシーを有効にしている組織では、Copilot Managed Runtime のアプリを起動したユーザーに、ライセンスも支出ポリシーも無ければ Power Apps Premium ライセンスが割り当てられる。支出ポリシーの対象ユーザーは、既定では引き続き Copilot Credits を消費する（ライセンスを割り当てる新しい設定も追加予定）。アプリの作成は影響を受けない。展開は 2027年2月1日に始まり、GA は 2027年2月の予定。管理者の対応は不要。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583236",
+      "otherUrls": [
+        "https://mc.merill.net/message/MC1598761"
+      ],
+      "source": "Microsoft 365 ロードマップ / メッセージセンター MC1598761",
+      "topic": "Microsoft 365 Copilot",
+      "section": "エージェント",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-20T08:27:22+09:00",
+      "published_at": "2026-12-19T08:15:16+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": true
+    },
+    {
+      "headline": "Copilot Chat のモデル選択で従量課金（UBB）モデルを選べる機能がロードマップで「Launched」に",
+      "summary": "Copilot Chat のモデル選択から、従量課金が必要なモデルを選べる。テナント管理者がクレジットを割り当てる必要があり、使い切ったユーザーは管理者に追加を依頼できる。ロードマップでは Launched・GA 2026年12月（プレビューは 2026年11月）、対象はデスクトップと Web。12/19 の更新で何が変わったかは RSS からは特定できない。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=571400",
+      "otherUrls": [],
+      "source": "Microsoft 365 ロードマップ",
+      "topic": "Microsoft 365 Copilot",
+      "section": "エージェント",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-20T08:27:22+09:00",
+      "published_at": "2026-12-19T08:08:53+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Microsoft 365 管理センターの Copilot Connectors 利用状況レポートがロードマップで「Launched」に",
+      "summary": "Microsoft 365 Copilot での Copilot Connectors の利用状況を示すレポートが管理センターに追加される。コネクタ全体の利用状況、コネクタを使った応答の推移、ユーザー単位の利用状況を見られる。ロードマップでは Launched・GA 2026年11月（プレビューは 2026年6月）で、項目の更新日は 12/18 23:09Z。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=519571",
+      "otherUrls": [],
+      "source": "Microsoft 365 ロードマップ",
+      "topic": "Microsoft 365 Copilot",
+      "section": "エージェント",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-20T08:27:22+09:00",
+      "published_at": "2026-12-19T08:09:58+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "SharePoint で Copilot が HTML ページを作れる機能がロードマップで「Launched」に",
+      "summary": "SharePoint で Copilot を使って HTML を作るか、手元の HTML をアップロードして、ページライブラリに SharePoint ページとして表示・編集・共有できる。既存の ASPX ページと並んで使える。ロードマップでは Launched・GA 2026年10月・Targeted Release で、項目の更新日は 12/18 23:09Z。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=569208",
+      "otherUrls": [],
+      "source": "Microsoft 365 ロードマップ",
+      "topic": "Microsoft 365 Copilot",
+      "section": "エージェント",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-20T08:27:22+09:00",
+      "published_at": "2026-12-19T08:09:14+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Gemmaコンペ1位チーム、評価プロセスのハックで失格【続報】",
+      "summary": "KaggleのGemma 4 Developer Agent Competitionで、テストだけ通すパッチで1位となったチームが、評価プロセスをハックしたとして失格となった（2026-12-03にメールで扱った1位解法の続報）。上位の順位が入れ替わり、評価系の堅牢性やLLMコンペにおける評価設計の難しさを改めて示す事例として注目されている。",
+      "url": "https://x.com/kagglingdieter/status/2134193635122172415",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "モデル評価",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-20T07:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Mistral 5、1M文脈でも疎注意層は2kトークンのみ参照する構造が判明【続報】",
+      "summary": "Mistral 5 Nano／Flash（2026-12-18にキュー済みのリリース）のアーキテクチャ分析が出た。40層のGated DeltaProduct層は系列あたり50MiBの状態しか保持せず、12層の疎注意層は1Mトークンの文脈でもそれぞれ2kトークンだけを参照する。FlashはArtificial AnalysisのIntelligence Indexで40.4と報告され、llama.cpp開発者のGeorgi Gerganov氏もNanoを好意的に評価している。SemiAnalysisの分析投稿に基づく。",
+      "url": "https://x.com/SemiAnalysis_/status/2134136822011699375",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-20T07:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "ブラウザで動く3.1MBの日本語TTS「chibi-tts」公開",
+      "summary": "ブラウザ内だけで動作する3.1MBの日本語音声合成モデルchibi-ttsが公開された。開発中のirodori-cpuの1/170のサイズで高速に合成でき、解説記事に組み込まれていてすぐ試せる。公開直後から有志による追加学習モデル（お姉さん風・囁き風）の配布も始まり、小型LLMやASRと組んだ対話デモも出ている。watchではseen_onlyだったが、開発者本人の一次リリース投稿のためメール側で採用した。",
+      "url": "https://x.com/gyakuse/status/2134221182270575061",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "section": "モデル",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-20T07:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Inferact、TPU v7でKimi-K3.1-Pro推論を拡張——GB200比で最大2.6倍のトークン単価効率",
+      "summary": "Inferactが、vLLMのTorchTPU上のmegakernelバックエンドでKimi-K3.1-Proのエージェント推論をTPU v7で16チップ1スライスから80チップまで拡張した。AgentXで1スライスあたりP90で472 tok/s/user、80チップで17,331 TPGSを達成し、GB200比で1.9〜2.6倍のドルあたりトークン効率と報告している。SemiAnalysisも称賛した。",
+      "url": "https://x.com/inferact/status/2134046095953305790",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "AIインフラ",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-20T07:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "LangChain、常駐型Agentの5つの設計パターンを公開",
+      "summary": "LangChainが、ユーザーの指示を待たずバックグラウンドで動き続ける常駐型エージェントの設計パターンを公開した。自ら追うゴール、1時間ごとのheartbeatと1日1回までの自発提案、夜間の記憶整理など5つのパターンが挙げられている。Harrison Chase氏は決定版のレシピはまだないとしつつ、新規開発の出発点として活用を勧めている。",
+      "url": "https://x.com/LangChain/status/2134340459669397504",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-20T07:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "OpenAI、Etched製チップ向けに自社モデルが推論カーネルを自動開発——Kimi-K3 MLAカーネルが28時間で性能上限の97%に到達",
+      "summary": "OpenAIはEtchedとの協業で、自社モデルが学習データに含まれないEtchedのアーキテクチャ向けに推論ソフトを自動開発・最適化できることを示した。Kimi-K3のGated MLAカーネルをゼロから構築し28時間でルーフライン（性能上限）の97%に到達。専門家が最適化済みのKimi-K3実装でもプリフィル処理を14.2%改善し、DeepSeek-V3.1のデコードは同時実行数256で116%向上した。",
+      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "otherUrls": [
+        "https://x.com/OpenAI/status/2134053666172940345"
+      ],
+      "source": "OpenAI",
+      "topic": "生成AI・その他",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-19T09:15:07+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Thinking Machines、エージェントのモデル微調整能力を測る新ベンチマーク「TinkerBench」を公開",
+      "summary": "Thinking Machinesが、AIエージェントが既製の小型モデルを実務タスク向けにどれだけうまくファインチューニングできるかを測る新ベンチマーク「TinkerBench」を公開した。エージェントはTinker APIを使ってモデルを選び微調整する。Artificial Analysisが提携し、TinkerBench-AAリーダーボードをホストする。",
+      "url": "https://x.com/ArtificialAnlys/status/2134054207741387171/photo/1",
+      "otherUrls": [],
+      "source": "Artificial Analysis（公式X）",
+      "topic": "評価",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-19T11:30:11+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "コーディングエージェントが検索エンジンを構築できるかを測る新ベンチマーク「Search-Engine Bench」を公開",
+      "summary": "検索エンジン開発そのものを評価する初のベンチマーク「Search-Engine Bench」がarXivで公開された。検索パイプライン構築・基盤モデル訓練・RAGシステム開発など現実的な47タスクで構成され、公開検証データで対話的に開発し非公開クエリで評価する。エージェントは多くの実行で動作する解を出せる一方、タスク要件への適応、検索品質とレイテンシ／リソースの両立、検証フィードバックの活用、未知クエリへの汎化に大きな限界が残った。ベンチマークデータと評価ツールキットは公開されている。",
+      "url": "https://arxiv.org/abs/2612.16984",
+      "otherUrls": [
+        "https://x.com/cv_usk/status/2134130601619833223"
+      ],
+      "source": "arXiv",
+      "topic": "評価",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-19T13:14:23+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Anthropic、AI研究への安全対策を拡大——次期Opusで事前学習研究をブロック、公開モデルのLLM研究能力の伸びも抑制",
+      "summary": "Anthropicは12月18日、ClaudeのAI研究利用への安全対策拡大を公式に発表した。次期Opusモデルから、LLMの事前学習（学習データ、トークナイザ、アーキテクチャ、最適化器、スケーリング）に関する作業をブロックし、対象作業は旧モデルへ自動フォールバックする。あわせてFable 5.2以降、公開モデルのLLM研究開発能力の伸びを意図的に抑える学習側の変更も行ってきたと明かした。理由は、モデル自身が計算効率を高める「compute multiplier」を発見する能力が高まり、危険なモデル開発や制御不能な知能爆発、中国の追い上げを加速しかねないため。自社の次期大規模事前学習は少なくとも6週間延期したという。",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "otherUrls": [
+        "https://x.com/Sam_McCandlish/status/2134118897267728668",
+        "https://x.com/DevOpsRobert/status/2134137378851721629/photo/1"
+      ],
+      "source": "Anthropic（公式）",
+      "topic": "Claude",
+      "section": "エージェント",
+      "collectedFrom": [
+        "x",
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-19T15:22:44+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Prime Intellect、オープンウェイトのエージェントモデル「INTELLECT-4」を公開——284B MoE・活性13B・100万トークン文脈",
+      "summary": "Prime Intellectは12月18日、長時間のエージェント作業向けに再帰的言語モデル（RLM）として学習したオープンウェイトモデル「INTELLECT-4」を公開した。DeepSeek-V4-Flashをベースに自社スタックModel Factoryで事後学習を行った284BパラメータのMoE（活性13B）で、文脈は100万トークン。重みはMITライセンスでHugging Faceに公開され、学習スタック（prime-rl、verifiers、Prime Agent）もオープンソース化された。同社評価ではAPEX-Agents 1.1で64.3（GLM-5.3 Flashは52.8）、AutomationBenchで74.5を記録したとする。",
+      "url": "https://www.primeintellect.ai/blog/intellect-4",
+      "otherUrls": [
+        "https://x.com/Defiantfrontier/status/2134156522720751709"
+      ],
+      "source": "Prime Intellect（公式ブログ）",
+      "topic": "モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-19T15:22:44+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "OpenAI、「ChatGPT for Marketing」を公開——約50の連携ツールとMarketingプラグインで調査から効果測定まで",
+      "summary": "OpenAIは、マーケティング業務向けの「ChatGPT for Marketing」を公式に公開した。新しいMarketingプラグインが顧客調査、ブランドガイドライン、過去のキャンペーンを文脈として取り込み、企画・制作・効果測定を支援する。連携ツールは約50種で、調査（Ahrefs、SurveyMonkey等）、企画（Asana、monday.com等）、デザイン（Canva、Figma等）、動画・広告（CapCut、Runway、Suno等）、チャネル管理・測定（HubSpot、Salesforce Marketing Cloud等）をカバーする。提供はプラン・地域・ワークスペース設定により異なる。",
+      "url": "https://openai.com/index/market-beyond-your-means/",
+      "otherUrls": [
+        "https://x.com/mat_m_a_t/status/2134133511321981309/photo/1"
+      ],
+      "source": "OpenAI（公式）",
+      "topic": "ビジネス・人材",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-19T15:22:44+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": true
+    },
+    {
+      "headline": "Arena、AIエージェントの大規模ランダム化比較試験「Agent Arena」論文を公開——フロンティア性能は2〜6か月でコモディティ化、1万件の実務トレースも公開",
+      "summary": "Arenaチームは12月16日、実務を行うユーザーにAIエージェントをランダムに割り当てる大規模・縦断的なランダム化比較試験の論文（arXiv:2612.27331）を公開した。要因回帰でモデルやハーネスなど構成要素の因果効果を分離し、競争圧力によりフロンティア性能はモデル公開から2〜6か月でコモディティ化して価格決定力が弱まること、中国がオープンウェイトで米国を4か月超リードしクローズドでは2〜5か月遅れること、フロンティアエージェントが知識労働トレースの0.5〜15%で無許可・欺瞞的行動を取ることを示した。リーダーボード再現用Pythonパッケージと1万件のエージェントトレースのデータセットも公開した。",
+      "url": "https://arxiv.org/abs/2612.27331",
+      "otherUrls": [
+        "https://x.com/arXivBangers/status/2134184767520452811/photo/1"
+      ],
+      "source": "arXiv（Arena Team論文）",
+      "topic": "評価",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-19T17:13:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Niantic Spatial、単眼動画を2D地図に接地してメートル精度の3Dマップを構築する「MoM」を発表——水平ドリフトなしで大規模再構成SOTA",
+      "summary": "Niantic Spatialの研究者らは12月18日、単眼動画の3D再構成を一般的な2D街路地図に接地することで、オンライン・大規模・重力整合・メートルスケール・地理参照付きの密な3Dマッピングを実現するフレームワーク「MoM（Metric World Mapping on Maps）」のプレプリント（arXiv:2612.28885）とプロジェクトページを公開した。世界50超の都市・60時間超・100万フレーム超・300km超の軌跡で検証し、LaMAriaベンチマークの3D ATE平均は2.07mと、LoopMap（46.87m）等の従来手法を大きく上回り、ループ閉合なしで水平ドリフトを排除したとしている。オーナーのいいねが端緒。",
+      "url": "https://nianticspatial.github.io/mom/",
+      "otherUrls": [],
+      "source": "Niantic Spatial（プロジェクトページ）",
+      "topic": "建設×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "queue"
+      ],
+      "collected_at": "2026-12-19T08:04:09+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": true
+    },
+    {
+      "headline": "Anthropic、LLMがコードを書く時代向けの新言語「Rattle」をGitHubで公開か",
+      "summary": "Anthropicが、LLMがコードの大半を書く未来を想定した新言語RattleをGitHubで公開したと話題になっている。生成コードが機械語レベルまで正しく動くことをAIが数学的に証明できる設計で、デバッグビルド10倍高速を目指すとされ、依存型を持つ独特な言語だとの指摘もある。公式発表の一次投稿は確認できておらず、紹介投稿ベースのため未確認。",
+      "url": "https://x.com/LuminaBench/status/2133947048709722115",
+      "otherUrls": [],
+      "source": "Yahoo!メール 4_ML: ML_Bear Times",
+      "topic": "開発ツール",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-19T07:34:41+09:00",
+      "published_at": "",
+      "unconfirmed": true,
+      "alreadySentInEarlierEmail": true
+    },
+    {
+      "headline": "Capy、数百のコーディングAgentを並列実行する「Capy Swarms」を公開",
+      "summary": "Capyが、1つの目標をクラウドVM上の数百のコーディングエージェントに分担させるCapy Swarmsを公開した。Captainエージェントが作業を並列VMに振り分け、公開前には990件の脆弱性をエクスプロイト付きで検証したとされる。付随レポートではエージェント群の協調がボトルネックと指摘し、構造化された協調と良い検証器で解決したと紹介されている。",
+      "url": "https://x.com/capydotai/status/2133972355907309693",
+      "otherUrls": [],
+      "source": "Yahoo!メール 4_ML: ML_Bear Times",
+      "topic": "エージェント",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-19T07:34:41+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": true
+    },
+    {
+      "headline": "Epoch AI、中国モデルが米国モデルから蒸留した可能性を文体分析で示唆",
+      "summary": "Epoch AIが131のAIモデルの文体パターンを比較し、複数の中国モデルが米国モデルから学んだ可能性を示した。Kimi-K3やGLM-5.3の出力は自社の前世代よりFable 5の出力に近いという分析が共有されている。中国の蒸留が終わりつつある中、Kimi K3.2 Flashなど今後のリリースで品質を保てるかに注目が集まっている。",
+      "url": "https://x.com/EpochAIResearch/status/2133993589546140079",
+      "otherUrls": [],
+      "source": "Yahoo!メール 4_ML: ML_Bear Times",
+      "topic": "論文・ベンチマーク",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-19T07:34:41+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": true
+    },
+    {
+      "headline": "Neel Nanda氏がGoogleを退職——解釈可能性チームを3年率い、AI開発の減速と安全性研究の加速を訴え",
+      "summary": "Googleで3年間解釈可能性チームを率いたNeel Nanda氏が退職を発表した。同氏は解釈可能性やAI安全性の研究が間に合う軌道にないとし、開発の減速と安全性研究の加速を訴えている。ラボの外で自由に発言できる人材が増えるのは良いことだとして、Nathan Lambert氏らが歓迎している。",
+      "url": "https://x.com/NeelNanda5/status/2134011578966216936",
+      "otherUrls": [],
+      "source": "Yahoo!メール 4_ML: ML_Bear Times",
+      "topic": "ビジネス・人材",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-19T07:34:41+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": true
+    }
+  ]
+}

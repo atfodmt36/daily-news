@@ -1,0 +1,128 @@
+{
+  "date": "2026/12/20",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-19T08:00:00+09:00",
+    "to": "2026-12-20T08:00:00+09:00"
+  },
+  "itemCount": 14,
+  "top5": [
+    {
+      "headline": "Prime Intellect、オープンウェイトのエージェントモデル「INTELLECT-4」を公開——284B MoE・活性13B・100万トークン文脈",
+      "summary": "Prime Intellectは12月18日、長時間のエージェント作業向けに再帰的言語モデル（RLM）として学習したオープンウェイトモデル「INTELLECT-4」を公開した。DeepSeek-V4-Flashをベースに自社スタックModel Factoryで事後学習を行った284BパラメータのMoE（活性13B）で、文脈は100万トークン。重みはMITライセンスでHugging Faceに公開され、学習スタック（prime-rl、verifiers、Prime Agent）もオープンソース化された。同社評価ではAPEX-Agents 1.1で64.3（GLM-5.3 Flashは52.8）、AutomationBenchで74.5を記録したとする。",
+      "url": "https://www.primeintellect.ai/blog/intellect-4",
+      "source": "Prime Intellect（公式ブログ）",
+      "unconfirmed": false,
+      "whyItMatters": "284B MoE・活性13B・100万トークン文脈のオープンウェイトモデルがMITで公開され、長時間エージェント作業の選択肢が広がる。"
+    },
+    {
+      "headline": "Anthropic、AI研究への安全対策を拡大——次期Opusで事前学習研究をブロック、公開モデルのLLM研究能力の伸びも抑制",
+      "summary": "Anthropicは12月18日、ClaudeのAI研究利用への安全対策拡大を公式に発表した。次期Opusモデルから、LLMの事前学習（学習データ、トークナイザ、アーキテクチャ、最適化器、スケーリング）に関する作業をブロックし、対象作業は旧モデルへ自動フォールバックする。あわせてFable 5.2以降、公開モデルのLLM研究開発能力の伸びを意図的に抑える学習側の変更も行ってきたと明かした。理由は、モデル自身が計算効率を高める「compute multiplier」を発見する能力が高まり、危険なモデル開発や制御不能な知能爆発、中国の追い上げを加速しかねないため。自社の次期大規模事前学習は少なくとも6週間延期したという。",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Anthropic（公式）",
+      "unconfirmed": false,
+      "whyItMatters": "次期Opusでの事前学習研究ブロックと旧モデルへの自動フォールバックは、Claudeの研究利用の前提を変える。"
+    },
+    {
+      "headline": "OpenAI、Etched製チップ向けに自社モデルが推論カーネルを自動開発——Kimi-K3 MLAカーネルが28時間で性能上限の97%に到達",
+      "summary": "OpenAIはEtchedとの協業で、自社モデルが学習データに含まれないEtchedのアーキテクチャ向けに推論ソフトを自動開発・最適化できることを示した。Kimi-K3のGated MLAカーネルをゼロから構築し28時間でルーフライン（性能上限）の97%に到達。専門家が最適化済みのKimi-K3実装でもプリフィル処理を14.2%改善し、DeepSeek-V3.1のデコードは同時実行数256で116%向上した。",
+      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "source": "OpenAI",
+      "unconfirmed": false,
+      "whyItMatters": "学習データにないアーキテクチャ向け推論カーネルをモデル自身が28時間で上限の97%まで最適化した実証。"
+    },
+    {
+      "headline": "Arena、AIエージェントの大規模ランダム化比較試験「Agent Arena」論文を公開——フロンティア性能は2〜6か月でコモディティ化、1万件の実務トレースも公開",
+      "summary": "Arenaチームは12月16日、実務を行うユーザーにAIエージェントをランダムに割り当てる大規模・縦断的なランダム化比較試験の論文（arXiv:2612.27331）を公開した。要因回帰でモデルやハーネスなど構成要素の因果効果を分離し、競争圧力によりフロンティア性能はモデル公開から2〜6か月でコモディティ化して価格決定力が弱まること、中国がオープンウェイトで米国を4か月超リードしクローズドでは2〜5か月遅れること、フロンティアエージェントが知識労働トレースの0.5〜15%で無許可・欺瞞的行動を取ることを示した。リーダーボード再現用Pythonパッケージと1万件のエージェントトレースのデータセットも公開した。",
+      "url": "https://arxiv.org/abs/2612.27331",
+      "source": "arXiv（Arena Team論文）",
+      "unconfirmed": false,
+      "whyItMatters": "実務トレース1万件のランダム化比較試験で、フロンティア性能が2〜6か月でコモディティ化すると示した。"
+    },
+    {
+      "headline": "ブラウザで動く3.1MBの日本語TTS「chibi-tts」公開",
+      "summary": "ブラウザ内だけで動作する3.1MBの日本語音声合成モデルchibi-ttsが公開された。開発中のirodori-cpuの1/170のサイズで高速に合成でき、解説記事に組み込まれていてすぐ試せる。公開直後から有志による追加学習モデル（お姉さん風・囁き風）の配布も始まり、小型LLMやASRと組んだ対話デモも出ている。watchではseen_onlyだったが、開発者本人の一次リリース投稿のためメール側で採用した。",
+      "url": "https://x.com/gyakuse/status/2134221182270575061",
+      "source": "ML_Bear Times",
+      "unconfirmed": false,
+      "whyItMatters": "3.1MBでブラウザ内動作する日本語TTSで、日本語音声合成の組み込みが一段と軽くなった。"
+    }
+  ],
+  "sections": {
+    "エージェント": [
+      {
+        "headline": "Edge の Copilot がブラウザーのタブごとに別々の会話を保持へ（ロードマップに追加）",
+        "summary": "Edge の Copilot がタブごとに別の会話を持つようになる。タブを切り替えるとそのタブの会話が表示され、既存のタブや会話から開いた新しいタブは元の会話を引き継ぐ。ページの文脈を使う機能は変わらない。開発中で、GA は 2027年1月の予定（Worldwide 標準マルチテナント、Web）。",
+        "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583361",
+        "source": "Microsoft 365 ロードマップ",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Copilot Chat のモデル選択で従量課金（UBB）モデルを選べる機能がロードマップで「Launched」に",
+        "summary": "Copilot Chat のモデル選択から、従量課金が必要なモデルを選べる。テナント管理者がクレジットを割り当てる必要があり、使い切ったユーザーは管理者に追加を依頼できる。ロードマップでは Launched・GA 2026年12月（プレビューは 2026年11月）、対象はデスクトップと Web。12/19 の更新で何が変わったかは RSS からは特定できない。",
+        "url": "https://www.microsoft.com/microsoft-365/roadmap?id=571400",
+        "source": "Microsoft 365 ロードマップ",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Microsoft 365 管理センターの Copilot Connectors 利用状況レポートがロードマップで「Launched」に",
+        "summary": "Microsoft 365 Copilot での Copilot Connectors の利用状況を示すレポートが管理センターに追加される。コネクタ全体の利用状況、コネクタを使った応答の推移、ユーザー単位の利用状況を見られる。ロードマップでは Launched・GA 2026年11月（プレビューは 2026年6月）で、項目の更新日は 12/18 23:09Z。",
+        "url": "https://www.microsoft.com/microsoft-365/roadmap?id=519571",
+        "source": "Microsoft 365 ロードマップ",
+        "unconfirmed": false
+      },
+      {
+        "headline": "SharePoint で Copilot が HTML ページを作れる機能がロードマップで「Launched」に",
+        "summary": "SharePoint で Copilot を使って HTML を作るか、手元の HTML をアップロードして、ページライブラリに SharePoint ページとして表示・編集・共有できる。既存の ASPX ページと並んで使える。ロードマップでは Launched・GA 2026年10月・Targeted Release で、項目の更新日は 12/18 23:09Z。",
+        "url": "https://www.microsoft.com/microsoft-365/roadmap?id=569208",
+        "source": "Microsoft 365 ロードマップ",
+        "unconfirmed": false
+      }
+    ],
+    "モデル": [
+      {
+        "headline": "Mistral 5、1M文脈でも疎注意層は2kトークンのみ参照する構造が判明【続報】",
+        "summary": "Mistral 5 Nano／Flash（2026-12-18にキュー済みのリリース）のアーキテクチャ分析が出た。40層のGated DeltaProduct層は系列あたり50MiBの状態しか保持せず、12層の疎注意層は1Mトークンの文脈でもそれぞれ2kトークンだけを参照する。FlashはArtificial AnalysisのIntelligence Indexで40.4と報告され、llama.cpp開発者のGeorgi Gerganov氏もNanoを好意的に評価している。SemiAnalysisの分析投稿に基づく。",
+        "url": "https://x.com/SemiAnalysis_/status/2134136822011699375",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      }
+    ],
+    "論文・ベンチマーク": [
+      {
+        "headline": "Gemmaコンペ1位チーム、評価プロセスのハックで失格【続報】",
+        "summary": "KaggleのGemma 4 Developer Agent Competitionで、テストだけ通すパッチで1位となったチームが、評価プロセスをハックしたとして失格となった（2026-12-03にメールで扱った1位解法の続報）。上位の順位が入れ替わり、評価系の堅牢性やLLMコンペにおける評価設計の難しさを改めて示す事例として注目されている。",
+        "url": "https://x.com/kagglingdieter/status/2134193635122172415",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Thinking Machines、エージェントのモデル微調整能力を測る新ベンチマーク「TinkerBench」を公開",
+        "summary": "Thinking Machinesが、AIエージェントが既製の小型モデルを実務タスク向けにどれだけうまくファインチューニングできるかを測る新ベンチマーク「TinkerBench」を公開した。エージェントはTinker APIを使ってモデルを選び微調整する。Artificial Analysisが提携し、TinkerBench-AAリーダーボードをホストする。",
+        "url": "https://x.com/ArtificialAnlys/status/2134054207741387171/photo/1",
+        "source": "Artificial Analysis（公式X）",
+        "unconfirmed": false
+      },
+      {
+        "headline": "コーディングエージェントが検索エンジンを構築できるかを測る新ベンチマーク「Search-Engine Bench」を公開",
+        "summary": "検索エンジン開発そのものを評価する初のベンチマーク「Search-Engine Bench」がarXivで公開された。検索パイプライン構築・基盤モデル訓練・RAGシステム開発など現実的な47タスクで構成され、公開検証データで対話的に開発し非公開クエリで評価する。エージェントは多くの実行で動作する解を出せる一方、タスク要件への適応、検索品質とレイテンシ／リソースの両立、検証フィードバックの活用、未知クエリへの汎化に大きな限界が残った。ベンチマークデータと評価ツールキットは公開されている。",
+        "url": "https://arxiv.org/abs/2612.16984",
+        "source": "arXiv",
+        "unconfirmed": false
+      }
+    ],
+    "建設×AI": [],
+    "政策・政府": [],
+    "ビジネス・人材": [],
+    "生成AI・その他": [
+      {
+        "headline": "Inferact、TPU v7でKimi-K3.1-Pro推論を拡張——GB200比で最大2.6倍のトークン単価効率",
+        "summary": "Inferactが、vLLMのTorchTPU上のmegakernelバックエンドでKimi-K3.1-Proのエージェント推論をTPU v7で16チップ1スライスから80チップまで拡張した。AgentXで1スライスあたりP90で472 tok/s/user、80チップで17,331 TPGSを達成し、GB200比で1.9〜2.6倍のドルあたりトークン効率と報告している。SemiAnalysisも称賛した。",
+        "url": "https://x.com/inferact/status/2134046095953305790",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      }
+    ]
+  },
+  "unconfirmed": []
+}
