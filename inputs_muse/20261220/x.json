@@ -1,0 +1,25 @@
+{
+  "date": "2026/12/20",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-19T08:00:00+09:00",
+    "to": "2026-12-20T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "OpenAI、Etched製チップ向けに自社モデルが推論カーネルを自動開発——Kimi-K3 MLAカーネルが28時間で性能上限の97%に到達",
+      "summary": "OpenAIはEtchedとの協業で、自社モデルが学習データに含まれないEtchedのアーキテクチャ向けに推論ソフトを自動開発・最適化できることを示した。Kimi-K3のGated MLAカーネルをゼロから構築し28時間でルーフライン（性能上限）の97%に到達。専門家が最適化済みのKimi-K3実装でもプリフィル処理を14.2%改善し、DeepSeek-V3.1のデコードは同時実行数256で116%向上した。",
+      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "source": "OpenAI",
+      "topic": "生成AI・その他",
+      "via": "x",
+      "x_url": "https://x.com/OpenAI/status/2134053666172940345",
+      "unconfirmed": false,
+      "breaking": false,
+      "queued_at": "2026-12-19T09:15:07+09:00",
+      "collected_at": "2026-12-19T09:15:07+09:00"
+    }
+  ]
+}
