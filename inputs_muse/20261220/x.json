@@ -6,7 +6,7 @@
     "to": "2026-12-20T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 2,
+  "itemCount": 3,
   "items": [
     {
       "headline": "OpenAI、Etched製チップ向けに自社モデルが推論カーネルを自動開発——Kimi-K3 MLAカーネルが28時間で性能上限の97%に到達",
@@ -33,6 +33,19 @@
       "x_url": "https://x.com/ArtificialAnlys/status/2134054207741387171/photo/1",
       "collected_at": "2026-12-19T11:30:11+09:00",
       "queued_at": "2026-12-19T11:30:11+09:00"
+    },
+    {
+      "headline": "コーディングエージェントが検索エンジンを構築できるかを測る新ベンチマーク「Search-Engine Bench」を公開",
+      "summary": "検索エンジン開発そのものを評価する初のベンチマーク「Search-Engine Bench」がarXivで公開された。検索パイプライン構築・基盤モデル訓練・RAGシステム開発など現実的な47タスクで構成され、公開検証データで対話的に開発し非公開クエリで評価する。エージェントは多くの実行で動作する解を出せる一方、タスク要件への適応、検索品質とレイテンシ／リソースの両立、検証フィードバックの活用、未知クエリへの汎化に大きな限界が残った。ベンチマークデータと評価ツールキットは公開されている。",
+      "url": "https://arxiv.org/abs/2612.16984",
+      "source": "arXiv",
+      "topic": "評価",
+      "via": "x",
+      "x_url": "https://x.com/cv_usk/status/2134130601619833223",
+      "unconfirmed": false,
+      "breaking": false,
+      "queued_at": "2026-12-19T13:14:23+09:00",
+      "collected_at": "2026-12-19T13:14:23+09:00"
     }
   ]
 }
