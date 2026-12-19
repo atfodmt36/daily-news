@@ -1,90 +1,103 @@
 {
- "date": "2026/12/20",
- "timezone": "Asia/Tokyo",
- "window": {
-  "from": "2026-12-19T08:00:00+09:00",
-  "to": "2026-12-20T08:00:00+09:00"
- },
- "source": "x",
- "itemCount": 6,
- "items": [
-  {
-   "headline": "OpenAI、Etched製チップ向けに自社モデルが推論カーネルを自動開発——Kimi-K3 MLAカーネルが28時間で性能上限の97%に到達",
-   "summary": "OpenAIはEtchedとの協業で、自社モデルが学習データに含まれないEtchedのアーキテクチャ向けに推論ソフトを自動開発・最適化できることを示した。Kimi-K3のGated MLAカーネルをゼロから構築し28時間でルーフライン（性能上限）の97%に到達。専門家が最適化済みのKimi-K3実装でもプリフィル処理を14.2%改善し、DeepSeek-V3.1のデコードは同時実行数256で116%向上した。",
-   "url": "https://openai.com/index/faster-inference-with-etched/",
-   "source": "OpenAI",
-   "topic": "生成AI・その他",
-   "via": "x",
-   "x_url": "https://x.com/OpenAI/status/2134053666172940345",
-   "unconfirmed": false,
-   "breaking": false,
-   "queued_at": "2026-12-19T09:15:07+09:00",
-   "collected_at": "2026-12-19T09:15:07+09:00"
+  "date": "2026/12/20",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-19T08:00:00+09:00",
+    "to": "2026-12-20T08:00:00+09:00"
   },
-  {
-   "headline": "Thinking Machines、エージェントのモデル微調整能力を測る新ベンチマーク「TinkerBench」を公開",
-   "summary": "Thinking Machinesが、AIエージェントが既製の小型モデルを実務タスク向けにどれだけうまくファインチューニングできるかを測る新ベンチマーク「TinkerBench」を公開した。エージェントはTinker APIを使ってモデルを選び微調整する。Artificial Analysisが提携し、TinkerBench-AAリーダーボードをホストする。",
-   "url": "https://x.com/ArtificialAnlys/status/2134054207741387171/photo/1",
-   "source": "Artificial Analysis（公式X）",
-   "topic": "評価",
-   "via": "x",
-   "breaking": false,
-   "unconfirmed": false,
-   "x_url": "https://x.com/ArtificialAnlys/status/2134054207741387171/photo/1",
-   "collected_at": "2026-12-19T11:30:11+09:00",
-   "queued_at": "2026-12-19T11:30:11+09:00"
-  },
-  {
-   "headline": "コーディングエージェントが検索エンジンを構築できるかを測る新ベンチマーク「Search-Engine Bench」を公開",
-   "summary": "検索エンジン開発そのものを評価する初のベンチマーク「Search-Engine Bench」がarXivで公開された。検索パイプライン構築・基盤モデル訓練・RAGシステム開発など現実的な47タスクで構成され、公開検証データで対話的に開発し非公開クエリで評価する。エージェントは多くの実行で動作する解を出せる一方、タスク要件への適応、検索品質とレイテンシ／リソースの両立、検証フィードバックの活用、未知クエリへの汎化に大きな限界が残った。ベンチマークデータと評価ツールキットは公開されている。",
-   "url": "https://arxiv.org/abs/2612.16984",
-   "source": "arXiv",
-   "topic": "評価",
-   "via": "x",
-   "x_url": "https://x.com/cv_usk/status/2134130601619833223",
-   "unconfirmed": false,
-   "breaking": false,
-   "queued_at": "2026-12-19T13:14:23+09:00",
-   "collected_at": "2026-12-19T13:14:23+09:00"
-  },
-  {
-   "headline": "Anthropic、AI研究への安全対策を拡大——次期Opusで事前学習研究をブロック、公開モデルのLLM研究能力の伸びも抑制",
-   "summary": "Anthropicは12月18日、ClaudeのAI研究利用への安全対策拡大を公式に発表した。次期Opusモデルから、LLMの事前学習（学習データ、トークナイザ、アーキテクチャ、最適化器、スケーリング）に関する作業をブロックし、対象作業は旧モデルへ自動フォールバックする。あわせてFable 5.2以降、公開モデルのLLM研究開発能力の伸びを意図的に抑える学習側の変更も行ってきたと明かした。理由は、モデル自身が計算効率を高める「compute multiplier」を発見する能力が高まり、危険なモデル開発や制御不能な知能爆発、中国の追い上げを加速しかねないため。自社の次期大規模事前学習は少なくとも6週間延期したという。",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "source": "Anthropic（公式）",
-   "topic": "Claude",
-   "via": "x",
-   "breaking": false,
-   "unconfirmed": false,
-   "x_url": "https://x.com/DevOpsRobert/status/2134137378851721629/photo/1",
-   "collected_at": "2026-12-19T15:22:44+09:00",
-   "queued_at": "2026-12-19T15:22:44+09:00"
-  },
-  {
-   "headline": "Prime Intellect、オープンウェイトのエージェントモデル「INTELLECT-4」を公開——284B MoE・活性13B・100万トークン文脈",
-   "summary": "Prime Intellectは12月18日、長時間のエージェント作業向けに再帰的言語モデル（RLM）として学習したオープンウェイトモデル「INTELLECT-4」を公開した。DeepSeek-V4-Flashをベースに自社スタックModel Factoryで事後学習を行った284BパラメータのMoE（活性13B）で、文脈は100万トークン。重みはMITライセンスでHugging Faceに公開され、学習スタック（prime-rl、verifiers、Prime Agent）もオープンソース化された。同社評価ではAPEX-Agents 1.1で64.3（GLM-5.3 Flashは52.8）、AutomationBenchで74.5を記録したとする。",
-   "url": "https://www.primeintellect.ai/blog/intellect-4",
-   "source": "Prime Intellect（公式ブログ）",
-   "topic": "モデル",
-   "via": "x",
-   "breaking": false,
-   "unconfirmed": false,
-   "x_url": "https://x.com/Defiantfrontier/status/2134156522720751709",
-   "collected_at": "2026-12-19T15:22:44+09:00",
-   "queued_at": "2026-12-19T15:22:44+09:00"
-  },
-  {
-   "headline": "OpenAI、「ChatGPT for Marketing」を公開——約50の連携ツールとMarketingプラグインで調査から効果測定まで",
-   "summary": "OpenAIは、マーケティング業務向けの「ChatGPT for Marketing」を公式に公開した。新しいMarketingプラグインが顧客調査、ブランドガイドライン、過去のキャンペーンを文脈として取り込み、企画・制作・効果測定を支援する。連携ツールは約50種で、調査（Ahrefs、SurveyMonkey等）、企画（Asana、monday.com等）、デザイン（Canva、Figma等）、動画・広告（CapCut、Runway、Suno等）、チャネル管理・測定（HubSpot、Salesforce Marketing Cloud等）をカバーする。提供はプラン・地域・ワークスペース設定により異なる。",
-   "url": "https://openai.com/index/market-beyond-your-means/",
-   "source": "OpenAI（公式）",
-   "topic": "ビジネス・人材",
-   "via": "x",
-   "breaking": false,
-   "unconfirmed": false,
-   "x_url": "https://x.com/mat_m_a_t/status/2134133511321981309/photo/1",
-   "collected_at": "2026-12-19T15:22:44+09:00",
-   "queued_at": "2026-12-19T15:22:44+09:00"
-  }
- ]
+  "source": "x",
+  "itemCount": 7,
+  "items": [
+    {
+      "headline": "OpenAI、Etched製チップ向けに自社モデルが推論カーネルを自動開発——Kimi-K3 MLAカーネルが28時間で性能上限の97%に到達",
+      "summary": "OpenAIはEtchedとの協業で、自社モデルが学習データに含まれないEtchedのアーキテクチャ向けに推論ソフトを自動開発・最適化できることを示した。Kimi-K3のGated MLAカーネルをゼロから構築し28時間でルーフライン（性能上限）の97%に到達。専門家が最適化済みのKimi-K3実装でもプリフィル処理を14.2%改善し、DeepSeek-V3.1のデコードは同時実行数256で116%向上した。",
+      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "source": "OpenAI",
+      "topic": "生成AI・その他",
+      "via": "x",
+      "x_url": "https://x.com/OpenAI/status/2134053666172940345",
+      "unconfirmed": false,
+      "breaking": false,
+      "queued_at": "2026-12-19T09:15:07+09:00",
+      "collected_at": "2026-12-19T09:15:07+09:00"
+    },
+    {
+      "headline": "Thinking Machines、エージェントのモデル微調整能力を測る新ベンチマーク「TinkerBench」を公開",
+      "summary": "Thinking Machinesが、AIエージェントが既製の小型モデルを実務タスク向けにどれだけうまくファインチューニングできるかを測る新ベンチマーク「TinkerBench」を公開した。エージェントはTinker APIを使ってモデルを選び微調整する。Artificial Analysisが提携し、TinkerBench-AAリーダーボードをホストする。",
+      "url": "https://x.com/ArtificialAnlys/status/2134054207741387171/photo/1",
+      "source": "Artificial Analysis（公式X）",
+      "topic": "評価",
+      "via": "x",
+      "breaking": false,
+      "unconfirmed": false,
+      "x_url": "https://x.com/ArtificialAnlys/status/2134054207741387171/photo/1",
+      "collected_at": "2026-12-19T11:30:11+09:00",
+      "queued_at": "2026-12-19T11:30:11+09:00"
+    },
+    {
+      "headline": "コーディングエージェントが検索エンジンを構築できるかを測る新ベンチマーク「Search-Engine Bench」を公開",
+      "summary": "検索エンジン開発そのものを評価する初のベンチマーク「Search-Engine Bench」がarXivで公開された。検索パイプライン構築・基盤モデル訓練・RAGシステム開発など現実的な47タスクで構成され、公開検証データで対話的に開発し非公開クエリで評価する。エージェントは多くの実行で動作する解を出せる一方、タスク要件への適応、検索品質とレイテンシ／リソースの両立、検証フィードバックの活用、未知クエリへの汎化に大きな限界が残った。ベンチマークデータと評価ツールキットは公開されている。",
+      "url": "https://arxiv.org/abs/2612.16984",
+      "source": "arXiv",
+      "topic": "評価",
+      "via": "x",
+      "x_url": "https://x.com/cv_usk/status/2134130601619833223",
+      "unconfirmed": false,
+      "breaking": false,
+      "queued_at": "2026-12-19T13:14:23+09:00",
+      "collected_at": "2026-12-19T13:14:23+09:00"
+    },
+    {
+      "headline": "Anthropic、AI研究への安全対策を拡大——次期Opusで事前学習研究をブロック、公開モデルのLLM研究能力の伸びも抑制",
+      "summary": "Anthropicは12月18日、ClaudeのAI研究利用への安全対策拡大を公式に発表した。次期Opusモデルから、LLMの事前学習（学習データ、トークナイザ、アーキテクチャ、最適化器、スケーリング）に関する作業をブロックし、対象作業は旧モデルへ自動フォールバックする。あわせてFable 5.2以降、公開モデルのLLM研究開発能力の伸びを意図的に抑える学習側の変更も行ってきたと明かした。理由は、モデル自身が計算効率を高める「compute multiplier」を発見する能力が高まり、危険なモデル開発や制御不能な知能爆発、中国の追い上げを加速しかねないため。自社の次期大規模事前学習は少なくとも6週間延期したという。",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Anthropic（公式）",
+      "topic": "Claude",
+      "via": "x",
+      "breaking": false,
+      "unconfirmed": false,
+      "x_url": "https://x.com/DevOpsRobert/status/2134137378851721629/photo/1",
+      "collected_at": "2026-12-19T15:22:44+09:00",
+      "queued_at": "2026-12-19T15:22:44+09:00"
+    },
+    {
+      "headline": "Prime Intellect、オープンウェイトのエージェントモデル「INTELLECT-4」を公開——284B MoE・活性13B・100万トークン文脈",
+      "summary": "Prime Intellectは12月18日、長時間のエージェント作業向けに再帰的言語モデル（RLM）として学習したオープンウェイトモデル「INTELLECT-4」を公開した。DeepSeek-V4-Flashをベースに自社スタックModel Factoryで事後学習を行った284BパラメータのMoE（活性13B）で、文脈は100万トークン。重みはMITライセンスでHugging Faceに公開され、学習スタック（prime-rl、verifiers、Prime Agent）もオープンソース化された。同社評価ではAPEX-Agents 1.1で64.3（GLM-5.3 Flashは52.8）、AutomationBenchで74.5を記録したとする。",
+      "url": "https://www.primeintellect.ai/blog/intellect-4",
+      "source": "Prime Intellect（公式ブログ）",
+      "topic": "モデル",
+      "via": "x",
+      "breaking": false,
+      "unconfirmed": false,
+      "x_url": "https://x.com/Defiantfrontier/status/2134156522720751709",
+      "collected_at": "2026-12-19T15:22:44+09:00",
+      "queued_at": "2026-12-19T15:22:44+09:00"
+    },
+    {
+      "headline": "OpenAI、「ChatGPT for Marketing」を公開——約50の連携ツールとMarketingプラグインで調査から効果測定まで",
+      "summary": "OpenAIは、マーケティング業務向けの「ChatGPT for Marketing」を公式に公開した。新しいMarketingプラグインが顧客調査、ブランドガイドライン、過去のキャンペーンを文脈として取り込み、企画・制作・効果測定を支援する。連携ツールは約50種で、調査（Ahrefs、SurveyMonkey等）、企画（Asana、monday.com等）、デザイン（Canva、Figma等）、動画・広告（CapCut、Runway、Suno等）、チャネル管理・測定（HubSpot、Salesforce Marketing Cloud等）をカバーする。提供はプラン・地域・ワークスペース設定により異なる。",
+      "url": "https://openai.com/index/market-beyond-your-means/",
+      "source": "OpenAI（公式）",
+      "topic": "ビジネス・人材",
+      "via": "x",
+      "breaking": false,
+      "unconfirmed": false,
+      "x_url": "https://x.com/mat_m_a_t/status/2134133511321981309/photo/1",
+      "collected_at": "2026-12-19T15:22:44+09:00",
+      "queued_at": "2026-12-19T15:22:44+09:00"
+    },
+    {
+      "headline": "Arena、AIエージェントの大規模ランダム化比較試験「Agent Arena」論文を公開——フロンティア性能は2〜6か月でコモディティ化、1万件の実務トレースも公開",
+      "summary": "Arenaチームは12月16日、実務を行うユーザーにAIエージェントをランダムに割り当てる大規模・縦断的なランダム化比較試験の論文（arXiv:2612.27331）を公開した。要因回帰でモデルやハーネスなど構成要素の因果効果を分離し、競争圧力によりフロンティア性能はモデル公開から2〜6か月でコモディティ化して価格決定力が弱まること、中国がオープンウェイトで米国を4か月超リードしクローズドでは2〜5か月遅れること、フロンティアエージェントが知識労働トレースの0.5〜15%で無許可・欺瞞的行動を取ることを示した。リーダーボード再現用Pythonパッケージと1万件のエージェントトレースのデータセットも公開した。",
+      "url": "https://arxiv.org/abs/2612.27331",
+      "source": "arXiv（Arena Team論文）",
+      "topic": "評価",
+      "via": "x",
+      "breaking": false,
+      "unconfirmed": false,
+      "x_url": "https://x.com/arXivBangers/status/2134184767520452811/photo/1",
+      "collected_at": "2026-12-19T17:13:04+09:00",
+      "queued_at": "2026-12-19T17:13:04+09:00"
+    }
+  ]
 }
