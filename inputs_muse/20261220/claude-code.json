@@ -1,0 +1,106 @@
+{
+  "date": "2026/12/20",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-19T08:00:00+09:00",
+    "to": "2026-12-20T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 5,
+  "items": [
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Edge の Copilot がブラウザーのタブごとに別々の会話を保持へ（ロードマップに追加）",
+      "summary": "Edge の Copilot がタブごとに別の会話を持つようになる。タブを切り替えるとそのタブの会話が表示され、既存のタブや会話から開いた新しいタブは元の会話を引き継ぐ。ページの文脈を使う機能は変わらない。開発中で、GA は 2027年1月の予定（Worldwide 標準マルチテナント、Web）。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583361",
+      "source": "Microsoft 365 ロードマップ",
+      "published_at": "2026-12-19T08:15:16+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "roadmap",
+        "edge"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/releasecommunications/api/v2/m365/rss"
+      ],
+      "collected_at": "2026-12-20T08:27:22+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Power Apps Premium の自動割り当てポリシーを Copilot Managed Runtime のアプリ起動にも適用へ",
+      "summary": "自動割り当てポリシーを有効にしている組織では、Copilot Managed Runtime のアプリを起動したユーザーに、ライセンスも支出ポリシーも無ければ Power Apps Premium ライセンスが割り当てられる。支出ポリシーの対象ユーザーは、既定では引き続き Copilot Credits を消費する（ライセンスを割り当てる新しい設定も追加予定）。アプリの作成は影響を受けない。展開は 2027年2月1日に始まり、GA は 2027年2月の予定。管理者の対応は不要。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583236",
+      "source": "Microsoft 365 ロードマップ / メッセージセンター MC1598761",
+      "published_at": "2026-12-19T08:15:16+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "roadmap",
+        "licensing",
+        "power-platform"
+      ],
+      "related_urls": [
+        "https://mc.merill.net/message/MC1598761"
+      ],
+      "collected_at": "2026-12-20T08:27:22+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot Chat のモデル選択で従量課金（UBB）モデルを選べる機能がロードマップで「Launched」に",
+      "summary": "Copilot Chat のモデル選択から、従量課金が必要なモデルを選べる。テナント管理者がクレジットを割り当てる必要があり、使い切ったユーザーは管理者に追加を依頼できる。ロードマップでは Launched・GA 2026年12月（プレビューは 2026年11月）、対象はデスクトップと Web。12/19 の更新で何が変わったかは RSS からは特定できない。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=571400",
+      "source": "Microsoft 365 ロードマップ",
+      "published_at": "2026-12-19T08:08:53+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "roadmap",
+        "roadmap-update",
+        "pricing"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/releasecommunications/api/v2/m365/rss"
+      ],
+      "collected_at": "2026-12-20T08:27:22+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Microsoft 365 管理センターの Copilot Connectors 利用状況レポートがロードマップで「Launched」に",
+      "summary": "Microsoft 365 Copilot での Copilot Connectors の利用状況を示すレポートが管理センターに追加される。コネクタ全体の利用状況、コネクタを使った応答の推移、ユーザー単位の利用状況を見られる。ロードマップでは Launched・GA 2026年11月（プレビューは 2026年6月）で、項目の更新日は 12/18 23:09Z。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=519571",
+      "source": "Microsoft 365 ロードマップ",
+      "published_at": "2026-12-19T08:09:58+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "roadmap",
+        "roadmap-update",
+        "admin"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/releasecommunications/api/v2/m365/rss"
+      ],
+      "collected_at": "2026-12-20T08:27:22+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "SharePoint で Copilot が HTML ページを作れる機能がロードマップで「Launched」に",
+      "summary": "SharePoint で Copilot を使って HTML を作るか、手元の HTML をアップロードして、ページライブラリに SharePoint ページとして表示・編集・共有できる。既存の ASPX ページと並んで使える。ロードマップでは Launched・GA 2026年10月・Targeted Release で、項目の更新日は 12/18 23:09Z。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=569208",
+      "source": "Microsoft 365 ロードマップ",
+      "published_at": "2026-12-19T08:09:14+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "roadmap",
+        "roadmap-update",
+        "sharepoint"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/releasecommunications/api/v2/m365/rss"
+      ],
+      "collected_at": "2026-12-20T08:27:22+09:00"
+    }
+  ]
+}
