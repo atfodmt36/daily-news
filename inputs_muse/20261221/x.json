@@ -6,8 +6,34 @@
     "to": "2026-12-21T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 1,
+  "itemCount": 3,
   "items": [
+    {
+      "headline": "monoAI Robotics、Sakana AIの日本語LLM「Sakana Namazu」で介護施設向け配膳ロボットの自律判断AIを検証——配膳506件の通し試験でAI起因の誤提供ゼロ",
+      "summary": "monoAI technologyの子会社monoAI Roboticsは、Sakana AIの日本語特化LLM「Sakana Namazu」を活用し、介護施設の配膳ロボット向け自律判断AIの検証を実施した。在席表や入居者ごとの条件（合成データ）をもとに配膳順の計画、本人確認の判断、職員向け通知文の作成をNamazuが担い、出力をルール検査で照合する構成。2026年9〜10月の評価では、60巡・配膳506件のシミュレーション通し試験（誤り30%注入）で配膳指示の正答58/60問、AIの判断を原因とする誤提供は0件だった（同社設定の合成データ・試験条件下の結果）。",
+      "url": "https://www.sankei.com/pressrelease/prtimes/OOC52H6UCBNWTIVDSSFSQMDHOQ/",
+      "source": "monoAI technology（PR Times／産経ニュース）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "x_url": "https://x.com/foorce_studio/status/2134506830550249918",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-20T15:44:24+09:00",
+      "queued_at": "2026-12-20T15:44:24+09:00"
+    },
+    {
+      "headline": "Google、3D頭部モデルGNMの知覚スタック「GNM Prediction」を公開——画像・動画から3D頭部メッシュを推定",
+      "summary": "Googleは、パラメトリック3D頭部モデルGNM（Generative aNthropometric Model）の知覚スタック第1弾「GNM Prediction」をGitHubで公開した（2026-12-17）。RGB画像や単眼動画から顔のランドマークを推定し、同一性・表情・ポーズのパラメータを当てはめて3DのGNM Headメッシュを復元する。チェックポイントはLiteRT/TFLite形式で端末上でも動作し、Apache 2.0で公開されている。同時期にGNM Headの新版v4もHugging Faceで公開された。",
+      "url": "https://github.com/google/GNM",
+      "source": "Google（GitHub）",
+      "topic": "3D生成・制作（クリエイティブ）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/DesertCamelX/status/2134533002763874672",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-20T15:44:24+09:00",
+      "queued_at": "2026-12-20T15:44:24+09:00"
+    },
     {
       "headline": "NVIDIA、エージェント型コーディング向けオープンMoEモデル「Nemotron Cascade-3」を公開——総パラメータ30B・活性化3B、SWE-bench Verified 75.7",
       "summary": "NVIDIAは、総パラメータ30B・トークンあたり活性化3BのMoEモデル「Nemotron-Labs Cascade-3-30B-A3B」をHugging Faceで公開した。ソフトウェア工学、端末操作、フロントエンド、サイバーセキュリティ、3D制作など約100万件のエージェント環境とタスクで学習し、Cascade RLと多ドメイン・オンポリシー蒸留（MOPD）で後学習した。コンテキスト長は100万トークンで、SWE-bench Verified 75.7、Terminal-Bench 2.1 85.3（いずれもNVIDIA公表値）。ライセンスはOpenMDW-1.1。",
