@@ -1,0 +1,25 @@
+{
+  "date": "2026/12/21",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-20T08:00:00+09:00",
+    "to": "2026-12-21T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "NVIDIA、エージェント型コーディング向けオープンMoEモデル「Nemotron Cascade-3」を公開——総パラメータ30B・活性化3B、SWE-bench Verified 75.7",
+      "summary": "NVIDIAは、総パラメータ30B・トークンあたり活性化3BのMoEモデル「Nemotron-Labs Cascade-3-30B-A3B」をHugging Faceで公開した。ソフトウェア工学、端末操作、フロントエンド、サイバーセキュリティ、3D制作など約100万件のエージェント環境とタスクで学習し、Cascade RLと多ドメイン・オンポリシー蒸留（MOPD）で後学習した。コンテキスト長は100万トークンで、SWE-bench Verified 75.7、Terminal-Bench 2.1 85.3（いずれもNVIDIA公表値）。ライセンスはOpenMDW-1.1。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "source": "NVIDIA（Hugging Faceモデルカード）",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "x_url": "https://x.com/LKLrai/status/2134471610723643472/photo/1",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-20T14:12:36+09:00",
+      "queued_at": "2026-12-20T14:12:36+09:00"
+    }
+  ]
+}
