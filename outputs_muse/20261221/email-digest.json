@@ -1,0 +1,129 @@
+{
+  "date": "2026/12/21",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-20T08:00:00+09:00",
+    "to": "2026-12-21T08:00:00+09:00"
+  },
+  "itemCount": 14,
+  "top5": [
+    {
+      "headline": "NVIDIA、エージェント型コーディング向けオープンMoEモデル「Nemotron Cascade-3」を公開——総パラメータ30B・活性化3B、SWE-bench Verified 75.7",
+      "summary": "NVIDIAは、総パラメータ30B・トークンあたり活性化3BのMoEモデル「Nemotron-Labs Cascade-3-30B-A3B」をHugging Faceで公開した。ソフトウェア工学、端末操作、フロントエンド、サイバーセキュリティ、3D制作など約100万件のエージェント環境とタスクで学習し、Cascade RLと多ドメイン・オンポリシー蒸留（MOPD）で後学習した。コンテキスト長は100万トークンで、SWE-bench Verified 75.7、Terminal-Bench 2.1 85.3（いずれもNVIDIA公表値）。ライセンスはOpenMDW-1.1。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "source": "NVIDIA（Hugging Faceモデルカード）",
+      "unconfirmed": false,
+      "whyItMatters": "総30B・活性3BのオープンMoEがSWE-bench Verified 75.7と100万トークン文脈を掲げ、エージェント型コーディングの選択肢が広がる。"
+    },
+    {
+      "headline": "Google Antigravity、リモートAgentを無料ユーザーにも開放",
+      "summary": "GoogleのAntigravityで、リモートエージェントがFree、Plus、Proトライアルのユーザーにも開放された。これまでは有料のProとUltra限定で、ローカルマシンなしでGemini Heliumのスウォーム（群エージェント）を実行できる。プロンプトや画像からテーマを作る/theme機能も加わり、翌日にもさらなる更新が予告されている。Antigravity責任者のVarun Mohan氏の投稿で確認した。",
+      "url": "https://x.com/_mohansolo/status/2134686491343569189",
+      "source": "ML_Bear Times",
+      "unconfirmed": false,
+      "whyItMatters": "有料限定だったリモートAgentが無料層にも開かれ、ローカルマシンなしのスウォーム実行が広く試せるようになった。"
+    },
+    {
+      "headline": "写真から 3DGS を作るデスクトップアプリ『Aertak Reality Studio』が v0.5.25〜0.5.34 を連続リリース。メッシュ化と測量向けの出力を追加",
+      "summary": "Windows 版で、v0.5.32 にメッシュのプリセット（Fast／Survey（オルソ画像・表面モデル）／3D）、テクスチャ付きメッシュ、STL と絶対 UTM 座標での出力が加わった。360° パノラマと魚眼レンズにも対応し、学習時の GPU メモリを約120〜140MB減らした（各リリースノートの記載値）。",
+      "url": "https://github.com/MiroRavaProj/Aertak-Reality-Studio/releases/tag/v0.5.32",
+      "source": "Aertak Reality Studio（GitHub: MiroRavaProj）",
+      "unconfirmed": false,
+      "whyItMatters": "3DGSから測量向けメッシュ／オルソ出力まで一つのデスクトップアプリで完結し、建設×AIの現場利用に直結する。"
+    },
+    {
+      "headline": "monoAI Robotics、Sakana AIの日本語LLM「Sakana Namazu」で介護施設向け配膳ロボットの自律判断AIを検証——配膳506件の通し試験でAI起因の誤提供ゼロ",
+      "summary": "monoAI technologyの子会社monoAI Roboticsは、Sakana AIの日本語特化LLM「Sakana Namazu」を活用し、介護施設の配膳ロボット向け自律判断AIの検証を実施した。在席表や入居者ごとの条件（合成データ）をもとに配膳順の計画、本人確認の判断、職員向け通知文の作成をNamazuが担い、出力をルール検査で照合する構成。2026年9〜10月の評価では、60巡・配膳506件のシミュレーション通し試験（誤り30%注入）で配膳指示の正答58/60問、AIの判断を原因とする誤提供は0件だった（同社設定の合成データ・試験条件下の結果）。",
+      "url": "https://www.sankei.com/pressrelease/prtimes/OOC52H6UCBNWTIVDSSFSQMDHOQ/",
+      "source": "monoAI technology（PR Times／産経ニュース）",
+      "unconfirmed": false,
+      "whyItMatters": "日本語特化LLMの介護現場検証で、506件の通し試験でAI起因の誤提供ゼロという具体的な数字が出た。"
+    },
+    {
+      "headline": "a16z調査：消費者AIの新規支出の約半分をChatGPTが獲得、課金単価はGrokが最高",
+      "summary": "a16zが米国家庭のAI支出動向をまとめたCharts of the Weekを公開した。過去1年の新規消費者AI支出の約半分をChatGPTが獲得し、課金世帯あたりの平均月額はGrok $54、Claude $45、ChatGPT $23、Google One/Gemini $20。複数のAIに課金する世帯は約1割と2025年初から倍増し、併用が広がっている。a16z公式投稿に基づく。",
+      "url": "https://x.com/a16z/status/2134672687285080433",
+      "source": "ML_Bear Times",
+      "unconfirmed": false,
+      "whyItMatters": "新規消費者AI支出の約半分をChatGPTが取る一方、課金単価はGrokが最高という市場の勢力図が数字で示された。"
+    }
+  ],
+  "sections": {
+    "エージェント": [
+      {
+        "headline": "NVIDIA Labs、Agentを許可範囲内に留める制御フレームワーク「NOCA」を公開",
+        "summary": "NVIDIA Labsが、安全なAIエージェント構築に向けたOpen Computer Agent（NOCA）の研究を公開した。モデルの外側に置く5つの制御によって、コンピュータ操作エージェントが許可範囲内で動くようにする手法を検証しており、開発者がこれらの制御を試し改良できるオープンなフレームワークとしても提供されている。NVIDIA公式投稿で確認した。",
+        "url": "https://x.com/NVIDIAAI/status/2134419454968971293",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      }
+    ],
+    "モデル": [
+      {
+        "headline": "speech.cpp v0.20.0、日本語ASRモデルHaas-ja-v1.5に対応【続報】",
+        "summary": "ggml製の音声合成・認識エンジンspeech.cpp v0.20.0がリリースされ、Third Intelligenceの日本語ASRモデルHaas-ja-v1.5（2026-12-18にメールで扱った）に対応した。フィラーの有無の選択、登録話者だけの書き起こし、ストリーミング認識をローカルで使える。asr-ja-benchのCERはv1.0の6.13%から5.19%に改善している。開発者本人のリリース投稿に基づく。",
+        "url": "https://x.com/gyakuse/status/2134470030352118116",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "irodori-cpu v0.2.1、Fast Decoder対応で約2.2倍高速化【続報】",
+        "summary": "CPUで動く日本語TTSランタイムirodori-cpu v0.2.1がリリースされ、irodori-tts作者が開発したFast Decoderに対応した。前版比で約2.2倍、Muse上では2.4倍の速度になったとされる。Museに最新版を入れて喋るよう頼むだけで導入でき、ローカル音声合成を手軽に試せる。開発者本人のリリース投稿に基づく。",
+        "url": "https://x.com/gyakuse/status/2134521095617491028",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      }
+    ],
+    "論文・ベンチマーク": [],
+    "建設×AI": [],
+    "政策・政府": [],
+    "ビジネス・人材": [
+      {
+        "headline": "ランスタッド、AI時代の人事調査を発表—AIスキル不足の補填は外部人材活用63%・社内育成は3%",
+        "summary": "ランスタッドがグローバル調査レポート「仕事の設計者たち：進化するCHROの役割」の日本語サマリーを発表した。主要5業界の企業データと求人動向、約1,900名の人事プロフェッショナルの経歴分析、世界13社の人事リーダーへのインタビューに基づく。AIスキル不足を補う手段は「柔軟な外部人材の活用」が63%で最多、「正社員の正規採用」33%、「社内リスキリング」は3%にとどまった。AI資格を持つHRBP（人事ビジネスパートナー）は推定賃金が+32%になるとの分析も示された。",
+        "url": "https://www.fnn.jp/articles/-/1174110",
+        "source": "ランスタッド（PR Times）",
+        "unconfirmed": false
+      }
+    ],
+    "生成AI・その他": [
+      {
+        "headline": "Claude研究利用制限にNVIDIAが反発、OSSでは「No Claude」ライセンスへの切り替えも【続報】",
+        "summary": "Anthropicが次期OpusでLLM事前学習研究への支援をブロックすると発表した件（2026-12-20にメールで扱った）の続報。NVIDIA公式が「研究を制限しようとすることは理解できない」と疑問を呈し、Jensen Huang氏もオープンソースは研究に不可欠だと述べた。TokenSpeedなどのOSSプロジェクトが、Claudeの利用だけを禁じるMIT No Claude（MITNC）ライセンスへ切り替える動きも出ている。Anthropicは既存モデルのfine-tuningは対象外と説明している。",
+        "url": "https://x.com/NVIDIAAI/status/2134458337437864235",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Microsoft Nadella氏、AIでサイバー攻撃が容易になる新局面に警鐘",
+        "summary": "MicrosoftのSatya Nadella氏がAI時代のサイバーセキュリティに関する記事を公開した。AIモデルがあらゆる所で脆弱性を見つけ、修正より速く物事が壊れていると指摘し、最も害を及ぼしうるツールへのアクセス制限と、防御側のセキュリティ専門家への早期アクセス付与を提言している。Nadella氏本人の投稿で確認した。",
+        "url": "https://x.com/satyanadella/status/2134674194805731805",
+        "source": "ML_Bear Times",
+        "unconfirmed": false
+      },
+      {
+        "headline": "Google、3D頭部モデルGNMの知覚スタック「GNM Prediction」を公開——画像・動画から3D頭部メッシュを推定",
+        "summary": "Googleは、パラメトリック3D頭部モデルGNM（Generative aNthropometric Model）の知覚スタック第1弾「GNM Prediction」をGitHubで公開した（2026-12-17）。RGB画像や単眼動画から顔のランドマークを推定し、同一性・表情・ポーズのパラメータを当てはめて3DのGNM Headメッシュを復元する。チェックポイントはLiteRT/TFLite形式で端末上でも動作し、Apache 2.0で公開されている。同時期にGNM Headの新版v4もHugging Faceで公開された。",
+        "url": "https://github.com/google/GNM",
+        "source": "Google（GitHub）",
+        "unconfirmed": false
+      }
+    ]
+  },
+  "unconfirmed": [
+    {
+      "headline": "Claudeの著作権制限、ゲーム再現から3Dモデルやサイト複製にも拡大か【続報・未確認】",
+      "summary": "Claudeが既存ゲームの再現を断るようになった著作権関連の制限が、3Dモデルやアニメーション、Webサイトの複製にまで広がったと報告されている。以前は作れたStar Trek風のHTMLインターフェースをClaude Codeが拒否し、ルール自体の引用も禁じられたとの利用者報告がある。Anthropicからの公式発表は確認できておらず、二次報道と利用者報告に基づく未確認情報として扱う。",
+      "url": "https://x.com/M1Astra/status/2134414490582298844",
+      "source": "ML_Bear Times",
+      "unconfirmed": true
+    },
+    {
+      "headline": "OpenAI、BSD予想（ランク部分）の証明を主張する896ページ論文を公開【未確認】",
+      "summary": "OpenAIが12月19日、公開リポジトリopenai/mathに内部モデルが生成した数学論文4本（family 386、計約2,570ページ）を追加した。中心の896ページ論文は、ミレニアム懸賞問題の一つであるBSD予想のランク部分（有理数上の全ての楕円曲線について、ランクがL関数のs=1での零点の位数に等しい）を証明すると主張する。Lean形式化が付属するが、外部による検証や査読はまだなく、OpenAI自身も原稿を未整備の研究データと位置づけている。",
+      "url": "https://github.com/openai/math/blob/main/history.md#december-19-2026",
+      "source": "OpenAI（公式リポジトリ）",
+      "unconfirmed": true
+    }
+  ]
+}

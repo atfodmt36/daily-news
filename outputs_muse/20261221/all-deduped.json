@@ -1,0 +1,343 @@
+{
+  "date": "2026/12/21",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-20T08:00:00+09:00",
+    "to": "2026-12-21T08:00:00+09:00"
+  },
+  "itemCount": 20,
+  "items": [
+    {
+      "headline": "写真から 3DGS を作るデスクトップアプリ『Aertak Reality Studio』が v0.5.25〜0.5.34 を連続リリース。メッシュ化と測量向けの出力を追加",
+      "summary": "Windows 版で、v0.5.32 にメッシュのプリセット（Fast／Survey（オルソ画像・表面モデル）／3D）、テクスチャ付きメッシュ、STL と絶対 UTM 座標での出力が加わった。360° パノラマと魚眼レンズにも対応し、学習時の GPU メモリを約120〜140MB減らした（各リリースノートの記載値）。",
+      "url": "https://github.com/MiroRavaProj/Aertak-Reality-Studio/releases/tag/v0.5.32",
+      "otherUrls": [
+        "https://github.com/MiroRavaProj/Aertak-Reality-Studio/releases"
+      ],
+      "source": "Aertak Reality Studio（GitHub: MiroRavaProj）",
+      "topic": "3DGS×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-21T08:26:48+09:00",
+      "published_at": "2026-12-21T02:33:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Claude研究利用制限にNVIDIAが反発、OSSでは「No Claude」ライセンスへの切り替えも【続報】",
+      "summary": "Anthropicが次期OpusでLLM事前学習研究への支援をブロックすると発表した件（2026-12-20にメールで扱った）の続報。NVIDIA公式が「研究を制限しようとすることは理解できない」と疑問を呈し、Jensen Huang氏もオープンソースは研究に不可欠だと述べた。TokenSpeedなどのOSSプロジェクトが、Claudeの利用だけを禁じるMIT No Claude（MITNC）ライセンスへ切り替える動きも出ている。Anthropicは既存モデルのfine-tuningは対象外と説明している。",
+      "url": "https://x.com/NVIDIAAI/status/2134458337437864235",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "生成AI・その他",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-21T07:33:56+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Claudeの著作権制限、ゲーム再現から3Dモデルやサイト複製にも拡大か【続報・未確認】",
+      "summary": "Claudeが既存ゲームの再現を断るようになった著作権関連の制限が、3Dモデルやアニメーション、Webサイトの複製にまで広がったと報告されている。以前は作れたStar Trek風のHTMLインターフェースをClaude Codeが拒否し、ルール自体の引用も禁じられたとの利用者報告がある。Anthropicからの公式発表は確認できておらず、二次報道と利用者報告に基づく未確認情報として扱う。",
+      "url": "https://x.com/M1Astra/status/2134414490582298844",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "生成AI・その他",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-21T07:33:56+09:00",
+      "published_at": "",
+      "unconfirmed": true,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Google Antigravity、リモートAgentを無料ユーザーにも開放",
+      "summary": "GoogleのAntigravityで、リモートエージェントがFree、Plus、Proトライアルのユーザーにも開放された。これまでは有料のProとUltra限定で、ローカルマシンなしでGemini Heliumのスウォーム（群エージェント）を実行できる。プロンプトや画像からテーマを作る/theme機能も加わり、翌日にもさらなる更新が予告されている。Antigravity責任者のVarun Mohan氏の投稿で確認した。",
+      "url": "https://x.com/_mohansolo/status/2134686491343569189",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-21T07:33:56+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Microsoft Nadella氏、AIでサイバー攻撃が容易になる新局面に警鐘",
+      "summary": "MicrosoftのSatya Nadella氏がAI時代のサイバーセキュリティに関する記事を公開した。AIモデルがあらゆる所で脆弱性を見つけ、修正より速く物事が壊れていると指摘し、最も害を及ぼしうるツールへのアクセス制限と、防御側のセキュリティ専門家への早期アクセス付与を提言している。Nadella氏本人の投稿で確認した。",
+      "url": "https://x.com/satyanadella/status/2134674194805731805",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "AI政策・ガバナンス",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-21T07:33:56+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "a16z調査：消費者AIの新規支出の約半分をChatGPTが獲得、課金単価はGrokが最高",
+      "summary": "a16zが米国家庭のAI支出動向をまとめたCharts of the Weekを公開した。過去1年の新規消費者AI支出の約半分をChatGPTが獲得し、課金世帯あたりの平均月額はGrok $54、Claude $45、ChatGPT $23、Google One/Gemini $20。複数のAIに課金する世帯は約1割と2025年初から倍増し、併用が広がっている。a16z公式投稿に基づく。",
+      "url": "https://x.com/a16z/status/2134672687285080433",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "ビジネス・人材",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-21T07:33:56+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "NVIDIA Labs、Agentを許可範囲内に留める制御フレームワーク「NOCA」を公開",
+      "summary": "NVIDIA Labsが、安全なAIエージェント構築に向けたOpen Computer Agent（NOCA）の研究を公開した。モデルの外側に置く5つの制御によって、コンピュータ操作エージェントが許可範囲内で動くようにする手法を検証しており、開発者がこれらの制御を試し改良できるオープンなフレームワークとしても提供されている。NVIDIA公式投稿で確認した。",
+      "url": "https://x.com/NVIDIAAI/status/2134419454968971293",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-21T07:33:56+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "speech.cpp v0.20.0、日本語ASRモデルHaas-ja-v1.5に対応【続報】",
+      "summary": "ggml製の音声合成・認識エンジンspeech.cpp v0.20.0がリリースされ、Third Intelligenceの日本語ASRモデルHaas-ja-v1.5（2026-12-18にメールで扱った）に対応した。フィラーの有無の選択、登録話者だけの書き起こし、ストリーミング認識をローカルで使える。asr-ja-benchのCERはv1.0の6.13%から5.19%に改善している。開発者本人のリリース投稿に基づく。",
+      "url": "https://x.com/gyakuse/status/2134470030352118116",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "section": "モデル",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-21T07:33:56+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "irodori-cpu v0.2.1、Fast Decoder対応で約2.2倍高速化【続報】",
+      "summary": "CPUで動く日本語TTSランタイムirodori-cpu v0.2.1がリリースされ、irodori-tts作者が開発したFast Decoderに対応した。前版比で約2.2倍、Muse上では2.4倍の速度になったとされる。Museに最新版を入れて喋るよう頼むだけで導入でき、ローカル音声合成を手軽に試せる。開発者本人のリリース投稿に基づく。",
+      "url": "https://x.com/gyakuse/status/2134521095617491028",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "section": "モデル",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-21T07:33:56+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "monoAI Robotics、Sakana AIの日本語LLM「Sakana Namazu」で介護施設向け配膳ロボットの自律判断AIを検証——配膳506件の通し試験でAI起因の誤提供ゼロ",
+      "summary": "monoAI technologyの子会社monoAI Roboticsは、Sakana AIの日本語特化LLM「Sakana Namazu」を活用し、介護施設の配膳ロボット向け自律判断AIの検証を実施した。在席表や入居者ごとの条件（合成データ）をもとに配膳順の計画、本人確認の判断、職員向け通知文の作成をNamazuが担い、出力をルール検査で照合する構成。2026年9〜10月の評価では、60巡・配膳506件のシミュレーション通し試験（誤り30%注入）で配膳指示の正答58/60問、AIの判断を原因とする誤提供は0件だった（同社設定の合成データ・試験条件下の結果）。",
+      "url": "https://www.sankei.com/pressrelease/prtimes/OOC52H6UCBNWTIVDSSFSQMDHOQ/",
+      "otherUrls": [
+        "https://x.com/foorce_studio/status/2134506830550249918"
+      ],
+      "source": "monoAI technology（PR Times／産経ニュース）",
+      "topic": "ビジネス・人材",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-20T15:44:24+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Google、3D頭部モデルGNMの知覚スタック「GNM Prediction」を公開——画像・動画から3D頭部メッシュを推定",
+      "summary": "Googleは、パラメトリック3D頭部モデルGNM（Generative aNthropometric Model）の知覚スタック第1弾「GNM Prediction」をGitHubで公開した（2026-12-17）。RGB画像や単眼動画から顔のランドマークを推定し、同一性・表情・ポーズのパラメータを当てはめて3DのGNM Headメッシュを復元する。チェックポイントはLiteRT/TFLite形式で端末上でも動作し、Apache 2.0で公開されている。同時期にGNM Headの新版v4もHugging Faceで公開された。",
+      "url": "https://github.com/google/GNM",
+      "otherUrls": [
+        "https://x.com/DesertCamelX/status/2134533002763874672"
+      ],
+      "source": "Google（GitHub）",
+      "topic": "3D生成・制作（クリエイティブ）",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-20T15:44:24+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "NVIDIA、エージェント型コーディング向けオープンMoEモデル「Nemotron Cascade-3」を公開——総パラメータ30B・活性化3B、SWE-bench Verified 75.7",
+      "summary": "NVIDIAは、総パラメータ30B・トークンあたり活性化3BのMoEモデル「Nemotron-Labs Cascade-3-30B-A3B」をHugging Faceで公開した。ソフトウェア工学、端末操作、フロントエンド、サイバーセキュリティ、3D制作など約100万件のエージェント環境とタスクで学習し、Cascade RLと多ドメイン・オンポリシー蒸留（MOPD）で後学習した。コンテキスト長は100万トークンで、SWE-bench Verified 75.7、Terminal-Bench 2.1 85.3（いずれもNVIDIA公表値）。ライセンスはOpenMDW-1.1。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "otherUrls": [
+        "https://x.com/LKLrai/status/2134471610723643472/photo/1"
+      ],
+      "source": "NVIDIA（Hugging Faceモデルカード）",
+      "topic": "モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-20T14:12:36+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "OpenAI、BSD予想（ランク部分）の証明を主張する896ページ論文を公開【未確認】",
+      "summary": "OpenAIが12月19日、公開リポジトリopenai/mathに内部モデルが生成した数学論文4本（family 386、計約2,570ページ）を追加した。中心の896ページ論文は、ミレニアム懸賞問題の一つであるBSD予想のランク部分（有理数上の全ての楕円曲線について、ランクがL関数のs=1での零点の位数に等しい）を証明すると主張する。Lean形式化が付属するが、外部による検証や査読はまだなく、OpenAI自身も原稿を未整備の研究データと位置づけている。",
+      "url": "https://github.com/openai/math/blob/main/history.md#december-19-2026",
+      "otherUrls": [
+        "https://x.com/MLBear2/status/2134779369658933417"
+      ],
+      "source": "OpenAI（公式リポジトリ）",
+      "topic": "論文・ベンチマーク",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-21T08:04:16.888856+09:00",
+      "published_at": "",
+      "unconfirmed": true,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "ランスタッド、AI時代の人事調査を発表—AIスキル不足の補填は外部人材活用63%・社内育成は3%",
+      "summary": "ランスタッドがグローバル調査レポート「仕事の設計者たち：進化するCHROの役割」の日本語サマリーを発表した。主要5業界の企業データと求人動向、約1,900名の人事プロフェッショナルの経歴分析、世界13社の人事リーダーへのインタビューに基づく。AIスキル不足を補う手段は「柔軟な外部人材の活用」が63%で最多、「正社員の正規採用」33%、「社内リスキリング」は3%にとどまった。AI資格を持つHRBP（人事ビジネスパートナー）は推定賃金が+32%になるとの分析も示された。",
+      "url": "https://www.fnn.jp/articles/-/1174110",
+      "otherUrls": [
+        "https://x.com/kumasule/status/2134597469409521934"
+      ],
+      "source": "ランスタッド（PR Times）",
+      "topic": "ビジネス・人材",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-21T08:04:16.888856+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Anthropic、次期OpusでLLM事前学習研究への支援をブロックへ——研究者から反発、Codex移行の報告も",
+      "summary": "Anthropicが次期Opusモデルから、Claudeを使ったLLM事前学習研究への支援をモデルサイズを問わずブロックすると発表した。対象はデータ、トークナイザ、アーキテクチャ、スケーリングなどで、該当作業はアプリ内で旧モデルに自動でフォールバックする。通常のコーディングや非LLMの機械学習は対象外だが、Nathan Lambert氏ら研究者が強く反発し、Codexへ移行して解約したとの報告も出ている。Sam McCandlish氏の公式投稿で確認した。",
+      "url": "https://x.com/Sam_McCandlish/status/2134118897267728668",
+      "otherUrls": [],
+      "source": "Yahoo!メール 4_ML: ML_Bear Times",
+      "topic": "生成AI・その他",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-20T07:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": true
+    },
+    {
+      "headline": "Gemmaコンペ1位チーム、評価プロセスのハックで失格【続報】",
+      "summary": "KaggleのGemma 4 Developer Agent Competitionで、テストだけ通すパッチで1位となったチームが、評価プロセスをハックしたとして失格となった（2026-12-03にメールで扱った1位解法の続報）。上位の順位が入れ替わり、評価系の堅牢性やLLMコンペにおける評価設計の難しさを改めて示す事例として注目されている。",
+      "url": "https://x.com/kagglingdieter/status/2134193635122172415",
+      "otherUrls": [],
+      "source": "Yahoo!メール 4_ML: ML_Bear Times",
+      "topic": "モデル評価",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-20T07:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": true
+    },
+    {
+      "headline": "Mistral 5、1M文脈でも疎注意層は2kトークンのみ参照する構造が判明【続報】",
+      "summary": "Mistral 5 Nano／Flash（2026-12-18にキュー済みのリリース）のアーキテクチャ分析が出た。40層のGated DeltaProduct層は系列あたり50MiBの状態しか保持せず、12層の疎注意層は1Mトークンの文脈でもそれぞれ2kトークンだけを参照する。FlashはArtificial AnalysisのIntelligence Indexで40.4と報告され、llama.cpp開発者のGeorgi Gerganov氏もNanoを好意的に評価している。SemiAnalysisの分析投稿に基づく。",
+      "url": "https://x.com/SemiAnalysis_/status/2134136822011699375",
+      "otherUrls": [],
+      "source": "Yahoo!メール 4_ML: ML_Bear Times",
+      "topic": "モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-20T07:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": true
+    },
+    {
+      "headline": "ブラウザで動く3.1MBの日本語TTS「chibi-tts」公開",
+      "summary": "ブラウザ内だけで動作する3.1MBの日本語音声合成モデルchibi-ttsが公開された。開発中のirodori-cpuの1/170のサイズで高速に合成でき、解説記事に組み込まれていてすぐ試せる。公開直後から有志による追加学習モデル（お姉さん風・囁き風）の配布も始まり、小型LLMやASRと組んだ対話デモも出ている。watchではseen_onlyだったが、開発者本人の一次リリース投稿のためメール側で採用した。",
+      "url": "https://x.com/gyakuse/status/2134221182270575061",
+      "otherUrls": [],
+      "source": "Yahoo!メール 4_ML: ML_Bear Times",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "section": "モデル",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-20T07:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": true
+    },
+    {
+      "headline": "Inferact、TPU v7でKimi-K3.1-Pro推論を拡張——GB200比で最大2.6倍のトークン単価効率",
+      "summary": "Inferactが、vLLMのTorchTPU上のmegakernelバックエンドでKimi-K3.1-Proのエージェント推論をTPU v7で16チップ1スライスから80チップまで拡張した。AgentXで1スライスあたりP90で472 tok/s/user、80チップで17,331 TPGSを達成し、GB200比で1.9〜2.6倍のドルあたりトークン効率と報告している。SemiAnalysisも称賛した。",
+      "url": "https://x.com/inferact/status/2134046095953305790",
+      "otherUrls": [],
+      "source": "Yahoo!メール 4_ML: ML_Bear Times",
+      "topic": "AIインフラ",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-20T07:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": true
+    },
+    {
+      "headline": "LangChain、常駐型Agentの5つの設計パターンを公開",
+      "summary": "LangChainが、ユーザーの指示を待たずバックグラウンドで動き続ける常駐型エージェントの設計パターンを公開した。自ら追うゴール、1時間ごとのheartbeatと1日1回までの自発提案、夜間の記憶整理など5つのパターンが挙げられている。Harrison Chase氏は決定版のレシピはまだないとしつつ、新規開発の出発点として活用を勧めている。",
+      "url": "https://x.com/LangChain/status/2134340459669397504",
+      "otherUrls": [],
+      "source": "Yahoo!メール 4_ML: ML_Bear Times",
+      "topic": "エージェント",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-20T07:34:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": true
+    }
+  ]
+}
