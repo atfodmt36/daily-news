@@ -1,0 +1,92 @@
+{
+ "date": "2026/12/21",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-20T08:00:00+09:00",
+  "to": "2026-12-21T08:00:00+09:00"
+ },
+ "source": "mail-4ml",
+ "itemCount": 8,
+ "items": [
+  {
+   "collected_at": "2026-12-21T07:33:56+09:00",
+   "headline": "Claude研究利用制限にNVIDIAが反発、OSSでは「No Claude」ライセンスへの切り替えも【続報】",
+   "source": "ML_Bear Times",
+   "summary": "Anthropicが次期OpusでLLM事前学習研究への支援をブロックすると発表した件（2026-12-20にメールで扱った）の続報。NVIDIA公式が「研究を制限しようとすることは理解できない」と疑問を呈し、Jensen Huang氏もオープンソースは研究に不可欠だと述べた。TokenSpeedなどのOSSプロジェクトが、Claudeの利用だけを禁じるMIT No Claude（MITNC）ライセンスへ切り替える動きも出ている。Anthropicは既存モデルのfine-tuningは対象外と説明している。",
+   "topic": "生成AI・その他",
+   "unconfirmed": false,
+   "url": "https://x.com/NVIDIAAI/status/2134458337437864235",
+   "x_url": "https://x.com/NVIDIAAI/status/2134458337437864235"
+  },
+  {
+   "collected_at": "2026-12-21T07:33:56+09:00",
+   "headline": "Claudeの著作権制限、ゲーム再現から3Dモデルやサイト複製にも拡大か【続報・未確認】",
+   "source": "ML_Bear Times",
+   "summary": "Claudeが既存ゲームの再現を断るようになった著作権関連の制限が、3Dモデルやアニメーション、Webサイトの複製にまで広がったと報告されている。以前は作れたStar Trek風のHTMLインターフェースをClaude Codeが拒否し、ルール自体の引用も禁じられたとの利用者報告がある。Anthropicからの公式発表は確認できておらず、二次報道と利用者報告に基づく未確認情報として扱う。",
+   "topic": "生成AI・その他",
+   "unconfirmed": true,
+   "url": "https://x.com/M1Astra/status/2134414490582298844",
+   "x_url": "https://x.com/M1Astra/status/2134414490582298844"
+  },
+  {
+   "collected_at": "2026-12-21T07:33:56+09:00",
+   "headline": "Google Antigravity、リモートAgentを無料ユーザーにも開放",
+   "source": "ML_Bear Times",
+   "summary": "GoogleのAntigravityで、リモートエージェントがFree、Plus、Proトライアルのユーザーにも開放された。これまでは有料のProとUltra限定で、ローカルマシンなしでGemini Heliumのスウォーム（群エージェント）を実行できる。プロンプトや画像からテーマを作る/theme機能も加わり、翌日にもさらなる更新が予告されている。Antigravity責任者のVarun Mohan氏の投稿で確認した。",
+   "topic": "エージェント",
+   "unconfirmed": false,
+   "url": "https://x.com/_mohansolo/status/2134686491343569189",
+   "x_url": "https://x.com/_mohansolo/status/2134686491343569189"
+  },
+  {
+   "collected_at": "2026-12-21T07:33:56+09:00",
+   "headline": "Microsoft Nadella氏、AIでサイバー攻撃が容易になる新局面に警鐘",
+   "source": "ML_Bear Times",
+   "summary": "MicrosoftのSatya Nadella氏がAI時代のサイバーセキュリティに関する記事を公開した。AIモデルがあらゆる所で脆弱性を見つけ、修正より速く物事が壊れていると指摘し、最も害を及ぼしうるツールへのアクセス制限と、防御側のセキュリティ専門家への早期アクセス付与を提言している。Nadella氏本人の投稿で確認した。",
+   "topic": "AI政策・ガバナンス",
+   "unconfirmed": false,
+   "url": "https://x.com/satyanadella/status/2134674194805731805",
+   "x_url": "https://x.com/satyanadella/status/2134674194805731805"
+  },
+  {
+   "collected_at": "2026-12-21T07:33:56+09:00",
+   "headline": "a16z調査：消費者AIの新規支出の約半分をChatGPTが獲得、課金単価はGrokが最高",
+   "source": "ML_Bear Times",
+   "summary": "a16zが米国家庭のAI支出動向をまとめたCharts of the Weekを公開した。過去1年の新規消費者AI支出の約半分をChatGPTが獲得し、課金世帯あたりの平均月額はGrok $54、Claude $45、ChatGPT $23、Google One/Gemini $20。複数のAIに課金する世帯は約1割と2025年初から倍増し、併用が広がっている。a16z公式投稿に基づく。",
+   "topic": "ビジネス・人材",
+   "unconfirmed": false,
+   "url": "https://x.com/a16z/status/2134672687285080433",
+   "x_url": "https://x.com/a16z/status/2134672687285080433"
+  },
+  {
+   "collected_at": "2026-12-21T07:33:56+09:00",
+   "headline": "NVIDIA Labs、Agentを許可範囲内に留める制御フレームワーク「NOCA」を公開",
+   "source": "ML_Bear Times",
+   "summary": "NVIDIA Labsが、安全なAIエージェント構築に向けたOpen Computer Agent（NOCA）の研究を公開した。モデルの外側に置く5つの制御によって、コンピュータ操作エージェントが許可範囲内で動くようにする手法を検証しており、開発者がこれらの制御を試し改良できるオープンなフレームワークとしても提供されている。NVIDIA公式投稿で確認した。",
+   "topic": "エージェント",
+   "unconfirmed": false,
+   "url": "https://x.com/NVIDIAAI/status/2134419454968971293",
+   "x_url": "https://x.com/NVIDIAAI/status/2134419454968971293"
+  },
+  {
+   "collected_at": "2026-12-21T07:33:56+09:00",
+   "headline": "speech.cpp v0.20.0、日本語ASRモデルHaas-ja-v1.5に対応【続報】",
+   "source": "ML_Bear Times",
+   "summary": "ggml製の音声合成・認識エンジンspeech.cpp v0.20.0がリリースされ、Third Intelligenceの日本語ASRモデルHaas-ja-v1.5（2026-12-18にメールで扱った）に対応した。フィラーの有無の選択、登録話者だけの書き起こし、ストリーミング認識をローカルで使える。asr-ja-benchのCERはv1.0の6.13%から5.19%に改善している。開発者本人のリリース投稿に基づく。",
+   "topic": "音声AI（合成・認識・翻訳）",
+   "unconfirmed": false,
+   "url": "https://x.com/gyakuse/status/2134470030352118116",
+   "x_url": "https://x.com/gyakuse/status/2134470030352118116"
+  },
+  {
+   "collected_at": "2026-12-21T07:33:56+09:00",
+   "headline": "irodori-cpu v0.2.1、Fast Decoder対応で約2.2倍高速化【続報】",
+   "source": "ML_Bear Times",
+   "summary": "CPUで動く日本語TTSランタイムirodori-cpu v0.2.1がリリースされ、irodori-tts作者が開発したFast Decoderに対応した。前版比で約2.2倍、Muse上では2.4倍の速度になったとされる。Museに最新版を入れて喋るよう頼むだけで導入でき、ローカル音声合成を手軽に試せる。開発者本人のリリース投稿に基づく。",
+   "topic": "音声AI（合成・認識・翻訳）",
+   "unconfirmed": false,
+   "url": "https://x.com/gyakuse/status/2134521095617491028",
+   "x_url": "https://x.com/gyakuse/status/2134521095617491028"
+  }
+ ]
+}
