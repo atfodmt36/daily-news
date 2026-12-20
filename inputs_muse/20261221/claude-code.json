@@ -1,0 +1,33 @@
+{
+  "date": "2026/12/21",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-20T08:00:00+09:00",
+    "to": "2026-12-21T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 1,
+  "items": [
+    {
+      "topic": "3DGS×AI",
+      "headline": "写真から 3DGS を作るデスクトップアプリ『Aertak Reality Studio』が v0.5.25〜0.5.34 を連続リリース。メッシュ化と測量向けの出力を追加",
+      "summary": "Windows 版で、v0.5.32 にメッシュのプリセット（Fast／Survey（オルソ画像・表面モデル）／3D）、テクスチャ付きメッシュ、STL と絶対 UTM 座標での出力が加わった。360° パノラマと魚眼レンズにも対応し、学習時の GPU メモリを約120〜140MB減らした（各リリースノートの記載値）。",
+      "url": "https://github.com/MiroRavaProj/Aertak-Reality-Studio/releases/tag/v0.5.32",
+      "source": "Aertak Reality Studio（GitHub: MiroRavaProj）",
+      "published_at": "2026-12-21T02:33:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "github-release",
+        "oss-tool",
+        "timezone-assumed-utc",
+        "mesh",
+        "photogrammetry"
+      ],
+      "related_urls": [
+        "https://github.com/MiroRavaProj/Aertak-Reality-Studio/releases"
+      ],
+      "collected_at": "2026-12-21T08:26:48+09:00"
+    }
+  ]
+}
