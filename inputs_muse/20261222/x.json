@@ -6,7 +6,7 @@
     "to": "2026-12-22T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 15,
+  "itemCount": 18,
   "items": [
     {
       "headline": "経産省、2027年度予算案の新投資枠に4.6兆円超を計上へ――AI・半導体への投資を強化",
@@ -161,6 +161,39 @@
       "collected_at": "2026-12-22T05:18:44.209561+09:00",
       "unconfirmed": false,
       "x_url": "https://x.com/claudeai/status/2135097185549070631"
+    },
+    {
+      "headline": "OpenAI、GPT-6.2 Cyberを正式発表——Daybreak Red向けに提供開始、ExploitBench Plusで任意コード実行82.7%",
+      "summary": "OpenAIは12月21日、脆弱性の発見・修正・自らのパッチへのレッドチーミングに特化した最強モデル「GPT-6.2 Cyber」を正式発表した（12月1日のre:Inventでの先行発表にベンチマークと提供詳細を追加した正式発表）。ExploitBench Plusで任意コード実行82.7%（Gemini Titanium 63.5%、Mythos 5.2 36.5%）を記録し、出力トークンはGeminiの5分の1以下。Daybreak Redの一部顧客にAmazon Bedrock経由でも提供し、全Red顧客には拒否の少ないGPT-6.3 Astraを開放。Daybreak Blueの対象も広げ、GPT-6 AstraとGPT-6.1 Solのテスト招待を拡大した。",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "source": "OpenAI",
+      "topic": "AIセキュリティ",
+      "collected_at": "2026-12-22T07:17:36.870948+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/OpenAI/status/2135114759423078503",
+      "via": "x"
+    },
+    {
+      "headline": "Mistral AI、音声モデル群「Voxtral 3.1」を公開——文字起こし4モデルをパブリックプレビュー",
+      "summary": "Mistral AIは12月21日、多言語文字起こし・音声モデル群「Voxtral 3.1」を発表した。録音向けMini／Small Transcribe 3.1（54言語、話者ラベル付き、APIで最大2GB）、リアルタイム版Mini Transcribe Realtime 3.1（46言語・方言、500ms未満）、音声合成Mini TTS 3.1（39言語、43種のプリセット音声）の4モデルをMistral APIとAI Studioでパブリックプレビュー提供し、料金は従来据え置き（文字起こし1分0.0035〜0.008ドル、TTSは100万文字13ドル）。Small Transcribe 3.1はElevenLabs Scribe v3よりエラー37%減をうたう。",
+      "url": "https://x.com/MistralAI/status/2135110060615356871",
+      "source": "Mistral AI（公式X投稿）",
+      "topic": "モデル",
+      "collected_at": "2026-12-22T07:17:36.870948+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/MistralAI/status/2135110060615356871",
+      "via": "x"
+    },
+    {
+      "headline": "Anthropic、「Claude 3D Builds」をベータ公開——対話で3Dオブジェクトを設計し印刷用ファイルまで出力",
+      "summary": "Anthropicは12月21日、物理オブジェクトを設計する新しいアーティファクト「Claude 3D Builds」をPro／Max／Ultraプラン向けにベータ公開した。説明文・写真・スケッチ・CADファイルから編集可能な3Dモデルを作り、物理シミュレーションや部品ごとの応力テストを経て、3Dプリントや製作に使えるファイル（STEP／STL／3MF等）を出力できる。Opus 5.6／Sonnet 5.6の視覚推論と空間認識の向上が基盤で、CAD経験は不要とする一方、接合部や転倒などはシミュレーション対象外で実物検証が必要と注意している。",
+      "url": "https://claude.com/resources/articles/claude-3d-builds",
+      "source": "Anthropic（Claude公式）",
+      "topic": "Claude",
+      "collected_at": "2026-12-22T07:17:36.870948+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ClaudeDevs/status/2135106428486791660",
+      "via": "x"
     }
   ]
 }
