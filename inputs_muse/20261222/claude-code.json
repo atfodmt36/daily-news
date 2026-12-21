@@ -1,0 +1,482 @@
+{
+  "date": "2026/12/22",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-21T08:00:00+09:00",
+    "to": "2026-12-22T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 28,
+  "items": [
+    {
+      "topic": "Claude",
+      "headline": "Anthropic、Claude Opus 5.6 と Claude Sonnet 5.6 を提供開始",
+      "summary": "API 料金は100万トークンあたり Opus 5.6 が入力4ドル・出力20ドル、Sonnet 5.6 が入力2ドル・出力10ドルで、いずれも5.5と同額。有料プラン全体で使え、無料プランの既定は Sonnet 5.6 になった。対象の Pro・Max・Ultra・Team・シート制 Enterprise では、1月3日16時（米太平洋時間）まで利用量が最大2倍になる。",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "Anthropic",
+      "published_at": "2026-12-21T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "model",
+        "pricing",
+        "usage-limits"
+      ],
+      "related_urls": [
+        "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+        "https://docs.cloud.google.com/feeds/gemini-enterprise-agent-platform-release-notes.xml"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude 5.6 世代の API に互換性のない変更、Opus 5.6 は原則30日のデータ保持が必須",
+      "summary": "Opus 5.6 は、ゼロデータ保持の利用資格がある組織を除き30日のデータ保持が必要。Sonnet 5.6 は思考が常時オンで既定の effort は medium となり、構造化出力はスキーマ不一致時に新しい停止理由 schema_enforcement_failed を返すことがある。思考中の短い状況表示（thinking titles）のベータ提供と、Enterprise 向けに Claude Academy の受講状況を読む Admin API も始まった。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "source": "Anthropic",
+      "published_at": "2026-12-21T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "api",
+        "breaking-change",
+        "data-retention"
+      ],
+      "related_urls": [
+        "https://claude.com/changelog/claude-opus-5-6-data-retention",
+        "https://claude.com/changelog/structured-outputs-v2",
+        "https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on",
+        "https://claude.com/changelog/academy-enrollments-in-the-admin-api"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "会話で3Dモデルを設計できる「Claude 3D Builds」がベータで登場",
+      "summary": "文章・写真・スケッチ・CAD ファイルから3Dモデルを作り、シミュレーションや簡易的な強度確認を経て STL・3MF・STEP で書き出せる。Pro・Max・Ultra プランが対象で、通常の会話より多く利用枠を消費する。",
+      "url": "https://claude.com/changelog/design-3d-parts-in-claude",
+      "source": "Anthropic",
+      "published_at": "2026-12-21T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "date-only",
+        "3d",
+        "cad"
+      ],
+      "related_urls": [
+        "https://claude.com/resources/articles/claude-3d-builds"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude Duet でモデルと effort を選択可能に",
+      "summary": "設定画面で選んだモデルと effort が、会話と自分で始めたタスクに適用される。対象は Pro・Max・Ultra と、組織の設定で許可された Team プランで、選べるモデルはプランと組織の設定によって異なる。",
+      "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
+      "source": "Anthropic",
+      "published_at": "2026-12-21T00:00:00+09:00",
+      "unconfirmed": false,
+      "tags": [
+        "date-only"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Anthropic、Claude の行動原則を定めた憲法の第2版を公開",
+      "summary": "2026年1月の第1版より短くし、Claude の役割と人格を軸に再構成した。多数の AI エージェントと協働する自律作業の節を新設し、不正な行為を拒んで適切な人間に報告することや、長時間タスクで人間の承認を得ることなどを示した。",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "source": "Anthropic",
+      "published_at": "2026-12-21T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "policy",
+      "tags": [
+        "date-only",
+        "alignment"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Anthropic、Claude のアラインメント手法と評価に関する技術報告2本を公開",
+      "summary": "事前学習・教師あり微調整・強化学習の各段階で行う対策と、実際の社内利用の再現などによる評価方法を説明した。評価の成績が良いモデルほど運用中に問題行動を指摘される頻度も低かった一方、微妙な失敗やまれな失敗は捉えにくいとしている。",
+      "url": "https://www.anthropic.com/research/aligning-claude",
+      "source": "Anthropic",
+      "published_at": "2026-12-21T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "research",
+        "alignment"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "Claude Code",
+      "headline": "Claude Code v2.1.354、Opus 5.6 と Sonnet 5.6 を多くの環境で既定モデルに",
+      "summary": "両モデルとも文脈長は1Mトークンで、effort は medium から始まる。Enterprise プランでは初期状態でオフのため管理者の有効化が必要で、Bedrock の EU・日本・オーストラリアでは5.6のプロファイルが無い間は旧モデルのままとなる。コネクタとのファイル送受信、開く前に許可を求めるパスを指定する sandbox.filesystem.ask、Code Review のリポジトリ別の月額上限も加わった。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "source": "Anthropic（GitHub Releases）",
+      "published_at": "2026-12-22T04:35:06+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "release",
+        "sandbox",
+        "mcp"
+      ],
+      "related_urls": [
+        "https://github.com/anthropics/claude-code/releases.atom"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI、先端モデルを早期提供する「Voyager」を開始、第1弾は GPT-Ada",
+      "summary": "少数の企業・研究機関に開発中の AI 能力を早期提供するプログラムで、GPT-Ada は承認された用途ごとに Codex・API・提携先の基盤で使える。同社の Preparedness Framework で、サイバーセキュリティは Critical、生物・化学と AI の自己改善は High の基準に達したとしている。",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "published_at": "2026-12-21T23:00:00+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "model",
+        "limited-access",
+        "safety"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI、サイバーセキュリティ特化モデル GPT-6.2 Cyber を限定提供",
+      "summary": "脆弱性の発見・修正やバイナリ解析向けのモデルで、Daybreak Red の選ばれた顧客に Amazon Bedrock 経由も含めて提供し、承認済みの組織は Responses API で使える。OpenAI の発表では、ExploitBench Plus で任意コード実行に至った割合は82.7%。Daybreak Blue では、拒否を減らした GPT-6 Astra と GPT-6.1 Sol の試用対象を広げる。",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "published_at": "2026-12-21T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "date-only",
+        "security",
+        "limited-access"
+      ],
+      "related_urls": [
+        "https://developers.openai.com/api/docs/changelog"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI、GPT-Ada の活用例として物理学研究とゲーム制作を公開",
+      "summary": "物理学では、加速膨張する宇宙のモデルと標準模型の実時間シミュレーション手法に関するプレプリント2本を紹介した。ゲームでは、映画制作者と組んだ CRITTERZ と独自作の Bite Size Town の試作2本を約2週間で作ったとしている。",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI",
+      "published_at": "2026-12-21T15:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "research",
+        "use-case",
+        "game"
+      ],
+      "related_urls": [
+        "https://openai.com/index/next-generation-game-development"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot Chat に Microsoft 製モデル「MAI Work Flash」を追加",
+      "summary": "MAI Code 2 Flash を基にした高速・高効率のモデルで、Microsoft 365 Copilot ライセンスを持つ北米の Frontier 利用者に12月中旬から展開中。このモデル専用の管理者向けオン・オフ設定は無い。公開アーカイブでの確認で、公式ページでの裏取りはできていない。",
+      "url": "https://mc.merill.net/message/MC1601982",
+      "source": "Microsoft 365 メッセージセンター（公開アーカイブ）",
+      "published_at": "2026-12-22T04:20:20+09:00",
+      "unconfirmed": true,
+      "status": "preview",
+      "tags": [
+        "secondary",
+        "model",
+        "frontier"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Teams のワークフローに Microsoft 365 Copilot と AI による入力値生成を追加へ",
+      "summary": "Copilot で要約・生成・変換を行うワークフローは2027年1月下旬から2月下旬に、自然文の指示から項目の値を AI が生成する機能は1月中旬から下旬に、いずれも全世界で一般提供の予定。公開アーカイブでの確認で、公式ページでの裏取りはできていない。",
+      "url": "https://mc.merill.net/message/MC1602122",
+      "source": "Microsoft 365 メッセージセンター（公開アーカイブ）",
+      "published_at": "2026-12-22T06:13:44+09:00",
+      "unconfirmed": true,
+      "status": "announced",
+      "tags": [
+        "secondary",
+        "teams",
+        "workflow"
+      ],
+      "related_urls": [
+        "https://mc.merill.net/message/MC1602135"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Teams の Facilitator フォローアップモード、提供時期を2027年4月に延期",
+      "summary": "会議チャットで毎回メンションせずに Facilitator と会話できる機能で、パブリックプレビューは2026年12月中旬から2027年4月上旬へ、一般提供は1月下旬から4月中旬〜下旬へ変更された。対象は Copilot ライセンスの利用者。公開アーカイブでの確認で、公式ページでの裏取りはできていない。",
+      "url": "https://mc.merill.net/message/MC1574663",
+      "source": "Microsoft 365 メッセージセンター（公開アーカイブ）",
+      "published_at": "2026-12-21T20:32:24+09:00",
+      "unconfirmed": true,
+      "status": "announced",
+      "tags": [
+        "secondary",
+        "teams",
+        "schedule-change"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot の音声会話で使う言語の設定、展開完了を2027年1月中旬に変更",
+      "summary": "音声会話で話す言語を利用者が選べる設定で、全世界向けの一般提供の開始は12月上旬から12月中旬へ、完了は12月下旬から2027年1月中旬へ変わった。対応言語の一覧は記載されていない。公開アーカイブでの確認で、公式ページでの裏取りはできていない。",
+      "url": "https://mc.merill.net/message/MC1575962",
+      "source": "Microsoft 365 メッセージセンター（公開アーカイブ）",
+      "published_at": "2026-12-21T20:43:46+09:00",
+      "unconfirmed": true,
+      "status": "ga",
+      "tags": [
+        "secondary",
+        "voice",
+        "schedule-change"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "Microsoft Foundry",
+      "headline": "Microsoft Foundry で Claude Opus 5.6 と Sonnet 5.6 が利用可能に",
+      "summary": "どちらも一般提供で、Opus 5.6 は Anthropic 側でのホスト、Sonnet 5.6 はそれに加えて対象顧客向けに Azure 側でのホストも選べる。料金は100万トークンあたり Opus 5.6 が入力4ドル・出力20ドル、Sonnet 5.6 が入力2ドル・出力10ドル。",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-in-microsoft-foundry/4583401",
+      "source": "Microsoft",
+      "published_at": "2026-12-21T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "model",
+        "pricing"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "Microsoft Foundry",
+      "headline": "Microsoft Foundry、GPT-Ada をプライベートプレビューで提供",
+      "summary": "選ばれた顧客だけが対象で、申請は個別に審査され利用は保証されない。プレビュー中の展開方式は Global Standard と、米国・EU の Data Zone Standard。",
+      "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-arrives-in-microsoft-foundry-in-private-preview-frontier-intelligence-for-frontier-reasoning-for-the-hardest-problems/",
+      "source": "Microsoft Azure",
+      "published_at": "2026-12-21T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "date-only",
+        "model",
+        "limited-access"
+      ],
+      "related_urls": [
+        "https://openai.com/index/voyager"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "GitHub Copilot で Claude Opus 5.6 と Sonnet 5.6 が一般提供",
+      "summary": "Opus 5.6 は Pro+・Max・Business・Enterprise、Sonnet 5.6 は Pro を加えた各プランで順次使えるようになる。Opus 5.6 はゼロデータ保持の対象でない組織では初期状態でオフのため、管理者がデータ保持の通知を確認して有効にする必要がある。",
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+      "source": "GitHub",
+      "published_at": "2026-12-22T07:00:36+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "model",
+        "data-retention"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "GitHub Copilot で GPT-Ada のプライベートプレビューを開始",
+      "summary": "複雑で長時間のコーディング作業向けのモデルで、選ばれた Copilot Business・Enterprise の顧客に限って提供する。承認後は VS Code、Copilot CLI、クラウドエージェントなどのモデル選択画面から使え、利用者の範囲は管理者がモデルポリシーで決める。",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+      "source": "GitHub",
+      "published_at": "2026-12-21T23:43:59+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "model",
+        "limited-access"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "ウェッブアイ、PDFの工程表から設備工事の人手不足を示す AI 工程計画ソリューションを発表",
+      "summary": "ゼネコンから届く PDF の工程表を読み取り、電気・機械設備の詳細工程を作って、人手が不足する時期と人数を示す。4つのツールを組み合わせ、各社の工程表や工種に合わせて個別に開発・調整して提供する。価格の記載はない。",
+      "url": "https://prtimes.com/main/html/rd/p/000000007.000146170.html",
+      "source": "株式会社ウェッブアイ",
+      "published_at": "2026-12-21T17:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "施工",
+        "工程管理"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "ルクレと JFEエンジニアリング、橋梁工事で映像 AI による安全管理を試行",
+      "summary": "作業員のウェアラブルカメラの録画映像を AI が解析し、ヘルメット未着用などを検知して管理者に通知する実証。検知精度や是正指示までの時間などを検証し、結果を踏まえて他の現場への展開を検討する。",
+      "url": "https://prtimes.com/main/html/rd/p/000000181.000001288.html",
+      "source": "株式会社ルクレ",
+      "published_at": "2026-12-21T15:35:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "土木",
+        "安全管理",
+        "実証"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "イクシスと富士ソフト、4脚ロボットで点検から設備操作まで行うフィジカル AI の開発で協業",
+      "summary": "4脚ロボット Vision60 と、BIM/CIM 連携の巡回経路設定ができる i-Con Walker に、アームの制御と AI を組み合わせ、バルブやスイッチの操作まで自律化を目指す。今後、実機検証と顧客環境での概念実証を行う計画で、製品としての提供は未発表。",
+      "url": "https://prtimes.com/main/html/rd/p/000000096.000044685.html",
+      "source": "株式会社イクシス・富士ソフト株式会社",
+      "published_at": "2026-12-21T11:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "ロボット",
+        "点検",
+        "BIM/CIM"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "NITACO、AI と人が分担する建設業向け CAD 図面作成代行を開始",
+      "summary": "AI が下書きの線を引き、専門スタッフが検図・修正して DXF・JWW 形式で納品する。A3・税別で平面図などは5,000〜12,000円、簡易・標準の図面は通常2営業日で納品する。",
+      "url": "https://prtimes.com/main/html/rd/p/000000086.000058841.html",
+      "source": "株式会社NITACO",
+      "published_at": "2026-12-21T10:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "設計",
+        "CAD",
+        "BPO"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "工務店向け「Madoru」、間取り図を AI で読み取り3D化する機能を追加",
+      "summary": "チラシや図面の写真・PDF から AI が壁・窓・部屋などを読み取って3D間取りを作り、言葉での編集や色つき間取り図の出力もできる。無料プランは月5件まで、Starter は月額9,800円（税抜）で保存件数は無制限。読み取り結果は推定のため、寸法などの確認が必要としている。",
+      "url": "https://prtimes.com/main/html/rd/p/000000089.000161935.html",
+      "source": "株式会社プエンテ",
+      "published_at": "2026-12-22T00:57:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "建築",
+        "リフォーム",
+        "3D"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "AI を毎日使う人でも成果を定量的に測っているのは25%、AI Native が実態レポートを公開",
+      "summary": "無料診断の延べ約300件（約270人、2025年10月〜2026年12月17日）の自己評価を集計した。AI を毎日複数回使う人は87%に上る一方、成果を定量的に測る人は全体の22%、経営層に ROI を示して承認を得た人は9%。任意回答のため、日本企業全体の平均を示すものではない。",
+      "url": "https://prtimes.com/main/html/rd/p/000000006.000180188.html",
+      "source": "株式会社AI Native",
+      "published_at": "2026-12-22T07:30:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "調査",
+        "効果測定",
+        "人材"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "アパレルの antiqua、現場主導の全社 AI 活用で月約100時間の削減を見込む",
+      "summary": "直近数日で10件を超える業務の AI 活用事例が社内で共有され、メルマガ作成は1回約40分から約10分、広告実績の集計は毎朝約30分から約1分に短縮したとしている。削減時間は社内報告に基づき、一部に見込みを含む。",
+      "url": "https://prtimes.com/main/html/rd/p/000000976.000096544.html",
+      "source": "株式会社antiqua",
+      "published_at": "2026-12-21T18:13:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "導入事例",
+        "全社展開"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "フリークアウト、広告運用 AI エージェント「HAWK」に提案業務を支援する DealDesk を追加",
+      "summary": "商品ページの URL と予算を入力すると、施策プラン・ターゲット設計・見積り・提案書を作り、PowerPoint 形式で出力できる。12月21日に提供を開始し、合意したプランは広告配信の設定に引き継げる。",
+      "url": "https://prtimes.com/main/html/rd/p/000000207.000006798.html",
+      "source": "株式会社フリークアウト",
+      "published_at": "2026-12-21T15:30:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "営業",
+        "広告",
+        "AIエージェント"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "税理士向け AI 業務基盤「TaxSys」、導入400事務所を突破し新料金プランを発表",
+      "summary": "証憑の自動振り分けや AI-OCR による仕訳候補の作成などを、既存の会計ソフトを変えずに使える。2027年1月からの新料金は年払い時の月額で15,000円（2アカウント）〜39,800円（税別）、初期費用は150,000円。",
+      "url": "https://prtimes.com/main/html/rd/p/000000446.000044897.html",
+      "source": "株式会社SoLabo",
+      "published_at": "2026-12-22T07:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "経理",
+        "税務",
+        "料金"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "中小企業の採用での AI 検索対応、「必要か分からない」が32.5%で最多",
+      "summary": "JITSUGYO が全国の中小企業の経営者・役員480人に行ったインターネット調査（2026年11月5〜6日）で、「特に行っていない」も30.4%だった。別に行った Z世代の求職経験者481人への調査では、70.9%が求職活動で生成 AI を利用していた。",
+      "url": "https://prtimes.com/main/html/rd/p/000000027.000140950.html",
+      "source": "株式会社JITSUGYO",
+      "published_at": "2026-12-22T07:10:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "調査",
+        "採用",
+        "中小企業"
+      ],
+      "collected_at": "2026-12-22T08:28:00+09:00"
+    }
+  ]
+}
