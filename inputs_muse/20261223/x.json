@@ -6,7 +6,7 @@
   "to": "2026-12-23T08:00:00+09:00"
  },
  "source": "x",
- "itemCount": 14,
+ "itemCount": 18,
  "items": [
   {
    "headline": "LLM-jp、同時双方向日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開",
@@ -153,6 +153,46 @@
    "via": "x",
    "breaking": false,
    "queued_at": "2026-12-22T17:17:08+09:00"
+  },
+  {
+   "headline": "Google DeepMind、自律AIエージェントの行動を事前に検査する「セキュリティ監視エージェント」の初期評価を公開――プロンプトインジェクション成功を約3分の1に削減",
+   "summary": "Google DeepMindは、自律型AIエージェントの行動を実行前に検査する組み込み型セキュリティ監視エージェントの初期評価と技術ホワイトペーパーを公開した。ルールベースのコードとGoogleのセキュリティツール、選択的なAI推論を組み合わせ、プロンプトインジェクションを防ぐ。Gray Swan AIの評価（Gemini 3.8 Flash使用エージェント）では既存の防御策との併用で攻撃成功が約3分の1に減り、純粋なAI監視と比べ直接攻撃では4分の1になった。Google社内の数千万件の開発者アクションを既に保護しており、AntigravityのAutoモードとGeminiアプリのコード実行への初期展開が始まった。",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind",
+   "topic": "AIセキュリティ",
+   "collected_at": "2026-12-22T23:44:24+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/GoogleDeepMind/status/2135379373309960493"
+  },
+  {
+   "headline": "Artificial Analysis、新ベンチマーク「AA-InboxBench」を公開――多忙な受信箱を一貫して処理できるかを測定、首位GPT-6.3 Astra（max）でもpass^3は60.0%",
+   "summary": "Artificial Analysisは、モデルが多忙な人物の受信箱（メール、Slack、SMS等）を一貫して処理できるかを測る新ベンチマーク「AA-InboxBench」を公開した。15シナリオ×10分のセッションを3回実行し、全回合格した割合（pass^3）を主指標とする。首位のGPT-6.3 Astra（max）は60.0%、Claude Opus 5.6（max）が53.3%で続き、どのモデルもまだ信頼できる水準には達していないとした。最も安くシナリオを全回合格したのはMistral 5 Flash（max）で1タスク0.11ドルだった。",
+   "url": "https://x.com/ArtificialAnlys/status/2135377556526313717/photo/1",
+   "source": "Artificial Analysis",
+   "topic": "論文・ベンチマーク",
+   "collected_at": "2026-12-22T23:44:24+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/ArtificialAnlys/status/2135377556526313717/photo/1"
+  },
+  {
+   "headline": "経産省、先端半導体の遠隔利用を規制する方針――国内データセンターの計算能力をクラウド経由で海外のAI開発に使う「抜け穴」を外為法改正で塞ぐ",
+   "summary": "経済産業省は2026年12月22日、国内データセンターに搭載された先端半導体を遠隔利用できるクラウドサービスを規制する方針を示した。産業構造審議会の小委員会が中間報告を公表し、外為法の関連法令を改正して「高度な情報処理能力を提供する」サービスを貿易管理の対象にする方向。海外からAI開発に利用される懸念を受けたもので、先端半導体そのものについても仲介貿易を許可制とするなど貿易管理を強化する。経産省幹部は全面禁止や特定国を対象とするものではなく、電子商取引等の通常の商用利用は対象外と説明したと報じられた。",
+   "url": "https://article.auone.jp/1cfe9c95-7868-410a-932e-fd7b81ffbcf2",
+   "source": "時事通信",
+   "topic": "政府・政策",
+   "collected_at": "2026-12-22T23:44:24+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/jijicom/status/2135340926369505659"
+  },
+  {
+   "headline": "MM総研調査、国内コンタクトセンターのAI導入率は49%――導入企業の69%がオペレーターの負担軽減を効果として実感",
+   "summary": "MM総研は「国内企業におけるコンタクトセンターのAI導入と活用実態調査（2026年11月）」の結果を発表した（決裁権者293件、調査期間2026年11月18〜25日）。AI導入率は49%に達し、導入・検討中まで含めると約7割。導入企業が得た効果は「オペレーターの負担軽減などによる離職防止・人材定着」が69%で最多、次いで「通話後処理時間の短縮による業務効率化」56%、「新人教育・研修工数の削減」49%だった。一方で導入企業の4割以上がAIを使いこなせておらず、設定・運用負荷やCRM連携コストが課題とした。",
+   "url": "https://www.nikkei.com/article/DGXZRSP717025_S6A221C2000000/",
+   "source": "MM総研",
+   "topic": "ビジネス・人材",
+   "collected_at": "2026-12-22T23:44:24+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/h_taka_t_t/status/2135332382890942850"
   }
  ]
 }
