@@ -1,82 +1,108 @@
 {
- "date": "2026/12/23",
- "timezone": "Asia/Tokyo",
- "window": {
-  "from": "2026-12-22T08:00:00+09:00",
-  "to": "2026-12-23T08:00:00+09:00"
- },
- "source": "x",
- "itemCount": 7,
- "items": [
-  {
-   "headline": "ソフトバンクと大和ハウス工業、建設特化フィジカルAIで協業開始――国産ヒューマノイドで床支柱の接着・設置を自動化検証",
-   "summary": "ソフトバンクと大和ハウス工業は12月22日、建設業界に特化したフィジカルAIの社会実装に向けた協業を開始した。第一弾として同日から、内装工事で床パネルを支える支柱への接着剤塗布と設置作業を対象に、国産ヒューマノイドロボットを使った共同検証を始める。ソフトバンクがシミュレーション環境の構築・データ収集・AIモデル開発を、大和ハウス工業が現場課題の整理や安全・品質の評価基準の整理を担い、人手不足や技能継承の課題解決と現場の安全性・生産性向上を目指す。",
-   "url": "https://www.sankei.com/pressrelease/prtimes/CKC3OZHQWRMF7OVNCDSBY62CHU/",
-   "source": "ソフトバンク／大和ハウス工業",
-   "topic": "建設×AI",
-   "collected_at": "2026-12-22T15:28:29+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/SE_bizzine/status/2135208745156358406"
+  "date": "2026/12/23",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-22T08:00:00+09:00",
+    "to": "2026-12-23T08:00:00+09:00"
   },
-  {
-   "headline": "n8n、オープンソースのエージェント作業空間「Werk」を公開――独自ハーネスでTerminal-Bench 4.1首位を主張",
-   "summary": "n8n Labsは、コーディングエージェント向けのオープンソース作業空間「Werk」をGitHubで公開した（Apache 2.0、Apple Silicon版macOS向け、リサーチプレビュー）。独自ハーネスはTerminal-Bench 4.1でClaude CodeやCodex、Antigravityより高い合格率・低コスト・高速を主張し、対話内に図解やプロトタイプを描画できるほか、トリガーで動く自律ボットや長期メモリを備える。社内では60人超が日常利用しているという。",
-   "url": "https://github.com/n8n-io/werk",
-   "source": "n8n",
-   "topic": "エージェント",
-   "collected_at": "2026-12-22T15:28:29+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/Yrorg_x/status/2135250606290002405"
-  },
-  {
-   "headline": "マッキンゼー調査、AIで個人の生産性向上は80％の一方で営業利益への寄与は37％にとどまる",
-   "summary": "マッキンゼーはグローバル調査「AI活用の現状 2026」の日本向けインサイトを公開した。97カ国1,719人の回答で、約9割が少なくとも1つの業務機能でAIを日常的に利用し、80％が自身の生産性が向上したと答え、50％が意思決定の改善を実感する一方、AIが自社のEBIT（営業利益）に寄与したと答えた割合は37％で前年からほぼ横ばいだった。AIハイパフォーマー（約6％）ではワークフローを再設計した割合が約4分の3と、その他（約4分の1）を大きく上回った。",
-   "url": "https://www.fnn.jp/articles/-/1176344",
-   "source": "McKinsey & Company",
-   "topic": "ビジネス・人材",
-   "collected_at": "2026-12-22T15:28:29+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/enterprisezine/status/2135228864133832935"
-  },
-  {
-   "headline": "NBER研究、教員向け生成AIの導入で生徒の成績が向上――中学校では2年後に0.136標準偏差",
-   "summary": "NBERワーキングペーパー（No.36146、査読前）は、米36州28,313校の調達記録と成績データを結び付け、教員向け生成AIプラットフォームを導入した学区では2年後に数学と英語（国語）の成績が平均0.066標準偏差高くなったと報告した。効果は中学校で最も大きく0.136標準偏差（数学0.149）に達し、ライセンス費用は生徒1人当たり年4ドル未満だった。無料ログインの配布だけでは効果が出にくい点も示された。",
-   "url": "https://www.nber.org/papers/w36146",
-   "source": "NBER",
-   "topic": "ビジネス・人材",
-   "collected_at": "2026-12-22T15:28:29+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/ThingXai/status/2135247214557475156"
-  },
-  {
-   "headline": "Moonshot AI、初のFlashモデル「Kimi K3.2 Flash」を公開――1Mコンテキスト、画像・動画入力対応",
-   "summary": "Moonshot AIは12月22日、日常業務向けの高速・低コストモデル「Kimi K3.2 Flash」を公開した。同社初のFlashモデルで、100万トークンのコンテキストと画像・動画のネイティブ入力に対応し、Kimi Work、Kimi Code、Kimi.ai、Kimiアプリへ同日から展開。API価格は入力100万トークンあたり0.30ドル／出力1.20ドルで、API提供とモデル重みの公開は今後数週間以内としている。",
-   "url": "https://kimi.ai/blog/kimi-k3-2-flash",
-   "source": "Moonshot AI",
-   "topic": "モデル",
-   "collected_at": "2026-12-22T11:29:23+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/Kimi_Moonshot/status/2135195945151471724"
-  },
-  {
-   "headline": "JFrog、skills.shに偽AIスキル約9,100件が流入する「LeaderboardCoup」を公表――Windows情報窃取マルウェアを配布",
-   "summary": "セキュリティ企業JFrogは12月21日、AIエージェント向けスキル配布サイトskills.shに悪性の偽スキル約9,100件（surge.sh上の3,778件とGitHubの「-kit」リポジトリ5,327件）が流入し、人気ランキング上位を占めた攻撃キャンペーン「LeaderboardCoup」を公表した。スキルは導入時に同梱スクリプトの実行をエージェントに指示し、Windows向け情報窃取マルウェア（dxgibudget.exe）をインストールさせる。ブラウザ保存パスワードやウォレット等が標的で、一部はセキュリティ監査を「Safe」と通過していた。被害は公表時点で確認されていないが攻撃は継続中とされる。",
-   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-   "source": "JFrog",
-   "topic": "AIセキュリティ",
-   "collected_at": "2026-12-22T11:29:23+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/mmchh000/status/2135141869659316301"
-  },
-  {
-   "headline": "Anthropic、AI自己改善への「速度制限」パイロットの結果を公開――能力研究への利用は0.3%に抑制",
-   "summary": "Anthropicは12月21日、新フロンティアモデルに14日間の待機期間を設ける「速度制限」パイロットの結果を公開した。12月3日に学習を終えた内部モデル「Model 8」を安全性作業には使える一方で能力研究には使えないようにしたところ、能力研究への利用は計算量ベースで推定0.3%にとどまり、前モデルModel 7の最初の14日間の約12%から約98%減った。同社は、明確な社内ポリシーと小規模な解釈チーム、AIエージェントによる遵守確認で実施可能だったとし、内部ポリシーの編集版も公開した。",
-   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-   "source": "Anthropic",
-   "topic": "Claude",
-   "collected_at": "2026-12-22T09:18:20.921945+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/AnthropicAI/status/2135163825662177436"
-  }
- ]
+  "source": "x",
+  "itemCount": 9,
+  "items": [
+    {
+      "headline": "ソフトバンクと大和ハウス工業、建設特化フィジカルAIで協業開始――国産ヒューマノイドで床支柱の接着・設置を自動化検証",
+      "summary": "ソフトバンクと大和ハウス工業は12月22日、建設業界に特化したフィジカルAIの社会実装に向けた協業を開始した。第一弾として同日から、内装工事で床パネルを支える支柱への接着剤塗布と設置作業を対象に、国産ヒューマノイドロボットを使った共同検証を始める。ソフトバンクがシミュレーション環境の構築・データ収集・AIモデル開発を、大和ハウス工業が現場課題の整理や安全・品質の評価基準の整理を担い、人手不足や技能継承の課題解決と現場の安全性・生産性向上を目指す。",
+      "url": "https://www.sankei.com/pressrelease/prtimes/CKC3OZHQWRMF7OVNCDSBY62CHU/",
+      "source": "ソフトバンク／大和ハウス工業",
+      "topic": "建設×AI",
+      "collected_at": "2026-12-22T15:28:29+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/SE_bizzine/status/2135208745156358406"
+    },
+    {
+      "headline": "n8n、オープンソースのエージェント作業空間「Werk」を公開――独自ハーネスでTerminal-Bench 4.1首位を主張",
+      "summary": "n8n Labsは、コーディングエージェント向けのオープンソース作業空間「Werk」をGitHubで公開した（Apache 2.0、Apple Silicon版macOS向け、リサーチプレビュー）。独自ハーネスはTerminal-Bench 4.1でClaude CodeやCodex、Antigravityより高い合格率・低コスト・高速を主張し、対話内に図解やプロトタイプを描画できるほか、トリガーで動く自律ボットや長期メモリを備える。社内では60人超が日常利用しているという。",
+      "url": "https://github.com/n8n-io/werk",
+      "source": "n8n",
+      "topic": "エージェント",
+      "collected_at": "2026-12-22T15:28:29+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Yrorg_x/status/2135250606290002405"
+    },
+    {
+      "headline": "マッキンゼー調査、AIで個人の生産性向上は80％の一方で営業利益への寄与は37％にとどまる",
+      "summary": "マッキンゼーはグローバル調査「AI活用の現状 2026」の日本向けインサイトを公開した。97カ国1,719人の回答で、約9割が少なくとも1つの業務機能でAIを日常的に利用し、80％が自身の生産性が向上したと答え、50％が意思決定の改善を実感する一方、AIが自社のEBIT（営業利益）に寄与したと答えた割合は37％で前年からほぼ横ばいだった。AIハイパフォーマー（約6％）ではワークフローを再設計した割合が約4分の3と、その他（約4分の1）を大きく上回った。",
+      "url": "https://www.fnn.jp/articles/-/1176344",
+      "source": "McKinsey & Company",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-22T15:28:29+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/enterprisezine/status/2135228864133832935"
+    },
+    {
+      "headline": "NBER研究、教員向け生成AIの導入で生徒の成績が向上――中学校では2年後に0.136標準偏差",
+      "summary": "NBERワーキングペーパー（No.36146、査読前）は、米36州28,313校の調達記録と成績データを結び付け、教員向け生成AIプラットフォームを導入した学区では2年後に数学と英語（国語）の成績が平均0.066標準偏差高くなったと報告した。効果は中学校で最も大きく0.136標準偏差（数学0.149）に達し、ライセンス費用は生徒1人当たり年4ドル未満だった。無料ログインの配布だけでは効果が出にくい点も示された。",
+      "url": "https://www.nber.org/papers/w36146",
+      "source": "NBER",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-22T15:28:29+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ThingXai/status/2135247214557475156"
+    },
+    {
+      "headline": "Moonshot AI、初のFlashモデル「Kimi K3.2 Flash」を公開――1Mコンテキスト、画像・動画入力対応",
+      "summary": "Moonshot AIは12月22日、日常業務向けの高速・低コストモデル「Kimi K3.2 Flash」を公開した。同社初のFlashモデルで、100万トークンのコンテキストと画像・動画のネイティブ入力に対応し、Kimi Work、Kimi Code、Kimi.ai、Kimiアプリへ同日から展開。API価格は入力100万トークンあたり0.30ドル／出力1.20ドルで、API提供とモデル重みの公開は今後数週間以内としている。",
+      "url": "https://kimi.ai/blog/kimi-k3-2-flash",
+      "source": "Moonshot AI",
+      "topic": "モデル",
+      "collected_at": "2026-12-22T11:29:23+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Kimi_Moonshot/status/2135195945151471724"
+    },
+    {
+      "headline": "JFrog、skills.shに偽AIスキル約9,100件が流入する「LeaderboardCoup」を公表――Windows情報窃取マルウェアを配布",
+      "summary": "セキュリティ企業JFrogは12月21日、AIエージェント向けスキル配布サイトskills.shに悪性の偽スキル約9,100件（surge.sh上の3,778件とGitHubの「-kit」リポジトリ5,327件）が流入し、人気ランキング上位を占めた攻撃キャンペーン「LeaderboardCoup」を公表した。スキルは導入時に同梱スクリプトの実行をエージェントに指示し、Windows向け情報窃取マルウェア（dxgibudget.exe）をインストールさせる。ブラウザ保存パスワードやウォレット等が標的で、一部はセキュリティ監査を「Safe」と通過していた。被害は公表時点で確認されていないが攻撃は継続中とされる。",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "source": "JFrog",
+      "topic": "AIセキュリティ",
+      "collected_at": "2026-12-22T11:29:23+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/mmchh000/status/2135141869659316301"
+    },
+    {
+      "headline": "Anthropic、AI自己改善への「速度制限」パイロットの結果を公開――能力研究への利用は0.3%に抑制",
+      "summary": "Anthropicは12月21日、新フロンティアモデルに14日間の待機期間を設ける「速度制限」パイロットの結果を公開した。12月3日に学習を終えた内部モデル「Model 8」を安全性作業には使える一方で能力研究には使えないようにしたところ、能力研究への利用は計算量ベースで推定0.3%にとどまり、前モデルModel 7の最初の14日間の約12%から約98%減った。同社は、明確な社内ポリシーと小規模な解釈チーム、AIエージェントによる遵守確認で実施可能だったとし、内部ポリシーの編集版も公開した。",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "source": "Anthropic",
+      "topic": "Claude",
+      "collected_at": "2026-12-22T09:18:20.921945+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/AnthropicAI/status/2135163825662177436"
+    },
+    {
+      "headline": "崑崙万維、AI音楽モデル「Mureka V9.6」を発表――Artificial Analysisのボーカル榜で世界1位に返り咲き",
+      "summary": "崑崙万維（Kunlun Tech）は12月22日、AI音楽生成モデル「Mureka V9.6」を発表した。Artificial Analysisのブラインド評価ではボーカル曲のEloが67ポイント上昇して1166となり世界1位に返り咲き、インスト曲でも62ポイント上昇して1145のSuno v6に1ポイント差の2位につけた。改善の中心はMusiCoTに基づく音楽思考チェーンの強化とされる。現在は内部テスト中で、中国版・国際版の全面展開は近日中とされる。",
+      "url": "https://tpsreport.news/news/mureka-v9-6-artificial-analysis-vocal-chart-no-1",
+      "source": "TPS Report（QbitAI報道経由）",
+      "topic": "モデル",
+      "collected_at": "2026-12-22T17:17:08+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Techub_News/status/2135286919810490730",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-22T17:17:08+09:00"
+    },
+    {
+      "headline": "【未確認】OSWorld 2 v2.1の採点スクリプト監査、全108問中74問に採点上の欠陥と報告",
+      "summary": "研究者のJames Zhu氏は、コンピュータ操作ベンチマークOSWorld 2 v2.1の採点スクリプト全108件と公式公開された1,284件のモデル実行軌跡を精査した結果、74問に採点上の欠陥があったとXで報告した。各ベンダーの公表スコアは概ね影響を受けている可能性があるという。独立した出版物や査読はこの実行では確認できなかったため未確認として記録する。",
+      "url": "https://x.com/JamesZhu1102/status/2135280048508928121",
+      "source": "James Zhu（X投稿）",
+      "topic": "評価・ベンチマーク",
+      "collected_at": "2026-12-22T17:17:08+09:00",
+      "unconfirmed": true,
+      "x_url": "https://x.com/JamesZhu1102/status/2135280048508928121",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-22T17:17:08+09:00"
+    }
+  ]
 }
