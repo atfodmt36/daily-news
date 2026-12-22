@@ -6,7 +6,7 @@
     "to": "2026-12-23T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 26,
+  "itemCount": 28,
   "items": [
     {
       "headline": "LLM-jp、同時双方向日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開",
@@ -289,6 +289,30 @@
       "x_url": "https://x.com/bfl_ai/status/2135413255208136801",
       "via": "x",
       "breaking": false
+    },
+    {
+      "breaking": false,
+      "collected_at": "2026-12-23T07:21:50+09:00",
+      "headline": "OpenAI、ChatGPTのDotが会議に同席してリアルタイム文字起こしに対応――ボットとして参加せず議事録とアクション項目を自動作成",
+      "source": "OpenAI",
+      "summary": "OpenAIは12月22日、ChatGPTの常駐エージェント「Dot」がmacOSデスクトップ版で会議に同席できる機能の展開を開始した。Macのマイクとシステム音声を使うため会議にボットとして参加せず、会話中にプライベートな質問への回答や、約束したタスクの下書き提案も可能。終了後は議事録とアクション項目がChatGPT Spaceに保存される。対象はBusiness/Enterprise（Enterpriseは管理者の有効化が必要）で、Plus/Proは今回含まれない。音声は処理後に削除されるが、逐語の文字起こしは初期設定で無期限に保持され、参加者への通知は利用者の責任とされる。",
+      "topic": "エージェント",
+      "unconfirmed": false,
+      "url": "https://x.com/ImagingSolAkira/status/2135487665772306806",
+      "via": "x",
+      "x_url": "https://x.com/ImagingSolAkira/status/2135487665772306806"
+    },
+    {
+      "breaking": false,
+      "collected_at": "2026-12-23T07:21:50+09:00",
+      "headline": "GertLabs、オープンエンド型コーディングベンチマーク「GBench 2.0」を公開",
+      "source": "GertLabs",
+      "summary": "GertLabsは12月22日、オープンエンド型コーディングベンチマークの後継版「GBench 2.0」を公開した。挑戦的なエンジニアリング課題とコーディングゲームのスイートを大幅に更新し、ネイティブなハーネス対応と、マルチプレイヤー環境でのより一貫したマッチアップを備える。ランキングはgertlabs.com/rankingsで公開されている。",
+      "topic": "評価",
+      "unconfirmed": false,
+      "url": "https://gertlabs.com/rankings",
+      "via": "x",
+      "x_url": "https://x.com/GertLabs/status/2135495158464737285"
     }
   ]
 }
