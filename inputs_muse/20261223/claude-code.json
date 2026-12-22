@@ -1,0 +1,409 @@
+{
+  "date": "2026/12/23",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-22T08:00:00+09:00",
+    "to": "2026-12-23T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 23,
+  "items": [
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot CoworkのGCC High対応がMicrosoft 365ロードマップに追加、2027年1月にGA予定",
+      "summary": "成果を指示して作業を任せるCoworkを、米国政府機関向けクラウドのGCC Highで提供する計画（ロードマップID 583099）。状態は開発中で、GAは2027年1月の予定。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583099",
+      "source": "Microsoft 365 ロードマップ",
+      "published_at": "2026-12-22T09:03:26+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "roadmap",
+        "gcc-high"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/releasecommunications/api/v2/m365/rss"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "TeamsのFacilitatorにメンションなしで会話を続けられるフォローアップモード、ロードマップ項目が更新",
+      "summary": "メッセージごとにタグ付けしなくてもFacilitatorとチャットできる機能（ロードマップID 566523）。状態は開発中で、プレビュー・GAとも2027年4月の予定。項目の初出は11月で、今回は更新だが、変更箇所は確認できていない。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=566523",
+      "source": "Microsoft 365 ロードマップ",
+      "published_at": "2026-12-22T09:09:31+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "roadmap",
+        "roadmap-update",
+        "teams"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/releasecommunications/api/v2/m365/rss"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot NotebooksなどのAudio Overview更新、展開完了が2027年1月中旬に延期",
+      "summary": "長いノートブックのエピソード分割、OneDrive保存時の秘密度ラベル継承、OneNote・Loop・メール・Teams会議などのソース対応を含む更新（MC1492959）。全世界向けGAの完了時期が11月下旬から2027年1月中旬に変わった。公開アーカイブのみで確認し、公式ページでの裏取りはできていない。",
+      "url": "https://mc.merill.net/message/MC1492959",
+      "source": "Microsoft 365 メッセージセンター（公開アーカイブ）",
+      "published_at": "2026-12-23T04:36:00+09:00",
+      "unconfirmed": true,
+      "status": "ga",
+      "tags": [
+        "secondary",
+        "message-center",
+        "schedule-change"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claudeのプロジェクト同士でメッセージをやり取りできる機能がベータ提供",
+      "summary": "あるプロジェクトから自分の別のプロジェクトに質問し、回答を受け取れる。対象はPro・Max・Ultraプランで、初回は承認が必要。プロジェクトの設定で無効にもできる。",
+      "url": "https://claude.com/changelog/projects-can-message-each-other",
+      "source": "Anthropic",
+      "published_at": "2026-12-22T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "date-only"
+      ],
+      "related_urls": [
+        "https://claude.com/changelog"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude APIに中断した応答を続きから再開できるResumable Messagesがベータで登場",
+      "summary": "max_tokens、サーバーのタイムアウト、pause_turnで止まった応答が再開トークンを返せるようになり、完了済みブロックと一緒に送ると続きから生成する。利用にはベータヘッダー resumption-2026-10-08 が必要。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "source": "Anthropic",
+      "published_at": "2026-12-22T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "date-only",
+        "api"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude Enterpriseの費用・利用レポートの仕様変更と、Claude Tag APIの管理機能追加",
+      "summary": "費用・利用レポートのmodel・product・context_windowがnullになる場合があり（2026年11月1日UTC以降のデータ）、一部の費用は月の途中から表示される。11月・12月分は再取得が推奨されている。Claude Tag APIでは、Claude Tag Bundleの認証情報と許可・ブロックドメインの管理がEnterprise向けにベータ提供された。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "source": "Anthropic",
+      "published_at": "2026-12-22T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "enterprise",
+        "admin"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Anthropic、Claudeを暗黒物質の検出実験の設計に使った研究事例を公開",
+      "summary": "UC Berkeleyの物理学者Ben Safdiのチームが、アクシオン検出実験の設計にClaudeを利用した事例。Claudeが書いた解析パッケージはC++のコア部分だけで13万行超。一方で、Claudeが一度で出した答えは誤りが多く、人による検証が不可欠だったとしている。",
+      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "source": "Anthropic",
+      "published_at": "2026-12-22T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "research"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    },
+    {
+      "topic": "Claude Code",
+      "headline": "Claude Code 2.1.355と2.1.356が公開、内容は不具合修正と信頼性の改善のみ",
+      "summary": "2.1.355は12月22日14:55、2.1.356は23日03:45（いずれも日本時間）に公開。どちらも変更履歴の記載は「Bug fixes and reliability improvements」だけで、新機能の記載はない。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "source": "Anthropic（GitHub Releases）",
+      "published_at": "2026-12-23T03:45:18+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "release"
+      ],
+      "related_urls": [
+        "https://github.com/anthropics/claude-code/releases.atom",
+        "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI、ChatGPT for Financial ServicesをGPT-6.3 Astraで強化し企業スクリーニングなどを追加",
+      "summary": "財務推論と金融検索の改善、条件に合う企業を抽出するCompany Screeners、LSEG I/B/E/Sなどのデータを追加した。投資銀行業務56件の社内評価では平均50.9%（Claude Fable 5.2は46.8%）としている。対象は金融機関で、既存のChatGPT Enterprise顧客は担当者経由で申請する。料金の記載はない。",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "published_at": "2026-12-23T04:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "finance",
+        "enterprise"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI、学習の開始や停止を判断する「セーフティケース」の運用状況を公開",
+      "summary": "推論を伴う社内の全研究ジョブに、承認済みのセーフティケースを必須としている。9〜11月には、主要な強化学習・事後学習で少なくとも41回の停止を記録した。未公開モデルInternal Model 2のセーフティケースも一部を伏せて公開した。",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "published_at": "2026-12-22T21:00:00+09:00",
+      "unconfirmed": false,
+      "status": "policy",
+      "tags": [
+        "safety",
+        "governance"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI、カナダのトロントに拠点を開設へ",
+      "summary": "現地採用を進め、トロントのチームを拡大する。カナダはAPI開発者数で世界の上位10市場に入るとしている。導入例として、KPMG Canadaが3,000人超の従業員にChatGPT Enterpriseを展開していることを紹介した。",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "published_at": "2026-12-22T09:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "company"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    },
+    {
+      "topic": "日本政府・行政",
+      "headline": "北九州市戸畑区役所とQTnetなど、外部ネットワークから切り離したローカルAIの実証を開始",
+      "summary": "QTnet、Upstage AI、Nishikaと共同で、相談記録の要約、申請書と確認書類の照合、非公開マニュアルの検索を庁内設置の機器で検証する。期間は2026年12月から2027年3月までで、模擬データを使う。結果はまだ公表されていない。",
+      "url": "https://prtimes.com/main/html/rd/p/000000154.000030334.html",
+      "source": "QTnet（PR TIMES）",
+      "published_at": "2026-12-22T10:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "local-government",
+        "on-premises",
+        "trial"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "ソフトバンクと大和ハウス工業、建設業に特化したフィジカルAIで協業し国産ヒューマノイドの検証を開始",
+      "summary": "第1段階として、内装の床工事で床パネルを支える支柱への接着剤塗布と設置の自動化を共同検証する。シミュレーションとロボットの遠隔操作で集めた動作データからAIモデルを開発し、試験環境で成功率などを評価する。実用化の時期は示されていない。",
+      "url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261222_01/",
+      "source": "ソフトバンク",
+      "published_at": "2026-12-22T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "date-only",
+        "physical-ai",
+        "humanoid"
+      ],
+      "related_urls": [
+        "https://www.daiwahouse.co.jp/about/release/house/20261221193104.html",
+        "https://ai.watch.impress.co.jp/docs/news/2166826.html"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "ゴーレム、複数アプリを横断して建設業務を進めるAIエージェントを「GORLEM PLATFORM」に追加へ",
+      "summary": "図面確認、数量拾い、見積、施工計画、GHG排出量算定などをAIエージェントがアプリをまたいで進め、人が確認・修正する。提供開始は2027年1月4日の予定で、料金の記載はない。",
+      "url": "https://prtimes.com/main/html/rd/p/000000018.000148643.html",
+      "source": "株式会社ゴーレム（PR TIMES）",
+      "published_at": "2026-12-22T10:35:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "ai-agent",
+        "estimating"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "Apple Silicon向け3DGSライブラリ「metalsplat」v0.4.0公開、学習ステップが3.5〜4.6倍高速に",
+      "summary": "v0.3.0比で学習ステップが3.5〜4.6倍、描画が約1.5倍速くなった（開発者がM3 Proで測定）。3DGS-MCMCやFastGSなどの高密度化手法を選べるようになり、メモリリークも修正された。約16分後にv0.4.1も公開されている。",
+      "url": "https://github.com/tchauffi/metalsplat/releases/tag/v0.4.0",
+      "source": "metalsplat（GitHub Releases）",
+      "published_at": "2026-12-23T05:04:14+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "open-source",
+        "alpha"
+      ],
+      "related_urls": [
+        "https://github.com/tchauffi/metalsplat/releases.atom",
+        "https://radiancefields.com/metalsplat-v0-4-0-speeds-up-splat-training-on-apple-silicon"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "ブラウザで3DGSを分割・リギング・加工できるエディター「SplatFX」が公開",
+      "summary": "テキスト指定による物体の分割、人物への骨格付け、エフェクト、.ply書き出しに対応し、画風を変えるAI Renderも備える。機能は公式デモページで確認したが、公開日はRadiance Fieldsの12月22日付記事による。同記事は、テキスト指定の分割とAIレンダリングはデモ版に含まれないとしている。",
+      "url": "https://splatfx.one/demo",
+      "source": "SplatFX",
+      "published_at": "2026-12-22T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "date-secondary",
+        "editor"
+      ],
+      "related_urls": [
+        "https://radiancefields.com/atlux-developer-releases-splatfx-browser-splat-editor"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "design4real、複数のLiDARスキャンを3DGS学習用に統合する無料ツール「Pointcloud Merger」を公開",
+      "summary": "同じ場所の複数スキャンを位置合わせし、1つのCOLMAPデータセットにまとめるWindows用ツール（0.1.0）。処理はローカルで完結し、3DGSの学習機能は含まない。公式ページは本文を取得できず、専門媒体の記事のみで確認した。AIの利用は明記されていない。",
+      "url": "https://design4real.de/en/point-cloud-merger/",
+      "source": "design4real",
+      "published_at": "2026-12-23T04:02:00+09:00",
+      "unconfirmed": true,
+      "status": "other",
+      "tags": [
+        "secondary",
+        "lidar",
+        "tool"
+      ],
+      "related_urls": [
+        "https://radiancefields.com/design4real-releases-pointcloud-merger"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "川崎汽船、生成AIの全社活用目標を期限前に達成し本社の週次利用率は100%",
+      "summary": "本社所属社員の週次利用率100%（週1回以上の入力で算定）、AIエージェント100名、1人あたり年間AI協働時間100時間を、2027年3月末の期限より前に達成した。協働時間は入力1回を3分とみなした換算値で、削減時間の実測ではない。",
+      "url": "https://prtimes.com/main/html/rd/p/000000007.000060279.html",
+      "source": "川崎汽船（PR TIMES）",
+      "published_at": "2026-12-22T11:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "case-study",
+        "metrics",
+        "enterprise-rollout"
+      ],
+      "related_urls": [
+        "https://www.kline.co.jp/ja/sustainability/dx_strategy.html"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "SHIFT、労務部門の生成AI活用と業務見直しで年間約1.3万時間相当を効率化",
+      "summary": "2026年8月末時点で月間1,069時間の効率化となり、年間換算で約1.3万時間相当としている。業務の廃止・代替・簡素化も含む効果で、AIだけの成果ではない。数値は自社発表。",
+      "url": "https://prtimes.com/main/html/rd/p/000000202.000018724.html",
+      "source": "SHIFT（PR TIMES）",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "case-study",
+        "metrics",
+        "hr"
+      ],
+      "related_urls": [
+        "https://hrzine.jp/news/detail/8409"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "野村総合研究所、マーケティング業務を担う「AIマーケター」の構築支援コンサルティングを開始",
+      "summary": "企画から施策立案、効果検証までを支援するAIエージェントの構築と活用を支援する。全国の15〜79歳1万人を対象とする「生活者1万人アンケート」などの独自データを活用し、特定用途のPoCから段階的に広げる。12月22日に提供を開始した。",
+      "url": "https://www.nri.com/jp/news/newsrelease/20261222_1.html",
+      "source": "野村総合研究所",
+      "published_at": "2026-12-22T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "marketing",
+        "ai-agent"
+      ],
+      "related_urls": [
+        "https://cloud.watch.impress.co.jp/docs/news/2166864.html"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "ユーザーローカル、生成AIの回答に含まれる自社の誤情報を検出する機能をUser Insightに追加",
+      "summary": "自社サイトから作ったファクトデータベースと、ChatGPTなど生成AIの回答を照合し、ブランドやサービスに関する誤りの可能性を示す。LLMOダッシュボードの新機能で、AIが引用したURLも確認できる。料金や対象プランの記載はない。",
+      "url": "https://www.userlocal.jp/press/20261222ug/",
+      "source": "ユーザーローカル",
+      "published_at": "2026-12-22T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "marketing",
+        "llmo"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    },
+    {
+      "topic": "その他",
+      "headline": "Moonshot AI、小型・高速モデル「Kimi K3.2 Flash」を公開",
+      "summary": "100万トークンの文脈長で、画像・動画の入力に対応する。Kimi.comやアプリ、Kimi Codeなどで利用でき、APIと重みの公開は今後数週間以内の予定。API価格は100万トークンあたり入力0.30ドル、出力1.20ドル。公式ブログに日付の記載がなく、公開日は12月22日付の報道による。",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "source": "Moonshot AI",
+      "published_at": "2026-12-22T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "date-secondary",
+        "model"
+      ],
+      "related_urls": [
+        "https://ai.watch.impress.co.jp/docs/news/2167027.html"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    },
+    {
+      "topic": "その他",
+      "headline": "メルカリ、MetaのAIエージェント「Muse」から商品検索と出品ができる連携を開始",
+      "summary": "自然な言葉での商品検索、出品の下書きから公開、出品の停止・再開や価格などの編集に対応する。公開前には利用者の確認が必要で、価格変更は現在価格の上下20%以内に限られる。購入と決済はメルカリのアプリまたはWebで行う。",
+      "url": "https://about.mercari.com/press/news/articles/20261222_muse/",
+      "source": "メルカリ",
+      "published_at": "2026-12-22T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "ai-agent",
+        "ec"
+      ],
+      "related_urls": [
+        "https://ai.watch.impress.co.jp/docs/news/2166883.html"
+      ],
+      "collected_at": "2026-12-23T08:29:15+09:00"
+    }
+  ]
+}
