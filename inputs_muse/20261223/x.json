@@ -1,234 +1,294 @@
 {
- "date": "2026/12/23",
- "timezone": "Asia/Tokyo",
- "window": {
-  "from": "2026-12-22T08:00:00+09:00",
-  "to": "2026-12-23T08:00:00+09:00"
- },
- "source": "x",
- "itemCount": 21,
- "items": [
-  {
-   "headline": "LLM-jp、同時双方向日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開",
-   "summary": "国立情報学研究所の大規模言語モデル研究開発センター（LLMC）の対話ワーキンググループは、同時双方向（フルデュプレックス）の日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開した。約4,000時間の日本語合成対話音声コーパスで学習し、従来のv1より話題追従性が向上。相づちや割り込みに対応し、テキストプロンプトで話題を指定できるモデルも含め、2種類をHugging FaceでApache License 2.0のもと公開した。",
-   "url": "https://llmc.nii.ac.jp/topics/20261222/",
-   "source": "国立情報学研究所 LLMC",
-   "topic": "モデル",
-   "collected_at": "2026-12-22T19:33:25+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/llm_jp/status/2135272503111290884"
+  "date": "2026/12/23",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-22T08:00:00+09:00",
+    "to": "2026-12-23T08:00:00+09:00"
   },
-  {
-   "headline": "IPA、AI駆動型サイバーセキュリティ人材拠点「WISH」を立ち上げ――約140人体制でAI活用のペネトレーションテストや人材育成",
-   "summary": "独立行政法人情報処理推進機構（IPA）は2026年12月22日、「AI駆動型サイバーセキュリティ人材拠点（WISH: White-hat Innovation & Security Hub）」を立ち上げた。11月6日の関係閣僚会議で決まった「サイバーセキュリティ緊急対策パッケージ」に基づくもので、高性能AIも活用した模擬攻撃によるペネトレーションテスト、必要なツールの開発・提供、人材育成などを行う。ホワイトハッカーを含む約140人体制で、重要インフラ事業者等のテスト環境への攻撃による脆弱性発見などが主な活動と報じられた。",
-   "url": "https://newsdig.tbs.co.jp/articles/-/3175168",
-   "source": "TBS NEWS DIG（IPA発表報道）",
-   "topic": "AIセキュリティ",
-   "collected_at": "2026-12-22T19:33:25+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/jibun_no_tweets/status/2135310193345069513"
-  },
-  {
-   "headline": "SHIFT、労務部門の生成AI活用と業務改革で月間1,069時間・年間約1.3万時間相当の業務効率化を実現",
-   "summary": "株式会社SHIFTは12月22日、労務部門における生成AI活用と業務改革により、2026年8月末時点で月間1,069時間、年間換算で約1.3万時間相当の業務効率化を実現したと発表した。業務を棚卸しして「継続・簡素化・代替・廃止・AI活用」の観点で評価し、勤怠・給与管理、人事・社会保険手続き、申請確認、問い合わせ対応などを自動化・簡素化。創出した時間は制度見直しやリスク対策など高付加価値業務へ充てているという。",
-   "url": "https://www.shiftinc.jp/news/20261222_labor_management_department/",
-   "source": "株式会社SHIFT",
-   "topic": "ビジネス・人材",
-   "collected_at": "2026-12-22T19:33:25+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/SE_bizzine/status/2135284222726373607"
-  },
-  {
-   "headline": "矢野経済研究所、国内生成AI／AIエージェント市場は2026年に1,790億3,000万円と推計――利用企業は7割超",
-   "summary": "矢野経済研究所は国内生成AI／AIエージェントに関する調査結果を公表した。2026年の市場規模はユーザ企業の投資額ベースで前年比175.9％の1,790億3,000万円と推計し、2027年には2,414億円、2030年には3,869億円への拡大を予測した。法人アンケート（408社）では「全社的に活用」30.4％と「一部の部署で活用」42.4％を合わせた72.8％が既に生成AIを活用しており、焦点は個人の作業支援から組織全体の成果へ移っているとした。",
-   "url": "https://www.yano.co.jp/press-release/show/press_id/4276",
-   "source": "矢野経済研究所",
-   "topic": "ビジネス・人材",
-   "collected_at": "2026-12-22T19:33:25+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/yanokeizai/status/2135276652942819751"
-  },
-  {
-   "headline": "経産省、2027年度以降の情報処理技術者試験の新たな試験区分体系を公表――データマネジメント試験を新設し高度試験を3領域に再編",
-   "summary": "経済産業省は12月22日、2027年度以降に実施する情報処理技術者試験の新たな試験区分体系を公表した。AI等のデジタル技術の進化によるスキルの変化を踏まえ、データマネジメント試験を新設するほか、高度情報技術者試験を3領域に再編する。IPAも同日、情報処理技術者試験及び情報処理安全確保支援士試験の2027年度以降の試験制度について公表した。",
-   "url": "https://www.meti.go.jp/press/2026/12/20261222001.html",
-   "source": "経済産業省",
-   "topic": "政府・政策",
-   "collected_at": "2026-12-22T19:33:25+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/meti_NIPPON/status/2135312304082395589"
-  },
-  {
-   "headline": "ソフトバンクと大和ハウス工業、建設特化フィジカルAIで協業開始――国産ヒューマノイドで床支柱の接着・設置を自動化検証",
-   "summary": "ソフトバンクと大和ハウス工業は12月22日、建設業界に特化したフィジカルAIの社会実装に向けた協業を開始した。第一弾として同日から、内装工事で床パネルを支える支柱への接着剤塗布と設置作業を対象に、国産ヒューマノイドロボットを使った共同検証を始める。ソフトバンクがシミュレーション環境の構築・データ収集・AIモデル開発を、大和ハウス工業が現場課題の整理や安全・品質の評価基準の整理を担い、人手不足や技能継承の課題解決と現場の安全性・生産性向上を目指す。",
-   "url": "https://www.sankei.com/pressrelease/prtimes/CKC3OZHQWRMF7OVNCDSBY62CHU/",
-   "source": "ソフトバンク／大和ハウス工業",
-   "topic": "建設×AI",
-   "collected_at": "2026-12-22T15:28:29+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/SE_bizzine/status/2135208745156358406"
-  },
-  {
-   "headline": "n8n、オープンソースのエージェント作業空間「Werk」を公開――独自ハーネスでTerminal-Bench 4.1首位を主張",
-   "summary": "n8n Labsは、コーディングエージェント向けのオープンソース作業空間「Werk」をGitHubで公開した（Apache 2.0、Apple Silicon版macOS向け、リサーチプレビュー）。独自ハーネスはTerminal-Bench 4.1でClaude CodeやCodex、Antigravityより高い合格率・低コスト・高速を主張し、対話内に図解やプロトタイプを描画できるほか、トリガーで動く自律ボットや長期メモリを備える。社内では60人超が日常利用しているという。",
-   "url": "https://github.com/n8n-io/werk",
-   "source": "n8n",
-   "topic": "エージェント",
-   "collected_at": "2026-12-22T15:28:29+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/Yrorg_x/status/2135250606290002405"
-  },
-  {
-   "headline": "マッキンゼー調査、AIで個人の生産性向上は80％の一方で営業利益への寄与は37％にとどまる",
-   "summary": "マッキンゼーはグローバル調査「AI活用の現状 2026」の日本向けインサイトを公開した。97カ国1,719人の回答で、約9割が少なくとも1つの業務機能でAIを日常的に利用し、80％が自身の生産性が向上したと答え、50％が意思決定の改善を実感する一方、AIが自社のEBIT（営業利益）に寄与したと答えた割合は37％で前年からほぼ横ばいだった。AIハイパフォーマー（約6％）ではワークフローを再設計した割合が約4分の3と、その他（約4分の1）を大きく上回った。",
-   "url": "https://www.fnn.jp/articles/-/1176344",
-   "source": "McKinsey & Company",
-   "topic": "ビジネス・人材",
-   "collected_at": "2026-12-22T15:28:29+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/enterprisezine/status/2135228864133832935"
-  },
-  {
-   "headline": "NBER研究、教員向け生成AIの導入で生徒の成績が向上――中学校では2年後に0.136標準偏差",
-   "summary": "NBERワーキングペーパー（No.36146、査読前）は、米36州28,313校の調達記録と成績データを結び付け、教員向け生成AIプラットフォームを導入した学区では2年後に数学と英語（国語）の成績が平均0.066標準偏差高くなったと報告した。効果は中学校で最も大きく0.136標準偏差（数学0.149）に達し、ライセンス費用は生徒1人当たり年4ドル未満だった。無料ログインの配布だけでは効果が出にくい点も示された。",
-   "url": "https://www.nber.org/papers/w36146",
-   "source": "NBER",
-   "topic": "ビジネス・人材",
-   "collected_at": "2026-12-22T15:28:29+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/ThingXai/status/2135247214557475156"
-  },
-  {
-   "headline": "Moonshot AI、初のFlashモデル「Kimi K3.2 Flash」を公開――1Mコンテキスト、画像・動画入力対応",
-   "summary": "Moonshot AIは12月22日、日常業務向けの高速・低コストモデル「Kimi K3.2 Flash」を公開した。同社初のFlashモデルで、100万トークンのコンテキストと画像・動画のネイティブ入力に対応し、Kimi Work、Kimi Code、Kimi.ai、Kimiアプリへ同日から展開。API価格は入力100万トークンあたり0.30ドル／出力1.20ドルで、API提供とモデル重みの公開は今後数週間以内としている。",
-   "url": "https://kimi.ai/blog/kimi-k3-2-flash",
-   "source": "Moonshot AI",
-   "topic": "モデル",
-   "collected_at": "2026-12-22T11:29:23+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/Kimi_Moonshot/status/2135195945151471724"
-  },
-  {
-   "headline": "JFrog、skills.shに偽AIスキル約9,100件が流入する「LeaderboardCoup」を公表――Windows情報窃取マルウェアを配布",
-   "summary": "セキュリティ企業JFrogは12月21日、AIエージェント向けスキル配布サイトskills.shに悪性の偽スキル約9,100件（surge.sh上の3,778件とGitHubの「-kit」リポジトリ5,327件）が流入し、人気ランキング上位を占めた攻撃キャンペーン「LeaderboardCoup」を公表した。スキルは導入時に同梱スクリプトの実行をエージェントに指示し、Windows向け情報窃取マルウェア（dxgibudget.exe）をインストールさせる。ブラウザ保存パスワードやウォレット等が標的で、一部はセキュリティ監査を「Safe」と通過していた。被害は公表時点で確認されていないが攻撃は継続中とされる。",
-   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-   "source": "JFrog",
-   "topic": "AIセキュリティ",
-   "collected_at": "2026-12-22T11:29:23+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/mmchh000/status/2135141869659316301"
-  },
-  {
-   "headline": "Anthropic、AI自己改善への「速度制限」パイロットの結果を公開――能力研究への利用は0.3%に抑制",
-   "summary": "Anthropicは12月21日、新フロンティアモデルに14日間の待機期間を設ける「速度制限」パイロットの結果を公開した。12月3日に学習を終えた内部モデル「Model 8」を安全性作業には使える一方で能力研究には使えないようにしたところ、能力研究への利用は計算量ベースで推定0.3%にとどまり、前モデルModel 7の最初の14日間の約12%から約98%減った。同社は、明確な社内ポリシーと小規模な解釈チーム、AIエージェントによる遵守確認で実施可能だったとし、内部ポリシーの編集版も公開した。",
-   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-   "source": "Anthropic",
-   "topic": "Claude",
-   "collected_at": "2026-12-22T09:18:20.921945+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/AnthropicAI/status/2135163825662177436"
-  },
-  {
-   "headline": "崑崙万維、AI音楽モデル「Mureka V9.6」を発表――Artificial Analysisのボーカル榜で世界1位に返り咲き",
-   "summary": "崑崙万維（Kunlun Tech）は12月22日、AI音楽生成モデル「Mureka V9.6」を発表した。Artificial Analysisのブラインド評価ではボーカル曲のEloが67ポイント上昇して1166となり世界1位に返り咲き、インスト曲でも62ポイント上昇して1145のSuno v6に1ポイント差の2位につけた。改善の中心はMusiCoTに基づく音楽思考チェーンの強化とされる。現在は内部テスト中で、中国版・国際版の全面展開は近日中とされる。",
-   "url": "https://tpsreport.news/news/mureka-v9-6-artificial-analysis-vocal-chart-no-1",
-   "source": "TPS Report（QbitAI報道経由）",
-   "topic": "モデル",
-   "collected_at": "2026-12-22T17:17:08+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/Techub_News/status/2135286919810490730",
-   "via": "x",
-   "breaking": false,
-   "queued_at": "2026-12-22T17:17:08+09:00"
-  },
-  {
-   "headline": "【未確認】OSWorld 2 v2.1の採点スクリプト監査、全108問中74問に採点上の欠陥と報告",
-   "summary": "研究者のJames Zhu氏は、コンピュータ操作ベンチマークOSWorld 2 v2.1の採点スクリプト全108件と公式公開された1,284件のモデル実行軌跡を精査した結果、74問に採点上の欠陥があったとXで報告した。各ベンダーの公表スコアは概ね影響を受けている可能性があるという。独立した出版物や査読はこの実行では確認できなかったため未確認として記録する。",
-   "url": "https://x.com/JamesZhu1102/status/2135280048508928121",
-   "source": "James Zhu（X投稿）",
-   "topic": "評価・ベンチマーク",
-   "collected_at": "2026-12-22T17:17:08+09:00",
-   "unconfirmed": true,
-   "x_url": "https://x.com/JamesZhu1102/status/2135280048508928121",
-   "via": "x",
-   "breaking": false,
-   "queued_at": "2026-12-22T17:17:08+09:00"
-  },
-  {
-   "headline": "Google DeepMind、自律AIエージェントの行動を事前に検査する「セキュリティ監視エージェント」の初期評価を公開――プロンプトインジェクション成功を約3分の1に削減",
-   "summary": "Google DeepMindは、自律型AIエージェントの行動を実行前に検査する組み込み型セキュリティ監視エージェントの初期評価と技術ホワイトペーパーを公開した。ルールベースのコードとGoogleのセキュリティツール、選択的なAI推論を組み合わせ、プロンプトインジェクションを防ぐ。Gray Swan AIの評価（Gemini 3.8 Flash使用エージェント）では既存の防御策との併用で攻撃成功が約3分の1に減り、純粋なAI監視と比べ直接攻撃では4分の1になった。Google社内の数千万件の開発者アクションを既に保護しており、AntigravityのAutoモードとGeminiアプリのコード実行への初期展開が始まった。",
-   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-   "source": "Google DeepMind",
-   "topic": "AIセキュリティ",
-   "collected_at": "2026-12-22T23:44:24+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/GoogleDeepMind/status/2135379373309960493"
-  },
-  {
-   "headline": "Artificial Analysis、新ベンチマーク「AA-InboxBench」を公開――多忙な受信箱を一貫して処理できるかを測定、首位GPT-6.3 Astra（max）でもpass^3は60.0%",
-   "summary": "Artificial Analysisは、モデルが多忙な人物の受信箱（メール、Slack、SMS等）を一貫して処理できるかを測る新ベンチマーク「AA-InboxBench」を公開した。15シナリオ×10分のセッションを3回実行し、全回合格した割合（pass^3）を主指標とする。首位のGPT-6.3 Astra（max）は60.0%、Claude Opus 5.6（max）が53.3%で続き、どのモデルもまだ信頼できる水準には達していないとした。最も安くシナリオを全回合格したのはMistral 5 Flash（max）で1タスク0.11ドルだった。",
-   "url": "https://x.com/ArtificialAnlys/status/2135377556526313717/photo/1",
-   "source": "Artificial Analysis",
-   "topic": "論文・ベンチマーク",
-   "collected_at": "2026-12-22T23:44:24+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/ArtificialAnlys/status/2135377556526313717/photo/1"
-  },
-  {
-   "headline": "経産省、先端半導体の遠隔利用を規制する方針――国内データセンターの計算能力をクラウド経由で海外のAI開発に使う「抜け穴」を外為法改正で塞ぐ",
-   "summary": "経済産業省は2026年12月22日、国内データセンターに搭載された先端半導体を遠隔利用できるクラウドサービスを規制する方針を示した。産業構造審議会の小委員会が中間報告を公表し、外為法の関連法令を改正して「高度な情報処理能力を提供する」サービスを貿易管理の対象にする方向。海外からAI開発に利用される懸念を受けたもので、先端半導体そのものについても仲介貿易を許可制とするなど貿易管理を強化する。経産省幹部は全面禁止や特定国を対象とするものではなく、電子商取引等の通常の商用利用は対象外と説明したと報じられた。",
-   "url": "https://article.auone.jp/1cfe9c95-7868-410a-932e-fd7b81ffbcf2",
-   "source": "時事通信",
-   "topic": "政府・政策",
-   "collected_at": "2026-12-22T23:44:24+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/jijicom/status/2135340926369505659"
-  },
-  {
-   "headline": "MM総研調査、国内コンタクトセンターのAI導入率は49%――導入企業の69%がオペレーターの負担軽減を効果として実感",
-   "summary": "MM総研は「国内企業におけるコンタクトセンターのAI導入と活用実態調査（2026年11月）」の結果を発表した（決裁権者293件、調査期間2026年11月18〜25日）。AI導入率は49%に達し、導入・検討中まで含めると約7割。導入企業が得た効果は「オペレーターの負担軽減などによる離職防止・人材定着」が69%で最多、次いで「通話後処理時間の短縮による業務効率化」56%、「新人教育・研修工数の削減」49%だった。一方で導入企業の4割以上がAIを使いこなせておらず、設定・運用負荷やCRM連携コストが課題とした。",
-   "url": "https://www.nikkei.com/article/DGXZRSP717025_S6A221C2000000/",
-   "source": "MM総研",
-   "topic": "ビジネス・人材",
-   "collected_at": "2026-12-22T23:44:24+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/h_taka_t_t/status/2135332382890942850"
-  },
-  {
-   "headline": "Claude、サイトのログイン情報を保存して自動サインインできるベータ機能を開始",
-   "summary": "Anthropicは12月18日、Claudeのブラウザタスク向けに「保存済みログイン」をベータ公開した。サイトのログインを一度保存すると、次回以降Claudeのクラウドブラウザが代わりにサインインする。デフォルトは都度パスキーで承認する方式でAnthropicはパスワードを復号できず、「常に許可」にするとAnthropicが暗号鍵を保持する。米国のPro/Max/Ultraプラン向けに、Web・Mac・iOSとClaude Duetで順次提供される。",
-   "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
-   "source": "Anthropic（Claude Changelog）",
-   "topic": "Claude",
-   "collected_at": "2026-12-23T01:17:27+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/claudeai/status/2135407515081064800",
-   "via": "x",
-   "breaking": false
-  },
-  {
-   "headline": "Mistral、科学発見専門チーム「Mistral Discovery」を発足――Mistral 5 Flash/NanoがPutnam 2026で12問中11問を正解",
-   "summary": "Mistral AIは12月22日、科学発見に特化した研究チームMistral Discoveryの発足を発表した。CNRS、INRIA、CERN、ASML、Samsungなどと連携し、手法・データセット・思考過程を公開する方針。Mistral 5 FlashとNanoは2026年のPutnam数学競技会で12問中11問を解き、Flashは国際数学オリンピックで42点満点を1ドル未満のコストで達成したと報告した。CNRSやINRIAとオープンな数学データセットの構築も進める。",
-   "url": "https://mistral.ai/news/mistral-discovery/",
-   "source": "Mistral AI",
-   "topic": "論文・ベンチマーク",
-   "collected_at": "2026-12-23T01:17:27+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/ZaGo0o0/status/2135405909643870523",
-   "via": "x",
-   "breaking": false
-  },
-  {
-   "headline": "Anthropic、OSS Scannerの2か月間の成果を公表――594プロジェクトで脆弱性報告85,077件、うち21,337件が修正済み",
-   "summary": "Anthropicは12月22日、重要OSS向けの無料脆弱性スキャン「OSS Scanner」の開始後2か月間の成果を公表した。参加した594プロジェクトへ85,077件の脆弱性報告を送り、うち21,337件（25%）が修正済み。高・重大と評価された12,253件では36%が修正された。報告の84%にはClaudeが生成・検証した修正案が添付され、第三者による抜き取り検証では高・重大の発見の99%が妥当と確認されたという（WIRED報道）。",
-   "url": "https://x.com/ClaudeDevs/status/2135437432845750523",
-   "source": "Anthropic（ClaudeDevs／WIRED報道）",
-   "topic": "AIセキュリティ",
-   "collected_at": "2026-12-23T03:26:19+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/ClaudeDevs/status/2135437432845750523",
-   "via": "x",
-   "breaking": false
-  }
- ]
+  "source": "x",
+  "itemCount": 26,
+  "items": [
+    {
+      "headline": "LLM-jp、同時双方向日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開",
+      "summary": "国立情報学研究所の大規模言語モデル研究開発センター（LLMC）の対話ワーキンググループは、同時双方向（フルデュプレックス）の日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開した。約4,000時間の日本語合成対話音声コーパスで学習し、従来のv1より話題追従性が向上。相づちや割り込みに対応し、テキストプロンプトで話題を指定できるモデルも含め、2種類をHugging FaceでApache License 2.0のもと公開した。",
+      "url": "https://llmc.nii.ac.jp/topics/20261222/",
+      "source": "国立情報学研究所 LLMC",
+      "topic": "モデル",
+      "collected_at": "2026-12-22T19:33:25+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/llm_jp/status/2135272503111290884"
+    },
+    {
+      "headline": "IPA、AI駆動型サイバーセキュリティ人材拠点「WISH」を立ち上げ――約140人体制でAI活用のペネトレーションテストや人材育成",
+      "summary": "独立行政法人情報処理推進機構（IPA）は2026年12月22日、「AI駆動型サイバーセキュリティ人材拠点（WISH: White-hat Innovation & Security Hub）」を立ち上げた。11月6日の関係閣僚会議で決まった「サイバーセキュリティ緊急対策パッケージ」に基づくもので、高性能AIも活用した模擬攻撃によるペネトレーションテスト、必要なツールの開発・提供、人材育成などを行う。ホワイトハッカーを含む約140人体制で、重要インフラ事業者等のテスト環境への攻撃による脆弱性発見などが主な活動と報じられた。",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3175168",
+      "source": "TBS NEWS DIG（IPA発表報道）",
+      "topic": "AIセキュリティ",
+      "collected_at": "2026-12-22T19:33:25+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/jibun_no_tweets/status/2135310193345069513"
+    },
+    {
+      "headline": "SHIFT、労務部門の生成AI活用と業務改革で月間1,069時間・年間約1.3万時間相当の業務効率化を実現",
+      "summary": "株式会社SHIFTは12月22日、労務部門における生成AI活用と業務改革により、2026年8月末時点で月間1,069時間、年間換算で約1.3万時間相当の業務効率化を実現したと発表した。業務を棚卸しして「継続・簡素化・代替・廃止・AI活用」の観点で評価し、勤怠・給与管理、人事・社会保険手続き、申請確認、問い合わせ対応などを自動化・簡素化。創出した時間は制度見直しやリスク対策など高付加価値業務へ充てているという。",
+      "url": "https://www.shiftinc.jp/news/20261222_labor_management_department/",
+      "source": "株式会社SHIFT",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-22T19:33:25+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/SE_bizzine/status/2135284222726373607"
+    },
+    {
+      "headline": "矢野経済研究所、国内生成AI／AIエージェント市場は2026年に1,790億3,000万円と推計――利用企業は7割超",
+      "summary": "矢野経済研究所は国内生成AI／AIエージェントに関する調査結果を公表した。2026年の市場規模はユーザ企業の投資額ベースで前年比175.9％の1,790億3,000万円と推計し、2027年には2,414億円、2030年には3,869億円への拡大を予測した。法人アンケート（408社）では「全社的に活用」30.4％と「一部の部署で活用」42.4％を合わせた72.8％が既に生成AIを活用しており、焦点は個人の作業支援から組織全体の成果へ移っているとした。",
+      "url": "https://www.yano.co.jp/press-release/show/press_id/4276",
+      "source": "矢野経済研究所",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-22T19:33:25+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/yanokeizai/status/2135276652942819751"
+    },
+    {
+      "headline": "経産省、2027年度以降の情報処理技術者試験の新たな試験区分体系を公表――データマネジメント試験を新設し高度試験を3領域に再編",
+      "summary": "経済産業省は12月22日、2027年度以降に実施する情報処理技術者試験の新たな試験区分体系を公表した。AI等のデジタル技術の進化によるスキルの変化を踏まえ、データマネジメント試験を新設するほか、高度情報技術者試験を3領域に再編する。IPAも同日、情報処理技術者試験及び情報処理安全確保支援士試験の2027年度以降の試験制度について公表した。",
+      "url": "https://www.meti.go.jp/press/2026/12/20261222001.html",
+      "source": "経済産業省",
+      "topic": "政府・政策",
+      "collected_at": "2026-12-22T19:33:25+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/meti_NIPPON/status/2135312304082395589"
+    },
+    {
+      "headline": "ソフトバンクと大和ハウス工業、建設特化フィジカルAIで協業開始――国産ヒューマノイドで床支柱の接着・設置を自動化検証",
+      "summary": "ソフトバンクと大和ハウス工業は12月22日、建設業界に特化したフィジカルAIの社会実装に向けた協業を開始した。第一弾として同日から、内装工事で床パネルを支える支柱への接着剤塗布と設置作業を対象に、国産ヒューマノイドロボットを使った共同検証を始める。ソフトバンクがシミュレーション環境の構築・データ収集・AIモデル開発を、大和ハウス工業が現場課題の整理や安全・品質の評価基準の整理を担い、人手不足や技能継承の課題解決と現場の安全性・生産性向上を目指す。",
+      "url": "https://www.sankei.com/pressrelease/prtimes/CKC3OZHQWRMF7OVNCDSBY62CHU/",
+      "source": "ソフトバンク／大和ハウス工業",
+      "topic": "建設×AI",
+      "collected_at": "2026-12-22T15:28:29+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/SE_bizzine/status/2135208745156358406"
+    },
+    {
+      "headline": "n8n、オープンソースのエージェント作業空間「Werk」を公開――独自ハーネスでTerminal-Bench 4.1首位を主張",
+      "summary": "n8n Labsは、コーディングエージェント向けのオープンソース作業空間「Werk」をGitHubで公開した（Apache 2.0、Apple Silicon版macOS向け、リサーチプレビュー）。独自ハーネスはTerminal-Bench 4.1でClaude CodeやCodex、Antigravityより高い合格率・低コスト・高速を主張し、対話内に図解やプロトタイプを描画できるほか、トリガーで動く自律ボットや長期メモリを備える。社内では60人超が日常利用しているという。",
+      "url": "https://github.com/n8n-io/werk",
+      "source": "n8n",
+      "topic": "エージェント",
+      "collected_at": "2026-12-22T15:28:29+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Yrorg_x/status/2135250606290002405"
+    },
+    {
+      "headline": "マッキンゼー調査、AIで個人の生産性向上は80％の一方で営業利益への寄与は37％にとどまる",
+      "summary": "マッキンゼーはグローバル調査「AI活用の現状 2026」の日本向けインサイトを公開した。97カ国1,719人の回答で、約9割が少なくとも1つの業務機能でAIを日常的に利用し、80％が自身の生産性が向上したと答え、50％が意思決定の改善を実感する一方、AIが自社のEBIT（営業利益）に寄与したと答えた割合は37％で前年からほぼ横ばいだった。AIハイパフォーマー（約6％）ではワークフローを再設計した割合が約4分の3と、その他（約4分の1）を大きく上回った。",
+      "url": "https://www.fnn.jp/articles/-/1176344",
+      "source": "McKinsey & Company",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-22T15:28:29+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/enterprisezine/status/2135228864133832935"
+    },
+    {
+      "headline": "NBER研究、教員向け生成AIの導入で生徒の成績が向上――中学校では2年後に0.136標準偏差",
+      "summary": "NBERワーキングペーパー（No.36146、査読前）は、米36州28,313校の調達記録と成績データを結び付け、教員向け生成AIプラットフォームを導入した学区では2年後に数学と英語（国語）の成績が平均0.066標準偏差高くなったと報告した。効果は中学校で最も大きく0.136標準偏差（数学0.149）に達し、ライセンス費用は生徒1人当たり年4ドル未満だった。無料ログインの配布だけでは効果が出にくい点も示された。",
+      "url": "https://www.nber.org/papers/w36146",
+      "source": "NBER",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-22T15:28:29+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ThingXai/status/2135247214557475156"
+    },
+    {
+      "headline": "Moonshot AI、初のFlashモデル「Kimi K3.2 Flash」を公開――1Mコンテキスト、画像・動画入力対応",
+      "summary": "Moonshot AIは12月22日、日常業務向けの高速・低コストモデル「Kimi K3.2 Flash」を公開した。同社初のFlashモデルで、100万トークンのコンテキストと画像・動画のネイティブ入力に対応し、Kimi Work、Kimi Code、Kimi.ai、Kimiアプリへ同日から展開。API価格は入力100万トークンあたり0.30ドル／出力1.20ドルで、API提供とモデル重みの公開は今後数週間以内としている。",
+      "url": "https://kimi.ai/blog/kimi-k3-2-flash",
+      "source": "Moonshot AI",
+      "topic": "モデル",
+      "collected_at": "2026-12-22T11:29:23+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Kimi_Moonshot/status/2135195945151471724"
+    },
+    {
+      "headline": "JFrog、skills.shに偽AIスキル約9,100件が流入する「LeaderboardCoup」を公表――Windows情報窃取マルウェアを配布",
+      "summary": "セキュリティ企業JFrogは12月21日、AIエージェント向けスキル配布サイトskills.shに悪性の偽スキル約9,100件（surge.sh上の3,778件とGitHubの「-kit」リポジトリ5,327件）が流入し、人気ランキング上位を占めた攻撃キャンペーン「LeaderboardCoup」を公表した。スキルは導入時に同梱スクリプトの実行をエージェントに指示し、Windows向け情報窃取マルウェア（dxgibudget.exe）をインストールさせる。ブラウザ保存パスワードやウォレット等が標的で、一部はセキュリティ監査を「Safe」と通過していた。被害は公表時点で確認されていないが攻撃は継続中とされる。",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "source": "JFrog",
+      "topic": "AIセキュリティ",
+      "collected_at": "2026-12-22T11:29:23+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/mmchh000/status/2135141869659316301"
+    },
+    {
+      "headline": "Anthropic、AI自己改善への「速度制限」パイロットの結果を公開――能力研究への利用は0.3%に抑制",
+      "summary": "Anthropicは12月21日、新フロンティアモデルに14日間の待機期間を設ける「速度制限」パイロットの結果を公開した。12月3日に学習を終えた内部モデル「Model 8」を安全性作業には使える一方で能力研究には使えないようにしたところ、能力研究への利用は計算量ベースで推定0.3%にとどまり、前モデルModel 7の最初の14日間の約12%から約98%減った。同社は、明確な社内ポリシーと小規模な解釈チーム、AIエージェントによる遵守確認で実施可能だったとし、内部ポリシーの編集版も公開した。",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "source": "Anthropic",
+      "topic": "Claude",
+      "collected_at": "2026-12-22T09:18:20.921945+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/AnthropicAI/status/2135163825662177436"
+    },
+    {
+      "headline": "崑崙万維、AI音楽モデル「Mureka V9.6」を発表――Artificial Analysisのボーカル榜で世界1位に返り咲き",
+      "summary": "崑崙万維（Kunlun Tech）は12月22日、AI音楽生成モデル「Mureka V9.6」を発表した。Artificial Analysisのブラインド評価ではボーカル曲のEloが67ポイント上昇して1166となり世界1位に返り咲き、インスト曲でも62ポイント上昇して1145のSuno v6に1ポイント差の2位につけた。改善の中心はMusiCoTに基づく音楽思考チェーンの強化とされる。現在は内部テスト中で、中国版・国際版の全面展開は近日中とされる。",
+      "url": "https://tpsreport.news/news/mureka-v9-6-artificial-analysis-vocal-chart-no-1",
+      "source": "TPS Report（QbitAI報道経由）",
+      "topic": "モデル",
+      "collected_at": "2026-12-22T17:17:08+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Techub_News/status/2135286919810490730",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-22T17:17:08+09:00"
+    },
+    {
+      "headline": "【未確認】OSWorld 2 v2.1の採点スクリプト監査、全108問中74問に採点上の欠陥と報告",
+      "summary": "研究者のJames Zhu氏は、コンピュータ操作ベンチマークOSWorld 2 v2.1の採点スクリプト全108件と公式公開された1,284件のモデル実行軌跡を精査した結果、74問に採点上の欠陥があったとXで報告した。各ベンダーの公表スコアは概ね影響を受けている可能性があるという。独立した出版物や査読はこの実行では確認できなかったため未確認として記録する。",
+      "url": "https://x.com/JamesZhu1102/status/2135280048508928121",
+      "source": "James Zhu（X投稿）",
+      "topic": "評価・ベンチマーク",
+      "collected_at": "2026-12-22T17:17:08+09:00",
+      "unconfirmed": true,
+      "x_url": "https://x.com/JamesZhu1102/status/2135280048508928121",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-22T17:17:08+09:00"
+    },
+    {
+      "headline": "Google DeepMind、自律AIエージェントの行動を事前に検査する「セキュリティ監視エージェント」の初期評価を公開――プロンプトインジェクション成功を約3分の1に削減",
+      "summary": "Google DeepMindは、自律型AIエージェントの行動を実行前に検査する組み込み型セキュリティ監視エージェントの初期評価と技術ホワイトペーパーを公開した。ルールベースのコードとGoogleのセキュリティツール、選択的なAI推論を組み合わせ、プロンプトインジェクションを防ぐ。Gray Swan AIの評価（Gemini 3.8 Flash使用エージェント）では既存の防御策との併用で攻撃成功が約3分の1に減り、純粋なAI監視と比べ直接攻撃では4分の1になった。Google社内の数千万件の開発者アクションを既に保護しており、AntigravityのAutoモードとGeminiアプリのコード実行への初期展開が始まった。",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "topic": "AIセキュリティ",
+      "collected_at": "2026-12-22T23:44:24+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/GoogleDeepMind/status/2135379373309960493"
+    },
+    {
+      "headline": "Artificial Analysis、新ベンチマーク「AA-InboxBench」を公開――多忙な受信箱を一貫して処理できるかを測定、首位GPT-6.3 Astra（max）でもpass^3は60.0%",
+      "summary": "Artificial Analysisは、モデルが多忙な人物の受信箱（メール、Slack、SMS等）を一貫して処理できるかを測る新ベンチマーク「AA-InboxBench」を公開した。15シナリオ×10分のセッションを3回実行し、全回合格した割合（pass^3）を主指標とする。首位のGPT-6.3 Astra（max）は60.0%、Claude Opus 5.6（max）が53.3%で続き、どのモデルもまだ信頼できる水準には達していないとした。最も安くシナリオを全回合格したのはMistral 5 Flash（max）で1タスク0.11ドルだった。",
+      "url": "https://x.com/ArtificialAnlys/status/2135377556526313717/photo/1",
+      "source": "Artificial Analysis",
+      "topic": "論文・ベンチマーク",
+      "collected_at": "2026-12-22T23:44:24+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ArtificialAnlys/status/2135377556526313717/photo/1"
+    },
+    {
+      "headline": "経産省、先端半導体の遠隔利用を規制する方針――国内データセンターの計算能力をクラウド経由で海外のAI開発に使う「抜け穴」を外為法改正で塞ぐ",
+      "summary": "経済産業省は2026年12月22日、国内データセンターに搭載された先端半導体を遠隔利用できるクラウドサービスを規制する方針を示した。産業構造審議会の小委員会が中間報告を公表し、外為法の関連法令を改正して「高度な情報処理能力を提供する」サービスを貿易管理の対象にする方向。海外からAI開発に利用される懸念を受けたもので、先端半導体そのものについても仲介貿易を許可制とするなど貿易管理を強化する。経産省幹部は全面禁止や特定国を対象とするものではなく、電子商取引等の通常の商用利用は対象外と説明したと報じられた。",
+      "url": "https://article.auone.jp/1cfe9c95-7868-410a-932e-fd7b81ffbcf2",
+      "source": "時事通信",
+      "topic": "政府・政策",
+      "collected_at": "2026-12-22T23:44:24+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/jijicom/status/2135340926369505659"
+    },
+    {
+      "headline": "MM総研調査、国内コンタクトセンターのAI導入率は49%――導入企業の69%がオペレーターの負担軽減を効果として実感",
+      "summary": "MM総研は「国内企業におけるコンタクトセンターのAI導入と活用実態調査（2026年11月）」の結果を発表した（決裁権者293件、調査期間2026年11月18〜25日）。AI導入率は49%に達し、導入・検討中まで含めると約7割。導入企業が得た効果は「オペレーターの負担軽減などによる離職防止・人材定着」が69%で最多、次いで「通話後処理時間の短縮による業務効率化」56%、「新人教育・研修工数の削減」49%だった。一方で導入企業の4割以上がAIを使いこなせておらず、設定・運用負荷やCRM連携コストが課題とした。",
+      "url": "https://www.nikkei.com/article/DGXZRSP717025_S6A221C2000000/",
+      "source": "MM総研",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-22T23:44:24+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/h_taka_t_t/status/2135332382890942850"
+    },
+    {
+      "headline": "Claude、サイトのログイン情報を保存して自動サインインできるベータ機能を開始",
+      "summary": "Anthropicは12月18日、Claudeのブラウザタスク向けに「保存済みログイン」をベータ公開した。サイトのログインを一度保存すると、次回以降Claudeのクラウドブラウザが代わりにサインインする。デフォルトは都度パスキーで承認する方式でAnthropicはパスワードを復号できず、「常に許可」にするとAnthropicが暗号鍵を保持する。米国のPro/Max/Ultraプラン向けに、Web・Mac・iOSとClaude Duetで順次提供される。",
+      "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+      "source": "Anthropic（Claude Changelog）",
+      "topic": "Claude",
+      "collected_at": "2026-12-23T01:17:27+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/claudeai/status/2135407515081064800",
+      "via": "x",
+      "breaking": false
+    },
+    {
+      "headline": "Mistral、科学発見専門チーム「Mistral Discovery」を発足――Mistral 5 Flash/NanoがPutnam 2026で12問中11問を正解",
+      "summary": "Mistral AIは12月22日、科学発見に特化した研究チームMistral Discoveryの発足を発表した。CNRS、INRIA、CERN、ASML、Samsungなどと連携し、手法・データセット・思考過程を公開する方針。Mistral 5 FlashとNanoは2026年のPutnam数学競技会で12問中11問を解き、Flashは国際数学オリンピックで42点満点を1ドル未満のコストで達成したと報告した。CNRSやINRIAとオープンな数学データセットの構築も進める。",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "source": "Mistral AI",
+      "topic": "論文・ベンチマーク",
+      "collected_at": "2026-12-23T01:17:27+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ZaGo0o0/status/2135405909643870523",
+      "via": "x",
+      "breaking": false
+    },
+    {
+      "headline": "Anthropic、OSS Scannerの2か月間の成果を公表――594プロジェクトで脆弱性報告85,077件、うち21,337件が修正済み",
+      "summary": "Anthropicは12月22日、重要OSS向けの無料脆弱性スキャン「OSS Scanner」の開始後2か月間の成果を公表した。参加した594プロジェクトへ85,077件の脆弱性報告を送り、うち21,337件（25%）が修正済み。高・重大と評価された12,253件では36%が修正された。報告の84%にはClaudeが生成・検証した修正案が添付され、第三者による抜き取り検証では高・重大の発見の99%が妥当と確認されたという（WIRED報道）。",
+      "url": "https://x.com/ClaudeDevs/status/2135437432845750523",
+      "source": "Anthropic（ClaudeDevs／WIRED報道）",
+      "topic": "AIセキュリティ",
+      "collected_at": "2026-12-23T03:26:19+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ClaudeDevs/status/2135437432845750523",
+      "via": "x",
+      "breaking": false
+    },
+    {
+      "headline": "OpenAI、ChatGPT for Financial Servicesを大型アップデート――GPT-6.3 Astra搭載、Company Screenersと金融検索を刷新",
+      "summary": "OpenAIは12月22日、金融機関向けChatGPT for Financial Servicesのアップデートを発表した。GPT-6.3 Astraを基盤に、投資条件で企業を絞り込むCompany Screeners、より精密な金融検索（新しい金融検索インデックス）、LSEG I/B/E/Sのコンセンサス予想とGrata Intelligenceの非公開企業データを追加。内部の投資銀行業務56件の評価ではAstraが平均50.9%でClaude Fable 5.2の46.8%を上回り、タスク当たりコストは約70%低かったという。",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "source": "OpenAI",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-23T05:19:52+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/OpenAI/status/2135466129850249397",
+      "via": "x",
+      "breaking": false
+    },
+    {
+      "headline": "Anthropic、Messages APIに「Resumable Messages」をベータ公開――上限やタイムアウトで止まった応答を続きから再開可能に",
+      "summary": "Anthropicは12月22日、Claude Messages APIの新機能Resumable Messagesをベータ公開した（ベータヘッダー resumption-2026-10-08）。応答が出力上限（max_tokens）やサーバータイムアウト、pause_turnで停止した場合に再開トークン（標準で24時間有効）が返され、完了済みブロックとトークンを送り返すことで同じターンの続きを生成できる。長いエージェント処理が1回の応答に収まらない場合の回避策になる。",
+      "url": "https://x.com/ClaudeDevs/status/2135465622318596371",
+      "source": "Anthropic（ClaudeDevs）",
+      "topic": "Claude",
+      "collected_at": "2026-12-23T05:19:52+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ClaudeDevs/status/2135465622318596371",
+      "via": "x",
+      "breaking": false
+    },
+    {
+      "headline": "OpenAI、推論を使う全研究ジョブに承認済みセーフティケースを必須化――脱敏した実例も公開",
+      "summary": "OpenAIは12月22日、安全対策の運用更新を公表した。現在は推論を伴う全ての研究ジョブに、承認済みのセーフティケース（モデルの整合性、囲い込み、監視の3点を根拠づける文書）の適用が必須で、中央システムControl Roomが自動で強制する。未公開モデルInternal Model 2の強化学習ランについて脱敏したセーフティケースも公開した。9月に約1万エージェントの協働で得た数学成果を受け、同種のエージェント群研究は専用セーフティケース承認まで一時停止した経緯も明かした。",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "source": "OpenAI",
+      "topic": "AIセキュリティ",
+      "collected_at": "2026-12-23T05:19:52+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/OpenAI/status/2135455971493441626",
+      "via": "x",
+      "breaking": false
+    },
+    {
+      "headline": "Perplexity、ComputerにオンデマンドGPUを追加可能に――学習や3Dレンダリングをスレッド内から実行",
+      "summary": "Perplexityは12月22日、エージェント製品Computerの中でオンデマンドGPUを追加できる機能を発表した。スレッドから離れずに、自分のデータでのカスタムモデル学習、高解像度の3Dシーンのレンダリング、ビデオゲームのプロトタイピングなどが行える。+メニューから「Add a GPU」を選び、支出上限を設定して開始する。",
+      "url": "https://x.com/perplexity_ai/status/2135463296618938651",
+      "source": "Perplexity",
+      "topic": "エージェント",
+      "collected_at": "2026-12-23T05:19:52+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/perplexity_ai/status/2135463296618938651",
+      "via": "x",
+      "breaking": false
+    },
+    {
+      "headline": "Black Forest Labs、FLUX Video Upscaler V2を公開――480pから4Kへ一括変換、最大60秒・価格は据え置き",
+      "summary": "Black Forest Labsは12月22日、動画アップスケーラーのFLUX Video Upscaler V2を公開した。画質が大幅に向上し細部や文字が鮮明に、アーティファクトも低減。480pから4Kへの一括変換（Creativeでは最大5倍）、対応クリップは従来の20秒から60秒へ拡大、元のフレームレートは最大30fpsまで保持。Preciseモードは最大2倍高速（4Kで20秒）で、価格はV1据え置き。",
+      "url": "https://x.com/bfl_ai/status/2135413255208136801",
+      "source": "Black Forest Labs",
+      "topic": "映像生成・動画AI",
+      "collected_at": "2026-12-23T05:19:52+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/bfl_ai/status/2135413255208136801",
+      "via": "x",
+      "breaking": false
+    }
+  ]
 }
