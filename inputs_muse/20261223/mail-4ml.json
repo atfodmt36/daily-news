@@ -1,0 +1,62 @@
+{
+  "date": "2026/12/23",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-22T08:00:00+09:00",
+    "to": "2026-12-23T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 5,
+  "items": [
+    {
+      "headline": "Claude Opus 5.6のシステムカード、BenchCADが89.5%に急伸【続報】",
+      "summary": "正式公開されたClaude Opus 5.6のシステムカードで、CAD生成ベンチマークBenchCADがOpus 5.5の49.0%から89.5%へ、研究級数学が81.6%から96.4%へ向上したことが示された。SemiAnalysisのGDPxでは33.7%でGPT-Adaの33.6%と並び首位。比較レビューでは3D制作に強い一方でばらつきもあるとされ、日常利用はSonnet 5.6で十分との評価も出ている。SemiAnalysisの投稿に基づく。",
+      "url": "https://x.com/SemiAnalysis_/status/2135097998149394837",
+      "source": "ML_Bear Times",
+      "topic": "論文・ベンチマーク",
+      "collected_at": "2026-12-22T19:34:15+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/SemiAnalysis_/status/2135097998149394837"
+    },
+    {
+      "headline": "OpenAI、暗号研究者向け「Daybreak for Cryptography」の信頼アクセス試験を開始【続報】",
+      "summary": "OpenAIがサイバーセキュリティ向け取り組みDaybreakの一環として、暗号研究者向けの信頼アクセス試験「Daybreak for Cryptography」を開始した。セーフガードが探索的研究を妨げる問題に対応するもので、Daybreak Blueも拡大され、より多くの研究者がGPT-6 AstraとGPT-6.1 Solを拒否の少ない状態で脆弱性修正に使えるようになる。Altman氏は暗号コミュニティと協力しAIでインターネットをより安全にしたいと述べた。担当者のFouad Matin氏の投稿に基づく（watchではAltman氏の投稿をseen_only扱い）。",
+      "url": "https://x.com/fouadmatin/status/2135116661737111860",
+      "source": "ML_Bear Times",
+      "topic": "AIセキュリティ",
+      "collected_at": "2026-12-22T19:34:15+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/fouadmatin/status/2135116661737111860"
+    },
+    {
+      "headline": "Grok Build CLI、macOS・Windows・LinuxのVM上でクラウドAgentを実行可能に",
+      "summary": "Grok Build CLIから、macOS、Windows、LinuxのVM上でクラウドAgentを起動できるようになった。プロンプトの先頭に&を付けるとクラウドで実行され、/projectで複数のクラウドAgentを並列に動かせる。ターミナルを閉じても作業は継続する。Grok Build公式投稿に基づく。",
+      "url": "https://x.com/build/status/2135142326679019936",
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "collected_at": "2026-12-22T19:34:15+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/build/status/2135142326679019936"
+    },
+    {
+      "headline": "Claudeのartifactsでカメラとマイクが利用可能に",
+      "summary": "Claudeのartifactsで、ユーザーのカメラとマイクを使えるようになった。公開例として、Opus 5.6と作った体の動きで操作するスノーボードゲームが共有されている。Webカメラや音声入力を使うインタラクティブなアプリをチャット内で手軽に試作できるようになる。AnthropicのLydia Hallie氏の投稿に基づく。",
+      "url": "https://x.com/lydiahallie/status/2135176684181893471",
+      "source": "ML_Bear Times",
+      "topic": "生成AI・その他",
+      "collected_at": "2026-12-22T19:34:15+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/lydiahallie/status/2135176684181893471"
+    },
+    {
+      "headline": "文書KVキャッシュの再利用、12.5%の再計算でフルprefillの98%の精度を維持",
+      "summary": "文書のKVキャッシュをリクエストごとに処理し直さず再利用する手法の検証結果が公開された。質問が実際に注目するパッセージを特定し、その文書間のつながりだけを修復することで、後続文書のキャッシュ行の平均12.5%の再計算でフルprefillの98%の精度を維持できたという。研究者本人の投稿に基づく。",
+      "url": "https://x.com/divchenko/status/2135088419298800014",
+      "source": "ML_Bear Times",
+      "topic": "論文・ベンチマーク",
+      "collected_at": "2026-12-22T19:34:15+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/divchenko/status/2135088419298800014"
+    }
+  ]
+}
