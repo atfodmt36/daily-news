@@ -6,7 +6,7 @@
   "to": "2026-12-23T08:00:00+09:00"
  },
  "source": "x",
- "itemCount": 20,
+ "itemCount": 21,
  "items": [
   {
    "headline": "LLM-jp、同時双方向日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開",
@@ -215,6 +215,18 @@
    "collected_at": "2026-12-23T01:17:27+09:00",
    "unconfirmed": false,
    "x_url": "https://x.com/ZaGo0o0/status/2135405909643870523",
+   "via": "x",
+   "breaking": false
+  },
+  {
+   "headline": "Anthropic、OSS Scannerの2か月間の成果を公表――594プロジェクトで脆弱性報告85,077件、うち21,337件が修正済み",
+   "summary": "Anthropicは12月22日、重要OSS向けの無料脆弱性スキャン「OSS Scanner」の開始後2か月間の成果を公表した。参加した594プロジェクトへ85,077件の脆弱性報告を送り、うち21,337件（25%）が修正済み。高・重大と評価された12,253件では36%が修正された。報告の84%にはClaudeが生成・検証した修正案が添付され、第三者による抜き取り検証では高・重大の発見の99%が妥当と確認されたという（WIRED報道）。",
+   "url": "https://x.com/ClaudeDevs/status/2135437432845750523",
+   "source": "Anthropic（ClaudeDevs／WIRED報道）",
+   "topic": "AIセキュリティ",
+   "collected_at": "2026-12-23T03:26:19+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/ClaudeDevs/status/2135437432845750523",
    "via": "x",
    "breaking": false
   }
