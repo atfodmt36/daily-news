@@ -6,7 +6,7 @@
   "to": "2026-12-23T08:00:00+09:00"
  },
  "source": "x",
- "itemCount": 18,
+ "itemCount": 20,
  "items": [
   {
    "headline": "LLM-jp、同時双方向日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開",
@@ -193,6 +193,30 @@
    "collected_at": "2026-12-22T23:44:24+09:00",
    "unconfirmed": false,
    "x_url": "https://x.com/h_taka_t_t/status/2135332382890942850"
+  },
+  {
+   "headline": "Claude、サイトのログイン情報を保存して自動サインインできるベータ機能を開始",
+   "summary": "Anthropicは12月18日、Claudeのブラウザタスク向けに「保存済みログイン」をベータ公開した。サイトのログインを一度保存すると、次回以降Claudeのクラウドブラウザが代わりにサインインする。デフォルトは都度パスキーで承認する方式でAnthropicはパスワードを復号できず、「常に許可」にするとAnthropicが暗号鍵を保持する。米国のPro/Max/Ultraプラン向けに、Web・Mac・iOSとClaude Duetで順次提供される。",
+   "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+   "source": "Anthropic（Claude Changelog）",
+   "topic": "Claude",
+   "collected_at": "2026-12-23T01:17:27+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/claudeai/status/2135407515081064800",
+   "via": "x",
+   "breaking": false
+  },
+  {
+   "headline": "Mistral、科学発見専門チーム「Mistral Discovery」を発足――Mistral 5 Flash/NanoがPutnam 2026で12問中11問を正解",
+   "summary": "Mistral AIは12月22日、科学発見に特化した研究チームMistral Discoveryの発足を発表した。CNRS、INRIA、CERN、ASML、Samsungなどと連携し、手法・データセット・思考過程を公開する方針。Mistral 5 FlashとNanoは2026年のPutnam数学競技会で12問中11問を解き、Flashは国際数学オリンピックで42点満点を1ドル未満のコストで達成したと報告した。CNRSやINRIAとオープンな数学データセットの構築も進める。",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "source": "Mistral AI",
+   "topic": "論文・ベンチマーク",
+   "collected_at": "2026-12-23T01:17:27+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/ZaGo0o0/status/2135405909643870523",
+   "via": "x",
+   "breaking": false
   }
  ]
 }
