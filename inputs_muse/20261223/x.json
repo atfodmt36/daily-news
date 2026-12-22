@@ -6,8 +6,28 @@
     "to": "2026-12-23T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 1,
+  "itemCount": 3,
   "items": [
+    {
+      "headline": "Moonshot AI、初のFlashモデル「Kimi K3.2 Flash」を公開――1Mコンテキスト、画像・動画入力対応",
+      "summary": "Moonshot AIは12月22日、日常業務向けの高速・低コストモデル「Kimi K3.2 Flash」を公開した。同社初のFlashモデルで、100万トークンのコンテキストと画像・動画のネイティブ入力に対応し、Kimi Work、Kimi Code、Kimi.ai、Kimiアプリへ同日から展開。API価格は入力100万トークンあたり0.30ドル／出力1.20ドルで、API提供とモデル重みの公開は今後数週間以内としている。",
+      "url": "https://kimi.ai/blog/kimi-k3-2-flash",
+      "source": "Moonshot AI",
+      "topic": "モデル",
+      "collected_at": "2026-12-22T11:29:23+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Kimi_Moonshot/status/2135195945151471724"
+    },
+    {
+      "headline": "JFrog、skills.shに偽AIスキル約9,100件が流入する「LeaderboardCoup」を公表――Windows情報窃取マルウェアを配布",
+      "summary": "セキュリティ企業JFrogは12月21日、AIエージェント向けスキル配布サイトskills.shに悪性の偽スキル約9,100件（surge.sh上の3,778件とGitHubの「-kit」リポジトリ5,327件）が流入し、人気ランキング上位を占めた攻撃キャンペーン「LeaderboardCoup」を公表した。スキルは導入時に同梱スクリプトの実行をエージェントに指示し、Windows向け情報窃取マルウェア（dxgibudget.exe）をインストールさせる。ブラウザ保存パスワードやウォレット等が標的で、一部はセキュリティ監査を「Safe」と通過していた。被害は公表時点で確認されていないが攻撃は継続中とされる。",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "source": "JFrog",
+      "topic": "AIセキュリティ",
+      "collected_at": "2026-12-22T11:29:23+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/mmchh000/status/2135141869659316301"
+    },
     {
       "headline": "Anthropic、AI自己改善への「速度制限」パイロットの結果を公開――能力研究への利用は0.3%に抑制",
       "summary": "Anthropicは12月21日、新フロンティアモデルに14日間の待機期間を設ける「速度制限」パイロットの結果を公開した。12月3日に学習を終えた内部モデル「Model 8」を安全性作業には使える一方で能力研究には使えないようにしたところ、能力研究への利用は計算量ベースで推定0.3%にとどまり、前モデルModel 7の最初の14日間の約12%から約98%減った。同社は、明確な社内ポリシーと小規模な解釈チーム、AIエージェントによる遵守確認で実施可能だったとし、内部ポリシーの編集版も公開した。",
