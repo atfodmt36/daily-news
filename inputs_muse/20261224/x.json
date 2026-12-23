@@ -1,0 +1,48 @@
+{
+  "date": "2026/12/24",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-23T08:00:00+09:00",
+    "to": "2026-12-24T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 3,
+  "items": [
+    {
+      "breaking": false,
+      "collected_at": "2026-12-23T09:19:17+09:00",
+      "headline": "Vercel、AI Gatewayでバッチ処理をベータ提供開始――評価や一括抽出をプロバイダのバッチ割引価格で実行",
+      "source": "Vercel",
+      "summary": "Vercelは12月22日、AI Gatewayでバッチ処理のベータ提供を開始した。評価、分類、一括抽出などの非同期テキスト生成ジョブを各プロバイダのネイティブバッチAPIへ直接流すため、Vercel側にプロンプトや応答を保存せず、バッチ割引価格がそのまま適用され上乗せもない。OpenAI BatchやAnthropic Message Batches向けの既存コードはbaseURLの変更で利用でき、AI SDK経由ではWebhook連携も可能。バッチは24時間以内に完了するが、上流プロバイダが入出力を保持するためZero Data Retention設定とは併用できない。Vercel公式Changelogで確認した。",
+      "topic": "推論インフラ",
+      "unconfirmed": false,
+      "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+      "via": "x",
+      "x_url": "https://x.com/orangercat/status/2135527964708417727"
+    },
+    {
+      "breaking": false,
+      "collected_at": "2026-12-23T09:19:17+09:00",
+      "headline": "米ホワイトハウス、AIタスクフォースが法執行メモを公表――新法ではなく既存法でAIの危害に対応するよう各機関に指示",
+      "source": "Nextgov／AP",
+      "summary": "米ホワイトハウスのAIタスクフォース「Super Intelligence Force」は12月22日、19ページの法務メモを各連邦機関の長に送り、AIによる危害には新法を待たず既存の消費者保護法や連邦法を積極的に執行するよう指示した。対象リスクは子ども・家庭への危害、詐欺・金融犯罪、サイバー攻撃・重要インフラへの脅威、国家安全保障と米国のAI主導権の4分野で、FTC法による不当行為の取り締まりや司法省の不正アクセス・電信詐欺関連の権限など、機関ごとの法的根拠を整理している。あわせて、既存規則の近代化や新たな権限が必要か検討することも求めた。AP通信とNextgovの報道で確認した。",
+      "topic": "政府・政策",
+      "unconfirmed": false,
+      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417961/",
+      "via": "x",
+      "x_url": "https://x.com/BuzzReportAI/status/2135511708453962211"
+    },
+    {
+      "breaking": false,
+      "collected_at": "2026-12-23T09:19:17+09:00",
+      "headline": "GM、Gemini搭載のOnStar AIアシスタントを2027年型Cadillac LYRIQへ展開開始――追加料金なしで車両操作や案内に対応",
+      "source": "GM／Google Cloud",
+      "summary": "GMとGoogle Cloudは12月22日、Geminiを基盤とする会話型アシスタント「OnStar AI Assistant」の展開開始を発表した。対象の2027年型Cadillac LYRIQへOTAアップデートで段階的に配信され、自然言語で空調やシートヒーターなどの車両機能の操作、目的地検索、車両情報の案内ができる。Google CloudのGemini向け自動車エージェント（GCX）とGeminiモデルを利用し、OnStar Basicsに含まれるため追加のサブスクリプション料金は不要。2027年にはChevrolet SilveradoとGMC Sierraにも拡大し、新しいOnStarモバイルアプリも提供予定。GMのプレスリリースとGoogleの発表で確認した。",
+      "topic": "生成AI・その他",
+      "unconfirmed": false,
+      "url": "https://insideevs.com/news/819795/gm-onstar-ai-assistant-rolling-out/",
+      "via": "x",
+      "x_url": "https://x.com/NtokozoAI/status/2135510775212986558"
+    }
+  ]
+}
