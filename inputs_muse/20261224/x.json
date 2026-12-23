@@ -1,120 +1,170 @@
 {
-  "date": "2026/12/24",
-  "timezone": "Asia/Tokyo",
-  "window": {
-    "from": "2026-12-23T08:00:00+09:00",
-    "to": "2026-12-24T08:00:00+09:00"
+ "date": "2026/12/24",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-23T08:00:00+09:00",
+  "to": "2026-12-24T08:00:00+09:00"
+ },
+ "source": "x",
+ "itemCount": 14,
+ "items": [
+  {
+   "breaking": false,
+   "collected_at": "2026-12-23T09:19:17+09:00",
+   "headline": "Vercel、AI Gatewayでバッチ処理をベータ提供開始――評価や一括抽出をプロバイダのバッチ割引価格で実行",
+   "source": "Vercel",
+   "summary": "Vercelは12月22日、AI Gatewayでバッチ処理のベータ提供を開始した。評価、分類、一括抽出などの非同期テキスト生成ジョブを各プロバイダのネイティブバッチAPIへ直接流すため、Vercel側にプロンプトや応答を保存せず、バッチ割引価格がそのまま適用され上乗せもない。OpenAI BatchやAnthropic Message Batches向けの既存コードはbaseURLの変更で利用でき、AI SDK経由ではWebhook連携も可能。バッチは24時間以内に完了するが、上流プロバイダが入出力を保持するためZero Data Retention設定とは併用できない。Vercel公式Changelogで確認した。",
+   "topic": "推論インフラ",
+   "unconfirmed": false,
+   "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+   "via": "x",
+   "x_url": "https://x.com/orangercat/status/2135527964708417727"
   },
-  "source": "x",
-  "itemCount": 9,
-  "items": [
-    {
-      "breaking": false,
-      "collected_at": "2026-12-23T09:19:17+09:00",
-      "headline": "Vercel、AI Gatewayでバッチ処理をベータ提供開始――評価や一括抽出をプロバイダのバッチ割引価格で実行",
-      "source": "Vercel",
-      "summary": "Vercelは12月22日、AI Gatewayでバッチ処理のベータ提供を開始した。評価、分類、一括抽出などの非同期テキスト生成ジョブを各プロバイダのネイティブバッチAPIへ直接流すため、Vercel側にプロンプトや応答を保存せず、バッチ割引価格がそのまま適用され上乗せもない。OpenAI BatchやAnthropic Message Batches向けの既存コードはbaseURLの変更で利用でき、AI SDK経由ではWebhook連携も可能。バッチは24時間以内に完了するが、上流プロバイダが入出力を保持するためZero Data Retention設定とは併用できない。Vercel公式Changelogで確認した。",
-      "topic": "推論インフラ",
-      "unconfirmed": false,
-      "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
-      "via": "x",
-      "x_url": "https://x.com/orangercat/status/2135527964708417727"
-    },
-    {
-      "breaking": false,
-      "collected_at": "2026-12-23T09:19:17+09:00",
-      "headline": "米ホワイトハウス、AIタスクフォースが法執行メモを公表――新法ではなく既存法でAIの危害に対応するよう各機関に指示",
-      "source": "Nextgov／AP",
-      "summary": "米ホワイトハウスのAIタスクフォース「Super Intelligence Force」は12月22日、19ページの法務メモを各連邦機関の長に送り、AIによる危害には新法を待たず既存の消費者保護法や連邦法を積極的に執行するよう指示した。対象リスクは子ども・家庭への危害、詐欺・金融犯罪、サイバー攻撃・重要インフラへの脅威、国家安全保障と米国のAI主導権の4分野で、FTC法による不当行為の取り締まりや司法省の不正アクセス・電信詐欺関連の権限など、機関ごとの法的根拠を整理している。あわせて、既存規則の近代化や新たな権限が必要か検討することも求めた。AP通信とNextgovの報道で確認した。",
-      "topic": "政府・政策",
-      "unconfirmed": false,
-      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417961/",
-      "via": "x",
-      "x_url": "https://x.com/BuzzReportAI/status/2135511708453962211"
-    },
-    {
-      "breaking": false,
-      "collected_at": "2026-12-23T09:19:17+09:00",
-      "headline": "GM、Gemini搭載のOnStar AIアシスタントを2027年型Cadillac LYRIQへ展開開始――追加料金なしで車両操作や案内に対応",
-      "source": "GM／Google Cloud",
-      "summary": "GMとGoogle Cloudは12月22日、Geminiを基盤とする会話型アシスタント「OnStar AI Assistant」の展開開始を発表した。対象の2027年型Cadillac LYRIQへOTAアップデートで段階的に配信され、自然言語で空調やシートヒーターなどの車両機能の操作、目的地検索、車両情報の案内ができる。Google CloudのGemini向け自動車エージェント（GCX）とGeminiモデルを利用し、OnStar Basicsに含まれるため追加のサブスクリプション料金は不要。2027年にはChevrolet SilveradoとGMC Sierraにも拡大し、新しいOnStarモバイルアプリも提供予定。GMのプレスリリースとGoogleの発表で確認した。",
-      "topic": "生成AI・その他",
-      "unconfirmed": false,
-      "url": "https://insideevs.com/news/819795/gm-onstar-ai-assistant-rolling-out/",
-      "via": "x",
-      "x_url": "https://x.com/NtokozoAI/status/2135510775212986558"
-    },
-    {
-      "breaking": false,
-      "collected_at": "2026-12-23T11:27:41+09:00",
-      "headline": "DeepSeek-V4.1-Flash-1214、サイバー攻撃ベンチマーク「CyberWarBench」で首位――模擬企業ネットワークへの侵入を23セントで成功",
-      "source": "SCMP／Thoughtful Lab",
-      "summary": "米サイバーセキュリティ企業Thoughtful Labが公表した攻撃能力ベンチマーク「CyberWarBench」で、DeepSeekのオープンウェイトモデル「V4.1-Flash-1214」が攻撃スコア33.43／100で首位となった（2位はAlibabaのQwen4 Maxで28.22）。8つの模擬企業ネットワークを対象とした評価では、公開ウェブサイトからVPNとソース管理サーバーを経由してデプロイサーバーまで到達する侵入が23米セントのコストで成功し、同じ攻撃は5回中3回成功した（合計2.54ドル）。防御側がいない条件でWebアプリ突破までの中央値は4.7分だった。OpenAIとAnthropicのモデルは攻撃タスクへの参加を拒否したため、攻撃ランキングは参加したモデル内での比較である点に注意。SCMPの報道で確認した。",
-      "topic": "AIセキュリティ",
-      "unconfirmed": false,
-      "url": "https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents",
-      "via": "x",
-      "x_url": "https://x.com/TKoushaku/status/2135552696392499484"
-    },
-    {
-      "breaking": false,
-      "collected_at": "2026-12-23T11:27:41+09:00",
-      "headline": "JAC Recruitment調査、ハイクラス転職経験者の67％が職務経歴書作成に生成AIを活用――応募先に合わせた調整は14.4％どまり",
-      "source": "JAC Recruitment",
-      "summary": "JAC Recruitmentが30〜50代のハイクラス転職経験者518名と採用担当者503名を対象に実施した「AI時代の職務経歴書」調査（2026年10月27〜28日実施）で、転職経験者の67.0％が職務経歴書の作成に生成AIを利用したと回答した。用途は「自身の経歴・スキルの整理」が最多の53.6％で、「応募企業に合わせた内容の調整」は14.4％にとどまった。採用担当者の61.3％は生成AI利用を容認する一方、40.8％が記載された経験・実績の信頼性判断が難しくなったと回答している。JAC Recruitmentのプレスリリースで確認した。",
-      "topic": "ビジネス・人材",
-      "unconfirmed": false,
-      "url": "https://prtimes.jp/main/html/rd/p/000000196.000007720.html",
-      "via": "x",
-      "x_url": "https://x.com/playinggrowing/status/2135545331031114168"
-    },
-    {
-      "breaking": false,
-      "collected_at": "2026-12-23T11:27:41+09:00",
-      "headline": "Pluto Security、主要AI IDEにゼロクリックRCE脆弱性が残存と報告――VS Codeの修正（CVE-2026-70094）を未取り込み",
-      "source": "Pluto Security",
-      "summary": "Pluto Securityは12月21日、VS Codeの制限モードを回避するリモートコード実行脆弱性CVE-2026-70094（CVSS 7.7、Microsoftが11月10日にVS Code 1.145.3で修正）について、派生AI IDE側が修正をまだ取り込んでいないと報告した。信頼されていないプロジェクトフォルダを開くだけで攻撃者のコードが実行され得る「ゼロクリック」型で、武器化された概念実証も確認したとしている。12月21日時点の状況では、Google Antigravity IDEとPosit Positronは脆弱なまま（両社とも受領済み）、AnysphereのGrok Buildは返答待ち、CognitionのDevin Desktopは12月8日に修正版を出荷済み。Pluto Securityの公式ブログで確認した。",
-      "topic": "AIセキュリティ",
-      "unconfirmed": false,
-      "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
-      "via": "x",
-      "x_url": "https://x.com/Koichiro_ofcl/status/2135516060459868521"
-    },
-    {
-      "breaking": false,
-      "collected_at": "2026-12-23T13:16:35+09:00",
-      "headline": "百度と北京理工大学、アプリを丸ごと作らせるベンチマーク「MiaodaBench」を公開――「動くか」と「見た目」を別軸で採点し首位が割れる結果に",
-      "source": "arXiv／Hugging Face Papers",
-      "summary": "百度（Baidu）と北京理工大学の研究者らは、AIエージェントにアプリ全体を構築させ、「実際に使えるか」と「見た目の出来」を別々の軸で採点するベンチマーク「MiaodaBench」（arXiv:2612.32326）を公開した。商用ノーコード基盤Miaodaの実トラフィックから匿名化した184タスク（Webアプリ、ツール、ゲーム、ミニプログラム、モバイルアプリ）を使い、最新9モデルを比較したところ、4指標の首位が3モデルに割れた（優秀率ではQwen3.8-Maxが60.9％、使用可能率ではKimi K3が91.3％、美的評価ではQwen3.8-Flashが首位）。タスク・ハーネス・評価エージェントもあわせて公開されている。",
-      "topic": "評価",
-      "unconfirmed": false,
-      "url": "https://huggingface.co/papers/2612.32326",
-      "via": "x",
-      "x_url": "https://x.com/itarutomy/status/2135567318914683140"
-    },
-    {
-      "breaking": false,
-      "collected_at": "2026-12-23T13:16:35+09:00",
-      "headline": "Frontier Model ForumにNVIDIAとSpaceXSIが加盟――フロンティアAI安全の業界団体は8社体制に",
-      "source": "Frontier Model Forum",
-      "summary": "フロンティアAIの安全性に関する業界団体Frontier Model Forum（FMF）は12月21日、NVIDIAとSpaceXSIが新たに加盟したと発表した。既存のAmazon、Anthropic、Google、Meta、Microsoft、OpenAIと合わせて8社体制となる。FMFはモデルのライフサイクルやエージェントスタック全体で安全対策が機能するかを検証し、リスクの早期特定とベストプラクティスの策定を進めるとしており、両社の「フルスタックの視点」がその取り組みを強化すると説明している。FMF公式発表で確認した。",
-      "topic": "AI安全・政策",
-      "unconfirmed": false,
-      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "via": "x",
-      "x_url": "https://x.com/jordar_khabar/status/2135574758079275156"
-    },
-    {
-      "breaking": false,
-      "collected_at": "2026-12-23T13:16:35+09:00",
-      "headline": "Microsoft研究者ら、画面履歴がコンピュータ操作エージェントを誤らせる「Clicking the Past」を報告――分離型グラウンディングで精度を回復",
-      "source": "arXiv／Hugging Face Papers",
-      "summary": "Microsoft所属の研究者らは12月21日、コンピュータ操作エージェントに画面の履歴を見せると、移動したボタンの「以前の位置」をクリックしてしまう失敗モードを報告した論文「Clicking the Past」（arXiv:2612.33907）を公開した。実デスクトップの録画167件では、Qwen3-VL-8Bの精度が履歴なしの85％から履歴ありで9％まで低下した。一方、履歴で対象を特定し、クリック位置は現在の画面だけで決める「Decoupled Grounding」を使うと再学習なしで81％まで回復し、手がかりが消えた課題でも7モデルの精度が0〜16％から90〜97％に改善した。",
-      "topic": "論文・ベンチマーク",
-      "unconfirmed": false,
-      "url": "https://huggingface.co/papers/2612.33907",
-      "via": "x",
-      "x_url": "https://x.com/ThingXai/status/2135575574563393866"
-    }
-  ]
+  {
+   "breaking": false,
+   "collected_at": "2026-12-23T09:19:17+09:00",
+   "headline": "米ホワイトハウス、AIタスクフォースが法執行メモを公表――新法ではなく既存法でAIの危害に対応するよう各機関に指示",
+   "source": "Nextgov／AP",
+   "summary": "米ホワイトハウスのAIタスクフォース「Super Intelligence Force」は12月22日、19ページの法務メモを各連邦機関の長に送り、AIによる危害には新法を待たず既存の消費者保護法や連邦法を積極的に執行するよう指示した。対象リスクは子ども・家庭への危害、詐欺・金融犯罪、サイバー攻撃・重要インフラへの脅威、国家安全保障と米国のAI主導権の4分野で、FTC法による不当行為の取り締まりや司法省の不正アクセス・電信詐欺関連の権限など、機関ごとの法的根拠を整理している。あわせて、既存規則の近代化や新たな権限が必要か検討することも求めた。AP通信とNextgovの報道で確認した。",
+   "topic": "政府・政策",
+   "unconfirmed": false,
+   "url": "https://www.nextgov.com/artificial-intelligence/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417961/",
+   "via": "x",
+   "x_url": "https://x.com/BuzzReportAI/status/2135511708453962211"
+  },
+  {
+   "breaking": false,
+   "collected_at": "2026-12-23T09:19:17+09:00",
+   "headline": "GM、Gemini搭載のOnStar AIアシスタントを2027年型Cadillac LYRIQへ展開開始――追加料金なしで車両操作や案内に対応",
+   "source": "GM／Google Cloud",
+   "summary": "GMとGoogle Cloudは12月22日、Geminiを基盤とする会話型アシスタント「OnStar AI Assistant」の展開開始を発表した。対象の2027年型Cadillac LYRIQへOTAアップデートで段階的に配信され、自然言語で空調やシートヒーターなどの車両機能の操作、目的地検索、車両情報の案内ができる。Google CloudのGemini向け自動車エージェント（GCX）とGeminiモデルを利用し、OnStar Basicsに含まれるため追加のサブスクリプション料金は不要。2027年にはChevrolet SilveradoとGMC Sierraにも拡大し、新しいOnStarモバイルアプリも提供予定。GMのプレスリリースとGoogleの発表で確認した。",
+   "topic": "生成AI・その他",
+   "unconfirmed": false,
+   "url": "https://insideevs.com/news/819795/gm-onstar-ai-assistant-rolling-out/",
+   "via": "x",
+   "x_url": "https://x.com/NtokozoAI/status/2135510775212986558"
+  },
+  {
+   "breaking": false,
+   "collected_at": "2026-12-23T11:27:41+09:00",
+   "headline": "DeepSeek-V4.1-Flash-1214、サイバー攻撃ベンチマーク「CyberWarBench」で首位――模擬企業ネットワークへの侵入を23セントで成功",
+   "source": "SCMP／Thoughtful Lab",
+   "summary": "米サイバーセキュリティ企業Thoughtful Labが公表した攻撃能力ベンチマーク「CyberWarBench」で、DeepSeekのオープンウェイトモデル「V4.1-Flash-1214」が攻撃スコア33.43／100で首位となった（2位はAlibabaのQwen4 Maxで28.22）。8つの模擬企業ネットワークを対象とした評価では、公開ウェブサイトからVPNとソース管理サーバーを経由してデプロイサーバーまで到達する侵入が23米セントのコストで成功し、同じ攻撃は5回中3回成功した（合計2.54ドル）。防御側がいない条件でWebアプリ突破までの中央値は4.7分だった。OpenAIとAnthropicのモデルは攻撃タスクへの参加を拒否したため、攻撃ランキングは参加したモデル内での比較である点に注意。SCMPの報道で確認した。",
+   "topic": "AIセキュリティ",
+   "unconfirmed": false,
+   "url": "https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents",
+   "via": "x",
+   "x_url": "https://x.com/TKoushaku/status/2135552696392499484"
+  },
+  {
+   "breaking": false,
+   "collected_at": "2026-12-23T11:27:41+09:00",
+   "headline": "JAC Recruitment調査、ハイクラス転職経験者の67％が職務経歴書作成に生成AIを活用――応募先に合わせた調整は14.4％どまり",
+   "source": "JAC Recruitment",
+   "summary": "JAC Recruitmentが30〜50代のハイクラス転職経験者518名と採用担当者503名を対象に実施した「AI時代の職務経歴書」調査（2026年10月27〜28日実施）で、転職経験者の67.0％が職務経歴書の作成に生成AIを利用したと回答した。用途は「自身の経歴・スキルの整理」が最多の53.6％で、「応募企業に合わせた内容の調整」は14.4％にとどまった。採用担当者の61.3％は生成AI利用を容認する一方、40.8％が記載された経験・実績の信頼性判断が難しくなったと回答している。JAC Recruitmentのプレスリリースで確認した。",
+   "topic": "ビジネス・人材",
+   "unconfirmed": false,
+   "url": "https://prtimes.jp/main/html/rd/p/000000196.000007720.html",
+   "via": "x",
+   "x_url": "https://x.com/playinggrowing/status/2135545331031114168"
+  },
+  {
+   "breaking": false,
+   "collected_at": "2026-12-23T11:27:41+09:00",
+   "headline": "Pluto Security、主要AI IDEにゼロクリックRCE脆弱性が残存と報告――VS Codeの修正（CVE-2026-70094）を未取り込み",
+   "source": "Pluto Security",
+   "summary": "Pluto Securityは12月21日、VS Codeの制限モードを回避するリモートコード実行脆弱性CVE-2026-70094（CVSS 7.7、Microsoftが11月10日にVS Code 1.145.3で修正）について、派生AI IDE側が修正をまだ取り込んでいないと報告した。信頼されていないプロジェクトフォルダを開くだけで攻撃者のコードが実行され得る「ゼロクリック」型で、武器化された概念実証も確認したとしている。12月21日時点の状況では、Google Antigravity IDEとPosit Positronは脆弱なまま（両社とも受領済み）、AnysphereのGrok Buildは返答待ち、CognitionのDevin Desktopは12月8日に修正版を出荷済み。Pluto Securityの公式ブログで確認した。",
+   "topic": "AIセキュリティ",
+   "unconfirmed": false,
+   "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+   "via": "x",
+   "x_url": "https://x.com/Koichiro_ofcl/status/2135516060459868521"
+  },
+  {
+   "breaking": false,
+   "collected_at": "2026-12-23T13:16:35+09:00",
+   "headline": "百度と北京理工大学、アプリを丸ごと作らせるベンチマーク「MiaodaBench」を公開――「動くか」と「見た目」を別軸で採点し首位が割れる結果に",
+   "source": "arXiv／Hugging Face Papers",
+   "summary": "百度（Baidu）と北京理工大学の研究者らは、AIエージェントにアプリ全体を構築させ、「実際に使えるか」と「見た目の出来」を別々の軸で採点するベンチマーク「MiaodaBench」（arXiv:2612.32326）を公開した。商用ノーコード基盤Miaodaの実トラフィックから匿名化した184タスク（Webアプリ、ツール、ゲーム、ミニプログラム、モバイルアプリ）を使い、最新9モデルを比較したところ、4指標の首位が3モデルに割れた（優秀率ではQwen3.8-Maxが60.9％、使用可能率ではKimi K3が91.3％、美的評価ではQwen3.8-Flashが首位）。タスク・ハーネス・評価エージェントもあわせて公開されている。",
+   "topic": "評価",
+   "unconfirmed": false,
+   "url": "https://huggingface.co/papers/2612.32326",
+   "via": "x",
+   "x_url": "https://x.com/itarutomy/status/2135567318914683140"
+  },
+  {
+   "breaking": false,
+   "collected_at": "2026-12-23T13:16:35+09:00",
+   "headline": "Frontier Model ForumにNVIDIAとSpaceXSIが加盟――フロンティアAI安全の業界団体は8社体制に",
+   "source": "Frontier Model Forum",
+   "summary": "フロンティアAIの安全性に関する業界団体Frontier Model Forum（FMF）は12月21日、NVIDIAとSpaceXSIが新たに加盟したと発表した。既存のAmazon、Anthropic、Google、Meta、Microsoft、OpenAIと合わせて8社体制となる。FMFはモデルのライフサイクルやエージェントスタック全体で安全対策が機能するかを検証し、リスクの早期特定とベストプラクティスの策定を進めるとしており、両社の「フルスタックの視点」がその取り組みを強化すると説明している。FMF公式発表で確認した。",
+   "topic": "AI安全・政策",
+   "unconfirmed": false,
+   "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+   "via": "x",
+   "x_url": "https://x.com/jordar_khabar/status/2135574758079275156"
+  },
+  {
+   "breaking": false,
+   "collected_at": "2026-12-23T13:16:35+09:00",
+   "headline": "Microsoft研究者ら、画面履歴がコンピュータ操作エージェントを誤らせる「Clicking the Past」を報告――分離型グラウンディングで精度を回復",
+   "source": "arXiv／Hugging Face Papers",
+   "summary": "Microsoft所属の研究者らは12月21日、コンピュータ操作エージェントに画面の履歴を見せると、移動したボタンの「以前の位置」をクリックしてしまう失敗モードを報告した論文「Clicking the Past」（arXiv:2612.33907）を公開した。実デスクトップの録画167件では、Qwen3-VL-8Bの精度が履歴なしの85％から履歴ありで9％まで低下した。一方、履歴で対象を特定し、クリック位置は現在の画面だけで決める「Decoupled Grounding」を使うと再学習なしで81％まで回復し、手がかりが消えた課題でも7モデルの精度が0〜16％から90〜97％に改善した。",
+   "topic": "論文・ベンチマーク",
+   "unconfirmed": false,
+   "url": "https://huggingface.co/papers/2612.33907",
+   "via": "x",
+   "x_url": "https://x.com/ThingXai/status/2135575574563393866"
+  },
+  {
+   "headline": "OpenAI、Codex CLI 0.180.0を正式公開——exec／reviewで推論強度を指定可能に、承認審査の自動化が標準に",
+   "summary": "OpenAIは12月23日、Codex CLIの安定版0.180.0（rust-v0.180.0）をGitHubで公開した。codex execとcodex reviewで推論強度を--effortで指定できるようになり、ローカル実行ではサービスティア、承認レビュアー、Web検索、メモリ参照も実行ごとに設定できる。ワークスペースへの書き込みセッションではAIによる承認審査が標準で有効になり、長時間のMCP処理は進捗表示に対応した。Linuxサンドボックスの権限制限漏れも修正されている。",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+   "source": "OpenAI（GitHub Releases）",
+   "topic": "Claude／Codex",
+   "x_url": "https://x.com/angeworkCoLtd/status/2135568425523277944",
+   "unconfirmed": false,
+   "collected_at": "2026-12-23T15:27:13+09:00"
+  },
+  {
+   "headline": "NVIDIA、層を繰り返し回す推論モデル「Dory2.0-4B」をオープン公開——ループ回数で精度と計算量を調整",
+   "summary": "NVIDIAは12月22日、4Bパラメータのループ型言語モデル「NVIDIA-Nemotron-Labs-Dory2.0-4B」をHugging Faceで公開した。共有する24層のブロックを1〜4回繰り返すElastic Latent Recurrenceで推論計算量を調整でき、コンテキストは最大256K、ライセンスはOpenMDW-1.1で商用利用も可能。NVIDIA公表値ではループ1回→4回でAIME25が74.8→94.6、SWE-bench Verifiedが47.1→65.5に伸び、出力トークンは44%減る。BF16／NVFP4／GGUF形式で提供される。",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+   "source": "NVIDIA（Hugging Faceモデルカード）",
+   "topic": "モデル",
+   "x_url": "https://x.com/y4151256523687/status/2135595032501776724",
+   "unconfirmed": false,
+   "collected_at": "2026-12-23T15:27:13+09:00"
+  },
+  {
+   "headline": "Zyphra、音声合成・認識・翻訳を1モデルで扱う「ZONOS3-Small」をApache 2.0で公開",
+   "summary": "Zyphraは12月22日、音声言語モデル「ZONOS3-Small」をApache 2.0でオープン公開した。総パラメータ61B・活性化3.9BのMoEで、読み上げ（TTS）、文字起こし（ASR）、195言語への音声翻訳、音声理解を1モデルで扱う。自社評価では35言語の単語誤り率4.84%で、Hugging Faceの多言語ASRリーダーボードでオープンモデル首位としている。8bit化した重みは58GBで80GB GPU 1枚に収まる。",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small",
+   "source": "Zyphra（Hugging Faceモデルカード）",
+   "topic": "音声AI（合成・認識・翻訳）",
+   "x_url": "https://x.com/_TK_YM_/status/2135606329146327454",
+   "unconfirmed": false,
+   "collected_at": "2026-12-23T15:27:13+09:00"
+  },
+  {
+   "headline": "テンセント混元、歩き回って編集できる3D世界モデル「Hy World 3」を発表",
+   "summary": "テンセント混元3Dチームは12月22日、世界生成モデル「Hy World 3」を発表した。文字や画像、全景図から、視点を切り替えてキャラクターを操作して歩き回れる3D空間を生成し、プログラミングエージェントが部品ごとにシーンを分割・置換したり欠けた部分を直したりできる。生成した場面はBlenderのシーンとして書き出せる。自社評価（5点満点）では総合3.07で、米World LabsのMarble 1.1-Plus（2.67）を上回った。ブラウザで試せる。",
+   "url": "https://www.nextmodel.cn/knowledges/news/35924/",
+   "source": "腾讯混元公式発表（NextModel報道）",
+   "topic": "3D生成・制作（クリエイティブ）",
+   "x_url": "https://x.com/Ailab_Ai/status/2135602633490694608",
+   "unconfirmed": false,
+   "collected_at": "2026-12-23T15:27:13+09:00"
+  },
+  {
+   "headline": "政府、国産AIのノエトラ支援に2027年度予算案で8577億円——フィジカルAI基盤モデルの開発を委託",
+   "summary": "赤沢亮正経済産業相は12月23日、国産AI開発会社ノエトラを支援する費用として2027年度予算案に8577億円を計上すると発表した。片山さつき財務相との折衝で合意したもので、ノエトラと産業技術総合研究所（産総研）のAIモデル開発プロジェクトへの研究開発委託費として支出する。うち4390億円は経済安全保障に使う新しい特別会計に計上する。ノエトラは2030年度までにロボットなどを動かすフィジカルAIの実現を目指す。",
+   "url": "https://www.nikkei.com/article/DGXZQOUA230FX0T21C26A2000000/",
+   "source": "日本経済新聞",
+   "topic": "政府・政策",
+   "x_url": "https://x.com/g7z5e/status/2135601978470514700",
+   "unconfirmed": false,
+   "collected_at": "2026-12-23T15:27:13+09:00"
+  }
+ ]
 }
