@@ -1,0 +1,92 @@
+{
+  "date": "2026/12/24",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-23T08:00:00+09:00",
+    "to": "2026-12-24T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 8,
+  "items": [
+    {
+      "headline": "METR報告の続報、内部モデルModel 7がCoTなしで未解決予想を反証【未確認】",
+      "summary": "METRのAnthropic社内調査報告書の続報として、研究者のRyan Greenblatt氏が、内部モデルModel 7を短い証明や反証を持つ未解決の予想で評価した結果を公開した。CoTなし・低い文字数制限でも多くを解決し、Alonのクーポン収集予想と全ての結び目に対する体積予想を反証したという。Anthropicが次に学習するモデルはCoTなしの能力がさらに高い可能性も示唆されている。内部モデルの主張のため未確認。Greenblatt氏の投稿に基づく。",
+      "url": "https://x.com/RyanGreenblatt/status/2135506015869432280",
+      "source": "ML_Bear Times",
+      "topic": "AI安全・政策",
+      "collected_at": "2026-12-23T19:34:11+09:00",
+      "unconfirmed": true,
+      "x_url": "https://x.com/RyanGreenblatt/status/2135506015869432280"
+    },
+    {
+      "headline": "SamsungとSK hynix、メモリ長期供給契約の最長期間を5年から7年に延長",
+      "summary": "韓国メディアの報道として、Samsung電子とSK hynixが大手テック企業とのメモリチップ長期供給契約（LTA）の最長期間を5年から7年に延ばしたとJukan氏が伝えた。KioxiaのCEOは2029〜2030年のNAND供給量を顧客と協議中とし、Micronは2028年まで完売との指摘もある。AI需要によるメモリ不足が2030年まで続くとの見方もあり、計算資源の調達への影響が長引きそうだ。Jukan氏の投稿に基づく。",
+      "url": "https://x.com/jukan05/status/2135662512750374920",
+      "source": "ML_Bear Times",
+      "topic": "AIビジネス",
+      "collected_at": "2026-12-23T19:34:11+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/jukan05/status/2135662512750374920"
+    },
+    {
+      "headline": "Grok Bot、全ユーザーの週次利用上限を1月4日まで2倍に引き上げ",
+      "summary": "Grok Botが個人プランの全ユーザーを対象に、週次利用上限を1月4日まで2倍に引き上げた。年末年始限定の措置で、AnthropicもClaudeの利用量を1月3日まで2倍にするキャンペーンを実施中であり、主要各社が休暇期間に上限を緩める流れになっている。Grok Bot公式投稿に基づく。",
+      "url": "https://x.com/bot/status/2135511441415491678",
+      "source": "ML_Bear Times",
+      "topic": "AIビジネス",
+      "collected_at": "2026-12-23T19:34:11+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/bot/status/2135511441415491678"
+    },
+    {
+      "headline": "OpenAIのDots、ライブ会議中のメモ取りとアクションアイテムへの着手に対応",
+      "summary": "OpenAIの常時稼働型Agent「Dots」が、ライブ会議中にメモを取り、会議中に非公開で質問でき、頼まなくてもアクションアイテムに先回りして着手できるようになった。Mac向けにBusiness・Enterpriseの対象ユーザーへ展開され、Web・デスクトップでタスクを確認するアクティビティ画面も刷新された。OpenAIのSamir氏による投稿に基づく。",
+      "url": "https://x.com/_samirism/status/2135518574274134515",
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "collected_at": "2026-12-23T19:34:11+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/_samirism/status/2135518574274134515"
+    },
+    {
+      "headline": "Prime Intellect、87B MoEモデル「INTELLECT-5-mini」をAgentによる自律事前学習で公開",
+      "summary": "Prime Intellectが、事前学習の自動化に関する最初の成果としてINTELLECT-5-mini（3Bアクティブ/87B MoE）を公開した。1,000基のH100で5.5Tトークンを5.5日間学習し、最終学習ランは完全に自律実行されたという。コードではDeepSeek-V4 Pro比で約83倍の推定計算効率とされ、少人数とAgentによる事前学習の可能性を示している。Prime Intellect公式投稿に基づく。",
+      "url": "https://x.com/PrimeIntellect/status/2135451840355676312",
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "collected_at": "2026-12-23T19:34:11+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/PrimeIntellect/status/2135451840355676312"
+    },
+    {
+      "headline": "MidBrain AI、推論中にLoRAで文脈を内在化する「Online Context Distillation」を発表",
+      "summary": "MidBrain AIが、リクエストに答えるのと同じフォワードパスでモデルに学習させるOnline Context Distillationを発表した。毎回のリクエストで繰り返される長い指示などの文書を、提供中に小さなLoRAアダプタへ学習させる仕組みで、一度学習すれば繰り返しの文脈を毎回渡す必要が減る可能性がある。継続学習の実用的なアプローチとして注目される。MidBrain AI公式投稿に基づく。",
+      "url": "https://x.com/MidbrainAI/status/2135436386165535226",
+      "source": "ML_Bear Times",
+      "topic": "論文・ベンチマーク",
+      "collected_at": "2026-12-23T19:34:11+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/MidbrainAI/status/2135436386165535226"
+    },
+    {
+      "headline": "SemiAnalysis、WindowsのコーディングAgentはWSL2内ディスクが最速と測定――/mnt/cは約8倍遅い結果に",
+      "summary": "SemiAnalysisが、WindowsでコーディングAgentを動かす環境ごとの速度を比較した。記録済みの112セッション・約5,600コマンドの再生時間は、Linuxが67秒、WSL2が112秒、Git Bashが507秒、/mnt/c上のWSLが940秒だった。電源プロファイルは影響せず、WSL2を使いリポジトリはWSL側のディスクに置くことが推奨されている。SemiAnalysis公式投稿に基づく。",
+      "url": "https://x.com/SemiAnalysis_/status/2135561226306392081",
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "collected_at": "2026-12-23T19:34:11+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/SemiAnalysis_/status/2135561226306392081"
+    },
+    {
+      "headline": "第26回Kaggleコミュニティコンペ開始、愛知県の不動産価格予測が課題",
+      "summary": "第26回Kaggleコミュニティコンペとして、愛知県の不動産価格を予測するコンペが始まった。埼玉編・大阪編に続く第3弾で、未知の9市区の価格予測に挑む。道路網・鉄道網のトポロジーや電車・バスの時刻表、経済センサスなど多様なデータが用意され、特徴量設計の工夫が問われる。太古無限氏の投稿に基づく。",
+      "url": "https://x.com/mgn0828/status/2135320081945272822",
+      "source": "ML_Bear Times",
+      "topic": "論文・ベンチマーク",
+      "collected_at": "2026-12-23T19:34:11+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/mgn0828/status/2135320081945272822"
+    }
+  ]
+}
