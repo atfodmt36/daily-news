@@ -6,7 +6,7 @@
     "to": "2026-12-24T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 6,
+  "itemCount": 9,
   "items": [
     {
       "breaking": false,
@@ -79,6 +79,42 @@
       "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
       "via": "x",
       "x_url": "https://x.com/Koichiro_ofcl/status/2135516060459868521"
+    },
+    {
+      "breaking": false,
+      "collected_at": "2026-12-23T13:16:35+09:00",
+      "headline": "百度と北京理工大学、アプリを丸ごと作らせるベンチマーク「MiaodaBench」を公開――「動くか」と「見た目」を別軸で採点し首位が割れる結果に",
+      "source": "arXiv／Hugging Face Papers",
+      "summary": "百度（Baidu）と北京理工大学の研究者らは、AIエージェントにアプリ全体を構築させ、「実際に使えるか」と「見た目の出来」を別々の軸で採点するベンチマーク「MiaodaBench」（arXiv:2612.32326）を公開した。商用ノーコード基盤Miaodaの実トラフィックから匿名化した184タスク（Webアプリ、ツール、ゲーム、ミニプログラム、モバイルアプリ）を使い、最新9モデルを比較したところ、4指標の首位が3モデルに割れた（優秀率ではQwen3.8-Maxが60.9％、使用可能率ではKimi K3が91.3％、美的評価ではQwen3.8-Flashが首位）。タスク・ハーネス・評価エージェントもあわせて公開されている。",
+      "topic": "評価",
+      "unconfirmed": false,
+      "url": "https://huggingface.co/papers/2612.32326",
+      "via": "x",
+      "x_url": "https://x.com/itarutomy/status/2135567318914683140"
+    },
+    {
+      "breaking": false,
+      "collected_at": "2026-12-23T13:16:35+09:00",
+      "headline": "Frontier Model ForumにNVIDIAとSpaceXSIが加盟――フロンティアAI安全の業界団体は8社体制に",
+      "source": "Frontier Model Forum",
+      "summary": "フロンティアAIの安全性に関する業界団体Frontier Model Forum（FMF）は12月21日、NVIDIAとSpaceXSIが新たに加盟したと発表した。既存のAmazon、Anthropic、Google、Meta、Microsoft、OpenAIと合わせて8社体制となる。FMFはモデルのライフサイクルやエージェントスタック全体で安全対策が機能するかを検証し、リスクの早期特定とベストプラクティスの策定を進めるとしており、両社の「フルスタックの視点」がその取り組みを強化すると説明している。FMF公式発表で確認した。",
+      "topic": "AI安全・政策",
+      "unconfirmed": false,
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "via": "x",
+      "x_url": "https://x.com/jordar_khabar/status/2135574758079275156"
+    },
+    {
+      "breaking": false,
+      "collected_at": "2026-12-23T13:16:35+09:00",
+      "headline": "Microsoft研究者ら、画面履歴がコンピュータ操作エージェントを誤らせる「Clicking the Past」を報告――分離型グラウンディングで精度を回復",
+      "source": "arXiv／Hugging Face Papers",
+      "summary": "Microsoft所属の研究者らは12月21日、コンピュータ操作エージェントに画面の履歴を見せると、移動したボタンの「以前の位置」をクリックしてしまう失敗モードを報告した論文「Clicking the Past」（arXiv:2612.33907）を公開した。実デスクトップの録画167件では、Qwen3-VL-8Bの精度が履歴なしの85％から履歴ありで9％まで低下した。一方、履歴で対象を特定し、クリック位置は現在の画面だけで決める「Decoupled Grounding」を使うと再学習なしで81％まで回復し、手がかりが消えた課題でも7モデルの精度が0〜16％から90〜97％に改善した。",
+      "topic": "論文・ベンチマーク",
+      "unconfirmed": false,
+      "url": "https://huggingface.co/papers/2612.33907",
+      "via": "x",
+      "x_url": "https://x.com/ThingXai/status/2135575574563393866"
     }
   ]
 }
