@@ -1,0 +1,400 @@
+{
+  "date": "2026/12/24",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-23T08:00:00+09:00",
+    "to": "2026-12-24T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 22,
+  "items": [
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "SharePoint で自然言語から AI ワークフローを作る機能、2027年1月に一般提供予定",
+      "summary": "自然言語の説明からワークフローを作り、AI ステップで SharePoint の内容を分析できる。一般提供は2027年1月の予定で、AI ステップの実行には Copilot Credits を消費する。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583886",
+      "source": "Microsoft 365 ロードマップ",
+      "published_at": "2026-12-23T09:15:15+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "sharepoint",
+        "copilot-credits",
+        "roadmap"
+      ],
+      "related_urls": [
+        "https://mc.merill.net/message/MC1603746"
+      ],
+      "collected_at": "2026-12-24T08:28:06+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Microsoft Purview の DLP が Cowork に対応へ、Copilot と共通のポリシーで管理",
+      "summary": "Microsoft 365 Copilot と Cowork に1つの DLP ポリシーを適用し、ラベル付き情報源の利用や、機密情報を含むプロンプトの Bing Web 検索への送信を防げる。ロードマップ上の対象クラウドは GCC High で、一般提供は2027年1月の予定。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583635",
+      "source": "Microsoft 365 ロードマップ",
+      "published_at": "2026-12-23T09:15:15+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "security",
+        "purview",
+        "gcc-high",
+        "roadmap"
+      ],
+      "collected_at": "2026-12-24T08:28:06+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Teams のモバイル版 Queues アプリで Copilot と AI 通話要約が提供済みに",
+      "summary": "過去の通話について Copilot に質問できる機能と、通話キューの AI メモやフォローアップ提案が、ロードマップで「提供済み」に更新された。一般提供の時期は2026年12月と記載されている。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=578859",
+      "source": "Microsoft 365 ロードマップ",
+      "published_at": "2026-12-23T09:12:27+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "teams",
+        "mobile",
+        "roadmap"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/microsoft-365/roadmap?id=578871"
+      ],
+      "collected_at": "2026-12-24T08:28:06+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Microsoft Copilot 向け Salesforce プラグインがパブリックプレビューに",
+      "summary": "Copilot から Salesforce の最新データを参照できるプラグインで、一般提供は2027年1月30日を目標とする（変更の可能性あり）。利用には Salesforce と Microsoft 365 の両管理者による設定が必要。公開アーカイブのみで確認し、公式ページでは裏を取れていない。",
+      "url": "https://mc.merill.net/message/MC1603749",
+      "source": "Microsoft 365 メッセージセンター（公開アーカイブ）",
+      "published_at": "2026-12-23T13:47:00+09:00",
+      "unconfirmed": true,
+      "status": "preview",
+      "tags": [
+        "secondary",
+        "connector",
+        "admin"
+      ],
+      "collected_at": "2026-12-24T08:28:06+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Microsoft 365 Copilot の Learning Agent、一般提供が2027年1月中旬に延期",
+      "summary": "業務の文脈に合わせて学習を提案する Learning Agent の全世界向け一般提供が、2026年12月中旬から2027年1月中旬に変更された。公開アーカイブのみで確認し、公式ページでは裏を取れていない。",
+      "url": "https://mc.merill.net/message/MC1556094",
+      "source": "Microsoft 365 メッセージセンター（公開アーカイブ）",
+      "published_at": "2026-12-24T02:24:09+09:00",
+      "unconfirmed": true,
+      "status": "preview",
+      "tags": [
+        "secondary",
+        "schedule-change"
+      ],
+      "related_urls": [
+        "https://mc.merill.net/message/MC1556093"
+      ],
+      "collected_at": "2026-12-24T08:28:06+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Word と Cowork の法務プラグイン、一般提供の完了予定が2027年1月中旬に",
+      "summary": "文書の要約・起草・レビュー・修正案作成を支援する法務プラグインの展開時期が更新され、一般提供の完了は2027年1月中旬の予定となった。対象は Microsoft 365 Copilot の商用ライセンス利用者。公開アーカイブのみで確認し、公式ページでは裏を取れていない。",
+      "url": "https://mc.merill.net/message/MC1509799",
+      "source": "Microsoft 365 メッセージセンター（公開アーカイブ）",
+      "published_at": "2026-12-24T02:08:11+09:00",
+      "unconfirmed": true,
+      "status": "other",
+      "tags": [
+        "secondary",
+        "legal",
+        "schedule-change"
+      ],
+      "collected_at": "2026-12-24T08:28:06+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Anthropic、Claude で構築した量子トポロジーの Lean 形式化ライブラリと作成ツールを紹介",
+      "summary": "数学者 David Jordan の寄稿で、証明済みの補助定理1,819件と定義24,957件などを含む機械検証ライブラリとツール一式を GitHub で公開した。著者は2026年7〜12月に Anthropic の有償コンサルタントを務めており、品質の数値は自己監査による。",
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "source": "Anthropic",
+      "published_at": "2026-12-23T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "research",
+        "mathematics"
+      ],
+      "related_urls": [
+        "https://github.com/formal-math-library/quantum-topology"
+      ],
+      "collected_at": "2026-12-24T08:28:06+09:00"
+    },
+    {
+      "topic": "Claude Code",
+      "headline": "Claude Code 2.1.357 を公開、不具合修正と信頼性の改善",
+      "summary": "リリースノートの記載は「不具合修正と信頼性の改善」のみで、新機能や権限・MCP・料金に関する変更の記載はない。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "source": "Anthropic（GitHub Releases）",
+      "published_at": "2026-12-23T12:05:04+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "release",
+        "minor"
+      ],
+      "related_urls": [
+        "https://github.com/anthropics/claude-code/releases.atom"
+      ],
+      "collected_at": "2026-12-24T08:28:06+09:00"
+    },
+    {
+      "topic": "ChatGPT",
+      "headline": "OpenAI、編集可能なアニメーションを GPT-Ada で制作する取り組みを先行紹介",
+      "summary": "GPT-Ada がコードを書き、3D 制作ツールを操作して、キャラクターや背景、カメラの動きを個別に編集できるアニメーションを作る。一般提供ではなく、OpenAI Voyager を通じて一部の企業・研究機関に早期アクセスを提供する。",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "published_at": "2026-12-23T09:00:00+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "limited-access",
+        "3d",
+        "animation"
+      ],
+      "related_urls": [
+        "https://openai.com/index/voyager"
+      ],
+      "collected_at": "2026-12-24T08:28:06+09:00"
+    },
+    {
+      "topic": "Codex",
+      "headline": "Codex CLI 0.180.0 を公開、推論量の指定や長時間の MCP タスクに対応",
+      "summary": "codex exec と codex review に --effort などの指定を追加し、長時間の MCP タスクを進捗表示付きで最後まで実行できるようにした。対象となる workspace-write セッションの自動承認レビューや、Linux サンドボックス権限の修正も含む。",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "source": "OpenAI（GitHub Releases）",
+      "published_at": "2026-12-23T10:49:09+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "release",
+        "cli",
+        "mcp"
+      ],
+      "related_urls": [
+        "https://learn.chatgpt.com/docs/changelog"
+      ],
+      "collected_at": "2026-12-24T08:28:06+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Google Cloud、防御向けサイバーセキュリティモデル Gemini Helium for cyber を GA に",
+      "summary": "モデル名は gemini-helium-cyber-permissive で、利用は Fairwind Program の許可リストに載った組織に限られる。エンドポイントは global と us のみで、ファインチューニング、明示的なコンテキストキャッシュ、Live API には対応しない。",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+      "source": "Google Cloud",
+      "published_at": "2026-12-23T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "limited-access",
+        "security",
+        "model"
+      ],
+      "related_urls": [
+        "https://deepmind.google/fairwind-program/"
+      ],
+      "collected_at": "2026-12-24T08:28:06+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "クラスフォックス、建設業特化の管理基盤「結 -YUI-」の開発事例を公開",
+      "summary": "施工管理・図面・写真・受発注・請求・入退場など7つの業務を1つの基盤にまとめた。現行版は現場記録の一元化が中心で、AI が判断材料と根拠を示す機能は今後の開発予定。",
+      "url": "https://prtimes.com/main/html/rd/p/000000011.000075374.html",
+      "source": "株式会社クラスフォックス",
+      "published_at": "2026-12-23T10:40:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "saas",
+        "ai-planned"
+      ],
+      "collected_at": "2026-12-24T08:28:06+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "リフォーム・卸売のリシンクス、Kakero の伴走で全社的な AI 業務改革を推進",
+      "summary": "現地調査報告書の作成や請求書照合などに専用の AI エージェントを組み込み、全5回の全社員研修と利用ルールの整備も進める。効果の数値は未公表で、成果は2027年春をめどに発表する予定。",
+      "url": "https://prtimes.com/main/html/rd/p/000000007.000186368.html",
+      "source": "Kakero株式会社",
+      "published_at": "2026-12-23T14:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "case-study",
+        "renovation",
+        "ai-agent"
+      ],
+      "collected_at": "2026-12-24T08:28:06+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "建築金物の加藤金物、Claude Code 研修で見積図面作成など7業務を AI 化",
+      "summary": "工事営業を中心とする11名が12時間の研修で AI を構築し、見積用図面の作成は1枚15分から30秒に短縮した。年間約100枚の換算では、1,500分が約50分になる見込み。",
+      "url": "https://prtimes.com/main/html/rd/p/000000018.000166537.html",
+      "source": "株式会社スマートエイト",
+      "published_at": "2026-12-23T10:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "case-study",
+        "training",
+        "claude-code"
+      ],
+      "collected_at": "2026-12-24T08:28:06+09:00"
+    },
+    {
+      "topic": "3Dモデル×AI",
+      "headline": "3D 生成モデル TRELLIS.2 のメッシュ品質を高める追加学習手法 TopoFT の論文が公開",
+      "summary": "メッシュの非多様体や境界エッジを減らす学習手法で、強い簡略化での目標到達率が52.7〜91.0%から95.8〜99.4%に上がったと著者は報告している。ICLR 2027 に採択済み。投稿は12/22（UTC）、arXiv の新着掲載は12/23。",
+      "url": "https://arxiv.org/abs/2612.36843",
+      "source": "arXiv",
+      "published_at": "2026-12-23T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "borderline",
+        "paper",
+        "mesh"
+      ],
+      "related_urls": [
+        "https://github.com/XiaZheng-wdf/TopoFT",
+        "https://xiazheng-wdf.github.io/TopoFT/"
+      ],
+      "collected_at": "2026-12-24T08:28:06+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "LichtFeld Studio 0.5.5 公開、動画から COLMAP なしで 3DGS を学習",
+      "summary": "GPU SLAM を内蔵し、通常動画・360度カメラ・LiDAR の記録からそのまま学習できるほか、複数カメラ映像からの 4DGS 学習にも対応した。1.5km の屋外周回での軌跡誤差は RTK なしで0.45m、ありで0.14m（開発元の測定）。NVIDIA GPU が必要。",
+      "url": "https://github.com/MrNeRF/LichtFeld-Studio/releases/tag/v0.5.5",
+      "source": "LichtFeld Studio（GitHub Releases）",
+      "published_at": "2026-12-24T04:50:21+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "open-source",
+        "4dgs",
+        "slam",
+        "lidar"
+      ],
+      "related_urls": [
+        "https://radiancefields.com/lichtfeld-studio-0-5-5-trains-splats-from-raw-video"
+      ],
+      "collected_at": "2026-12-24T08:28:06+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "Apple Silicon 向け 3DGS 学習ツール metal-gauss 0.4.0、SPZ 形式の読み書きに対応",
+      "summary": "圧縮形式 .spz の読み書きを追加し、torch 2.14 以降のビルドロックの扱いも修正した。MIT ライセンスの公開ツール。",
+      "url": "https://github.com/nandometzger/metal-gauss/releases/tag/v0.4.0",
+      "source": "metal-gauss（GitHub Releases）",
+      "published_at": "2026-12-23T23:56:29+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "open-source",
+        "apple-silicon",
+        "spz"
+      ],
+      "collected_at": "2026-12-24T08:28:06+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "ジオサーフ、ハンドヘルド3Dスキャナー LS600 の 3DGS 対応ソフトを国内提供開始",
+      "summary": "専用ソフト ComNav Lidar Solution で、点群・3DGS・メッシュを1つのソフトで扱えるようになった。LS600 の最大検出距離は300m、スキャン性能は最大毎秒64万点で、測量・土木や BIM などの用途を想定する。",
+      "url": "https://prtimes.com/main/html/rd/p/000000020.000169513.html",
+      "source": "ジオサーフ株式会社",
+      "published_at": "2026-12-23T09:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "surveying",
+        "point-cloud",
+        "japan"
+      ],
+      "collected_at": "2026-12-24T08:28:06+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "大規模 3DGS の学習を高速化する最適化手法 SplatAdam の論文が公開",
+      "summary": "公開11シーンの平均学習時間が、通常の Adam の1,024秒から844秒に短縮し、平均 PSNR は28.135dB に対し28.180dB だったと著者は報告している。投稿は12/22（UTC）、arXiv の新着掲載は12/23。",
+      "url": "https://arxiv.org/abs/2612.37051",
+      "source": "arXiv",
+      "published_at": "2026-12-23T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "borderline",
+        "paper",
+        "optimization"
+      ],
+      "collected_at": "2026-12-24T08:28:06+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "ビーウィズ、AI と BPO を組み合わせた「営業AIエージェント」サービスを開始",
+      "summary": "アプローチ準備から商談後の SFA/CRM 入力、見積・請求事務までを、AI エージェントと専任の BPO チームが一体で支援する。AI の出力は BPO チームが最終確認する。料金は公表していない。",
+      "url": "https://prtimes.com/main/html/rd/p/000000122.000118503.html",
+      "source": "ビーウィズ株式会社",
+      "published_at": "2026-12-23T11:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "sales",
+        "bpo",
+        "ai-agent"
+      ],
+      "collected_at": "2026-12-24T08:28:06+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "バク、NEC グループのシステム導入提案業務で AI エージェント「Cobak」を検証",
+      "summary": "生産管理パッケージの Fit to Standard 分析で、AI が全要件の約半数を判定し、その9割以上が正解だった。作業時間は900分から373分となり、約60%の工数削減を見込む（2026年7〜9月の PoC での試算、人のレビューが前提）。",
+      "url": "https://prtimes.com/main/html/rd/p/000000007.000181649.html",
+      "source": "株式会社バク",
+      "published_at": "2026-12-23T16:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "case-study",
+        "poc",
+        "productivity"
+      ],
+      "collected_at": "2026-12-24T08:28:06+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "アイスマイリー、法人向け生成 AI 研修の導入効果を6事例の数値で公開",
+      "summary": "キリンホールディングスでは成果発表者34名の合計で月間約123時間の業務を削減し、川崎重工業では Copilot を毎日使う受講者が約40%から64.6%に増えた。各社の公開事例を編集部がまとめた資料で、測定条件は事例ごとに異なる。",
+      "url": "https://prtimes.com/main/html/rd/p/000000899.000053344.html",
+      "source": "株式会社アイスマイリー",
+      "published_at": "2026-12-23T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "training",
+        "effect-measurement"
+      ],
+      "related_urls": [
+        "https://aismiley.co.jp/ai_news/generative-ai-training-results/"
+      ],
+      "collected_at": "2026-12-24T08:28:06+09:00"
+    }
+  ]
+}
