@@ -1,0 +1,24 @@
+{
+  "date": "2026/12/24",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-23T08:00:00+09:00",
+    "to": "2026-12-24T08:00:00+09:00"
+  },
+  "source": "web-search",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "Enhans調査、企業のAI利用は個人利用が中心で組織の標準手順に組み込まれたのは20%——時間短縮を実感した人は87.9%",
+      "summary": "韓国の企業向けエージェントAI企業Enhansは12月22日、韓国企業で働く1,035人を対象とした調査「The State of Enterprise AI 2026」を公表した。85.6%が日常的にAIを使う一方、頻繁に使う人の3分の2は組織の導入形態を「個人利用または同僚間の非公式な共有」と答え、部門の標準手順や業務システムに組み込まれているのは20%だった。AIで同じ作業の時間が減った人は87.9%だが、その89.8%は確認・修正・誤りチェックの作業が増えたとも答えた。標準手順に組み込まれた職場では大幅な時間短縮を報告する割合が55.2%で、個人利用中心の40.1%を上回った。",
+      "url": "https://consultantmagazine.co/news/enhans-report-finds-a-gap-between-individual-and-organizational-ai-adoption/",
+      "source": "Enhans（Consultant Magazine）",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "collected_at": "2026-12-23T19:29:18+09:00",
+      "queued_at": "2026-12-23T19:29:18+09:00"
+    }
+  ]
+}
