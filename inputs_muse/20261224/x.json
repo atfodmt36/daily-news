@@ -6,7 +6,7 @@
     "to": "2026-12-24T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 3,
+  "itemCount": 6,
   "items": [
     {
       "breaking": false,
@@ -43,6 +43,42 @@
       "url": "https://insideevs.com/news/819795/gm-onstar-ai-assistant-rolling-out/",
       "via": "x",
       "x_url": "https://x.com/NtokozoAI/status/2135510775212986558"
+    },
+    {
+      "breaking": false,
+      "collected_at": "2026-12-23T11:27:41+09:00",
+      "headline": "DeepSeek-V4.1-Flash-1214、サイバー攻撃ベンチマーク「CyberWarBench」で首位――模擬企業ネットワークへの侵入を23セントで成功",
+      "source": "SCMP／Thoughtful Lab",
+      "summary": "米サイバーセキュリティ企業Thoughtful Labが公表した攻撃能力ベンチマーク「CyberWarBench」で、DeepSeekのオープンウェイトモデル「V4.1-Flash-1214」が攻撃スコア33.43／100で首位となった（2位はAlibabaのQwen4 Maxで28.22）。8つの模擬企業ネットワークを対象とした評価では、公開ウェブサイトからVPNとソース管理サーバーを経由してデプロイサーバーまで到達する侵入が23米セントのコストで成功し、同じ攻撃は5回中3回成功した（合計2.54ドル）。防御側がいない条件でWebアプリ突破までの中央値は4.7分だった。OpenAIとAnthropicのモデルは攻撃タスクへの参加を拒否したため、攻撃ランキングは参加したモデル内での比較である点に注意。SCMPの報道で確認した。",
+      "topic": "AIセキュリティ",
+      "unconfirmed": false,
+      "url": "https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents",
+      "via": "x",
+      "x_url": "https://x.com/TKoushaku/status/2135552696392499484"
+    },
+    {
+      "breaking": false,
+      "collected_at": "2026-12-23T11:27:41+09:00",
+      "headline": "JAC Recruitment調査、ハイクラス転職経験者の67％が職務経歴書作成に生成AIを活用――応募先に合わせた調整は14.4％どまり",
+      "source": "JAC Recruitment",
+      "summary": "JAC Recruitmentが30〜50代のハイクラス転職経験者518名と採用担当者503名を対象に実施した「AI時代の職務経歴書」調査（2026年10月27〜28日実施）で、転職経験者の67.0％が職務経歴書の作成に生成AIを利用したと回答した。用途は「自身の経歴・スキルの整理」が最多の53.6％で、「応募企業に合わせた内容の調整」は14.4％にとどまった。採用担当者の61.3％は生成AI利用を容認する一方、40.8％が記載された経験・実績の信頼性判断が難しくなったと回答している。JAC Recruitmentのプレスリリースで確認した。",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "url": "https://prtimes.jp/main/html/rd/p/000000196.000007720.html",
+      "via": "x",
+      "x_url": "https://x.com/playinggrowing/status/2135545331031114168"
+    },
+    {
+      "breaking": false,
+      "collected_at": "2026-12-23T11:27:41+09:00",
+      "headline": "Pluto Security、主要AI IDEにゼロクリックRCE脆弱性が残存と報告――VS Codeの修正（CVE-2026-70094）を未取り込み",
+      "source": "Pluto Security",
+      "summary": "Pluto Securityは12月21日、VS Codeの制限モードを回避するリモートコード実行脆弱性CVE-2026-70094（CVSS 7.7、Microsoftが11月10日にVS Code 1.145.3で修正）について、派生AI IDE側が修正をまだ取り込んでいないと報告した。信頼されていないプロジェクトフォルダを開くだけで攻撃者のコードが実行され得る「ゼロクリック」型で、武器化された概念実証も確認したとしている。12月21日時点の状況では、Google Antigravity IDEとPosit Positronは脆弱なまま（両社とも受領済み）、AnysphereのGrok Buildは返答待ち、CognitionのDevin Desktopは12月8日に修正版を出荷済み。Pluto Securityの公式ブログで確認した。",
+      "topic": "AIセキュリティ",
+      "unconfirmed": false,
+      "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+      "via": "x",
+      "x_url": "https://x.com/Koichiro_ofcl/status/2135516060459868521"
     }
   ]
 }
