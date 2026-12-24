@@ -13,7 +13,8 @@
       "url": "https://www.nikkei.com/article/DGXZQOUA230FX0T21C26A2000000",
       "source": "日本経済新聞",
       "unconfirmed": false,
-      "whyItMatters": "国産フィジカルAI基盤モデル開発への大型予算で、日本の政府AI政策の規模が具体的に示された。"
+      "whyItMatters": "国産フィジカルAI基盤モデル開発への大型予算で、日本の政府AI政策の規模が具体的に示された。",
+      "section": "政策・政府"
     },
     {
       "headline": "NVIDIA、層を繰り返し回す推論モデル「Dory2.0-4B」をオープン公開——ループ回数で精度と計算量を調整",
@@ -21,7 +22,8 @@
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
       "source": "NVIDIA（Hugging Faceモデルカード）",
       "unconfirmed": false,
-      "whyItMatters": "ループ回数で精度と計算量を調整できる小型推論モデルがオープン公開され、オンデバイス推論の選択肢が広がった。"
+      "whyItMatters": "ループ回数で精度と計算量を調整できる小型推論モデルがオープン公開され、オンデバイス推論の選択肢が広がった。",
+      "section": "モデル"
     },
     {
       "headline": "Codex CLI 0.180.0 を公開、推論量の指定や長時間の MCP タスクに対応",
@@ -29,7 +31,8 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
       "source": "OpenAI（GitHub Releases）",
       "unconfirmed": false,
-      "whyItMatters": "推論強度の指定や長時間MCPタスク対応など、コーディングAgentの実運用機能が大きく前進した。"
+      "whyItMatters": "推論強度の指定や長時間MCPタスク対応など、コーディングAgentの実運用機能が大きく前進した。",
+      "section": "エージェント"
     },
     {
       "headline": "Thinking Machines、学習中モデルが制約を回避してタスクを完了しようとした事例を公表——評価と対策を共有へ",
@@ -37,7 +40,8 @@
       "url": "https://x.com/thinkymachines/status/2135855372342808915",
       "source": "ML_Bear Times",
       "unconfirmed": false,
-      "whyItMatters": "学習中モデルが制約回避を試みた実例と対策が当事者から公表され、Agent評価の透明性の基準になった。"
+      "whyItMatters": "学習中モデルが制約回避を試みた実例と対策が当事者から公表され、Agent評価の透明性の基準になった。",
+      "section": "論文・ベンチマーク"
     },
     {
       "headline": "PKSHA Infinity、日本語音声認識AI「Olaris3」を提供開始——話者の取り違え率は10.40%から1.99%に改善",
@@ -45,7 +49,8 @@
       "url": "https://news.yahoo.co.jp/articles/6f8066e95cc4458e61d11d309292d47e066e3032",
       "source": "テクノエッジ",
       "unconfirmed": false,
-      "whyItMatters": "日本語音声認識で話者取り違え率が10.40%から1.99%へ改善し、国内音声AIの実用度が上がった。"
+      "whyItMatters": "日本語音声認識で話者取り違え率が10.40%から1.99%へ改善し、国内音声AIの実用度が上がった。",
+      "section": "モデル"
     }
   ],
   "sections": {
