@@ -13,7 +13,8 @@
       "url": "https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_4kai/shiryo1.pdf",
       "source": "内閣府（人工知能戦略専門調査会 制度の在り方検討WG）",
       "unconfirmed": false,
-      "whyItMatters": "日本のAI法改正の骨格が固まり、高性能AI事業者への義務と罰則が具体化したため、国内のAI事業者に直接影響する。"
+      "whyItMatters": "日本のAI法改正の骨格が固まり、高性能AI事業者への義務と罰則が具体化したため、国内のAI事業者に直接影響する。",
+      "section": "政策・政府"
     },
     {
       "headline": "東京科学大学Swallowチーム、非自己回帰フロー言語モデル群「SwaFlow」をHugging Faceで公開",
@@ -21,7 +22,8 @@
       "url": "https://huggingface.co/tokyotech-llm/SwaFlow-1B",
       "source": "Hugging Face（tokyotech-llm）",
       "unconfirmed": false,
-      "whyItMatters": "国産・日本語に強いモデル群の新しいアーキテクチャ（非自己回帰フロー）がオープンに公開された。"
+      "whyItMatters": "国産・日本語に強いモデル群の新しいアーキテクチャ（非自己回帰フロー）がオープンに公開された。",
+      "section": "モデル"
     },
     {
       "headline": "ミスミ、AI対話で設計から調達まで支援する「MISUMI MiMA」を発表——2027年提供開始、3Dデータや手書き絵にも対応",
@@ -29,7 +31,8 @@
       "url": "https://www.misumi.co.jp/news/press_261127_2",
       "source": "ミスミグループ本社プレスリリース",
       "unconfirmed": false,
-      "whyItMatters": "設計から調達までをAI対話で支援する製造・建設系の大型プラットフォーム発表で、3Dデータ対応を含む。"
+      "whyItMatters": "設計から調達までをAI対話で支援する製造・建設系の大型プラットフォーム発表で、3Dデータ対応を含む。",
+      "section": "建設×AI"
     },
     {
       "headline": "Meshy、3D生成モデル「Meshy 7.5」を提供開始——1回の生成で高ポリと約2％の低ポリを同時出力、UV品質と文字再現も強化",
@@ -37,7 +40,8 @@
       "url": "https://www.meshy.ai/blog/meshy-7-5-launch",
       "source": "Meshy公式ブログ",
       "unconfirmed": false,
-      "whyItMatters": "3D生成モデルの新版が高ポリ／低ポリ同時出力など実務向けの生成品質を強化した。"
+      "whyItMatters": "3D生成モデルの新版が高ポリ／低ポリ同時出力など実務向けの生成品質を強化した。",
+      "section": "モデル"
     },
     {
       "headline": "Google、Gemini 3.1 Proを教師とする有料蒸留サービスを開始",
@@ -45,7 +49,8 @@
       "url": "https://x.com/jagaimu/status/2126545264257253724",
       "source": "ML_Bear Times",
       "unconfirmed": false,
-      "whyItMatters": "フロンティアモデルを教師とする蒸留が有料サービスとして提供され、小型モデル開発の選択肢が広がった。"
+      "whyItMatters": "フロンティアモデルを教師とする蒸留が有料サービスとして提供され、小型モデル開発の選択肢が広がった。",
+      "section": "モデル"
     }
   ],
   "sections": {

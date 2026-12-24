@@ -13,7 +13,8 @@
       "url": "https://gpujournal.ai/story/thinking-machines-inkling-2-mini-base-dec-11",
       "source": "Thinking Machines Lab / GPUJournal",
       "unconfirmed": false,
-      "whyItMatters": "Thinking Machinesの小型基盤モデルがオープン公開され、軽量モデルの選択肢が広がった。"
+      "whyItMatters": "Thinking Machinesの小型基盤モデルがオープン公開され、軽量モデルの選択肢が広がった。",
+      "section": "モデル"
     },
     {
       "headline": "OpenAIのGPT-6.3 AstraがGitHub Copilotで一般提供に",
@@ -21,7 +22,8 @@
       "url": "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
       "source": "GitHub Changelog",
       "unconfirmed": false,
-      "whyItMatters": "最新フラッグシップGPT-6.3 AstraがGitHub Copilotで一般提供となり、開発現場で広く使えるようになった。"
+      "whyItMatters": "最新フラッグシップGPT-6.3 AstraがGitHub Copilotで一般提供となり、開発現場で広く使えるようになった。",
+      "section": "エージェント"
     },
     {
       "headline": "米ホワイトハウス、NSPM-19を発出——連邦機関にAI活用のサイバー防御強化を指示",
@@ -29,7 +31,8 @@
       "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
       "source": "The White House",
       "unconfirmed": false,
-      "whyItMatters": "米連邦機関にAI活用のサイバー防御強化を指示する大統領覚書で、政府のAIセキュリティ政策が具体化した。"
+      "whyItMatters": "米連邦機関にAI活用のサイバー防御強化を指示する大統領覚書で、政府のAIセキュリティ政策が具体化した。",
+      "section": "政策・政府"
     },
     {
       "headline": "Geneva Association調査、保険会社の6割がエージェント型AIを本番運用・拡大中——導入企業の80%超が生産性向上を報告",
@@ -37,7 +40,8 @@
       "url": "https://www.genevaassociation.org/publication/digital-ai-transformation/navigating-agentic-ai-adoption-insurance",
       "source": "Geneva Association",
       "unconfirmed": false,
-      "whyItMatters": "保険会社の6割がエージェント型AIを本番運用・拡大中と示す調査で、業界の導入水準と生産性効果が数値で明らかになった。"
+      "whyItMatters": "保険会社の6割がエージェント型AIを本番運用・拡大中と示す調査で、業界の導入水準と生産性効果が数値で明らかになった。",
+      "section": "ビジネス・人材"
     },
     {
       "headline": "エージェントスキルの効果を検証する論文が公開——Claude Codeでスキル有無によりHaiku 4.5の解決率が30.6%から88.9%に",
@@ -45,7 +49,8 @@
       "url": "https://arxiv.org/abs/2612.12725",
       "source": "arXiv",
       "unconfirmed": false,
-      "whyItMatters": "Claude Codeでスキル有無により解決率が30.6%から88.9%に跳ね上がる検証で、エージェントスキルの効果が定量化された。"
+      "whyItMatters": "Claude Codeでスキル有無により解決率が30.6%から88.9%に跳ね上がる検証で、エージェントスキルの効果が定量化された。",
+      "section": "論文・ベンチマーク"
     }
   ],
   "sections": {

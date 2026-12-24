@@ -13,7 +13,8 @@
       "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
       "source": "Google（公式ブログ）",
       "unconfirmed": false,
-      "whyItMatters": "企業向け統合エージェントが全世界展開され、Workspace統合と同僚エージェント「minis」のプレビューが始まった。"
+      "whyItMatters": "企業向け統合エージェントが全世界展開され、Workspace統合と同僚エージェント「minis」のプレビューが始まった。",
+      "section": "エージェント"
     },
     {
       "headline": "Black Forest Labs、動画生成モデル「FLUX 3.1 Video」を一般提供開始——参照画像・動画・音声から音付きクリップ生成、参照系リーダーボード首位デビュー",
@@ -21,7 +22,8 @@
       "url": "https://x.com/bfl_ai/status/2130707248989307321",
       "source": "Black Forest Labs",
       "unconfirmed": false,
-      "whyItMatters": "参照画像・動画・音声から音付きクリップを生成する動画モデルがGAとなり、参照系リーダーボード2部門で首位デビューした。"
+      "whyItMatters": "参照画像・動画・音声から音付きクリップを生成する動画モデルがGAとなり、参照系リーダーボード2部門で首位デビューした。",
+      "section": "モデル"
     },
     {
       "headline": "OpenAI、AIモデルAstraでマツダと自動車設計の自律最適化に取り組む",
@@ -29,7 +31,8 @@
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "source": "OpenAI",
       "unconfirmed": false,
-      "whyItMatters": "設計・シミュレーション・最適化を自律実行するモデルAstraが、実車の空力で9.3%の抗力低減を達成した。"
+      "whyItMatters": "設計・シミュレーション・最適化を自律実行するモデルAstraが、実車の空力で9.3%の抗力低減を達成した。",
+      "section": "生成AI・その他"
     },
     {
       "headline": "富士通、人とマルチロボットの協働を支援するフィジカルAI基盤「Fujitsu Kozuchi Physical OS」V1.0を開発",
@@ -37,7 +40,8 @@
       "url": "https://global.fujitsu/ja-JP/pr/news/2026/12/09-01",
       "source": "富士通（公式プレスリリース）",
       "unconfirmed": false,
-      "whyItMatters": "空間知能（3Dデジタルツイン）とマルチロボット協調制御を備えたフィジカルAI基盤で、建設などへの展開を目指す。"
+      "whyItMatters": "空間知能（3Dデジタルツイン）とマルチロボット協調制御を備えたフィジカルAI基盤で、建設などへの展開を目指す。",
+      "section": "建設×AI"
     },
     {
       "headline": "PFN、画像と音声に対応した金融特化オムニモデル「PLaMo-3-Fin-Omni-exp1」を試作公開",
@@ -45,7 +49,8 @@
       "url": "https://www.preferred.jp/ja/blog/tech/plamo-3-fin-omni-exp1",
       "source": "Preferred Networks",
       "unconfirmed": false,
-      "whyItMatters": "国産の金融特化モデルが画像・音声入力に対応し、0.8Bと8Bの2サイズで試作公開された。"
+      "whyItMatters": "国産の金融特化モデルが画像・音声入力に対応し、0.8Bと8Bの2サイズで試作公開された。",
+      "section": "モデル"
     }
   ],
   "sections": {

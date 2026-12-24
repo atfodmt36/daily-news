@@ -13,7 +13,8 @@
       "url": "https://x.com/Alibaba_Qwen/status/2122148127520289151",
       "source": "Alibaba Qwen",
       "unconfirmed": false,
-      "whyItMatters": "旗艦モデルの効率改善の具体像が出た。使用トークン最大約50%削減が事実なら、エージェント運用コストに直結する。"
+      "whyItMatters": "旗艦モデルの効率改善の具体像が出た。使用トークン最大約50%削減が事実なら、エージェント運用コストに直結する。",
+      "section": "モデル"
     },
     {
       "headline": "Canva、初の自社画像生成モデル「Craft」を発表——2K・任意の縦横比対応、公開APIも提供",
@@ -21,7 +22,8 @@
       "url": "https://www.canva.com/newsroom/news/canva-craft/",
       "source": "Canva",
       "unconfirmed": false,
-      "whyItMatters": "Canvaが初の自社画像生成モデルを全ユーザーと公開APIで提供開始。デザインツール内蔵の生成モデル競争が一段進んだ。"
+      "whyItMatters": "Canvaが初の自社画像生成モデルを全ユーザーと公開APIで提供開始。デザインツール内蔵の生成モデル競争が一段進んだ。",
+      "section": "モデル"
     },
     {
       "headline": "Claude Code v2.1.326:エージェントチーム有効時のCode Mode対応と権限・サンドボックス強化",
@@ -29,7 +31,8 @@
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.326",
       "source": "Claude Code GitHub Releases",
       "unconfirmed": false,
-      "whyItMatters": "エージェントチーム併用時のCode Mode対応とサンドボックス・権限強化を含むClaude Codeの新版。日常の開発運用に直接効く更新。"
+      "whyItMatters": "エージェントチーム併用時のCode Mode対応とサンドボックス・権限強化を含むClaude Codeの新版。日常の開発運用に直接効く更新。",
+      "section": "エージェント"
     },
     {
       "headline": "フィーチャ、建築図面の不整合をAIで検出する『建築図面照合AI』を開発し無償検証の受付を開始",
@@ -37,7 +40,8 @@
       "url": "https://prtimes.jp/main/html/rd/p/000000013.000049228.html",
       "source": "フィーチャ株式会社（PR TIMES）",
       "unconfirmed": false,
-      "whyItMatters": "分野・版の異なる建築図面の食い違いを根拠付きで検出する国産の建設×AIが無償検証を開始。図面照合という実務課題への具体策。"
+      "whyItMatters": "分野・版の異なる建築図面の食い違いを根拠付きで検出する国産の建設×AIが無償検証を開始。図面照合という実務課題への具体策。",
+      "section": "建設×AI"
     },
     {
       "headline": "OpenAI、研究者向け無料提供を最大20万人へ拡大—ChatGPT利用で研究作業の生産性が約1.9倍との調査も公表",
@@ -45,7 +49,8 @@
       "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
       "source": "OpenAI",
       "unconfirmed": false,
-      "whyItMatters": "研究者向け無料提供が最大20万人規模へ拡大し、研究作業の生産性約1.9倍という調査値も公表された。学術分野へのフロンティアモデル浸透が加速する。"
+      "whyItMatters": "研究者向け無料提供が最大20万人規模へ拡大し、研究作業の生産性約1.9倍という調査値も公表された。学術分野へのフロンティアモデル浸透が加速する。",
+      "section": "ビジネス・人材"
     }
   ],
   "sections": {

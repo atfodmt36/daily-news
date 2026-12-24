@@ -13,7 +13,8 @@
       "url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b",
       "source": "Kakao（Hugging Faceモデルカード）",
       "unconfirmed": false,
-      "whyItMatters": "文字・画像・音声を同時に理解するオムニモーダルモデルがオープン公開され、小型モデルの選択肢が広がった。"
+      "whyItMatters": "文字・画像・音声を同時に理解するオムニモーダルモデルがオープン公開され、小型モデルの選択肢が広がった。",
+      "section": "モデル"
     },
     {
       "headline": "Amazon FAR、汎用ロボットナビゲーションモデル「FAR-1 Navigation」を発表——10ベンチマーク全てで従来最良を上回る",
@@ -21,7 +22,8 @@
       "url": "https://far.amazon/blog/far-1-navigation/",
       "source": "Amazon FAR（公式ブログ）",
       "unconfirmed": false,
-      "whyItMatters": "汎用ロボットナビゲーションの基盤モデルが10ベンチマーク全てで従来最良を上回り、ロボットAIの基盤が前進した。"
+      "whyItMatters": "汎用ロボットナビゲーションの基盤モデルが10ベンチマーク全てで従来最良を上回り、ロボットAIの基盤が前進した。",
+      "section": "モデル"
     },
     {
       "headline": "Vercel本番AIレポート2026、オープンウェイトモデルのトークン比率が11か月で7%から62%へ——エージェント型利用が支出の約9割",
@@ -29,7 +31,8 @@
       "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
       "source": "Vercel",
       "unconfirmed": false,
-      "whyItMatters": "本番AIでオープンウェイトの比率が11か月で7%から62%へ急伸した実測で、モデル利用の勢力図の変化が数値で示された。"
+      "whyItMatters": "本番AIでオープンウェイトの比率が11か月で7%から62%へ急伸した実測で、モデル利用の勢力図の変化が数値で示された。",
+      "section": "ビジネス・人材"
     },
     {
       "headline": "ビズリーチ調査、AI関連求人は3年で約4.4倍に——年収1,000万円以上は約7.9倍、生成・自律型AI求人は約16.4倍",
@@ -37,7 +40,8 @@
       "url": "https://prtimes.jp/main/html/rd/p/000000149.000127310.html",
       "source": "ビズリーチ（PR TIMES）",
       "unconfirmed": false,
-      "whyItMatters": "AI関連求人が3年で約4.4倍、高年収求人は約7.9倍という国内調査で、AI人材需要の拡大が具体的な数字で明らかになった。"
+      "whyItMatters": "AI関連求人が3年で約4.4倍、高年収求人は約7.9倍という国内調査で、AI人材需要の拡大が具体的な数字で明らかになった。",
+      "section": "ビジネス・人材"
     },
     {
       "headline": "経産省、「デジタルガバナンス・コード4.0（案）」の意見公募を開始——「データ」と「安全安心なAIの活用」を独立の柱に",
@@ -45,7 +49,8 @@
       "url": "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&id=595320129&Mode=0",
       "source": "経済産業省（e-Govパブリック・コメント）",
       "unconfirmed": false,
-      "whyItMatters": "経産省がAI活用を独立の柱とするガバナンス・コード案の意見公募を始め、企業のAIガバナンス指針が更新に向かう。"
+      "whyItMatters": "経産省がAI活用を独立の柱とするガバナンス・コード案の意見公募を始め、企業のAIガバナンス指針が更新に向かう。",
+      "section": "政策・政府"
     }
   ],
   "sections": {

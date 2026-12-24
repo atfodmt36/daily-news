@@ -13,7 +13,8 @@
       "url": "https://global.fujitsu/ja-JP/pr/news/2026/12/04-02",
       "source": "富士通 プレスリリース",
       "unconfirmed": false,
-      "whyItMatters": "フルスクラッチ国産LLMが推論約10倍高速化アーキテクチャとセットで発表され、26種中21種でGemma 4 26B超えをうたう。"
+      "whyItMatters": "フルスクラッチ国産LLMが推論約10倍高速化アーキテクチャとセットで発表され、26種中21種でGemma 4 26B超えをうたう。",
+      "section": "モデル"
     },
     {
       "headline": "Alibaba、Qwen4初のオープンウェイトモデル「Qwen4-35B-A3B」を公開——35B・活性3B、ネイティブ1Mトークン文脈",
@@ -21,7 +22,8 @@
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
       "source": "ITmedia AI＋",
       "unconfirmed": false,
-      "whyItMatters": "35B・活性3Bでネイティブ1Mトークン文脈のQwen4初のオープンウェイトがApache 2.0で公開された。"
+      "whyItMatters": "35B・活性3Bでネイティブ1Mトークン文脈のQwen4初のオープンウェイトがApache 2.0で公開された。",
+      "section": "モデル"
     },
     {
       "headline": "日本のhigurashi、オープンウェイト最大級の全二重音声会話モデル「Haru-122B-A10B-Preview」を公開",
@@ -29,7 +31,8 @@
       "url": "https://gigazine.net/news/20261204-haru-122b-a10b-preview/",
       "source": "GIGAZINE",
       "unconfirmed": false,
-      "whyItMatters": "日本発の全二重音声会話モデルが122B規模のオープンウェイトで公開され、日本語を含む9言語と実デモを備える。"
+      "whyItMatters": "日本発の全二重音声会話モデルが122B規模のオープンウェイトで公開され、日本語を含む9言語と実デモを備える。",
+      "section": "モデル"
     },
     {
       "headline": "Codex CLI 0.174.0 リリース — クラウドチャットと Agent Command Center 統合",
@@ -37,7 +40,8 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
       "source": "GitHub Releases (openai/codex)",
       "unconfirmed": false,
-      "whyItMatters": "クラウドチャットとAgent Command Center統合で、ローカル／クラウドのCodexタスクを横断管理できるようになった。"
+      "whyItMatters": "クラウドチャットとAgent Command Center統合で、ローカル／クラウドのCodexタスクを横断管理できるようになった。",
+      "section": "エージェント"
     },
     {
       "headline": "UC BerkeleyとArenaの論文「HarnessTax」：コーディングエージェントはハーネスで成功率ほぼ不変でもコストは最大2倍超",
@@ -45,7 +49,8 @@
       "url": "https://arxiv.org/abs/2612.05657v1",
       "source": "arXiv（UC Berkeley／Arena）",
       "unconfirmed": false,
-      "whyItMatters": "同じモデルでもハーネス次第でコストが最大2倍超変わる一方、成功率はほぼ不変という初の体系的測定結果。"
+      "whyItMatters": "同じモデルでもハーネス次第でコストが最大2倍超変わる一方、成功率はほぼ不変という初の体系的測定結果。",
+      "section": "論文・ベンチマーク"
     }
   ],
   "sections": {

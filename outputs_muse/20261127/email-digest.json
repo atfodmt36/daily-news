@@ -13,7 +13,8 @@
       "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
       "source": "Hugging Face（GigaChat公式モデルカード）",
       "unconfirmed": false,
-      "whyItMatters": "708B級のオープンウェイト旗艦が100万トークン文脈と即答／推論切替を備えて公開され、大規模オープンモデルの選択肢が広がった。"
+      "whyItMatters": "708B級のオープンウェイト旗艦が100万トークン文脈と即答／推論切替を備えて公開され、大規模オープンモデルの選択肢が広がった。",
+      "section": "モデル"
     },
     {
       "headline": "Anthropic、ClaudeのArtifactsをMac/Windowsのデスクトップアプリとしてインストールできる「Install as app」をベータ提供開始",
@@ -21,7 +22,8 @@
       "url": "https://claude.com/ja/resources/articles/install-as-app",
       "source": "Claude（Anthropic公式）",
       "unconfirmed": false,
-      "whyItMatters": "Claudeの生成物を独立したデスクトップアプリとして配布・利用できるベータが始まり、アーティファクトの業務利用が広がる。"
+      "whyItMatters": "Claudeの生成物を独立したデスクトップアプリとして配布・利用できるベータが始まり、アーティファクトの業務利用が広がる。",
+      "section": "エージェント"
     },
     {
       "headline": "Microsoft、CopilotへのGPT-6.2 SolとAstraの展開を開始——Work IQで利用者のファイル・会議・チャットを踏まえて回答",
@@ -29,7 +31,8 @@
       "url": "https://x.com/MSFTCopilot/status/2125318629600231489",
       "source": "Microsoft Copilot（公式X）",
       "unconfirmed": false,
-      "whyItMatters": "Microsoft 365 Copilotへ最新GPT-6.2系の展開が始まり、Work IQで利用者の文脈を踏まえた回答が企業利用に届き始めた。"
+      "whyItMatters": "Microsoft 365 Copilotへ最新GPT-6.2系の展開が始まり、Work IQで利用者の文脈を踏まえた回答が企業利用に届き始めた。",
+      "section": "エージェント"
     },
     {
       "headline": "Arentの生成AI工程表作成システム「GENBA Dock 工程管理(PROCOLLA)」が国交省NETISに登録",
@@ -37,7 +40,8 @@
       "url": "https://prtimes.jp/main/html/rd/p/000000175.000063436.html",
       "source": "株式会社Arent",
       "unconfirmed": false,
-      "whyItMatters": "生成AI工程表作成システムが国交省NETISに登録され、建設現場向けAIの公的な活用基盤が前進した。"
+      "whyItMatters": "生成AI工程表作成システムが国交省NETISに登録され、建設現場向けAIの公的な活用基盤が前進した。",
+      "section": "建設×AI"
     },
     {
       "headline": "Sakana AI、戦略リサーチエージェント「Sakana Marlin」を更新——新モード「Twilight 2.0」「Midnight 2.0」とPowerPoint出力刷新",
@@ -45,7 +49,8 @@
       "url": "https://ai.watch.impress.co.jp/docs/news/2159704.html",
       "source": "Impress AI Watch（Sakana AI発表）",
       "unconfirmed": false,
-      "whyItMatters": "国産の戦略リサーチエージェントが新モードとPowerPoint出力刷新で更新され、国内発エージェント製品の実用化が進んだ。"
+      "whyItMatters": "国産の戦略リサーチエージェントが新モードとPowerPoint出力刷新で更新され、国内発エージェント製品の実用化が進んだ。",
+      "section": "エージェント"
     }
   ],
   "sections": {

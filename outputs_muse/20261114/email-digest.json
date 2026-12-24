@@ -13,7 +13,8 @@
       "url": "https://openai.com/index/introducing-chatgpt-wallet/",
       "source": "OpenAI",
       "unconfirmed": false,
-      "whyItMatters": "AIエージェントがユーザーの承認のもとで実際の購入まで完了できる決済機能が登場。カード番号を渡さないトークン方式と取引ごとの確認で、エージェントによる購買代行が実用段階に入る。"
+      "whyItMatters": "AIエージェントがユーザーの承認のもとで実際の購入まで完了できる決済機能が登場。カード番号を渡さないトークン方式と取引ごとの確認で、エージェントによる購買代行が実用段階に入る。",
+      "section": "エージェント"
     },
     {
       "headline": "World Labs、ワールドモデル「Atlas」を全ユーザーに公開、画像から3Dガウシアンスプラットを生成",
@@ -21,7 +22,8 @@
       "url": "https://www.vp-land.com/stories/world-labs-atlas-world-model-opens-to-everyone-turning-photos-into-video-and-3d-gaussian-s",
       "source": "World Labs（公式X告知）",
       "unconfirmed": false,
-      "whyItMatters": "Fei-Fei Li氏率いるWorld Labsの空間知能ワールドモデルが全ユーザーに一般公開。写真から3D世界を生成し3DGSとして出力できる基盤が、APIとWebアプリで誰でも使えるようになった。"
+      "whyItMatters": "Fei-Fei Li氏率いるWorld Labsの空間知能ワールドモデルが全ユーザーに一般公開。写真から3D世界を生成し3DGSとして出力できる基盤が、APIとWebアプリで誰でも使えるようになった。",
+      "section": "モデル"
     },
     {
       "headline": "Edge0、145Bオープンモデル「Edge0-145B／120B」を公開—消費者向けGPU1枚で動作、Terminal-Bench 2.1で86.5",
@@ -29,7 +31,8 @@
       "url": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer",
       "source": "Edge0公式ブログ",
       "unconfirmed": false,
-      "whyItMatters": "145Bのオープンウェイトモデルが消費者向けGPU1枚で動作し、自社測定ながらTerminal-Bench 2.1で86.5と上位モデル超えをうたう。ローカル実行できるフロンティア級モデルの選択肢が広がる。"
+      "whyItMatters": "145Bのオープンウェイトモデルが消費者向けGPU1枚で動作し、自社測定ながらTerminal-Bench 2.1で86.5と上位モデル超えをうたう。ローカル実行できるフロンティア級モデルの選択肢が広がる。",
+      "section": "モデル"
     },
     {
       "headline": "国産Full-duplex音声対話モデルが相次ぎオープンウェイト公開",
@@ -37,7 +40,8 @@
       "url": "https://x.com/HigurashiAI/status/2121043937762889832",
       "source": "ML_Bear Times",
       "unconfirmed": false,
-      "whyItMatters": "日本語の間や相槌まで自然に制御できるFull-duplex音声対話モデルが国産で相次ぎオープンウェイト公開。GENIAC発の日本語音声AIが実用レベルに近づいている。"
+      "whyItMatters": "日本語の間や相槌まで自然に制御できるFull-duplex音声対話モデルが国産で相次ぎオープンウェイト公開。GENIAC発の日本語音声AIが実用レベルに近づいている。",
+      "section": "モデル"
     },
     {
       "headline": "経産省、生成AIによる声・肖像の無断利用を不正競争防止法で規制する具体案を提示——物まねや偶然の類似は除外",
@@ -45,7 +49,8 @@
       "url": "https://www.yomiuri.co.jp/economy/20261114-GYT1T00086/",
       "source": "読売新聞オンライン",
       "unconfirmed": false,
-      "whyItMatters": "生成AIによる声・肖像の無断利用を不正競争防止法で規制する具体案が示された。商業利用の線引きが制度設計の焦点で、コンテンツ・広告実務に直接影響する。"
+      "whyItMatters": "生成AIによる声・肖像の無断利用を不正競争防止法で規制する具体案が示された。商業利用の線引きが制度設計の焦点で、コンテンツ・広告実務に直接影響する。",
+      "section": "政策・政府"
     }
   ],
   "sections": {

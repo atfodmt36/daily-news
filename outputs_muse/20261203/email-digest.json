@@ -13,7 +13,8 @@
       "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
       "source": "Amazon / OpenAI",
       "unconfirmed": false,
-      "whyItMatters": "サイバー特化の新モデルがBedrock経由の早期アクセスと最大2,500万ドルのAWSクレジットとともに発表され、重要インフラの防御側の選択肢が広がる。"
+      "whyItMatters": "サイバー特化の新モデルがBedrock経由の早期アクセスと最大2,500万ドルのAWSクレジットとともに発表され、重要インフラの防御側の選択肢が広がる。",
+      "section": "モデル"
     },
     {
       "headline": "Google、リアルタイム音声モデル「Gemini 4 Live」と翻訳モデル「Gemini 4 Live Translate」を公開",
@@ -21,7 +22,8 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
       "source": "Google",
       "unconfirmed": false,
-      "whyItMatters": "Googleのリアルタイム音声モデルと翻訳モデルが同時公開され、初回応答の大幅な高速化と70言語超の音声翻訳がAPIで使えるようになった。"
+      "whyItMatters": "Googleのリアルタイム音声モデルと翻訳モデルが同時公開され、初回応答の大幅な高速化と70言語超の音声翻訳がAPIで使えるようになった。",
+      "section": "モデル"
     },
     {
       "headline": "OpenAI、ChatGPTのエージェント機能「dots」をPlusプランで全世界に展開",
@@ -29,7 +31,8 @@
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "source": "OpenAI News",
       "unconfirmed": false,
-      "whyItMatters": "常駐型エージェント「dots」が月額20ドルのPlusを含む全世界展開となり、エージェント機能の価格帯が大きく下がった。"
+      "whyItMatters": "常駐型エージェント「dots」が月額20ドルのPlusを含む全世界展開となり、エージェント機能の価格帯が大きく下がった。",
+      "section": "エージェント"
     },
     {
       "headline": "Sakana AI、自社モデル搭載の公式スマホアプリ「Sakana AIアプリ」を無料公開",
@@ -37,7 +40,8 @@
       "url": "https://sakana.ai/sakana-ai-app/",
       "source": "Sakana AI",
       "unconfirmed": false,
-      "whyItMatters": "国産のSakana AIが自社モデル搭載の公式アプリを無料公開し、国内モデルの一般利用者向け提供が進んだ。"
+      "whyItMatters": "国産のSakana AIが自社モデル搭載の公式アプリを無料公開し、国内モデルの一般利用者向け提供が進んだ。",
+      "section": "生成AI・その他"
     },
     {
       "headline": "古川デジタル大臣会見、AI法改正へ高性能AIの法規制を盛り込む提言案を報告",
@@ -45,7 +49,8 @@
       "url": "https://www.digital.go.jp/speech/minister-261201-01",
       "source": "デジタル庁",
       "unconfirmed": false,
-      "whyItMatters": "高性能AIへの法規制をAI法改正に盛り込む提言案が公表され、日本のAI規制の具体像が見えてきた。"
+      "whyItMatters": "高性能AIへの法規制をAI法改正に盛り込む提言案が公表され、日本のAI規制の具体像が見えてきた。",
+      "section": "政策・政府"
     }
   ],
   "sections": {

@@ -13,7 +13,8 @@
       "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
       "source": "Anthropic",
       "unconfirmed": false,
-      "whyItMatters": "フロンティア級の新モデル2種が同時に登場し、価格引き下げと高速化でClaudeの最上位ラインが刷新された。"
+      "whyItMatters": "フロンティア級の新モデル2種が同時に登場し、価格引き下げと高速化でClaudeの最上位ラインが刷新された。",
+      "section": "モデル"
     },
     {
       "headline": "Meta、最小・高効率の新モデル「Muse Ember」を発表",
@@ -21,7 +22,8 @@
       "url": "https://x.com/AIatMeta/status/2119853591703998787",
       "source": "Meta",
       "unconfirmed": false,
-      "whyItMatters": "Metaの最小・最効率モデルがエージェント用途に特化して登場し、Google Cloud展開で利用範囲が広がる。"
+      "whyItMatters": "Metaの最小・最効率モデルがエージェント用途に特化して登場し、Google Cloud展開で利用範囲が広がる。",
+      "section": "モデル"
     },
     {
       "headline": "Meituan、LongCat-2.5のモデル重みを公開",
@@ -29,7 +31,8 @@
       "url": "https://x.com/Meituan_LongCat/status/2119793531393040462",
       "source": "Meituan",
       "unconfirmed": false,
-      "whyItMatters": "1.6TパラメータのマルチモーダルモデルがMITライセンスで重み公開され、オープン陣営の選択肢が広がる。"
+      "whyItMatters": "1.6TパラメータのマルチモーダルモデルがMITライセンスで重み公開され、オープン陣営の選択肢が広がる。",
+      "section": "モデル"
     },
     {
       "headline": "ONESTRUCTIONの建設特化日本語AIモデル「Ishigaki-AEC」、GENIAC-PRIZE応募者向けにAPI提供",
@@ -37,7 +40,8 @@
       "url": "https://built.itmedia.co.jp/bt/articles/2611/09/news042.html",
       "source": "BUILT（ITmedia）",
       "unconfirmed": false,
-      "whyItMatters": "建設特化の日本語AIモデルがGENIAC-PRIZE向けにAPI提供され、国内建設×AIの実用が進む。"
+      "whyItMatters": "建設特化の日本語AIモデルがGENIAC-PRIZE向けにAPI提供され、国内建設×AIの実用が進む。",
+      "section": "建設×AI"
     },
     {
       "headline": "高市首相、フランス主催の「AIセキュリティ」会合に参加",
@@ -45,7 +49,8 @@
       "url": "https://x.com/takaichi_sanae/status/2119806610000195605",
       "source": "高市早苗",
       "unconfirmed": false,
-      "whyItMatters": "首相がAIセキュリティの国際会合に参加し、広島AIプロセスの実効化やAI法見直しなど日本の立場を示した。"
+      "whyItMatters": "首相がAIセキュリティの国際会合に参加し、広島AIプロセスの実効化やAI法見直しなど日本の立場を示した。",
+      "section": "政策・政府"
     }
   ],
   "sections": {

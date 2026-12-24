@@ -13,7 +13,8 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "source": "NVIDIA（Hugging Faceモデルカード）",
       "unconfirmed": false,
-      "whyItMatters": "総30B・活性3BのオープンMoEがSWE-bench Verified 75.7と100万トークン文脈を掲げ、エージェント型コーディングの選択肢が広がる。"
+      "whyItMatters": "総30B・活性3BのオープンMoEがSWE-bench Verified 75.7と100万トークン文脈を掲げ、エージェント型コーディングの選択肢が広がる。",
+      "section": "モデル"
     },
     {
       "headline": "Google Antigravity、リモートAgentを無料ユーザーにも開放",
@@ -21,7 +22,8 @@
       "url": "https://x.com/_mohansolo/status/2134686491343569189",
       "source": "ML_Bear Times",
       "unconfirmed": false,
-      "whyItMatters": "有料限定だったリモートAgentが無料層にも開かれ、ローカルマシンなしのスウォーム実行が広く試せるようになった。"
+      "whyItMatters": "有料限定だったリモートAgentが無料層にも開かれ、ローカルマシンなしのスウォーム実行が広く試せるようになった。",
+      "section": "エージェント"
     },
     {
       "headline": "写真から 3DGS を作るデスクトップアプリ『Aertak Reality Studio』が v0.5.25〜0.5.34 を連続リリース。メッシュ化と測量向けの出力を追加",
@@ -29,7 +31,8 @@
       "url": "https://github.com/MiroRavaProj/Aertak-Reality-Studio/releases/tag/v0.5.32",
       "source": "Aertak Reality Studio（GitHub: MiroRavaProj）",
       "unconfirmed": false,
-      "whyItMatters": "3DGSから測量向けメッシュ／オルソ出力まで一つのデスクトップアプリで完結し、建設×AIの現場利用に直結する。"
+      "whyItMatters": "3DGSから測量向けメッシュ／オルソ出力まで一つのデスクトップアプリで完結し、建設×AIの現場利用に直結する。",
+      "section": "建設×AI"
     },
     {
       "headline": "monoAI Robotics、Sakana AIの日本語LLM「Sakana Namazu」で介護施設向け配膳ロボットの自律判断AIを検証——配膳506件の通し試験でAI起因の誤提供ゼロ",
@@ -37,7 +40,8 @@
       "url": "https://www.sankei.com/pressrelease/prtimes/OOC52H6UCBNWTIVDSSFSQMDHOQ/",
       "source": "monoAI technology（PR Times／産経ニュース）",
       "unconfirmed": false,
-      "whyItMatters": "日本語特化LLMの介護現場検証で、506件の通し試験でAI起因の誤提供ゼロという具体的な数字が出た。"
+      "whyItMatters": "日本語特化LLMの介護現場検証で、506件の通し試験でAI起因の誤提供ゼロという具体的な数字が出た。",
+      "section": "ビジネス・人材"
     },
     {
       "headline": "a16z調査：消費者AIの新規支出の約半分をChatGPTが獲得、課金単価はGrokが最高",
@@ -45,7 +49,8 @@
       "url": "https://x.com/a16z/status/2134672687285080433",
       "source": "ML_Bear Times",
       "unconfirmed": false,
-      "whyItMatters": "新規消費者AI支出の約半分をChatGPTが取る一方、課金単価はGrokが最高という市場の勢力図が数字で示された。"
+      "whyItMatters": "新規消費者AI支出の約半分をChatGPTが取る一方、課金単価はGrokが最高という市場の勢力図が数字で示された。",
+      "section": "ビジネス・人材"
     }
   ],
   "sections": {

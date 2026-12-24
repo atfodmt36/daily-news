@@ -13,6 +13,7 @@
       "url": "https://thinkingmachines.ai/news/inkling-2-small/",
       "source": "thinkingmachines.ai",
       "whyItMatters": "Thinking Machinesの第2世代がAA指数31でGemini 3.8 Flash相当とされ、来週Apache 2.0での重み公開も予告され、オープン側の競争が一段進みます。",
+      "section": "モデル",
       "unconfirmed": false
     },
     {
@@ -21,6 +22,7 @@
       "url": "https://psi.inc/research/aaronson-ambainis/",
       "source": "PSI（psi.inc）",
       "whyItMatters": "未解決の量子計算予想を非公開Anthropicモデル＋研究システムで証明しLean検証したとされ、フロンティアモデルの科学発見能力の到達点を示す事例です。",
+      "section": "論文・ベンチマーク",
       "unconfirmed": false
     },
     {
@@ -29,6 +31,7 @@
       "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/",
       "source": "OpenAI",
       "whyItMatters": "湿式実験の定型解析をエージェントに任せる評価枠がOpenAI公式から出て、ラボ自動化の実力測定が進みます。",
+      "section": "論文・ベンチマーク",
       "unconfirmed": false
     },
     {
@@ -37,6 +40,7 @@
       "url": "https://www.anthropic.com/research/components-of-agent-memory",
       "source": "Anthropic Engineering Blog",
       "whyItMatters": "Claudeのエージェント記憶を支えるdreamingの仕組みが公式に解説され、セッションをまたぐ記憶設計の理解材料になります。",
+      "section": "エージェント",
       "unconfirmed": false
     },
     {
@@ -45,6 +49,7 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0",
       "source": "OpenAI Codex（GitHub Releases）",
       "whyItMatters": "エージェント・コマンドセンターやバックエンド切替など、Codex CLIの運用面が安定版で強化されました。",
+      "section": "エージェント",
       "unconfirmed": false
     }
   ],

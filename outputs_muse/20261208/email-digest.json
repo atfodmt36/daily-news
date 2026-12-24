@@ -13,7 +13,8 @@
       "url": "https://www.digital.go.jp/councils/ai_digital",
       "source": "デジタル庁",
       "unconfirmed": false,
-      "whyItMatters": "建設で2030年までに4.8万人分の業務削減と建設企業のAI導入率50%以上を掲げ、約1.6万件の法令・制度を点検する政府の行動計画。"
+      "whyItMatters": "建設で2030年までに4.8万人分の業務削減と建設企業のAI導入率50%以上を掲げ、約1.6万件の法令・制度を点検する政府の行動計画。",
+      "section": "政策・政府"
     },
     {
       "headline": "Cohere、オープンウェイト音声認識モデル「Transcribe 2」と450Mパラメータの「Transcribe 2 Nano」を公開",
@@ -21,7 +22,8 @@
       "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
       "source": "TechCrunch",
       "unconfirmed": false,
-      "whyItMatters": "14言語対応の音声認識モデル2種をApache 2.0のオープンウェイトで公開し、Open ASR Leaderboardでオープン勢首位を主張。"
+      "whyItMatters": "14言語対応の音声認識モデル2種をApache 2.0のオープンウェイトで公開し、Open ASR Leaderboardでオープン勢首位を主張。",
+      "section": "モデル"
     },
     {
       "headline": "GitHub、Copilot Fusionを全プランで一般提供——Artificial AnalysisのCoding Agent Indexで首位、Opus 5.5の約3分の1のコスト",
@@ -29,7 +31,8 @@
       "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
       "source": "GitHub（公式ブログ）",
       "unconfirmed": false,
-      "whyItMatters": "Coding Agent Indexで首位を取り、Opus 5.5の約3分の1のコストで全プランに一般提供されたコーディングエージェント。"
+      "whyItMatters": "Coding Agent Indexで首位を取り、Opus 5.5の約3分の1のコストで全プランに一般提供されたコーディングエージェント。",
+      "section": "エージェント"
     },
     {
       "headline": "JAPAN AIとCONOC、建設業向けAIエージェント「ミツモリAI」「ブザイAI」を提供開始",
@@ -37,7 +40,8 @@
       "url": "https://japan-ai.co.jp/news/press/2026/12/20261207/",
       "source": "JAPAN AI株式会社",
       "unconfirmed": false,
-      "whyItMatters": "見積と資材単価表づくりを担う建設業特化のAIエージェント2種が提供開始された。"
+      "whyItMatters": "見積と資材単価表づくりを担う建設業特化のAIエージェント2種が提供開始された。",
+      "section": "建設×AI"
     },
     {
       "headline": "Dataiku「Enterprise AI Success Report 2026」——AI意思決定者の91%が「業界特化AIは2027年までに競争要件になる」",
@@ -45,7 +49,8 @@
       "url": "https://www.businesswire.com/news/home/20261207361798/en/",
       "source": "Dataiku / Business Wire",
       "unconfirmed": false,
-      "whyItMatters": "AI意思決定者3,151人調査で91%が業界特化AIを2027年までの競争要件とし、57%が検証可能な生産性向上を報告した。"
+      "whyItMatters": "AI意思決定者3,151人調査で91%が業界特化AIを2027年までの競争要件とし、57%が検証可能な生産性向上を報告した。",
+      "section": "ビジネス・人材"
     }
   ],
   "sections": {

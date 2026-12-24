@@ -13,7 +13,8 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/",
       "source": "Google",
       "unconfirmed": false,
-      "whyItMatters": "ワールドモデルGenie 4がGemini APIとAI Studioで開発者向けに開放され、720p・24fpsの操作可能な世界生成をAPIから使える段階に入った。"
+      "whyItMatters": "ワールドモデルGenie 4がGemini APIとAI Studioで開発者向けに開放され、720p・24fpsの操作可能な世界生成をAPIから使える段階に入った。",
+      "section": "モデル"
     },
     {
       "headline": "Claudeのリーマン予想証明、Lean FROとMathlibが正しいと声明【続報】",
@@ -21,7 +22,8 @@
       "url": "https://x.com/leanprover/status/2124159121645801562",
       "source": "ML_Bear Times",
       "unconfirmed": false,
-      "whyItMatters": "Claudeによるリーマン予想証明をLean FROとMathlibが正しいと認め、独立カーネルでも検証されたことで、AIによる形式証明の到達点が公式に裏付けられた。"
+      "whyItMatters": "Claudeによるリーマン予想証明をLean FROとMathlibが正しいと認め、独立カーネルでも検証されたことで、AIによる形式証明の到達点が公式に裏付けられた。",
+      "section": "論文・ベンチマーク"
     },
     {
       "headline": "Kyutai、音声駆動ストリーミングアバター「AURA」の重みを公開——1.3Bは単一GPUで576p・20.7fps",
@@ -29,7 +31,8 @@
       "url": "https://arxiv.org/abs/2611.26540v1",
       "source": "Kyutai",
       "unconfirmed": false,
-      "whyItMatters": "音声駆動アバターAURAの重みが公開され、1.3Bモデルが単一GPUで576p・20.7fpsのリアルタイム生成を実現した。"
+      "whyItMatters": "音声駆動アバターAURAの重みが公開され、1.3Bモデルが単一GPUで576p・20.7fpsのリアルタイム生成を実現した。",
+      "section": "モデル"
     },
     {
       "headline": "Anthropic、IPO価格を1株$83に決定しNasdaqデビュー（史上最大のIPO）",
@@ -37,7 +40,8 @@
       "url": "https://www.wsj.com/finance/stocks/anthropic-ipo-ai-markets-89e2476f",
       "source": "WSJ",
       "unconfirmed": false,
-      "whyItMatters": "Anthropicが1株$83で史上最大のIPOを実施しNasdaqに上場、AI企業の資本市場の節目となった。"
+      "whyItMatters": "Anthropicが1株$83で史上最大のIPOを実施しNasdaqに上場、AI企業の資本市場の節目となった。",
+      "section": "ビジネス・人材"
     },
     {
       "headline": "Arena、Alignment Indexを更新——実セッション19.6万件でGPT-6.2 Solが首位",
@@ -45,7 +49,8 @@
       "url": "https://alphasignal.ai/news/arena-s-alignment-index-reshuffles-ai-agents-gpt-6-2-sol-tops-67-models",
       "source": "Arena.ai",
       "unconfirmed": false,
-      "whyItMatters": "実セッション19.6万件に基づくAlignment IndexでGPT-6.2 Solが67モデル中首位となり、エージェントの振る舞いの実測比較が更新された。"
+      "whyItMatters": "実セッション19.6万件に基づくAlignment IndexでGPT-6.2 Solが67モデル中首位となり、エージェントの振る舞いの実測比較が更新された。",
+      "section": "論文・ベンチマーク"
     }
   ],
   "sections": {

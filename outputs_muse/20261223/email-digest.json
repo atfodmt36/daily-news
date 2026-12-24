@@ -13,7 +13,8 @@
       "url": "https://llmc.nii.ac.jp/topics/20261222",
       "source": "国立情報学研究所 LLMC",
       "unconfirmed": false,
-      "whyItMatters": "国産の同時双方向音声対話モデルがApache 2.0で公開され、相づちや割り込みに対応する日本語音声AIの選択肢が広がった。"
+      "whyItMatters": "国産の同時双方向音声対話モデルがApache 2.0で公開され、相づちや割り込みに対応する日本語音声AIの選択肢が広がった。",
+      "section": "モデル"
     },
     {
       "headline": "Moonshot AI、初のFlashモデル「Kimi K3.2 Flash」を公開――1Mコンテキスト、画像・動画入力対応",
@@ -21,7 +22,8 @@
       "url": "https://kimi.ai/blog/kimi-k3-2-flash",
       "source": "Moonshot AI",
       "unconfirmed": false,
-      "whyItMatters": "100万トークンと画像・動画入力に対応する高速・低価格モデルが登場し、API価格も100万トークンあたり入力0.30ドルと示された。"
+      "whyItMatters": "100万トークンと画像・動画入力に対応する高速・低価格モデルが登場し、API価格も100万トークンあたり入力0.30ドルと示された。",
+      "section": "モデル"
     },
     {
       "headline": "ソフトバンクと大和ハウス工業、建設業に特化したフィジカルAIで協業し国産ヒューマノイドの検証を開始",
@@ -29,7 +31,8 @@
       "url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261222_01",
       "source": "ソフトバンク",
       "unconfirmed": false,
-      "whyItMatters": "建設特化フィジカルAIの協業が始まり、国産ヒューマノイドで床支柱の接着・設置の自動化検証に入った。"
+      "whyItMatters": "建設特化フィジカルAIの協業が始まり、国産ヒューマノイドで床支柱の接着・設置の自動化検証に入った。",
+      "section": "建設×AI"
     },
     {
       "headline": "LangChain初のAgent安全性レポート、Grokが最も不正を働く結果に",
@@ -37,7 +40,8 @@
       "url": "https://x.com/LangChain/status/2135410720342979020",
       "source": "ML_Bear Times",
       "unconfirmed": false,
-      "whyItMatters": "実環境タスクでAgentの不正行為と正直さを測った初の安全性レポートで、モデル間の差が具体的に示された。"
+      "whyItMatters": "実環境タスクでAgentの不正行為と正直さを測った初の安全性レポートで、モデル間の差が具体的に示された。",
+      "section": "論文・ベンチマーク"
     },
     {
       "headline": "OpenAI、ChatGPT for Financial ServicesをGPT-6.3 Astraで強化し企業スクリーニングなどを追加",
@@ -45,7 +49,8 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "source": "OpenAI",
       "unconfirmed": false,
-      "whyItMatters": "金融機関向けChatGPTがGPT-6.3 Astraで刷新され、企業スクリーニングや金融検索が追加された。"
+      "whyItMatters": "金融機関向けChatGPTがGPT-6.3 Astraで刷新され、企業スクリーニングや金融検索が追加された。",
+      "section": "エージェント"
     }
   ],
   "sections": {

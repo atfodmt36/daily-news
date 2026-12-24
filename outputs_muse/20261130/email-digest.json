@@ -13,7 +13,8 @@
       "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_001374.html",
       "source": "国土交通省",
       "unconfirmed": false,
-      "whyItMatters": "建設分野のフィジカルAI社会実装に向けた産学官コンソーシアムが設立され、12月1日に設立総会を開くため、建設×AIの国内動向として重要。"
+      "whyItMatters": "建設分野のフィジカルAI社会実装に向けた産学官コンソーシアムが設立され、12月1日に設立総会を開くため、建設×AIの国内動向として重要。",
+      "section": "建設×AI"
     },
     {
       "headline": "豪CEDA調査、AIで業務は速くなっても投資リターンを実感する組織は19%のみ——出力の検証負担「バリデーション税」が収益化を妨げる",
@@ -21,7 +22,8 @@
       "url": "https://www.ceda.com.au/news-and-resources/media-releases/technology-innovation/ai-makes-work-faster,-but-validation-tax-leaves-returns-uncertain-ceda-survey",
       "source": "CEDA",
       "unconfirmed": false,
-      "whyItMatters": "160組織の調査でAI投資のプラスリターンを実感する組織が19%にとどまるなど、AI導入効果の具体的な数値が示された。"
+      "whyItMatters": "160組織の調査でAI投資のプラスリターンを実感する組織が19%にとどまるなど、AI導入効果の具体的な数値が示された。",
+      "section": "ビジネス・人材"
     },
     {
       "headline": "Left to Solve、AI Agent約300体が未解決問題568問を解決",
@@ -29,7 +31,8 @@
       "url": "https://x.com/GuillaumeAIinSF/status/2127062614245278064",
       "source": "ML_Bear Times",
       "unconfirmed": false,
-      "whyItMatters": "約300体のAI AgentがLeanで検証された未解決問題568問を解決したとされ、エージェントの研究成果として注目される。"
+      "whyItMatters": "約300体のAI AgentがLeanで検証された未解決問題568問を解決したとされ、エージェントの研究成果として注目される。",
+      "section": "論文・ベンチマーク"
     },
     {
       "headline": "luma.gl v10.0.0 リリース、ガウシアンスプラットのレンダリングをエンジン本体に統合",
@@ -37,7 +40,8 @@
       "url": "https://github.com/visgl/luma.gl/releases/tag/v10.0.0",
       "source": "visgl/luma.gl (GitHub Releases)",
       "unconfirmed": false,
-      "whyItMatters": "ガウシアンスプラット描画がWebGPU/WebGLフレームワーク本体に統合され、空間3DデータのWeb表示基盤が前進した。"
+      "whyItMatters": "ガウシアンスプラット描画がWebGPU/WebGLフレームワーク本体に統合され、空間3DデータのWeb表示基盤が前進した。",
+      "section": "建設×AI"
     },
     {
       "headline": "MCP仕様、今後は3月と9月の半年ごとに定期更新へ",
@@ -45,7 +49,8 @@
       "url": "https://x.com/publickey/status/2127043475577471387",
       "source": "ML_Bear Times",
       "unconfirmed": false,
-      "whyItMatters": "MCP仕様の更新が年2回の定期サイクルに整理され、エージェント開発側の追従計画が立てやすくなる。"
+      "whyItMatters": "MCP仕様の更新が年2回の定期サイクルに整理され、エージェント開発側の追従計画が立てやすくなる。",
+      "section": "エージェント"
     }
   ],
   "sections": {

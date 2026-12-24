@@ -13,7 +13,8 @@
       "url": "https://engineering.dena.com/blog/2026/11/asr-finetuning-voice-dialogue/",
       "source": "DeNA Engineering",
       "unconfirmed": false,
-      "whyItMatters": "日本語音声対話向けASRのオープンウェイト公開はDeNA初で、相づちや雑音への強さという実務課題に具体的な改善数値を示した。"
+      "whyItMatters": "日本語音声対話向けASRのオープンウェイト公開はDeNA初で、相づちや雑音への強さという実務課題に具体的な改善数値を示した。",
+      "section": "モデル"
     },
     {
       "headline": "テンセント混元、プロ向け3D生成大規模モデル「Hy3D 3.6」を正式リリース",
@@ -21,7 +22,8 @@
       "url": "https://technode.com/2026/11/27/tencent-launches-hy3d-3-6-for-professional-3d-asset-generation/",
       "source": "TechNode（原典：腾讯混元 公式発表）",
       "unconfirmed": false,
-      "whyItMatters": "8Kテクスチャ・200万ポリゴン対応のプロ向け3D生成モデルが正式リリースされ、API提供と主要基盤への統合まで進んだ。"
+      "whyItMatters": "8Kテクスチャ・200万ポリゴン対応のプロ向け3D生成モデルが正式リリースされ、API提供と主要基盤への統合まで進んだ。",
+      "section": "モデル"
     },
     {
       "headline": "Liquid AI、意思決定モデル「d1.3-ultra」を公開——Decision Index v2.1で76.4を記録し首位タイ、Bison 31Bより約60％低コスト",
@@ -29,7 +31,8 @@
       "url": "https://x.com/liquidai/status/2126374995399975380",
       "source": "Liquid AI（公式X）",
       "unconfirmed": false,
-      "whyItMatters": "意思決定特化モデルがベンチマーク首位タイと低コストを両立し、業務判断向けモデルの選択肢が広がった。"
+      "whyItMatters": "意思決定特化モデルがベンチマーク首位タイと低コストを両立し、業務判断向けモデルの選択肢が広がった。",
+      "section": "モデル"
     },
     {
       "headline": "コンクルー、AIが図面から数量を拾う「コンクルーAI 図面積算」を初公開",
@@ -37,7 +40,8 @@
       "url": "https://prtimes.jp/main/html/rd/p/000000019.000171982.html",
       "source": "PR TIMES（株式会社コンクルー）",
       "unconfirmed": false,
-      "whyItMatters": "図面から数量を拾う建設向けAIの新製品で、根拠箇所のトレーサビリティと学習による精度向上を備える。"
+      "whyItMatters": "図面から数量を拾う建設向けAIの新製品で、根拠箇所のトレーサビリティと学習による精度向上を備える。",
+      "section": "建設×AI"
     },
     {
       "headline": "総務省、データセンター補助金の採択で「地域共生」を優遇へ——2026〜30年度に209億円、業界ガイドライン順守事業者を優先選定",
@@ -45,7 +49,8 @@
       "url": "https://www.nikkei.com/article/DGXZQOUA1617Q0W6A111C2000000/",
       "source": "日本経済新聞",
       "unconfirmed": false,
-      "whyItMatters": "AIインフラ整備の補助金採択に地域共生の基準が入り、今後のデータセンター立地・事業計画に直接影響する。"
+      "whyItMatters": "AIインフラ整備の補助金採択に地域共生の基準が入り、今後のデータセンター立地・事業計画に直接影響する。",
+      "section": "政策・政府"
     }
   ],
   "sections": {

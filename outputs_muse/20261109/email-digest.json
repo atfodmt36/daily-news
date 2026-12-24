@@ -13,7 +13,8 @@
       "url": "https://x.com/PreferredNetJP/status/2118132607116517500",
       "source": "Preferred Networks",
       "unconfirmed": false,
-      "whyItMatters": "国産の翻訳特化LLMが4サイズでオープンウェイト公開され、ローカル利用も可能になった。"
+      "whyItMatters": "国産の翻訳特化LLMが4サイズでオープンウェイト公開され、ローカル利用も可能になった。",
+      "section": "モデル"
     },
     {
       "headline": "Cognition、高速コーディングモデル「SWE-2 Flash」を発表",
@@ -21,7 +22,8 @@
       "url": "https://x.com/OCEANVIN10/status/2119460502203969718",
       "source": "Cognition",
       "unconfirmed": false,
-      "whyItMatters": "高速コーディングに特化した新モデルで、エージェント開発の速度競争が一段進む。"
+      "whyItMatters": "高速コーディングに特化した新モデルで、エージェント開発の速度競争が一段進む。",
+      "section": "モデル"
     },
     {
       "headline": "Moonshot AI、「Kimi K3.1 Pro」のモデル重みを公開",
@@ -29,7 +31,8 @@
       "url": "https://x.com/Kimi_Moonshot/status/2118010528123773297",
       "source": "Moonshot AI",
       "unconfirmed": false,
-      "whyItMatters": "フロンティア級モデルの重み公開が続き、オープン陣営の選択肢が広がる。"
+      "whyItMatters": "フロンティア級モデルの重み公開が続き、オープン陣営の選択肢が広がる。",
+      "section": "モデル"
     },
     {
       "headline": "デジタル庁、生成AI基盤「源内」にAIエージェント機能を追加",
@@ -37,7 +40,8 @@
       "url": "https://x.com/dzd02664_2/status/2119407210157707269",
       "source": "デジタル庁",
       "unconfirmed": false,
-      "whyItMatters": "政府の生成AI基盤がエージェント対応へ進み、行政のAI活用が次の段階に入る。"
+      "whyItMatters": "政府の生成AI基盤がエージェント対応へ進み、行政のAI活用が次の段階に入る。",
+      "section": "政策・政府"
     },
     {
       "headline": "Claude Codeの「Don't ask again」、承認コマンド経由で秘密情報がGitHubに流出（Apiiro調査）",
@@ -45,7 +49,8 @@
       "url": "https://x.com/Daily_CyberSec/status/2119450277229056254",
       "source": "Apiiro",
       "unconfirmed": false,
-      "whyItMatters": "便利機能の裏で秘密情報が流出するリスクが実証され、Claude Code利用者は設定の見直しが必要。"
+      "whyItMatters": "便利機能の裏で秘密情報が流出するリスクが実証され、Claude Code利用者は設定の見直しが必要。",
+      "section": "生成AI・その他"
     }
   ],
   "sections": {

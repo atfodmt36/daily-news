@@ -13,7 +13,8 @@
       "url": "https://www.primeintellect.ai/blog/intellect-4",
       "source": "Prime Intellect（公式ブログ）",
       "unconfirmed": false,
-      "whyItMatters": "284B MoE・活性13B・100万トークン文脈のオープンウェイトモデルがMITで公開され、長時間エージェント作業の選択肢が広がる。"
+      "whyItMatters": "284B MoE・活性13B・100万トークン文脈のオープンウェイトモデルがMITで公開され、長時間エージェント作業の選択肢が広がる。",
+      "section": "モデル"
     },
     {
       "headline": "Anthropic、AI研究への安全対策を拡大——次期Opusで事前学習研究をブロック、公開モデルのLLM研究能力の伸びも抑制",
@@ -21,7 +22,8 @@
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "source": "Anthropic（公式）",
       "unconfirmed": false,
-      "whyItMatters": "次期Opusでの事前学習研究ブロックと旧モデルへの自動フォールバックは、Claudeの研究利用の前提を変える。"
+      "whyItMatters": "次期Opusでの事前学習研究ブロックと旧モデルへの自動フォールバックは、Claudeの研究利用の前提を変える。",
+      "section": "エージェント"
     },
     {
       "headline": "OpenAI、Etched製チップ向けに自社モデルが推論カーネルを自動開発——Kimi-K3 MLAカーネルが28時間で性能上限の97%に到達",
@@ -29,7 +31,8 @@
       "url": "https://openai.com/index/faster-inference-with-etched/",
       "source": "OpenAI",
       "unconfirmed": false,
-      "whyItMatters": "学習データにないアーキテクチャ向け推論カーネルをモデル自身が28時間で上限の97%まで最適化した実証。"
+      "whyItMatters": "学習データにないアーキテクチャ向け推論カーネルをモデル自身が28時間で上限の97%まで最適化した実証。",
+      "section": "生成AI・その他"
     },
     {
       "headline": "Arena、AIエージェントの大規模ランダム化比較試験「Agent Arena」論文を公開——フロンティア性能は2〜6か月でコモディティ化、1万件の実務トレースも公開",
@@ -37,7 +40,8 @@
       "url": "https://arxiv.org/abs/2612.27331",
       "source": "arXiv（Arena Team論文）",
       "unconfirmed": false,
-      "whyItMatters": "実務トレース1万件のランダム化比較試験で、フロンティア性能が2〜6か月でコモディティ化すると示した。"
+      "whyItMatters": "実務トレース1万件のランダム化比較試験で、フロンティア性能が2〜6か月でコモディティ化すると示した。",
+      "section": "論文・ベンチマーク"
     },
     {
       "headline": "ブラウザで動く3.1MBの日本語TTS「chibi-tts」公開",
@@ -45,7 +49,8 @@
       "url": "https://x.com/gyakuse/status/2134221182270575061",
       "source": "ML_Bear Times",
       "unconfirmed": false,
-      "whyItMatters": "3.1MBでブラウザ内動作する日本語TTSで、日本語音声合成の組み込みが一段と軽くなった。"
+      "whyItMatters": "3.1MBでブラウザ内動作する日本語TTSで、日本語音声合成の組み込みが一段と軽くなった。",
+      "section": "モデル"
     }
   ],
   "sections": {

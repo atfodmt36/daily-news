@@ -13,7 +13,8 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
       "source": "Google",
       "unconfirmed": false,
-      "whyItMatters": "Googleの最強モデルが一般提供となり、CursorBench首位と導入価格で開発者・企業の採用が一気に進む見込み。"
+      "whyItMatters": "Googleの最強モデルが一般提供となり、CursorBench首位と導入価格で開発者・企業の採用が一気に進む見込み。",
+      "section": "モデル"
     },
     {
       "headline": "Anthropic が IPO のロードショーを開始。想定価格は1株70〜78ドル、Nasdaq に「ANT」で上場申請",
@@ -21,7 +22,8 @@
       "url": "https://www.anthropic.com/news/roadshow-launch",
       "source": "Anthropic",
       "unconfirmed": false,
-      "whyItMatters": "Anthropicの上場準備が具体化し、想定価格とティッカーが判明した。AIラボの大型上場として市場の注目が高い。"
+      "whyItMatters": "Anthropicの上場準備が具体化し、想定価格とティッカーが判明した。AIラボの大型上場として市場の注目が高い。",
+      "section": "ビジネス・人材"
     },
     {
       "headline": "Claude、Whiteboards・Sheets・Dataの提供を開始",
@@ -29,7 +31,8 @@
       "url": "https://x.com/claudeai/status/2120206365759094857",
       "source": "Anthropic",
       "unconfirmed": false,
-      "whyItMatters": "Claudeがチームで編集できるボードとスプレッドシート、データ機能を追加し、共同作業ツールとしての幅が広がった。"
+      "whyItMatters": "Claudeがチームで編集できるボードとスプレッドシート、データ機能を追加し、共同作業ツールとしての幅が広がった。",
+      "section": "エージェント"
     },
     {
       "headline": "Claude、全有料プランに使用量の無料リセットを1回付与",
@@ -37,7 +40,8 @@
       "url": "https://x.com/ClaudeDevs/status/2120275296637321476",
       "source": "Anthropic",
       "unconfirmed": false,
-      "whyItMatters": "全有料プランのユーザーが1回だけ無料で使用量を全リセットでき、制限を意図以上に消費した不具合への救済になる。"
+      "whyItMatters": "全有料プランのユーザーが1回だけ無料で使用量を全リセットでき、制限を意図以上に消費した不具合への救済になる。",
+      "section": "エージェント"
     },
     {
       "headline": "NVIDIA、ヒトの動画から学ぶロボット基盤モデル「GR00T 2」を発表",
@@ -45,7 +49,8 @@
       "url": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/",
       "source": "NVIDIA",
       "unconfirmed": false,
-      "whyItMatters": "人間の主観映像40万時間超で学んだロボット基盤モデルが未見タスクの多くをデモなしで成功させ、重みも12月にオープン化される。"
+      "whyItMatters": "人間の主観映像40万時間超で学んだロボット基盤モデルが未見タスクの多くをデモなしで成功させ、重みも12月にオープン化される。",
+      "section": "モデル"
     }
   ],
   "sections": {

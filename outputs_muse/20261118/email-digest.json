@@ -13,7 +13,8 @@
       "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
       "source": "OpenAI",
       "unconfirmed": false,
-      "whyItMatters": "OpenAIの新フロンティアモデルがChatGPT Work・Codex・APIで同日提供開始。Astraは性能を上げながらコストを3分の1未満に下げており、エージェント業務の標準が変わる。"
+      "whyItMatters": "OpenAIの新フロンティアモデルがChatGPT Work・Codex・APIで同日提供開始。Astraは性能を上げながらコストを3分の1未満に下げており、エージェント業務の標準が変わる。",
+      "section": "モデル"
     },
     {
       "headline": "Microsoft、IgniteでMAIモデル7種を発表—MAI Code 2はGPT-6.1 Solの98%性能を約40%の価格で提供",
@@ -21,7 +22,8 @@
       "url": "https://microsoft.ai/news/microsoft-ignite-2026-mai-keynote/",
       "source": "Microsoft AI",
       "unconfirmed": false,
-      "whyItMatters": "Microsoftがコーディングから意思決定まで7種の自社モデルを一挙に発表し、Copilotへの搭載も開始。価格性能でのフロンティアモデルへの対抗軸が明確になった。"
+      "whyItMatters": "Microsoftがコーディングから意思決定まで7種の自社モデルを一挙に発表し、Copilotへの搭載も開始。価格性能でのフロンティアモデルへの対抗軸が明確になった。",
+      "section": "モデル"
     },
     {
       "headline": "SenseTime、マルチモーダルモデル「SenseNova-Loop-9B」正式版をオープン公開——GAIAが37.86から69.90に",
@@ -29,7 +31,8 @@
       "url": "https://x.com/SenseTime_AI/status/2122702684985938356",
       "source": "SenseTime",
       "unconfirmed": false,
-      "whyItMatters": "9BのオープンモデルがGAIAで37.86から69.90へ大きく伸びた正式版公開。小型マルチモーダルエージェントの実力が一段上がったことを示す。"
+      "whyItMatters": "9BのオープンモデルがGAIAで37.86から69.90へ大きく伸びた正式版公開。小型マルチモーダルエージェントの実力が一段上がったことを示す。",
+      "section": "モデル"
     },
     {
       "headline": "Liberty図面AI、大手自動車メーカーの検図工数を90％削減——新旧図面の差分から重要な変更点を判別",
@@ -37,7 +40,8 @@
       "url": "https://prtimes.jp/main/html/rd/p/000000037.000107091.html",
       "source": "Curiositas（Liberty Data）",
       "unconfirmed": false,
-      "whyItMatters": "図面AIが大手自動車メーカーで検図工数を90％削減した具体事例。建設・製造の図面照合業務への生成AI適用の効果が数字で示された。"
+      "whyItMatters": "図面AIが大手自動車メーカーで検図工数を90％削減した具体事例。建設・製造の図面照合業務への生成AI適用の効果が数字で示された。",
+      "section": "建設×AI"
     },
     {
       "headline": "デジタル庁、ガバメントAI「源内」のAIエージェント・ワークショップを政府で初開催—27組織34人が試作、答弁支援AIは来年1月に本格提供",
@@ -45,7 +49,8 @@
       "url": "https://jpjj.jp/articles/gennai-ai-agent-workshop/",
       "source": "日本時事新聞",
       "unconfirmed": false,
-      "whyItMatters": "政府職員自らがエージェントを試作する初のワークショップで、源内は週約1.83時間の業務時間短縮と推計。行政のエージェント活用が試行から展開段階に入った。"
+      "whyItMatters": "政府職員自らがエージェントを試作する初のワークショップで、源内は週約1.83時間の業務時間短縮と推計。行政のエージェント活用が試行から展開段階に入った。",
+      "section": "政策・政府"
     }
   ],
   "sections": {

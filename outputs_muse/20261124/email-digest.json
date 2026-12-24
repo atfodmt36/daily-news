@@ -13,7 +13,8 @@
       "url": "https://claude.ai/plugins",
       "source": "Anthropic（@claudeai公式）",
       "unconfirmed": false,
-      "whyItMatters": "Claudeのコネクターとスキルがプラグインに統合され10,000超が公開されたことで、Claudeの拡張エコシステムの入口が一本化された。"
+      "whyItMatters": "Claudeのコネクターとスキルがプラグインに統合され10,000超が公開されたことで、Claudeの拡張エコシステムの入口が一本化された。",
+      "section": "エージェント"
     },
     {
       "headline": "Anthropic、「Claude Ship」をベータ公開——PRのレビュー・修正・承認をClaudeが代行",
@@ -21,7 +22,8 @@
       "url": "https://claude.com/resources/articles/introducing-claude-ship",
       "source": "Anthropic（Claude公式）",
       "unconfirmed": false,
-      "whyItMatters": "PRのレビューから修正・承認までをClaudeが代行するClaude Shipのベータ公開は、コードレビュー業務の自動化を一段進める動きだ。"
+      "whyItMatters": "PRのレビューから修正・承認までをClaudeが代行するClaude Shipのベータ公開は、コードレビュー業務の自動化を一段進める動きだ。",
+      "section": "エージェント"
     },
     {
       "headline": "Z.ai、新モデル「GLM-5.4」を公開——GLM Coding Planの全ユーザー向け、視覚対応と週次枠50%増",
@@ -29,7 +31,8 @@
       "url": "https://x.com/supermy/status/2124747241214574593",
       "source": "Z.ai（X発表）",
       "unconfirmed": false,
-      "whyItMatters": "GLM-5.4が視覚機能を追加してCoding PlanとAPIで公開され、週次クォータも5.3比50%増と、コーディング向けモデルの選択肢が広がった。"
+      "whyItMatters": "GLM-5.4が視覚機能を追加してCoding PlanとAPIで公開され、週次クォータも5.3比50%増と、コーディング向けモデルの選択肢が広がった。",
+      "section": "モデル"
     },
     {
       "headline": "Claude Platformリリースノート：Opus 4.5を非推奨化しEFSをベータ提供、Webhookに外部ストレージイベントを追加",
@@ -37,7 +40,8 @@
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
       "source": "Anthropic (Claude Platform Release Notes)",
       "unconfirmed": false,
-      "whyItMatters": "Opus 4.5の2027年1月22日提供終了という移行期限と、ゼロデータ保持を両立するEFSのベータ開始が同時に示され、Claude利用組織への影響が大きい。"
+      "whyItMatters": "Opus 4.5の2027年1月22日提供終了という移行期限と、ゼロデータ保持を両立するEFSのベータ開始が同時に示され、Claude利用組織への影響が大きい。",
+      "section": "エージェント"
     },
     {
       "headline": "NVIDIA、ジェンスン・フアン氏を社長・CEO・取締役に復帰——取締役会が全会一致で決定",
@@ -45,7 +49,8 @@
       "url": "https://www.morningstar.com/news/globe-newswire/9883159/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
       "source": "NVIDIA（公式発表／GlobeNewswire）",
       "unconfirmed": false,
-      "whyItMatters": "NVIDIAの取締役会が全会一致でフアン氏の社長・CEO復帰を決めたと報じられ、AI半導体最大手の経営体制の大きな転換となる。"
+      "whyItMatters": "NVIDIAの取締役会が全会一致でフアン氏の社長・CEO復帰を決めたと報じられ、AI半導体最大手の経営体制の大きな転換となる。",
+      "section": "ビジネス・人材"
     }
   ],
   "sections": {

@@ -13,7 +13,8 @@
       "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
       "source": "Claude (claude.com)",
       "unconfirmed": false,
-      "whyItMatters": "MCPサーバーがスキルも配布できるようになり、長時間ジョブの委譲と処理中の入力要求が正式提供となったことで、エージェント基盤としてのMCPの実用範囲が大きく広がった。"
+      "whyItMatters": "MCPサーバーがスキルも配布できるようになり、長時間ジョブの委譲と処理中の入力要求が正式提供となったことで、エージェント基盤としてのMCPの実用範囲が大きく広がった。",
+      "section": "エージェント"
     },
     {
       "headline": "OpenAI、GPT-6モデルが推論とコードのみで内在的なタンパク質設計能力を持つと発表",
@@ -21,7 +22,8 @@
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "source": "OpenAI News",
       "unconfirmed": false,
-      "whyItMatters": "GPT-6系が推論とコードだけでタンパク質設計能力を示し、ウェットラボ検証でも結合候補が得られたことは、基盤モデルの科学応用の広がりを示す。"
+      "whyItMatters": "GPT-6系が推論とコードだけでタンパク質設計能力を示し、ウェットラボ検証でも結合候補が得られたことは、基盤モデルの科学応用の広がりを示す。",
+      "section": "エージェント"
     },
     {
       "headline": "Microsoft Foundry、Ignite 2026で大量更新——Decision-1.1とManaged Compute、Dev Packと観測・評価がGA、MAI-Image-2.7やRetriever-1などをプレビュー",
@@ -29,7 +31,8 @@
       "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
       "source": "Microsoft Foundry Blog",
       "unconfirmed": false,
-      "whyItMatters": "Foundryで判断・検索・画像の専用モデル群と開発・運用ツールが一斉にGA／プレビューとなり、企業向けエージェント基盤の選択肢が大きく増えた。"
+      "whyItMatters": "Foundryで判断・検索・画像の専用モデル群と開発・運用ツールが一斉にGA／プレビューとなり、企業向けエージェント基盤の選択肢が大きく増えた。",
+      "section": "エージェント"
     },
     {
       "headline": "Google、Workspace MCPサーバーとWorkspace CLIを一般提供開始——あわせてCloud Agent Gatewayも提供",
@@ -37,7 +40,8 @@
       "url": "https://x.com/ChanduThota/status/2125275496355348799",
       "source": "Google Cloud（公式X発表）",
       "unconfirmed": false,
-      "whyItMatters": "Workspaceの主要アプリがMCP経由でエージェントから使える公式経路が一般提供となり、統制付きで業務アプリ連携を進められるようになった。"
+      "whyItMatters": "Workspaceの主要アプリがMCP経由でエージェントから使える公式経路が一般提供となり、統制付きで業務アプリ連携を進められるようになった。",
+      "section": "エージェント"
     },
     {
       "headline": "経産省・NEDO、GENIACでロボット基盤モデルの開発支援枠を新設——建設向け「ツールVLA」など13件を採択",
@@ -45,7 +49,8 @@
       "url": "https://newswitch.jp/p/50894",
       "source": "ニュースイッチ（日刊工業新聞社）",
       "unconfirmed": false,
-      "whyItMatters": "国のGENIACにロボット基盤モデルの支援枠が新設され、建設向けを含む13件が採択されたことで、国内のフィジカルAI開発支援が具体化した。"
+      "whyItMatters": "国のGENIACにロボット基盤モデルの支援枠が新設され、建設向けを含む13件が採択されたことで、国内のフィジカルAI開発支援が具体化した。",
+      "section": "政策・政府"
     }
   ],
   "sections": {

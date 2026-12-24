@@ -13,7 +13,8 @@
       "url": "https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6",
       "source": "Anthropic",
       "unconfirmed": false,
-      "whyItMatters": "前世代と同価格で視覚・空間認識とコーディングが大幅に向上し、無料プランの既定も Sonnet 5.6 になった。"
+      "whyItMatters": "前世代と同価格で視覚・空間認識とコーディングが大幅に向上し、無料プランの既定も Sonnet 5.6 になった。",
+      "section": "モデル"
     },
     {
       "headline": "OpenAI、先端モデルを早期提供する「Voyager」を開始、第1弾は GPT-Ada",
@@ -21,7 +22,8 @@
       "url": "https://openai.com/index/voyager",
       "source": "OpenAI",
       "unconfirmed": false,
-      "whyItMatters": "未公開のフロンティアモデル GPT-Ada への早期アクセスが始まり、RISC-V 設計試験で参照コアの推定5倍のスループットを示した。"
+      "whyItMatters": "未公開のフロンティアモデル GPT-Ada への早期アクセスが始まり、RISC-V 設計試験で参照コアの推定5倍のスループットを示した。",
+      "section": "モデル"
     },
     {
       "headline": "OpenAI、GPT-6.2 Cyberを正式発表——Daybreak Red向けに提供開始、ExploitBench Plusで任意コード実行82.7%",
@@ -29,7 +31,8 @@
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
       "source": "OpenAI",
       "unconfirmed": false,
-      "whyItMatters": "サイバー特化モデルが ExploitBench Plus で任意コード実行82.7%を記録し、限定提供の詳細が固まった。"
+      "whyItMatters": "サイバー特化モデルが ExploitBench Plus で任意コード実行82.7%を記録し、限定提供の詳細が固まった。",
+      "section": "モデル"
     },
     {
       "headline": "Third Intelligence、国産フルスクラッチLLM「edama-petit-0.1」を公開",
@@ -37,7 +40,8 @@
       "url": "https://huggingface.co/third-intelligence/edama-petit-0.1-31b-a3b",
       "source": "Third Intelligence",
       "unconfirmed": false,
-      "whyItMatters": "海外モデルの重みを引き継がない国産フルスクラッチLLMが Apache 2.0 で公開され、国内最高水準をうたう。"
+      "whyItMatters": "海外モデルの重みを引き継がない国産フルスクラッチLLMが Apache 2.0 で公開され、国内最高水準をうたう。",
+      "section": "モデル"
     },
     {
       "headline": "経産省、2027年度予算案の新投資枠に4.6兆円超を計上へ――AI・半導体への投資を強化",
@@ -45,7 +49,8 @@
       "url": "https://www.jiji.com/jc/article?k=2026122100637&g=eco",
       "source": "時事通信",
       "unconfirmed": false,
-      "whyItMatters": "AI・半導体への重点投資を含む経産省関連の新投資枠が4.6兆円超となり、政策の後押しが数字で示された。"
+      "whyItMatters": "AI・半導体への重点投資を含む経産省関連の新投資枠が4.6兆円超となり、政策の後押しが数字で示された。",
+      "section": "政策・政府"
     }
   ],
   "sections": {

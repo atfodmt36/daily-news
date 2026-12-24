@@ -13,7 +13,8 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
       "source": "Google",
       "unconfirmed": false,
-      "whyItMatters": "Gemini 4シリーズの高速モデルが一般提供開始。AA指数51で上位モデルを上回り、100万トークン1.5ドル/7.5ドルの低価格とxhigh思考レベルで、コーディングとエージェント実行の標準が変わる。"
+      "whyItMatters": "Gemini 4シリーズの高速モデルが一般提供開始。AA指数51で上位モデルを上回り、100万トークン1.5ドル/7.5ドルの低価格とxhigh思考レベルで、コーディングとエージェント実行の標準が変わる。",
+      "section": "モデル"
     },
     {
       "headline": "Anthropic、ビデオ会議にClaudeが参加する「Claude Meetings」をベータ提供開始",
@@ -21,7 +22,8 @@
       "url": "https://support.claude.com/en/articles/12138966-release-notes",
       "source": "Anthropic",
       "unconfirmed": false,
-      "whyItMatters": "Claudeがビデオ会議の参加者になり、その場で資料を共同作成する新しい会議形態。Team/Enterprise向けベータとして提供が始まった。"
+      "whyItMatters": "Claudeがビデオ会議の参加者になり、その場で資料を共同作成する新しい会議形態。Team/Enterprise向けベータとして提供が始まった。",
+      "section": "エージェント"
     },
     {
       "headline": "Anthropic、Claude Managed Agentsのセルフホスト版を提供開始",
@@ -29,7 +31,8 @@
       "url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
       "source": "Anthropic",
       "unconfirmed": false,
-      "whyItMatters": "Managed Agents全体を自社インフラで運用できるセルフホスト版が登場。規制業種やデータ主権を理由にクラウド型を使えなかった組織でもエージェント基盤を導入できる。"
+      "whyItMatters": "Managed Agents全体を自社インフラで運用できるセルフホスト版が登場。規制業種やデータ主権を理由にクラウド型を使えなかった組織でもエージェント基盤を導入できる。",
+      "section": "エージェント"
     },
     {
       "headline": "NVIDIA、Jensen Huang CEOが辞任—CFO Colette Kress氏が暫定CEOに",
@@ -37,7 +40,8 @@
       "url": "https://techcrunch.com/2026/11/12/nvidias-jensen-huang-resigns-chipmaker-names-cfo-colette-kress-as-interim-ceo/",
       "source": "TechCrunch",
       "unconfirmed": false,
-      "whyItMatters": "AI半導体の中心企業NVIDIAで共同創業者CEOが即時辞任し、CFOが暫定CEOに。決算発表直前のトップ交代で、後任選定と経営への影響が注目される。"
+      "whyItMatters": "AI半導体の中心企業NVIDIAで共同創業者CEOが即時辞任し、CFOが暫定CEOに。決算発表直前のトップ交代で、後任選定と経営への影響が注目される。",
+      "section": "ビジネス・人材"
     },
     {
       "headline": "ACIMUS、スケッチや写真1枚からBIMモデルを一括生成する建築AI「KIWARI」をリリース",
@@ -45,7 +49,8 @@
       "url": "https://prtimes.jp/main/html/rd/p/000000023.000152114.html",
       "source": "PR TIMES（株式会社ACIMUS）",
       "unconfirmed": false,
-      "whyItMatters": "手書きスケッチや写真1枚から編集可能なBIMモデルと配管ルート案まで一括生成する国産の建築AI。建設×AIの実務適用として注目される。"
+      "whyItMatters": "手書きスケッチや写真1枚から編集可能なBIMモデルと配管ルート案まで一括生成する国産の建築AI。建設×AIの実務適用として注目される。",
+      "section": "建設×AI"
     }
   ],
   "sections": {

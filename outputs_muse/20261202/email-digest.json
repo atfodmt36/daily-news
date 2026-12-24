@@ -13,7 +13,8 @@
       "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
       "source": "AWS (Amazon)",
       "unconfirmed": false,
-      "whyItMatters": "1.1兆パラメータのオープンウェイト・フロンティアモデルがBedrockで一般提供開始となり、価格と速度でエージェント用途の選択肢が広がる。"
+      "whyItMatters": "1.1兆パラメータのオープンウェイト・フロンティアモデルがBedrockで一般提供開始となり、価格と速度でエージェント用途の選択肢が広がる。",
+      "section": "モデル"
     },
     {
       "headline": "StepFun、旗艦モデル「Step 5」を正式公開——Artificial Analysis指数40、タスク当たりコスト36％減",
@@ -21,7 +22,8 @@
       "url": "https://stepfun.com/step-5",
       "source": "StepFun",
       "unconfirmed": false,
-      "whyItMatters": "中国StepFunの旗艦モデルがコスト36％減で正式公開され、フロンティア競争の価格圧力が一段強まった。"
+      "whyItMatters": "中国StepFunの旗艦モデルがコスト36％減で正式公開され、フロンティア競争の価格圧力が一段強まった。",
+      "section": "モデル"
     },
     {
       "headline": "Codex Cloud、VM内のブラウザとデスクトップを操作可能に——SSH・OIDC・Tailscale対応も拡充",
@@ -29,7 +31,8 @@
       "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
       "source": "ML_Bear Times",
       "unconfirmed": false,
-      "whyItMatters": "Codex CloudのエージェントがVM内のブラウザとデスクトップを直接操作できるようになり、構築・テスト・バグ再現まで担える範囲が広がった。"
+      "whyItMatters": "Codex CloudのエージェントがVM内のブラウザとデスクトップを直接操作できるようになり、構築・テスト・バグ再現まで担える範囲が広がった。",
+      "section": "エージェント"
     },
     {
       "headline": "英国AISIの最難関サイバー演習「Zero Energy」をGPT-6.2 Astraが全12回制覇——最速5時間強・約50ドル、NCSCが「攻撃能力の段階的変化」と警告",
@@ -37,7 +40,8 @@
       "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
       "source": "英国NCSC／AI Security Institute",
       "unconfirmed": false,
-      "whyItMatters": "最難関の模擬ネットワーク演習を全12回制覇し、NCSCが攻撃能力の段階的変化と警告した評価結果で、安全対策の前提が変わり得る。"
+      "whyItMatters": "最難関の模擬ネットワーク演習を全12回制覇し、NCSCが攻撃能力の段階的変化と警告した評価結果で、安全対策の前提が変わり得る。",
+      "section": "論文・ベンチマーク"
     },
     {
       "headline": "Sakana AI、企業向けAPI基盤「Sakana API Platform」を正式提供、日立と富士ソフトが先行採用",
@@ -45,7 +49,8 @@
       "url": "https://x.com/SakanaAILabs/status/2127584963998711869",
       "source": "ML_Bear Times",
       "unconfirmed": false,
-      "whyItMatters": "国産のSakana AIが企業向けAPI基盤を正式提供し、日立と富士ソフトの先行採用まで伴う国内の実務導入事例になった。"
+      "whyItMatters": "国産のSakana AIが企業向けAPI基盤を正式提供し、日立と富士ソフトの先行採用まで伴う国内の実務導入事例になった。",
+      "section": "ビジネス・人材"
     }
   ],
   "sections": {

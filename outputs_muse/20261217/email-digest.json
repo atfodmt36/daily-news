@@ -13,7 +13,8 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "Google公式ブログ",
       "unconfirmed": false,
-      "whyItMatters": "サイバー防御専用のフロンティアモデルが審査付きの新階層で提供され、SEC-bench Proで92.2%を記録した。"
+      "whyItMatters": "サイバー防御専用のフロンティアモデルが審査付きの新階層で提供され、SEC-bench Proで92.2%を記録した。",
+      "section": "モデル"
     },
     {
       "headline": "Google、「Gemini Live Duplex 1」と「Gemini Live 1」を発表——Duplex 1は見て・聞いて・話す全二重モデル、Live 1は70超言語・2000超の声に対応",
@@ -21,7 +22,8 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "source": "Google公式ブログ",
       "unconfirmed": false,
-      "whyItMatters": "見て・聞いて・同時に話す全二重の音声モデルが登場し、リアルタイム音声対話が新しい世代に入った。"
+      "whyItMatters": "見て・聞いて・同時に話す全二重の音声モデルが登場し、リアルタイム音声対話が新しい世代に入った。",
+      "section": "モデル"
     },
     {
       "headline": "Meta、新メディアモデル「Muse Video 2」と「Muse Image 2」を公開——最大30秒の音声付き動画生成と画像編集、API提供も開始",
@@ -29,7 +31,8 @@
       "url": "https://research.meta.ai/blog/muse-video2-and-image2",
       "source": "Meta AI Research",
       "unconfirmed": false,
-      "whyItMatters": "音声付き30秒動画と画像編集の新モデルがAPIでも提供され、メディア生成の実用競争が一段進んだ。"
+      "whyItMatters": "音声付き30秒動画と画像編集の新モデルがAPIでも提供され、メディア生成の実用競争が一段進んだ。",
+      "section": "モデル"
     },
     {
       "headline": "Perplexity、オープンウェイトの調査モデル「Hydra 1 Flash」を公開——非同期マルチエージェント強化学習で学習し、Legal Research Bench v2でオープンウェイト首位",
@@ -37,7 +40,8 @@
       "url": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research",
       "source": "Perplexity公式ブログ",
       "unconfirmed": false,
-      "whyItMatters": "オープンウェイトの調査モデルが法務調査ベンチで首位となり、コストも半減した。"
+      "whyItMatters": "オープンウェイトの調査モデルが法務調査ベンチで首位となり、コストも半減した。",
+      "section": "モデル"
     },
     {
       "headline": "Anthropic、Claude for Microsoft 365を拡充——Outlookは全有料プランで一般提供、Wordにリドライン機能、PowerPointに高速な資料作成",
@@ -45,7 +49,8 @@
       "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
       "source": "Anthropic（claude.com）",
       "unconfirmed": false,
-      "whyItMatters": "Outlookの一般提供でClaudeのMicrosoft 365アドインが4製品そろい、Office業務への組み込みが進んだ。"
+      "whyItMatters": "Outlookの一般提供でClaudeのMicrosoft 365アドインが4製品そろい、Office業務への組み込みが進んだ。",
+      "section": "エージェント"
     }
   ],
   "sections": {

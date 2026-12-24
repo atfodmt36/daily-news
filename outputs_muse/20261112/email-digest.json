@@ -13,7 +13,8 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
       "source": "Google",
       "unconfirmed": false,
-      "whyItMatters": "選択・採点に特化した新モデルとAPIで、最大1000問を1パスで確率付き判定できる。評価・採点・分類の用途でLLM活用のコストと速度が大きく変わる。"
+      "whyItMatters": "選択・採点に特化した新モデルとAPIで、最大1000問を1パスで確率付き判定できる。評価・採点・分類の用途でLLM活用のコストと速度が大きく変わる。",
+      "section": "モデル"
     },
     {
       "headline": "DeepMind、細胞種ごとにDNA変異の影響を予測する「AlphaGenome 2」を発表",
@@ -21,7 +22,8 @@
       "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
       "source": "Google DeepMind",
       "unconfirmed": false,
-      "whyItMatters": "DNA変異の細胞種ごとの影響を予測する次世代モデルで、因果変異の同定率は従来比約2倍。創薬・疾患研究への応用が期待される。"
+      "whyItMatters": "DNA変異の細胞種ごとの影響を予測する次世代モデルで、因果変異の同定率は従来比約2倍。創薬・疾患研究への応用が期待される。",
+      "section": "モデル"
     },
     {
       "headline": "AnthropicのIPO申込が数倍に、Q4のARR見通しは77Bドル【続報】",
@@ -29,7 +31,8 @@
       "url": "https://x.com/business/status/2120509393313685818",
       "source": "Bloomberg",
       "unconfirmed": false,
-      "whyItMatters": "注文が募集株数の数倍に達し、史上最大のIPOになる可能性が浮上。評価額1.5兆ドル超、ARR見通しなど上場直前の数字が相次いで報じられた。"
+      "whyItMatters": "注文が募集株数の数倍に達し、史上最大のIPOになる可能性が浮上。評価額1.5兆ドル超、ARR見通しなど上場直前の数字が相次いで報じられた。",
+      "section": "ビジネス・人材"
     },
     {
       "headline": "Qwen、次世代モデル「Qwen4」を予告——最上位Qwen4-Maxはプレビュー中",
@@ -37,7 +40,8 @@
       "url": "https://x.com/Alibaba_Qwen/status/2120335993643684315",
       "source": "Alibaba Qwen",
       "unconfirmed": false,
-      "whyItMatters": "Alibabaが次世代モデルQwen4を予告し、最上位のQwen4-Maxはすでにプレビュー中。フロンティア競争の次の焦点になる。"
+      "whyItMatters": "Alibabaが次世代モデルQwen4を予告し、最上位のQwen4-Maxはすでにプレビュー中。フロンティア競争の次の焦点になる。",
+      "section": "モデル"
     },
     {
       "headline": "Google DeepMind、ロボット向けVLAモデル「Gemini Robotics 2.5」を発表",
@@ -45,7 +49,8 @@
       "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
       "source": "Google DeepMind",
       "unconfirmed": false,
-      "whyItMatters": "ロボット向けの視覚・言語・行動モデルが新世代に。実世界での物理的知能の進展として注目される。"
+      "whyItMatters": "ロボット向けの視覚・言語・行動モデルが新世代に。実世界での物理的知能の進展として注目される。",
+      "section": "モデル"
     }
   ],
   "sections": {

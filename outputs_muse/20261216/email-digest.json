@@ -13,7 +13,8 @@
       "url": "https://sakana.ai/code/",
       "source": "Sakana AI",
       "unconfirmed": false,
-      "whyItMatters": "国産の統括モデルがTerminal-Bench 4.0で72.2%を記録し、コーディングエージェントとモデル編成の国産勢の現在地を示した。"
+      "whyItMatters": "国産の統括モデルがTerminal-Bench 4.0で72.2%を記録し、コーディングエージェントとモデル編成の国産勢の現在地を示した。",
+      "section": "モデル"
     },
     {
       "headline": "Google DeepMind、音楽生成モデル「Lyria 4」を公開——自分の録音を土台に曲を組み立て、部分編集や歌詞翻訳が可能に",
@@ -21,7 +22,8 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
       "source": "Google DeepMind（公式ブログ）",
       "unconfirmed": false,
-      "whyItMatters": "自分の録音を土台にした編集可能な音楽生成が公式モデルとして公開され、音楽生成の実用度が一段上がった。"
+      "whyItMatters": "自分の録音を土台にした編集可能な音楽生成が公式モデルとして公開され、音楽生成の実用度が一段上がった。",
+      "section": "モデル"
     },
     {
       "headline": "Google DeepMind、意思決定モデル「Gemini Decision 2」を公開——Decision Indexで79・首位タイ、レイテンシ120〜170ms",
@@ -29,7 +31,8 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
       "source": "Google（公式ブログ）",
       "unconfirmed": false,
-      "whyItMatters": "意思決定専用モデルがDecision Indexで首位タイ79を記録し、エージェントの判断を担う専用モデルの競争が本格化した。"
+      "whyItMatters": "意思決定専用モデルがDecision Indexで首位タイ79を記録し、エージェントの判断を担う専用モデルの競争が本格化した。",
+      "section": "モデル"
     },
     {
       "headline": "Claude Code、音声で会話できるボイスモードをベータ公開——話した内容がそのままセッションへ",
@@ -37,7 +40,8 @@
       "url": "https://x.com/ClaudeDevs/status/2132951643415367772",
       "source": "ClaudeDevs（Anthropic公式X）",
       "unconfirmed": false,
-      "whyItMatters": "Claude Codeに音声会話が入り、話すだけで作業を進める使い方がベータとして実用段階に入った。"
+      "whyItMatters": "Claude Codeに音声会話が入り、話すだけで作業を進める使い方がベータとして実用段階に入った。",
+      "section": "エージェント"
     },
     {
       "headline": "OpenAI「Enterprise Signals」最新版——先行企業と一般企業のAI利用格差が8.1倍に拡大、エージェント製品が企業出力トークンの76%に",
@@ -45,7 +49,8 @@
       "url": "https://openai.com/index/enterprise-ai-in-2027/",
       "source": "OpenAI（公式レポート）",
       "unconfirmed": false,
-      "whyItMatters": "先行企業と一般企業のAI利用格差が半年で4.9倍から8.1倍に広がり、企業AI活用の二極化が数字で示された。"
+      "whyItMatters": "先行企業と一般企業のAI利用格差が半年で4.9倍から8.1倍に広がり、企業AI活用の二極化が数字で示された。",
+      "section": "ビジネス・人材"
     }
   ],
   "sections": {

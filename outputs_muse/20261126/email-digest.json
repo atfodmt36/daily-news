@@ -13,6 +13,7 @@
       "url": "https://sakana.ai/namazu-small/",
       "source": "Sakana AI",
       "whyItMatters": "日本語特化の国産LLMで、小型ながら約4倍規模のモデルを上回る性能をうたうため。",
+      "section": "モデル",
       "unconfirmed": false
     },
     {
@@ -21,6 +22,7 @@
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
       "source": "Claude Code GitHub Releases",
       "whyItMatters": "Claude Codeの機能追加と信頼性改善が、日常の開発エージェント利用に直接効くため。",
+      "section": "エージェント",
       "unconfirmed": false
     },
     {
@@ -29,6 +31,7 @@
       "url": "https://x.com/midjourney/status/2125328040624521639",
       "source": "Midjourney",
       "whyItMatters": "Midjourneyのアニメ特化モデルの正式版で、画像生成の主力ラインが更新されたため。",
+      "section": "モデル",
       "unconfirmed": false
     },
     {
@@ -37,6 +40,7 @@
       "url": "https://digital.go.jp/councils/ai-digital-expert/51c8f805-29b4-404e-8332-29d0d753708f",
       "source": "デジタル庁",
       "whyItMatters": "政府のAI・デジタル改革の専門調査会が始動し、今後の政策の方向を左右するため。",
+      "section": "政策・政府",
       "unconfirmed": false
     },
     {
@@ -45,6 +49,7 @@
       "url": "https://prtimes.jp/main/html/rd/p/000000043.000091105.html",
       "source": "bestat（PR TIMES）",
       "whyItMatters": "設計3Dデータと現場の点群・3Dデータを連携させる建設×AIの具体的な協業事例のため。",
+      "section": "建設×AI",
       "unconfirmed": false
     }
   ],

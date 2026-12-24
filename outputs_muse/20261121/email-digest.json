@@ -13,7 +13,8 @@
       "url": "https://huggingface.co/tencent/Hy4",
       "source": "Tencent（Hugging Face）",
       "unconfirmed": false,
-      "whyItMatters": "総パラメータ770Bのフラッグシップ級MoEが1Mコンテキスト対応でオープン公開され、オープンウェイト勢の上限がさらに上がった。"
+      "whyItMatters": "総パラメータ770Bのフラッグシップ級MoEが1Mコンテキスト対応でオープン公開され、オープンウェイト勢の上限がさらに上がった。",
+      "section": "モデル"
     },
     {
       "headline": "SB Intuitions、日本語特化の音声認識モデル「Sarashina3.2 ASR」を公開",
@@ -21,7 +22,8 @@
       "url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/20/131721",
       "source": "SB Intuitions",
       "unconfirmed": false,
-      "whyItMatters": "約45万時間の日本語音声で学習し平均文字誤り率10.30%を記録した国産の日本語特化ASRが、ストリーミング／オフライン両対応でAPI提供開始。"
+      "whyItMatters": "約45万時間の日本語音声で学習し平均文字誤り率10.30%を記録した国産の日本語特化ASRが、ストリーミング／オフライン両対応でAPI提供開始。",
+      "section": "モデル"
     },
     {
       "headline": "Claudeのコンピュータ利用(Computer use)がTeam/Enterpriseプラン向けベータで提供開始",
@@ -29,7 +31,8 @@
       "url": "https://support.claude.com/en/articles/12138966-release-notes",
       "source": "support.claude.com",
       "unconfirmed": false,
-      "whyItMatters": "Claudeが画面を見てデスクトップアプリを操作するComputer useがTeam／Enterprise向けベータに入り、管理者向けの許可・ポリシー機能とあわせ企業導入の段階に進んだ。"
+      "whyItMatters": "Claudeが画面を見てデスクトップアプリを操作するComputer useがTeam／Enterprise向けベータに入り、管理者向けの許可・ポリシー機能とあわせ企業導入の段階に進んだ。",
+      "section": "エージェント"
     },
     {
       "headline": "METR、Time Horizons 2.0を公開——タスク時間の倍増期間は3.6か月、GPT-6 Astraは40.3時間",
@@ -37,7 +40,8 @@
       "url": "https://x.com/scaling01/status/2123882452938871241",
       "source": "ML_Bear Times",
       "unconfirmed": false,
-      "whyItMatters": "AIが自律完了できるタスク時間の倍増期間が3.6か月という測定値と、GPT-6 Astraの40.3時間という到達点が示され、エージェント能力の伸びを測る物差しが更新された。"
+      "whyItMatters": "AIが自律完了できるタスク時間の倍増期間が3.6か月という測定値と、GPT-6 Astraの40.3時間という到達点が示され、エージェント能力の伸びを測る物差しが更新された。",
+      "section": "論文・ベンチマーク"
     },
     {
       "headline": "NRI「IT活用実態調査（2026年）」発表、生成AI導入73.1%・AIエージェント導入36.7%、効果測定は約半数が未実施",
@@ -45,7 +49,8 @@
       "url": "https://www.nri.com/jp/news/newsrelease/20261120_1.html",
       "source": "野村総合研究所",
       "unconfirmed": false,
-      "whyItMatters": "国内566社で生成AI導入73.1%・AIエージェント導入36.7%まで進む一方、効果測定未実施が約半数という、日本企業の導入と測定の落差を示す最新実態データ。"
+      "whyItMatters": "国内566社で生成AI導入73.1%・AIエージェント導入36.7%まで進む一方、効果測定未実施が約半数という、日本企業の導入と測定の落差を示す最新実態データ。",
+      "section": "ビジネス・人材"
     }
   ],
   "sections": {

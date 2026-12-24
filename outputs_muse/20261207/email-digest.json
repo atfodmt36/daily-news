@@ -13,7 +13,8 @@
       "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
       "source": "Amazon Science",
       "unconfirmed": false,
-      "whyItMatters": "自然言語で予測を誘導でき誤差が平均約30%減、5サイズをApache 2.0で公開した時系列基盤モデル。"
+      "whyItMatters": "自然言語で予測を誘導でき誤差が平均約30%減、5サイズをApache 2.0で公開した時系列基盤モデル。",
+      "section": "モデル"
     },
     {
       "headline": "Scale Labs、自己改善能力を測る「RSI Bench」を公開——最良モデルでも隔たりの29.7%止まり",
@@ -21,7 +22,8 @@
       "url": "https://labs.scale.com/blog/rsi-bench",
       "source": "Scale Labs",
       "unconfirmed": false,
-      "whyItMatters": "AIがAI研究開発を改善できるかを45タスクで測り、最良モデルでも隔たりの29.7%止まりと示した。"
+      "whyItMatters": "AIがAI研究開発を改善できるかを45タスクで測り、最良モデルでも隔たりの29.7%止まりと示した。",
+      "section": "論文・ベンチマーク"
     },
     {
       "headline": "FBI、AIエージェントによる自動化サイバー攻撃に警告——PSAを12月5日に公表",
@@ -29,7 +31,8 @@
       "url": "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/",
       "source": "FBI（IC3 PSA）",
       "unconfirmed": false,
-      "whyItMatters": "AIエージェントによる自動化攻撃が米政府機関や民間企業に対して行われているとFBIが公式に警告した。"
+      "whyItMatters": "AIエージェントによる自動化攻撃が米政府機関や民間企業に対して行われているとFBIが公式に警告した。",
+      "section": "政策・政府"
     },
     {
       "headline": "ComfyUI、制作エージェント「Comfy Agent」がDesktopで利用可能に——手元のGPU・モデル・カスタムノードでワークフローを構築",
@@ -37,7 +40,8 @@
       "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
       "source": "Comfy Org（公式ブログ）",
       "unconfirmed": false,
-      "whyItMatters": "手元のGPUやモデルに合わせてワークフローを構築する制作エージェントがDesktopの全ユーザーに開かれた。"
+      "whyItMatters": "手元のGPUやモデルに合わせてワークフローを構築する制作エージェントがDesktopの全ユーザーに開かれた。",
+      "section": "エージェント"
     },
     {
       "headline": "ジェトロ調査、アジア・オセアニアの日系企業の69.9%がAIを活用——最大の課題はセキュリティリスク",
@@ -45,7 +49,8 @@
       "url": "https://b2b-ch.infomart.co.jp/news/detail.page?IMNEWS1=7090907",
       "source": "ジェトロ（JETRO）",
       "unconfirmed": false,
-      "whyItMatters": "アジア・オセアニアの日系企業5,261社調査でAI活用69.9%と具体的な普及率と課題が示された。"
+      "whyItMatters": "アジア・オセアニアの日系企業5,261社調査でAI活用69.9%と具体的な普及率と課題が示された。",
+      "section": "ビジネス・人材"
     }
   ],
   "sections": {

@@ -13,7 +13,8 @@
       "url": "https://www.noetra.co.jp/news/press/20261218_01/",
       "source": "Noetra / NEDO",
       "unconfirmed": false,
-      "whyItMatters": "経産省・NEDOのFRONTia初の成果で、フルスクラッチ国産LLMが審査制ながら国内法人へ提供開始された。"
+      "whyItMatters": "経産省・NEDOのFRONTia初の成果で、フルスクラッチ国産LLMが審査制ながら国内法人へ提供開始された。",
+      "section": "モデル"
     },
     {
       "headline": "Google、新モデル「Gemini Helium」を発表——Hydrogenの後継、Intelligence Index v5.1で55を記録し出力トークン40%超削減",
@@ -21,7 +22,8 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "source": "Google",
       "unconfirmed": false,
-      "whyItMatters": "Geminiの新フラッグシップがGAとなり、GitHub Copilotでも同日使えるようになった。"
+      "whyItMatters": "Geminiの新フラッグシップがGAとなり、GitHub Copilotでも同日使えるようになった。",
+      "section": "モデル"
     },
     {
       "headline": "OpenAI、全二重のビデオに対応した GPT-Live-1.2 を ChatGPT と API で公開",
@@ -29,7 +31,8 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "source": "OpenAI",
       "unconfirmed": false,
-      "whyItMatters": "聞く・話す・見るを同時に行う全二重音声モデルがAPIでも公開され、音声対話の前提が変わる。"
+      "whyItMatters": "聞く・話す・見るを同時に行う全二重音声モデルがAPIでも公開され、音声対話の前提が変わる。",
+      "section": "エージェント"
     },
     {
       "headline": "Meta、30Bオープンモデル「Muse Glimmer 1.5」を公開——単一のコンシューマGPUで動くエージェント・コーディング特化",
@@ -37,7 +40,8 @@
       "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
       "source": "Meta AI",
       "unconfirmed": false,
-      "whyItMatters": "30Bのオープンモデルが単一コンシューマGPUで動くため、ローカルなエージェント実行の選択肢が広がる。"
+      "whyItMatters": "30Bのオープンモデルが単一コンシューマGPUで動くため、ローカルなエージェント実行の選択肢が広がる。",
+      "section": "モデル"
     },
     {
       "headline": "内閣府、AI 法の見直しを扱う制度 WG のとりまとめ案で意見募集を開始",
@@ -45,7 +49,8 @@
       "url": "https://www8.cao.go.jp/cstp/stmain/20261218ai.html",
       "source": "内閣府 科学技術・イノベーション推進事務局",
       "unconfirmed": false,
-      "whyItMatters": "高性能AI事業者への評価・報告義務と罰則を含む制度案が意見募集に入り、国内AI規制の方向が具体化した。"
+      "whyItMatters": "高性能AI事業者への評価・報告義務と罰則を含む制度案が意見募集に入り、国内AI規制の方向が具体化した。",
+      "section": "政策・政府"
     }
   ],
   "sections": {

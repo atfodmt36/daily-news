@@ -13,7 +13,8 @@
       "url": "https://x.com/nvidia/status/2121319866712076769",
       "source": "ML_Bear Times",
       "unconfirmed": false,
-      "whyItMatters": "NVIDIAがロボティクス向けオープンモデルGR00T 2を公開。人間のデモから技能を学び異なるロボット身体へ転用できる基盤で、フィジカルAIのオープン化が一段進む。"
+      "whyItMatters": "NVIDIAがロボティクス向けオープンモデルGR00T 2を公開。人間のデモから技能を学び異なるロボット身体へ転用できる基盤で、フィジカルAIのオープン化が一段進む。",
+      "section": "モデル"
     },
     {
       "headline": "Bland、音声同士で対話するフルデュプレックスモデル「Tofu-1」を発表——悪条件の高リスク通話向け、リサーチプレビュー受付開始",
@@ -21,7 +22,8 @@
       "url": "https://www.bland.ai/speech-to-speech",
       "source": "Bland",
       "unconfirmed": false,
-      "whyItMatters": "聞きながら話し、話しながら推論できるフルデュプレックス音声モデルが登場。悪条件の高リスク通話を想定した設計で、音声エージェントの実務適用範囲が広がる。"
+      "whyItMatters": "聞きながら話し、話しながら推論できるフルデュプレックス音声モデルが登場。悪条件の高リスク通話を想定した設計で、音声エージェントの実務適用範囲が広がる。",
+      "section": "モデル"
     },
     {
       "headline": "Artificial Analysis、Coding Agent Index v2.1を公開——Claude Fable 5.2とOpus 5.5が58で首位を分け合う",
@@ -29,7 +31,8 @@
       "url": "https://x.com/ArtificialAnlys/status/2121393821955334328",
       "source": "Artificial Analysis",
       "unconfirmed": false,
-      "whyItMatters": "コーディングエージェントの主要ベンチマークがv2.1に更新され、Claude Fable 5.2とOpus 5.5が首位を分け合った。エージェント選定の基準データが新しくなる。"
+      "whyItMatters": "コーディングエージェントの主要ベンチマークがv2.1に更新され、Claude Fable 5.2とOpus 5.5が首位を分け合った。エージェント選定の基準データが新しくなる。",
+      "section": "論文・ベンチマーク"
     },
     {
       "headline": "SHINING 3D、AI搭載モバイル3Dスキャナー「EINSTAR EZ GO」を発表——クラウド3DGSにも対応",
@@ -37,7 +40,8 @@
       "url": "https://toyokeizai.net/ud/pressrelease/6af6cb711262170237000000",
       "source": "SHINING 3D",
       "unconfirmed": false,
-      "whyItMatters": "AIトラッキングとクラウド3DGS処理に対応する片手操作のモバイル3Dスキャナーが登場。現場での3Dデータ取得の手軽さが上がり、建設×AIの入力手段が広がる。"
+      "whyItMatters": "AIトラッキングとクラウド3DGS処理に対応する片手操作のモバイル3Dスキャナーが登場。現場での3Dデータ取得の手軽さが上がり、建設×AIの入力手段が広がる。",
+      "section": "建設×AI"
     },
     {
       "headline": "ファミリーマート、フィジカルAI飲料補充ロボットを2027年1月から全国店舗へ本格導入へ——補充時間を約7割削減見込み",
@@ -45,7 +49,8 @@
       "url": "https://news.web.nhk/newsweb/na/nd-20261111de74472",
       "source": "NHK",
       "unconfirmed": false,
-      "whyItMatters": "大手コンビニがフィジカルAIロボットを全国店舗へ本格導入する国内事例。補充時間約7割削減見込みという具体的な効果数値つきで、人手不足対策の実装が進む。"
+      "whyItMatters": "大手コンビニがフィジカルAIロボットを全国店舗へ本格導入する国内事例。補充時間約7割削減見込みという具体的な効果数値つきで、人手不足対策の実装が進む。",
+      "section": "ビジネス・人材"
     }
   ],
   "sections": {

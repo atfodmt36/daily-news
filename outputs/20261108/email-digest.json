@@ -13,6 +13,7 @@
       "url": "https://nousresearch.com/arete",
       "source": "Nous Research（公式）",
       "whyItMatters": "Qwen系オープンモデルの政治的偏りを能力を落とさず除去できると示し、中国製ベースモデルの業務利用判断の材料になります。",
+      "section": "モデル",
       "unconfirmed": false
     },
     {
@@ -21,6 +22,7 @@
       "url": "https://maxxbench.unlap.ai/",
       "source": "unLAP MaxxBench（公式）",
       "whyItMatters": "既存ベンチの高得点が小さな改変で崩れるモデルがあり、ベンチ数値の読み方そのものを見直させる結果です。",
+      "section": "論文・ベンチマーク",
       "unconfirmed": false
     },
     {
@@ -29,6 +31,7 @@
       "url": "https://arxiv.org/abs/2611.08417",
       "source": "arXiv（Stanford / Cornell）",
       "whyItMatters": "主要エージェントベンチTerminal-Benchの約3割に欠陥があり、スコア比較の前提が変わります。",
+      "section": "論文・ベンチマーク",
       "unconfirmed": false
     },
     {
@@ -37,6 +40,7 @@
       "url": "https://jpn.nec.com/press/202611/20261105_01.html",
       "source": "NEC",
       "whyItMatters": "国産LLM cotomiを機密保護とコスト最適化付きで社内利用しやすくする製品で、国内企業の導入検討に直結します。",
+      "section": "モデル",
       "unconfirmed": false
     },
     {
@@ -45,6 +49,7 @@
       "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032",
       "source": "Microsoft Tech Community（Foundry Blog）",
       "whyItMatters": "Microsoft Foundry上で主要な動画生成モデルをAzureのファーストパーティとして使えるようになります。",
+      "section": "モデル",
       "unconfirmed": false
     }
   ],

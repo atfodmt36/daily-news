@@ -13,7 +13,8 @@
       "url": "https://deepmind.google/models/gemini-audio/ai-transcription/",
       "source": "Google DeepMind（公式モデルページ）",
       "unconfirmed": false,
-      "whyItMatters": "バッチ向けとリアルタイム向けの音声認識モデル2種がGAとなり、93言語対応・WER 2.2%など文字起こし基盤が更新された。"
+      "whyItMatters": "バッチ向けとリアルタイム向けの音声認識モデル2種がGAとなり、93言語対応・WER 2.2%など文字起こし基盤が更新された。",
+      "section": "生成AI・その他"
     },
     {
       "headline": "Anthropic、能動型エージェント「Claude Duet」がリサーチプレビューを終了し正式提供へ——150カ国超・ウェイトリストなし",
@@ -21,7 +22,8 @@
       "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
       "source": "Anthropic",
       "unconfirmed": false,
-      "whyItMatters": "メールやカレンダーを自律的に確認してタスクを拾う能動型エージェントが正式提供となり、日常業務へのエージェント常駐が進む。"
+      "whyItMatters": "メールやカレンダーを自律的に確認してタスクを拾う能動型エージェントが正式提供となり、日常業務へのエージェント常駐が進む。",
+      "section": "エージェント"
     },
     {
       "headline": "政府、「AI・デジタル改革 中間整理」を取りまとめ——1万6000超の法令を点検しAI前提へ再設計、建設は2030年に約4万8000人分の業務削減目標",
@@ -29,7 +31,8 @@
       "url": "https://www.kantei.go.jp/jp/pages/20261207choukan_aidigital.html",
       "source": "首相官邸",
       "unconfirmed": false,
-      "whyItMatters": "1万6000超の法令をAI前提に再設計する方針が示され、建設分野では2030年に約4万8000人分の業務削減目標が掲げられた。"
+      "whyItMatters": "1万6000超の法令をAI前提に再設計する方針が示され、建設分野では2030年に約4万8000人分の業務削減目標が掲げられた。",
+      "section": "政策・政府"
     },
     {
       "headline": "Stockmark、0.8Bの日本語構造化OCRモデル「Stockmark-OCR」を公開",
@@ -37,7 +40,8 @@
       "url": "https://x.com/Stockmark_Tech/status/2130933362785440024",
       "source": "ML_Bear Times",
       "unconfirmed": false,
-      "whyItMatters": "複雑な日本語文書向けの構造化OCRで、0.8Bの小型モデルが大規模モデルを上回る国産モデルとして公開された。"
+      "whyItMatters": "複雑な日本語文書向けの構造化OCRで、0.8Bの小型モデルが大規模モデルを上回る国産モデルとして公開された。",
+      "section": "モデル"
     },
     {
       "headline": "MetaMoJi、建設AI「DEKKKAI」を発表——施工計画書作成を自動化しベテランの暗黙知をAIが実行する「メソッド」として伝承、基盤「MethodWare」も発表",
@@ -45,7 +49,8 @@
       "url": "https://prtimes.jp/main/html/rd/p/000000427.000004007.html",
       "source": "MetaMoJi",
       "unconfirmed": false,
-      "whyItMatters": "施工計画書作成の自動化とベテランの暗黙知の伝承を狙う建設AIが発表され、実証企業の募集が始まった。"
+      "whyItMatters": "施工計画書作成の自動化とベテランの暗黙知の伝承を狙う建設AIが発表され、実証企業の募集が始まった。",
+      "section": "建設×AI"
     }
   ],
   "sections": {

@@ -13,7 +13,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "source": "Hugging Face（DeepSeek）",
       "unconfirmed": false,
-      "whyItMatters": "注目のオープンウェイト新モデルがコーディング系ベンチマークで上位モデルを上回る数値を示した。"
+      "whyItMatters": "注目のオープンウェイト新モデルがコーディング系ベンチマークで上位モデルを上回る数値を示した。",
+      "section": "モデル"
     },
     {
       "headline": "ChatGPT で「Chat」と「Work」のタブを統合、ChatGPT と Codex の利用枠も共通に",
@@ -21,7 +22,8 @@
       "url": "https://learn.chatgpt.com/codex/whats-new/chat-and-work",
       "source": "OpenAI",
       "unconfirmed": false,
-      "whyItMatters": "ChatGPTとCodexの体験と利用枠が統合され、日常利用の形が大きく変わる。"
+      "whyItMatters": "ChatGPTとCodexの体験と利用枠が統合され、日常利用の形が大きく変わる。",
+      "section": "エージェント"
     },
     {
       "headline": "OpenAI、ChatGPT の Mac デスクトップアプリで声や文字で Mac を操作できる「Skydive」を提供開始",
@@ -29,7 +31,8 @@
       "url": "https://openai.com/index/meet-skydive",
       "source": "OpenAI",
       "unconfirmed": false,
-      "whyItMatters": "音声でMacをリアルタイム操作できる新機能で、コンピュータ操作エージェントが実用段階に入った。"
+      "whyItMatters": "音声でMacをリアルタイム操作できる新機能で、コンピュータ操作エージェントが実用段階に入った。",
+      "section": "エージェント"
     },
     {
       "headline": "Google、新しいGeminiエージェントを公開——1つの継続した会話で先回り支援、Gemini Liveもエージェント化",
@@ -37,7 +40,8 @@
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
       "source": "Google",
       "unconfirmed": false,
-      "whyItMatters": "Geminiが継続した会話で先回り支援するエージェントへ進化し、主要各社のエージェント競争が進んだ。"
+      "whyItMatters": "Geminiが継続した会話で先回り支援するエージェントへ進化し、主要各社のエージェント競争が進んだ。",
+      "section": "エージェント"
     },
     {
       "headline": "エージェント・スミス「生成AI活用実態白書 2026」を発行——上場企業の生成AI導入率は57.7％、88.5％が効果を実感",
@@ -45,7 +49,8 @@
       "url": "https://www.agentsmith.jp/report/generativeai-2026/",
       "source": "株式会社エージェント・スミス（プレスリリース）",
       "unconfirmed": false,
-      "whyItMatters": "上場企業の生成AI導入率57.7％と効果測定53.2％という国内調査で、AI活用と効果測定の現在地が数字で示された。"
+      "whyItMatters": "上場企業の生成AI導入率57.7％と効果測定53.2％という国内調査で、AI活用と効果測定の現在地が数字で示された。",
+      "section": "ビジネス・人材"
     }
   ],
   "sections": {

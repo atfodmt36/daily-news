@@ -13,7 +13,8 @@
       "url": "https://developers.openai.com/api/docs/changelog",
       "source": "OpenAI",
       "unconfirmed": false,
-      "whyItMatters": "ChatGPTの音声モデルがAPIで使えるようになり、スタンバイ課金で音声セッションのコスト構造が変わる。Responses APIの割引バックグラウンド枠とあわせ、OpenAI APIの料金体系の転換点。"
+      "whyItMatters": "ChatGPTの音声モデルがAPIで使えるようになり、スタンバイ課金で音声セッションのコスト構造が変わる。Responses APIの割引バックグラウンド枠とあわせ、OpenAI APIの料金体系の転換点。",
+      "section": "モデル"
     },
     {
       "headline": "Genie 4がGemini Interactions APIで一般提供を開始",
@@ -21,7 +22,8 @@
       "url": "https://aistudio.google.com/docs/changelog",
       "source": "Google AI Studio (Gemini API changelog)",
       "unconfirmed": false,
-      "whyItMatters": "リアルタイムで操作できるワールドモデルが開発者向けAPIで一般提供され、価格も明示された。ワールドモデルがアプリ組み込みの対象になった。"
+      "whyItMatters": "リアルタイムで操作できるワールドモデルが開発者向けAPIで一般提供され、価格も明示された。ワールドモデルがアプリ組み込みの対象になった。",
+      "section": "モデル"
     },
     {
       "headline": "KK Generation、「BIM生成AI」が最新生成AI比3倍以上の精度を達成と公表",
@@ -29,7 +31,8 @@
       "url": "https://prtimes.jp/main/html/rd/p/000000026.000143310.html",
       "source": "PR TIMES(株式会社KK Generation)",
       "unconfirmed": false,
-      "whyItMatters": "建設図面からBIMモデルを自動生成する国産AIが、汎用生成AIの3倍超のIFC再現性スコアを実務想定テストで記録。図面→BIM自動化の到達点を示す建設×AIの具体例。"
+      "whyItMatters": "建設図面からBIMモデルを自動生成する国産AIが、汎用生成AIの3倍超のIFC再現性スコアを実務想定テストで記録。図面→BIM自動化の到達点を示す建設×AIの具体例。",
+      "section": "建設×AI"
     },
     {
       "headline": "政府、AIエージェントの法的責任の本格検討へ——専門調査会を設置し来年夏ごろまでに議論をまとめる方針",
@@ -37,7 +40,8 @@
       "url": "https://www.asahi.com/articles/ASVCM2J2ZVCMULFA01LM.html?iref=ogimage_rek",
       "source": "朝日新聞",
       "unconfirmed": false,
-      "whyItMatters": "政府がAIエージェントの行為と法的責任の本格検討に初めて入り、来年夏ごろまでに議論をまとめる。エージェントを業務に任せる際の責任分界のルール作りが動き出した。"
+      "whyItMatters": "政府がAIエージェントの行為と法的責任の本格検討に初めて入り、来年夏ごろまでに議論をまとめる。エージェントを業務に任せる際の責任分界のルール作りが動き出した。",
+      "section": "政策・政府"
     },
     {
       "headline": "OpenAI、社内コーディングエージェントの自律成功率を公表——2〜4時間タスクで46%、3月の23%から倍増",
@@ -45,7 +49,8 @@
       "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
       "source": "OpenAI",
       "unconfirmed": false,
-      "whyItMatters": "人間の2〜4時間タスクを無介入で完了する割合が半年余りで23%から46%へ倍増。コーディングエージェントの自律度が測れる具体的な推移データが出た。"
+      "whyItMatters": "人間の2〜4時間タスクを無介入で完了する割合が半年余りで23%から46%へ倍増。コーディングエージェントの自律度が測れる具体的な推移データが出た。",
+      "section": "エージェント"
     }
   ],
   "sections": {

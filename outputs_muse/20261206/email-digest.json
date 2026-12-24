@@ -13,7 +13,8 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Anthropic News",
       "unconfirmed": false,
-      "whyItMatters": "未公開モデルの評価で暗号の数学的弱点が見つかり、両社がPQC移行を2027年前半へ前倒した。"
+      "whyItMatters": "未公開モデルの評価で暗号の数学的弱点が見つかり、両社がPQC移行を2027年前半へ前倒した。",
+      "section": "政策・政府"
     },
     {
       "headline": "Microsoft、音声文字起こしモデル「MAI-Transcribe-2.5」を公開プレビュー開始——1時間の音声を6秒未満で処理、65言語対応で1時間あたり0.10ドル",
@@ -21,7 +22,8 @@
       "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746",
       "source": "Microsoft（公式ブログ）",
       "unconfirmed": false,
-      "whyItMatters": "65言語・単語誤り率4.5%で1時間0.10ドルという価格と速度が、文字起こしの標準を押し下げる可能性がある。"
+      "whyItMatters": "65言語・単語誤り率4.5%で1時間0.10ドルという価格と速度が、文字起こしの標準を押し下げる可能性がある。",
+      "section": "モデル"
     },
     {
       "headline": "Black Forest Labs、初の言語モデル「FLUNG 8B」を公開——FLUXのフロー生成をテキストに応用し、128トークンを並行生成",
@@ -29,7 +31,8 @@
       "url": "https://huggingface.co/black-forest-labs/flung-8b",
       "source": "Black Forest Labs（Hugging Face）",
       "unconfirmed": false,
-      "whyItMatters": "画像生成のFLUXで知られる同社が初の言語モデルを公開し、フローマッチングによる並行生成という新しい生成方式を示した。"
+      "whyItMatters": "画像生成のFLUXで知られる同社が初の言語モデルを公開し、フローマッチングによる並行生成という新しい生成方式を示した。",
+      "section": "モデル"
     },
     {
       "headline": "NEC、Claude Codeで基幹システム刷新を支援するサービスを12月開始——先行適用で実装・テスト工数を約7割削減",
@@ -37,7 +40,8 @@
       "url": "https://ai.watch.impress.co.jp/docs/news/2162077.html",
       "source": "NEC（Impress AI Watch報道）",
       "unconfirmed": false,
-      "whyItMatters": "国内大手SIerがClaude Codeによる基幹システム刷新支援を正式メニュー化し、先行適用で工数約7割削減をうたう。"
+      "whyItMatters": "国内大手SIerがClaude Codeによる基幹システム刷新支援を正式メニュー化し、先行適用で工数約7割削減をうたう。",
+      "section": "エージェント"
     },
     {
       "headline": "OECD、経済見通し12月版のAI特集を公表——生成AIを使う成人は3分の2に達するも、仕事で毎日使う人は平均6％、生産性押し上げは年0.2〜0.6ポイントと試算",
@@ -45,7 +49,8 @@
       "url": "https://www.oecd.org/en/about/news/speech-statements/2026/12/launch-of-the-oecd-economic-outlook-remarks-by-oecd-secretary-general-mathias-cormann.html",
       "source": "OECD",
       "unconfirmed": false,
-      "whyItMatters": "62カ国・約7万人調査で日常利用と業務統合の差が示され、生産性押し上げは年0.2〜0.6ポイントと試算された。"
+      "whyItMatters": "62カ国・約7万人調査で日常利用と業務統合の差が示され、生産性押し上げは年0.2〜0.6ポイントと試算された。",
+      "section": "ビジネス・人材"
     }
   ],
   "sections": {

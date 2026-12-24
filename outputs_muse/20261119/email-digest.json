@@ -13,7 +13,8 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
       "source": "Google",
       "unconfirmed": false,
-      "whyItMatters": "Googleの新フロンティアモデルが正式リリースされ、API・アプリ・Copilotで同日提供開始。CarbonとHydrogenの中間価格で知能指数3位を記録し、モデル選択の標準が変わる。"
+      "whyItMatters": "Googleの新フロンティアモデルが正式リリースされ、API・アプリ・Copilotで同日提供開始。CarbonとHydrogenの中間価格で知能指数3位を記録し、モデル選択の標準が変わる。",
+      "section": "モデル"
     },
     {
       "headline": "Tencent、「Hy4 Flash」の重みをオープン公開——FP8版とBase版も同時公開",
@@ -21,7 +22,8 @@
       "url": "https://huggingface.co/tencent/Hy4-flash",
       "source": "Tencent Hunyuan（Hugging Face）",
       "unconfirmed": false,
-      "whyItMatters": "総パラメータ220Bのネイティブマルチモーダルモデルがオープンウェイトで公開。FP8版とBase版も同時に出て、ローカル・自社環境での大規模モデル活用の選択肢が広がった。"
+      "whyItMatters": "総パラメータ220Bのネイティブマルチモーダルモデルがオープンウェイトで公開。FP8版とBase版も同時に出て、ローカル・自社環境での大規模モデル活用の選択肢が広がった。",
+      "section": "モデル"
     },
     {
       "headline": "Google DeepMind、ワールドモデル「Genie 4」をProject Genieで提供開始——AI Ultra加入者が利用可能に",
@@ -29,7 +31,8 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
       "source": "Google DeepMind",
       "unconfirmed": false,
-      "whyItMatters": "対話で世界をリアルタイム編集できるワールドモデルが一般利用フェーズに入った。世界モデルが研究デモから製品体験へ移る転換点。"
+      "whyItMatters": "対話で世界をリアルタイム編集できるワールドモデルが一般利用フェーズに入った。世界モデルが研究デモから製品体験へ移る転換点。",
+      "section": "モデル"
     },
     {
       "headline": "LIXIL、設計図面から建材を自動で拾い出す「AI見積システム」を導入——積算時間を約62％削減へ",
@@ -37,7 +40,8 @@
       "url": "https://built.itmedia.co.jp/bt/articles/2611/18/news081.html",
       "source": "BUILT（LIXILプレスリリース）",
       "unconfirmed": false,
-      "whyItMatters": "図面読み取りから建材拾い出しまでを自動化し積算時間を約62％削減する国内の建設×AI事例。図面AIの業務効果が具体的な数字で示された。"
+      "whyItMatters": "図面読み取りから建材拾い出しまでを自動化し積算時間を約62％削減する国内の建設×AI事例。図面AIの業務効果が具体的な数字で示された。",
+      "section": "建設×AI"
     },
     {
       "headline": "政府、AI駆動型シンクタンク「重要技術戦略研究所（ICETS）」を設立",
@@ -45,7 +49,8 @@
       "url": "https://www.jiji.com/jc/article?k=2026111700749&g=soc",
       "source": "時事通信",
       "unconfirmed": false,
-      "whyItMatters": "政府がAIで先端技術情報を網羅的に読み解く専任シンクタンクを設立。経済安全保障と科学技術政策へのAI活用が組織として動き出した。"
+      "whyItMatters": "政府がAIで先端技術情報を網羅的に読み解く専任シンクタンクを設立。経済安全保障と科学技術政策へのAI活用が組織として動き出した。",
+      "section": "政策・政府"
     }
   ],
   "sections": {

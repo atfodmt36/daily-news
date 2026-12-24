@@ -13,7 +13,8 @@
       "url": "https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway",
       "source": "Vercel",
       "unconfirmed": false,
-      "whyItMatters": "3T級のオープンウェイト・マルチモーダル推論モデルが100万トークン文脈で提供開始され、コーディングとcomputer-useエージェント向けの選択肢が広がった。"
+      "whyItMatters": "3T級のオープンウェイト・マルチモーダル推論モデルが100万トークン文脈で提供開始され、コーディングとcomputer-useエージェント向けの選択肢が広がった。",
+      "section": "モデル"
     },
     {
       "headline": "Microsoft、音声認識モデル「MAI-Transcribe-2.5」を公開——FLEURSで64言語平均WER 4.5%、1時間の音声を6秒未満で処理",
@@ -21,7 +22,8 @@
       "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
       "source": "Microsoft AI",
       "unconfirmed": false,
-      "whyItMatters": "64言語平均WER 4.5%で首位、1時間の音声を6秒未満で処理する音声認識モデルが1時間0.10ドルで公開された。"
+      "whyItMatters": "64言語平均WER 4.5%で首位、1時間の音声を6秒未満で処理する音声認識モデルが1時間0.10ドルで公開された。",
+      "section": "モデル"
     },
     {
       "headline": "デジタル庁、AI・デジタル改革原則の修正案を公開——「人が実質的に主導する条件」の検討とAIを監視できる人材育成を追加",
@@ -29,7 +31,8 @@
       "url": "https://www.digital.go.jp/councils/ai-digital-expert",
       "source": "デジタル庁",
       "unconfirmed": false,
-      "whyItMatters": "人が実質的に主導する条件の検討とAIを監視できる人材育成が原則修正案に盛り込まれ、日本の行政AIガバナンスの方向性が具体化した。"
+      "whyItMatters": "人が実質的に主導する条件の検討とAIを監視できる人材育成が原則修正案に盛り込まれ、日本の行政AIガバナンスの方向性が具体化した。",
+      "section": "政策・政府"
     },
     {
       "headline": "イクシス、4脚ロボット「Vision60」をBIM/CIM連動自動巡回システム「i-Con Walker」に連携完了",
@@ -37,7 +40,8 @@
       "url": "https://prtimes.jp/main/html/rd/p/000000091.000044685.html",
       "source": "株式会社イクシス（PR TIMES）",
       "unconfirmed": false,
-      "whyItMatters": "Revitモデルから巡回経路を自動生成し取得データをBIM/CIMへ戻す自動巡回が4脚ロボットで現場実証に入る。"
+      "whyItMatters": "Revitモデルから巡回経路を自動生成し取得データをBIM/CIMへ戻す自動巡回が4脚ロボットで現場実証に入る。",
+      "section": "建設×AI"
     },
     {
       "headline": "Ai2、3D視覚理解に強いオープンモデル「Molmo 3」を公開——4B／8B、深度推定でGemini 4 Argonを上回る",
@@ -45,7 +49,8 @@
       "url": "https://www.unite.ai/ai2-releases-open-weight-molmo-3-for-3d-vision-and-spatial-reasoning/",
       "source": "Ai2（Allen Institute for AI）",
       "unconfirmed": false,
-      "whyItMatters": "深度推定でGemini 4 Argonを上回る3D視覚理解オープンモデルがデータ・コード込みでApache 2.0公開された。"
+      "whyItMatters": "深度推定でGemini 4 Argonを上回る3D視覚理解オープンモデルがデータ・コード込みでApache 2.0公開された。",
+      "section": "モデル"
     }
   ],
   "sections": {

@@ -13,7 +13,8 @@
       "url": "https://huggingface.co/TontaubeAI/TontaubeV1.1-int4",
       "source": "TontaubeAI (Hugging Face)",
       "unconfirmed": false,
-      "whyItMatters": "オープンなTTSモデルが小型化し、音声クローンがCPUや小型GPUでも扱えるようになる。音声AIのローカル運用の選択肢が広がる。"
+      "whyItMatters": "オープンなTTSモデルが小型化し、音声クローンがCPUや小型GPUでも扱えるようになる。音声AIのローカル運用の選択肢が広がる。",
+      "section": "モデル"
     },
     {
       "headline": "Recraft、高速画像モデル「V4.1 Flash V2」を公開——生成中央値1.1秒、価格は据え置き",
@@ -21,7 +22,8 @@
       "url": "https://www.recraft.ai/blog/meet-recraft-v4-1-flash",
       "source": "Recraft",
       "unconfirmed": false,
-      "whyItMatters": "高速画像生成モデルの新版が価格据え置きで登場。生成中央値1.1秒は制作ワークフローの待ち時間をさらに縮める。"
+      "whyItMatters": "高速画像生成モデルの新版が価格据え置きで登場。生成中央値1.1秒は制作ワークフローの待ち時間をさらに縮める。",
+      "section": "モデル"
     },
     {
       "headline": "AWS、Bedrock AgentCoreの次世代ランタイムを新規ランタイムのデフォルトに——2GBイメージのP75起動は29.7秒から2秒未満へ",
@@ -29,7 +31,8 @@
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/new-agentcore-runtime-default/",
       "source": "AWS (What's New)",
       "unconfirmed": false,
-      "whyItMatters": "AgentCoreの次世代ランタイムがデフォルト化し、起動が29.7秒から2秒未満へ。エージェント基盤の実運用コストと応答性が大きく改善する。"
+      "whyItMatters": "AgentCoreの次世代ランタイムがデフォルト化し、起動が29.7秒から2秒未満へ。エージェント基盤の実運用コストと応答性が大きく改善する。",
+      "section": "エージェント"
     },
     {
       "headline": "Autodesk傘下MaintainX、設備保全AI「Asset Intelligence」を発表",
@@ -37,7 +40,8 @@
       "url": "https://www.getmaintainx.com/blog/introducing-asset-intelligence",
       "source": "MaintainX",
       "unconfirmed": false,
-      "whyItMatters": "設備保全AIが異常検知から推奨対応付きの作業指示化まで担う発表。建設・インフラ現場にも通じる保全DXの具体例として注目できる。"
+      "whyItMatters": "設備保全AIが異常検知から推奨対応付きの作業指示化まで担う発表。建設・インフラ現場にも通じる保全DXの具体例として注目できる。",
+      "section": "建設×AI"
     },
     {
       "headline": "Microsoft Frontier Company、約500件のAI案件の知見を公表——成果の鍵は技術より運用",
@@ -45,7 +49,8 @@
       "url": "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/",
       "source": "Microsoft（公式ブログ）",
       "unconfirmed": false,
-      "whyItMatters": "約500件のAI案件から、成果の鍵は技術より運用だと大規模事例で示された。AI導入の成否を分ける要因が具体的な数字で把握できる。"
+      "whyItMatters": "約500件のAI案件から、成果の鍵は技術より運用だと大規模事例で示された。AI導入の成否を分ける要因が具体的な数字で把握できる。",
+      "section": "ビジネス・人材"
     }
   ],
   "sections": {

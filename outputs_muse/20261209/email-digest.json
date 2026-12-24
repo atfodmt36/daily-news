@@ -13,7 +13,8 @@
       "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
       "source": "inclusionAI (Ant Group) / Hugging Face",
       "unconfirmed": false,
-      "whyItMatters": "560BのマルチモーダルMoEをオープン公開し、コーディングベンチマークDeepSWEで72.1%を記録した大規模モデル。"
+      "whyItMatters": "560BのマルチモーダルMoEをオープン公開し、コーディングベンチマークDeepSWEで72.1%を記録した大規模モデル。",
+      "section": "モデル"
     },
     {
       "headline": "Google、画像モデル「Nano Banana 3」を公開——対象ごとの精密編集とレイヤー分割に対応",
@@ -21,7 +22,8 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
       "source": "Google",
       "unconfirmed": false,
-      "whyItMatters": "対象ごとの精密編集とレイヤー分割に対応したGoogleの新画像モデルで、AI Studioと企業向けプラットフォームでも同時にGAとなった。"
+      "whyItMatters": "対象ごとの精密編集とレイヤー分割に対応したGoogleの新画像モデルで、AI Studioと企業向けプラットフォームでも同時にGAとなった。",
+      "section": "モデル"
     },
     {
       "headline": "Meta、軽量モデル「Muse Ember 1.1」を公開——タスク単価は約半分、価格も3割引き",
@@ -29,7 +31,8 @@
       "url": "https://research.meta.ai/blog/muse-ember-1-1",
       "source": "Meta",
       "unconfirmed": false,
-      "whyItMatters": "タスク単価を約半分にし価格も3割引きにしたMetaの軽量モデルで、同日にGoogleの企業向け基盤でもPreview提供が始まった。"
+      "whyItMatters": "タスク単価を約半分にし価格も3割引きにしたMetaの軽量モデルで、同日にGoogleの企業向け基盤でもPreview提供が始まった。",
+      "section": "モデル"
     },
     {
       "headline": "PFN、翻訳特化LLM「PLaMo 3 Translate」の8B版APIを提供開始——2か月間は無償枠",
@@ -37,7 +40,8 @@
       "url": "https://ai.watch.impress.co.jp/docs/news/2162782.html",
       "source": "Preferred Networks / AI Watch",
       "unconfirmed": false,
-      "whyItMatters": "国産の翻訳特化LLMの8B版APIが提供開始され、2か月間の無償枠が用意された。"
+      "whyItMatters": "国産の翻訳特化LLMの8B版APIが提供開始され、2か月間の無償枠が用意された。",
+      "section": "モデル"
     },
     {
       "headline": "Microsoft、Copilot と Cowork のセキュリティ・ガバナンス機能群を発表（Agent 365 ツールガバナンス等がGA）",
@@ -45,7 +49,8 @@
       "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026/ba-p/4580096",
       "source": "Microsoft Copilot Blog (Tech Community)",
       "unconfirmed": false,
-      "whyItMatters": "Agent 365のツールガバナンス等がGAとなり、企業がCopilotとCoworkを安全に管理する機能群が揃った。"
+      "whyItMatters": "Agent 365のツールガバナンス等がGAとなり、企業がCopilotとCoworkを安全に管理する機能群が揃った。",
+      "section": "エージェント"
     }
   ],
   "sections": {

@@ -13,7 +13,8 @@
       "url": "https://x.com/MistralAI/status/2133584867233268201",
       "source": "Mistral AI（公式X）",
       "unconfirmed": false,
-      "whyItMatters": "95Bと422Bの大型オープンウェイトがトレント配布とAPIで同時に出て、ローカル運用の選択肢が広がった。"
+      "whyItMatters": "95Bと422Bの大型オープンウェイトがトレント配布とAPIで同時に出て、ローカル運用の選択肢が広がった。",
+      "section": "モデル"
     },
     {
       "headline": "Thinking Machines、常時知覚型の対話モデル「Inkling Interaction」を公開",
@@ -21,7 +22,8 @@
       "url": "https://x.com/thinkymachines/status/2133685925726740694",
       "source": "ML_Bear Times",
       "unconfirmed": false,
-      "whyItMatters": "世界を常時知覚し必要なときだけ話す対話モデルが登場し、音声対話の設計が変わりうる。"
+      "whyItMatters": "世界を常時知覚し必要なときだけ話す対話モデルが登場し、音声対話の設計が変わりうる。",
+      "section": "モデル"
     },
     {
       "headline": "Meta、音声対話モデル「Muse Realtime Voice」を開発者向けに公開——Meta Model APIで提供、200超の音声と11言語対応",
@@ -29,7 +31,8 @@
       "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice",
       "source": "Meta（公式開発者ブログ）",
       "unconfirmed": false,
-      "whyItMatters": "Museアプリの音声基盤がAPIで開放され、日本語を含む11言語・200超の音声で音声エージェントを作れる。"
+      "whyItMatters": "Museアプリの音声基盤がAPIで開放され、日本語を含む11言語・200超の音声で音声エージェントを作れる。",
+      "section": "モデル"
     },
     {
       "headline": "Anthropic、Claudeのエージェントが見つけた生物学の候補数百件をまとめた「Claude Conjectures」を公開",
@@ -37,7 +40,8 @@
       "url": "https://www.anthropic.com/conjectures",
       "source": "Anthropic",
       "unconfirmed": false,
-      "whyItMatters": "エージェントが得た科学候補を最大1億ドルの助成で検証する枠組みは、AI科学活用の新しい形。"
+      "whyItMatters": "エージェントが得た科学候補を最大1億ドルの助成で検証する枠組みは、AI科学活用の新しい形。",
+      "section": "論文・ベンチマーク"
     },
     {
       "headline": "デジタル庁、政府情報システム向けの「AI駆動開発実践ガイドブック」（DS-930）を公表",
@@ -45,7 +49,8 @@
       "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
       "source": "デジタル庁",
       "unconfirmed": false,
-      "whyItMatters": "政府開発でAIに作業を任せる前提の実践指針が標準ガイドラインとして公表され、発注・契約実務に直結する。"
+      "whyItMatters": "政府開発でAIに作業を任せる前提の実践指針が標準ガイドラインとして公表され、発注・契約実務に直結する。",
+      "section": "政策・政府"
     }
   ],
   "sections": {

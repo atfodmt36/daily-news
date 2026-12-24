@@ -13,7 +13,8 @@
       "url": "https://openai.com/index/perplexity-and-intelligence/",
       "source": "openai.com",
       "unconfirmed": false,
-      "whyItMatters": "OpenAIが内部のパープレキシティ値を初めて開示し、変革的能力が出現する0.68〜0.70を業界共通の開発上限とする提案は、フロンティア開発のガバナンスの節目になる。"
+      "whyItMatters": "OpenAIが内部のパープレキシティ値を初めて開示し、変革的能力が出現する0.68〜0.70を業界共通の開発上限とする提案は、フロンティア開発のガバナンスの節目になる。",
+      "section": "論文・ベンチマーク"
     },
     {
       "headline": "Ant Group、医療特化のオープンモデル「LingSante-3.1-flash」を公開——総パラメータ560B級で医療推論のオープンソース最高水準を主張",
@@ -21,7 +22,8 @@
       "url": "https://ant-ling.medium.com/lingsante-3-1-flash-bridging-medical-reasoning-and-real-world-workflows-fdc95f262f64",
       "source": "Ant Ling (Ant Group)",
       "unconfirmed": false,
-      "whyItMatters": "総パラメータ560B級の医療特化オープンモデルが公開され、医療推論でオープンソース最高水準を主張するなど、専門領域モデルの到達点が更新された。"
+      "whyItMatters": "総パラメータ560B級の医療特化オープンモデルが公開され、医療推論でオープンソース最高水準を主張するなど、専門領域モデルの到達点が更新された。",
+      "section": "モデル"
     },
     {
       "headline": "Sarvam AI、新チェックポイント「Sarvam-105B-1711」をオープンウェイト公開——8ベンチ平均73.9を100万トークン0.15ドルで提供",
@@ -29,7 +31,8 @@
       "url": "https://www.sarvam.ai/blogs/sarvam-105b-1711",
       "source": "Sarvam AI",
       "unconfirmed": false,
-      "whyItMatters": "105Bのオープンウェイトが8ベンチ平均42.6から73.9へ大きく向上し、Gemini 3.5 Flash-Liteとほぼ同等性能を約6分の1の価格で提供するとしている。"
+      "whyItMatters": "105Bのオープンウェイトが8ベンチ平均42.6から73.9へ大きく向上し、Gemini 3.5 Flash-Liteとほぼ同等性能を約6分の1の価格で提供するとしている。",
+      "section": "モデル"
     },
     {
       "headline": "Microsoft、画像生成・編集モデル「MAI Image 2.7」と高速版Flashを公開——Foundryでパブリックプレビュー、編集系ベンチで首位",
@@ -37,7 +40,8 @@
       "url": "https://microsoft.ai/news/introducing-mai-image-2-7/",
       "source": "Microsoft AI",
       "unconfirmed": false,
-      "whyItMatters": "Microsoftの画像生成・編集モデルMAI Image 2.7が編集系ベンチで首位を主張しFoundryでプレビュー開始、画像モデル競争の新たな選択肢になった。"
+      "whyItMatters": "Microsoftの画像生成・編集モデルMAI Image 2.7が編集系ベンチで首位を主張しFoundryでプレビュー開始、画像モデル競争の新たな選択肢になった。",
+      "section": "モデル"
     },
     {
       "headline": "GPT-6 Astra Pro、有限体上のリーマン予想を6ページ未満で新証明【続報】",
@@ -45,7 +49,8 @@
       "url": "https://x.com/jdlichtman/status/2124244181417906543",
       "source": "ML_Bear Times",
       "unconfirmed": false,
-      "whyItMatters": "GPT-6 Astra Proが有限体上のリーマン予想の新証明を6ページ未満で提案しStanfordの数学教授も公に認めたとされ、AIによる数学証明の続報として注目される。"
+      "whyItMatters": "GPT-6 Astra Proが有限体上のリーマン予想の新証明を6ページ未満で提案しStanfordの数学教授も公に認めたとされ、AIによる数学証明の続報として注目される。",
+      "section": "論文・ベンチマーク"
     }
   ],
   "sections": {

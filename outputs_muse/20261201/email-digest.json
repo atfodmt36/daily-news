@@ -13,7 +13,8 @@
       "url": "https://x.com/DarioAmodei/status/2127395811915145423",
       "source": "ML_Bear Times",
       "unconfirmed": false,
-      "whyItMatters": "次期フロンティアモデルの事前学習を6週間以上延期し、AI法制の5原則まで提案したAnthropicの安全性優先の表明で、政策面でも影響が大きい。"
+      "whyItMatters": "次期フロンティアモデルの事前学習を6週間以上延期し、AI法制の5原則まで提案したAnthropicの安全性優先の表明で、政策面でも影響が大きい。",
+      "section": "政策・政府"
     },
     {
       "headline": "Mistral、画像・動画・多言語テキストを単一埋め込み空間に統合するオープンウェイトモデル「Clipstral」を公開",
@@ -21,7 +22,8 @@
       "url": "https://mistral.ai/news/mistral-multimodal-embed/",
       "source": "Mistral AI",
       "unconfirmed": false,
-      "whyItMatters": "画像・動画・多言語テキストを単一埋め込み空間に統合するオープンウェイトの新モデルで、検索基盤に広く使われ得る。"
+      "whyItMatters": "画像・動画・多言語テキストを単一埋め込み空間に統合するオープンウェイトの新モデルで、検索基盤に広く使われ得る。",
+      "section": "モデル"
     },
     {
       "headline": "DeepSeek、数学推論モデル「DeepSeek-Math-V2」をオープン公開",
@@ -29,7 +31,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-Math-V2",
       "source": "Hugging Face（DeepSeek公式モデルカード）",
       "unconfirmed": false,
-      "whyItMatters": "IMO 2025で金メダル水準を記録したとされる数学推論モデルがオープン公開され、検証可能な推論研究の材料になる。"
+      "whyItMatters": "IMO 2025で金メダル水準を記録したとされる数学推論モデルがオープン公開され、検証可能な推論研究の材料になる。",
+      "section": "モデル"
     },
     {
       "headline": "Tencent、プロ向け3Dアセット生成モデル「Hy3D 3.6」を発表",
@@ -37,7 +40,8 @@
       "url": "https://www.prnewswire.com/news-releases/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation-302952420.html",
       "source": "PR Newswire／Tencent",
       "unconfirmed": false,
-      "whyItMatters": "プロ向け3Dアセット生成モデルの新版で、3D生成モデルの実務投入が一段進んだことを示す。"
+      "whyItMatters": "プロ向け3Dアセット生成モデルの新版で、3D生成モデルの実務投入が一段進んだことを示す。",
+      "section": "モデル"
     },
     {
       "headline": "Claude Projects、TeamとEnterpriseプランでベータ提供開始（並列スレッド実行・関連APIも対応）",
@@ -45,7 +49,8 @@
       "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
       "source": "Anthropic",
       "unconfirmed": false,
-      "whyItMatters": "Claude Projectsが並列スレッド実行を備えてTeam/Enterpriseでベータ開始となり、エージェント型の仕事の進め方が変わり得る。"
+      "whyItMatters": "Claude Projectsが並列スレッド実行を備えてTeam/Enterpriseでベータ開始となり、エージェント型の仕事の進め方が変わり得る。",
+      "section": "生成AI・その他"
     }
   ],
   "sections": {

@@ -13,7 +13,8 @@
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "source": "OpenAI",
       "unconfirmed": false,
-      "whyItMatters": "音声・動画を直接理解する新フラッグシップが公開され、Codexに数時間〜1日超自律的に働くpersistent modeが加わった。"
+      "whyItMatters": "音声・動画を直接理解する新フラッグシップが公開され、Codexに数時間〜1日超自律的に働くpersistent modeが加わった。",
+      "section": "モデル"
     },
     {
       "headline": "Anthropic、リスクレポートを更新——自動AI研究開発の破滅的リスク評価を「low」から「uncertain」へ引き上げ、次期フロンティアモデルの事前学習を1月まで延期",
@@ -21,7 +22,8 @@
       "url": "https://www.anthropic.com/responsible-scaling-policy",
       "source": "Anthropic（公式）",
       "unconfirmed": false,
-      "whyItMatters": "自動AI研究開発の破滅的リスク評価が引き上げられ、次期フロンティアモデルの事前学習延期まで決まった安全性判断の転換。"
+      "whyItMatters": "自動AI研究開発の破滅的リスク評価が引き上げられ、次期フロンティアモデルの事前学習延期まで決まった安全性判断の転換。",
+      "section": "論文・ベンチマーク"
     },
     {
       "headline": "完全オープンな数学モデル「FM-Pochi-32B」を公開——重みだけでなく学習データ・コード・中間チェックポイントまで公開し、IMO相当評価で銅メダル水準",
@@ -29,7 +31,8 @@
       "url": "https://arxiv.org/abs/2612.17241v1",
       "source": "arXiv（FM-Pochi-32B論文）",
       "unconfirmed": false,
-      "whyItMatters": "重みだけでなく学習データ・コード・中間チェックポイントまで公開する完全オープンモデルで、透明性の水準を引き上げた。"
+      "whyItMatters": "重みだけでなく学習データ・コード・中間チェックポイントまで公開する完全オープンモデルで、透明性の水準を引き上げた。",
+      "section": "モデル"
     },
     {
       "headline": "日本語特化の軽量OCRモデル「Orono Tiny」が公開——約47MBでMac CPUでも1.83頁/秒、重みと推論ライブラリをMITライセンスで配布",
@@ -37,7 +40,8 @@
       "url": "https://mori-kamiyama.github.io/blog/orono-tiny-release/",
       "source": "森川結太（開発者ブログ）",
       "unconfirmed": false,
-      "whyItMatters": "約47MBでMac CPUでも動く日本語特化の軽量OCRがMITライセンスで公開され、日本語文書処理の選択肢が広がった。"
+      "whyItMatters": "約47MBでMac CPUでも動く日本語特化の軽量OCRがMITライセンスで公開され、日本語文書処理の選択肢が広がった。",
+      "section": "モデル"
     },
     {
       "headline": "東洋建設、生成AIで粉塵を判定し散水を自動制御する「粉塵判定・抑制システム」を開発——ダンプ走行の現場実証で一連の自動化を確認",
@@ -45,7 +49,8 @@
       "url": "https://prtimes.jp/main/html/rd/p/000000117.000127007.html",
       "source": "東洋建設（プレスリリース）",
       "unconfirmed": false,
-      "whyItMatters": "カメラ映像の粉塵判定から散水制御までを自動化する建設現場の生成AIシステムで、現場実証まで確認された。"
+      "whyItMatters": "カメラ映像の粉塵判定から散水制御までを自動化する建設現場の生成AIシステムで、現場実証まで確認された。",
+      "section": "建設×AI"
     }
   ],
   "sections": {
