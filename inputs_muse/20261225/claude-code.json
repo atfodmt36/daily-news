@@ -1,0 +1,186 @@
+{
+  "date": "2026/12/25",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-24T08:00:00+09:00",
+    "to": "2026-12-25T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 11,
+  "items": [
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Microsoft CopilotのSalesforceプラグイン（Copilotforce）がパブリックプレビュー、GAは2027年1月30日を予定",
+      "summary": "Copilot Chat・Cowork・Word・Excel・PowerPoint・Teams・Outlookから、Salesforceの最新データと約38の営業向けスキルを使えるようになります。利用にはSalesforceとMicrosoft 365の両管理者による設定が必要です。初回掲載は12/23で、12/25早朝（日本時間）に本文が更新されました。公開アーカイブのみで確認し、Microsoftの公式ページでは裏を取れていません。",
+      "url": "https://mc.merill.net/message/MC1603749",
+      "source": "Microsoft 365 メッセージセンター（公開アーカイブ）",
+      "published_at": "2026-12-25T04:10:10+09:00",
+      "unconfirmed": true,
+      "status": "preview",
+      "tags": [
+        "secondary",
+        "MC1603749",
+        "updated"
+      ],
+      "collected_at": "2026-12-25T08:27:10+09:00"
+    },
+    {
+      "topic": "Claude Code",
+      "headline": "Claude Code v2.1.358、Windowsのautoモードで削除対象が明示されないrmを検査",
+      "summary": "WindowsのGit Bashで、「cd out && rm -rf *」のように対象が書かれていないrmを、autoモードが確認要求や拒否で止めずに検査するようになりました。変更点はこの1件です。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "source": "Anthropic（GitHub Releases）",
+      "published_at": "2026-12-24T12:55:01+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "permissions",
+        "windows"
+      ],
+      "related_urls": [
+        "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
+      ],
+      "collected_at": "2026-12-25T08:27:10+09:00"
+    },
+    {
+      "topic": "GitHub Copilot",
+      "headline": "GitHub Copilot for JetBrains、自動化のcron実行（プレビュー）とMCPの入力要求に対応",
+      "summary": "定時実行できるcronトリガー（プレビュー）、インラインチャットのCopilot Chatへの引き継ぎ、リモート環境でのセッション開始などを追加しました。エージェントセッションのassisted approvalsはGAです。対象プランの記載はありません。",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "source": "GitHub",
+      "published_at": "2026-12-25T04:35:18+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "jetbrains",
+        "mcp",
+        "partly-preview"
+      ],
+      "collected_at": "2026-12-25T08:27:10+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Sales Marker、営業向けパーソナルエージェント「Mira」と自社LLM「Aun」を発表",
+      "summary": "商談準備、提案書の下書き、CRM更新など8種類の営業業務を担うAIエージェントです。提供開始に向けた準備中で時期と料金は未定、基盤のAunも開発中です。メール送信やCRM更新など取り消せない操作の前には承認を求めます。",
+      "url": "https://prtimes.com/main/html/rd/p/000000248.000097462.html",
+      "source": "株式会社Sales Marker",
+      "published_at": "2026-12-24T14:01:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "営業",
+        "AIエージェント"
+      ],
+      "collected_at": "2026-12-25T08:27:10+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "NTTデータ・ウェーブ、営業AIとインテントデータの活用で有効商談が年約10件から約60件に",
+      "summary": "Sales Markerの導入事例です。有効商談数は新規開拓体制の立ち上げ時の年約10件から、導入後約2年で年約60件に増えました（インタビューに基づく概数）。伴走支援や営業人員の増加（約3人から6〜7人）も含む結果で、AIだけの効果ではありません。",
+      "url": "https://prtimes.com/main/html/rd/p/000000249.000097462.html",
+      "source": "株式会社Sales Marker",
+      "published_at": "2026-12-24T16:31:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "営業",
+        "導入事例"
+      ],
+      "collected_at": "2026-12-25T08:27:10+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "QUICK、AIエージェントから金融・経済データを使える「QUICK MCP」を提供開始",
+      "summary": "株価・為替・企業情報・マクロ経済指標などを、Claudeを含むMCP対応のAIアプリへ提供するサービスです。投資家向け情報提供、コールセンターの自動応答、運用レポート作成などを想定しています。料金と契約条件の記載はありません。",
+      "url": "https://prtimes.com/main/html/rd/p/000000060.000152643.html",
+      "source": "株式会社QUICK",
+      "published_at": "2026-12-24T15:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "金融",
+        "MCP"
+      ],
+      "collected_at": "2026-12-25T08:27:10+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "船井総合研究所、Zoho CRM連携のAI帳票作成ツール「CRM帳票」を提供開始",
+      "summary": "既存のExcel・Word・PDF帳票からAIが差し込み項目を抽出し、見積書や請求書のテンプレートを作るツールで、1回最大2,000件まで一括発行できます。月額33,000円（税込、基本料を含む。Zoho利用料は別）で、対象は同社の支援実績がありZoho CRM Enterprise以上などを契約する企業です。提供開始は12/22、発表は12/24です。",
+      "url": "https://prtimes.com/main/html/rd/p/000000187.000054075.html",
+      "source": "株式会社船井総合研究所",
+      "published_at": "2026-12-24T17:30:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "営業",
+        "経理",
+        "帳票"
+      ],
+      "collected_at": "2026-12-25T08:27:10+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "コンセント、広報・営業ツール制作をAIで仕組み化する支援サービスを開始",
+      "summary": "制作物の目的・対象読者・デザインルールをAIのワークフローに組み込み、社内での制作を6段階で支援します。単発のクリエイティブ制作や戦略立案は対象外で、料金は公表していません。",
+      "url": "https://prtimes.com/main/html/rd/p/000000055.000027489.html",
+      "source": "株式会社コンセント",
+      "published_at": "2026-12-24T15:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "広報",
+        "営業"
+      ],
+      "collected_at": "2026-12-25T08:27:10+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "信用金庫の生成AI共同研究会「GEN×しんきんラボ」が第2期、参加は46団体に",
+      "summary": "neoAIと城南信用金庫・京都中央信用金庫などが運営する研究会で、参加は2026年11月27日時点で43信用金庫と関連3団体です（2025年10月の発足時は29信用金庫）。第2期は2026年10月から2027年9月までで、顧客・個人情報の扱い、全職員への展開、AIエージェントの活用を扱います。",
+      "url": "https://prtimes.com/main/html/rd/p/000000073.000109048.html",
+      "source": "株式会社neoAI",
+      "published_at": "2026-12-24T11:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "金融",
+        "組織導入"
+      ],
+      "collected_at": "2026-12-25T08:27:10+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Biz Freak、製造業のAI活用を支援する「製造業AX」を提供開始",
+      "summary": "PKSHA Technologyグループの同社が、設計・開発、生産・品質、営業・見積、技能継承の4領域で企画から現場定着まで支援します。事例では、図面を自社で製造できるかの一次判定をAIが1図面あたり最長3分22秒で行い、最終判断は人が担います（同社公表）。",
+      "url": "https://prtimes.com/main/html/rd/p/000000032.000139584.html",
+      "source": "株式会社Biz Freak",
+      "published_at": "2026-12-24T17:33:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "製造業",
+        "導入支援"
+      ],
+      "collected_at": "2026-12-25T08:27:10+09:00"
+    },
+    {
+      "topic": "その他",
+      "headline": "Laboro.AI、少数の問題での事前検証によりAIの正答予測の誤差を最大約4割減らせると報告",
+      "summary": "AIごとに31問の結果を先に見た場合、まったく見ない場合に比べて正答予測の誤差が最大約4割減りました。過去の成績だけに基づく12手法は、新しいベンチマークでは全問を50%と予測する場合を上回りませんでした。NeurIPS 2026のコンペティション部門で発表した論文の紹介です。",
+      "url": "https://prtimes.com/main/html/rd/p/000000080.000027192.html",
+      "source": "株式会社Laboro.AI",
+      "published_at": "2026-12-24T15:30:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "research",
+        "evaluation"
+      ],
+      "related_urls": [
+        "https://arxiv.org/abs/2612.21422"
+      ],
+      "collected_at": "2026-12-25T08:27:10+09:00"
+    }
+  ]
+}
