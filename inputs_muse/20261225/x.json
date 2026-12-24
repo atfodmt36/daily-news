@@ -1,0 +1,108 @@
+{
+  "date": "2026/12/25",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-24T08:00:00+09:00",
+    "to": "2026-12-25T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 8,
+  "items": [
+    {
+      "headline": "OpenAI、ChatGPTとCodexに音声生成を搭載——効果音・環境音・器楽・音声をテキストから生成",
+      "summary": "OpenAIは12月23日、ChatGPTとCodexに音生成専用モデルを追加した。有料プランのWeb・デスクトップ版で、テキストの指示から効果音、環境音、器楽、台詞音声を高忠実度ステレオで生成し重ね合わせることができ、ゲームや動画の制作に使える。生成物にはSynthIDの電子透かしが入る。公式開発者アカウントが発表した。",
+      "url": "https://x.com/OpenAIDevs/status/2135893542556123305",
+      "source": "OpenAI",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/OpenAIDevs/status/2135893542556123305",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-24T13:46:31+09:00"
+    },
+    {
+      "headline": "Sakana AI、書き言葉の読みに強い日本語TTS「LongTail-TTS」と評価ベンチマーク「SpeechFreq-Yomi」を公開",
+      "summary": "Sakana AIは12月23日、書き言葉の読みに強い日本語音声合成モデル「LongTail-TTS」の重みと、話し言葉での出現頻度別に読みの正確さを測るベンチマーク「SpeechFreq-Yomi」を公開した。約12.6万組の語と読みを含む合成音声データで学習し、書き起こしに一度も現れなかった語の読みの正答率は50%から92%に向上、常用漢字のベンチマークでは95.6%の正答率を達成した。",
+      "url": "https://pub.sakana.ai/j-tts/",
+      "source": "Sakana AI",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/SakanaAILabs/status/2135876859233714330",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-24T13:46:31+09:00"
+    },
+    {
+      "headline": "OpenBMB、全二重オムニモーダルエージェントモデル「MiniCPM-o 5.5」のAPIを公開",
+      "summary": "OpenBMB（ModelBest）は12月23日、聞く・見る・話すを同時にこなしながら思考とツール呼び出しを行うネイティブ全二重オムニモーダルエージェントモデル「MiniCPM-o 5.5」（35B-A3B MoE）のAPIを公開した。自社ベンチマークOmniLiveActで37.0%を記録し、端末向け最適化でメモリ使用量を82%削減したとしている。モデルの重みは今後公開予定。",
+      "url": "https://github.com/OpenBMB/MiniCPM-V",
+      "source": "OpenBMB",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "x_url": "https://x.com/jiansong923/status/2135749515084812670",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-24T13:46:31+09:00"
+    },
+    {
+      "headline": "Snorkelとプリンストン大ら、シニア級課題の新ベンチマーク「Senior SWE-bench」を論文公開——最良でも正答60.7%、品質込みでは34.6%",
+      "summary": "Snorkel AIとプリンストン大学などの研究チームは、コーディングエージェントをシニアエンジニア相当の仕事で測るベンチマーク「Senior SWE-bench」の論文をarXivで公開した（arXiv:2612.35119）。要件が曖昧な100課題を検証エージェントとコード品質の評価（taste judge）で採点し、46構成の評価では最良の振る舞い正答率が60.7%、品質込みの総合では34.6%にとどまった。",
+      "url": "https://arxiv.org/abs/2612.35119v1",
+      "source": "arXiv",
+      "topic": "論文・ベンチマーク",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ComputerPapers/status/2135895079327838220",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-24T13:46:31+09:00"
+    },
+    {
+      "headline": "Hugging Face、ダウンロードする量子化ファイルそのものを測る「Local LLM Leaderboard」v0.1を公開",
+      "summary": "Hugging FaceのOpenEvalsチームは12月22日、ローカルLLMの量子化ファイルそのものを評価する「Local LLM Leaderboard」v0.1プレビューを公開した。約12,000 GPU時間を投じ、DeepSWEとTerminal-Bench 2.1の平均によるLocal AI Intelligence Indexで採点し、必要VRAMや処理時間とあわせて比較できる。",
+      "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+      "source": "Hugging Face",
+      "topic": "評価",
+      "unconfirmed": false,
+      "x_url": "https://x.com/fujiNOwater/status/2135755321863794866",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-24T13:46:31+09:00"
+    },
+    {
+      "headline": "大和総研、品質管理部門にAIエージェント組織「Quality-AI課」を創設——進捗評価の初回報告を12営業日から3営業日に短縮",
+      "summary": "大和総研は12月18日、品質管理部門にAIエージェントで構成する業務遂行組織「Quality-AI課」を創設したと発表した。月次のプロジェクト進捗評価業務（資料確認から報告書作成まで）を2026年10月からの2か月で同課へ移管し、開発部門の責任者への初回報告を従来の12営業日目から3営業日目へ、9営業日の短縮を達成した。承認と最終判断は人が担う。",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news024.html",
+      "source": "大和総研",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "x_url": "https://x.com/codo__ai/status/2135873102584426913",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-24T13:46:31+09:00"
+    },
+    {
+      "headline": "JR西日本ITソリューションズ、TOKIUMの経理AIを導入——月約900件の請求書処理を電子化",
+      "summary": "TOKIUMは12月24日、JR西日本ITソリューションズがTOKIUMインボイス、TOKIUM電子帳簿保存、TOKIUM AI明細入力を導入したと発表した。月約900件にのぼる紙・メールの請求書処理を電子化し、関連帳票も含めたペーパーレス化を進める。",
+      "url": "https://x.com/TOKIUM1/status/2135918421783220606",
+      "source": "TOKIUM",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "x_url": "https://x.com/TOKIUM1/status/2135918421783220606",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-24T13:46:31+09:00"
+    },
+    {
+      "headline": "LegalOn Technologies、動画生成AIエージェント「Utsushiyo（うつしよ）」をリリース",
+      "summary": "LegalOn Technologiesは12月24日、AIエージェントと対話しながら動画を生成・制作できるサービス「Utsushiyo（うつしよ）」をリリースした。資料やテキストをもとに映像とナレーションを組み合わせた動画を作れ、SeedanceやKlingなど複数の動画生成モデルを目的にあわせて選べる。料金は動画を作った分だけクレジットを消費する従量課金制。",
+      "url": "https://prtimes.com/main/html/rd/p/000000845.000036601.html",
+      "source": "LegalOn Technologies",
+      "topic": "映像生成・動画AI",
+      "unconfirmed": false,
+      "x_url": "https://x.com/PRTIMES_VIDEO/status/2135950601548910854",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-24T13:46:31+09:00"
+    }
+  ]
+}
