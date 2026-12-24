@@ -13,7 +13,8 @@
       "url": "https://openai.com/index/introducing-gpt-6-cyber/",
       "unconfirmed": false,
       "source": "OpenAI（公式）",
-      "whyItMatters": "サイバー特化モデルが公式発表され、Preparedness上のサイバーリスクがCriticalへ格上げされたことで、防御用途の提供枠組みが具体化しました。"
+      "whyItMatters": "サイバー特化モデルが公式発表され、Preparedness上のサイバーリスクがCriticalへ格上げされたことで、防御用途の提供枠組みが具体化しました。",
+      "section": "モデル"
     },
     {
       "headline": "Anthropic、Claudeに「Personal Finance」を米国ベータ公開　銀行口座を読み取り専用で接続",
@@ -21,7 +22,8 @@
       "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
       "unconfirmed": false,
       "source": "Claude（Anthropic公式）",
-      "whyItMatters": "Claudeが日常の家計相談に踏み込み、金融データ接続という規制の重い領域で製品化が進んだことを示します。"
+      "whyItMatters": "Claudeが日常の家計相談に踏み込み、金融データ接続という規制の重い領域で製品化が進んだことを示します。",
+      "section": "エージェント"
     },
     {
       "headline": "Mistral、Studioに「Managed Agents」と「Apps」を追加（長時間エージェントの実行基盤、トレース・評価も強化）",
@@ -29,7 +31,8 @@
       "url": "https://docs.mistral.ai/resources/release-notes",
       "unconfirmed": false,
       "source": "Mistral Docs（リリースノート）",
-      "whyItMatters": "自作エージェントを同じコードのまま自社サーバーかマネージド環境で長時間動かせる基盤が整い、本番運用の選択肢が増えます。"
+      "whyItMatters": "自作エージェントを同じコードのまま自社サーバーかマネージド環境で長時間動かせる基盤が整い、本番運用の選択肢が増えます。",
+      "section": "エージェント"
     },
     {
       "headline": "Ant Ling、ネイティブマルチモーダルモデル「Ling-3.2-flash」を公開　総560B・有効25B、1Mコンテキスト",
@@ -37,7 +40,8 @@
       "url": "https://developer.ant-ling.com/en/docs/models/ling/",
       "unconfirmed": false,
       "source": "Ant Ling（公式ドキュメント）",
-      "whyItMatters": "画像・動画入力と3D理解を前面に出した大規模マルチモーダルが登場し、空間・視覚タスク向けの新しい選択肢になります。"
+      "whyItMatters": "画像・動画入力と3D理解を前面に出した大規模マルチモーダルが登場し、空間・視覚タスク向けの新しい選択肢になります。",
+      "section": "モデル"
     },
     {
       "headline": "Perplexity、仕事を任せられるAIエージェント「Teammates」をMax向けに提供開始",
@@ -45,7 +49,8 @@
       "url": "https://x.com/perplexity_ai/status/2118389326459670825",
       "unconfirmed": false,
       "source": "Perplexity（公式X）",
-      "whyItMatters": "検索サービスが、タスク実行・スキル・メモリを持つ自発的エージェントを製品化し、同僚のように仕事を任せる方向へ進んでいます。"
+      "whyItMatters": "検索サービスが、タスク実行・スキル・メモリを持つ自発的エージェントを製品化し、同僚のように仕事を任せる方向へ進んでいます。",
+      "section": "エージェント"
     }
   ],
   "sections": {
