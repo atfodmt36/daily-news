@@ -1,0 +1,24 @@
+{
+ "date": "2026/12/25",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-24T08:00:00+09:00",
+  "to": "2026-12-25T08:00:00+09:00"
+ },
+ "source": "web-search",
+ "itemCount": 1,
+ "items": [
+  {
+   "headline": "Indeed Hiring Lab調査、8か国約8万人で仕事でのAI利用が44%から53%に——日本は30%で最低も12ポイント増",
+   "summary": "IndeedのHiring Labが12月22日に公表した8か国・約8万人の労働者調査（Workforce Insightsの1年後の追跡調査）によると、月に数回以上仕事でAIを使う人の割合は2025年の44%から2026年は53%に増え、調査対象の全ての国で上昇した。日本は12ポイント増えたものの30%で8か国中最低だった。個人での利用は52%から67%へ増えて仕事での利用を上回り、AI利用者の55%が十分な研修を受けていないと答えた。",
+   "url": "https://www.singularity.kiwi/ai-use-spreads-hiring-lab-survey-2026/",
+   "source": "Indeed Hiring Lab",
+   "topic": "ビジネス・人材",
+   "unconfirmed": false,
+   "via": "web-search",
+   "breaking": false,
+   "collected_at": "2026-12-25T01:40:25+09:00",
+   "queued_at": "2026-12-25T01:40:25+09:00"
+  }
+ ]
+}

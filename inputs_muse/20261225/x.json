@@ -6,7 +6,7 @@
   "to": "2026-12-25T08:00:00+09:00"
  },
  "source": "x",
- "itemCount": 19,
+ "itemCount": 23,
  "items": [
   {
    "headline": "Fermion Research、26.4B推論モデルを4.8GBに圧縮した「Neutrino-2」を公開——9ベンチ平均で精度98.8%維持を主張",
@@ -246,6 +246,58 @@
    "breaking": false,
    "collected_at": "2026-12-24T19:13:26+09:00",
    "queued_at": "2026-12-24T19:13:26+09:00"
+  },
+  {
+   "headline": "東京科学大学Swallowチーム、GPT-OSS Swallow 20B RL v0.2を公開——文脈長128Kに倍増しエージェント評価で全7タスクがベース超え",
+   "summary": "Swallowプロジェクト（東京科学大学・産総研）は12月24日、OpenAIのgpt-oss-20bを日本語強化したGPT-OSS Swallow 20B RL v0.2を公開した。v0.1から最大文脈長を64Kから128Kに倍増し、機械翻訳・高難度STEM・指示追従が向上した。併せて開発したエージェント評価基盤「Inspect Swallow」による日英7種のエージェントタスク全てでベースモデルを上回り、より大きなNVIDIA Nemotron 3.5 Lightning 30B-A3Bにも日本語の質問応答と顧客応対で勝ったとする（いずれも同プロジェクトの測定）。",
+   "url": "https://swallow-llm.github.io/gptoss-swallow.en.html",
+   "source": "Swallow（東京科学大学・産総研）",
+   "topic": "モデル",
+   "unconfirmed": false,
+   "x_url": "https://x.com/chokkanorg/status/2136058949518676124",
+   "via": "x",
+   "breaking": false,
+   "collected_at": "2026-12-25T01:40:25+09:00",
+   "queued_at": "2026-12-25T01:40:25+09:00"
+  },
+  {
+   "headline": "Mistral、Vibeの改良版ハーネスを公開——モデル無変更でCoding Agent IndexがNano 31→42、Flash 43→47",
+   "summary": "Mistral AIは12月24日、コーディングエージェント「Vibe」の改良版ハーネスを公開した。モデルの重みは変えず、Artificial AnalysisのCoding Agent Index v2.1でMistral 5 Nano（Max）が31から42へ11ポイント、Mistral 5 Flash（Max）が43から47へ上昇した。モデル周辺の実行基盤（ハーネス）の工夫だけで小型モデルのエージェント性能が大きく伸びることを示した（スコアはMistral公表・Artificial Analysis測定）。",
+   "url": "https://artificialanalysis.ai/agents/coding-agents/comparisons/mistral-vibe-vs-muse-code",
+   "source": "Mistral AI／Artificial Analysis",
+   "topic": "評価",
+   "unconfirmed": false,
+   "x_url": "https://x.com/MistralAI/status/2136113685974421903",
+   "via": "x",
+   "breaking": false,
+   "collected_at": "2026-12-25T01:40:25+09:00",
+   "queued_at": "2026-12-25T01:40:25+09:00"
+  },
+  {
+   "headline": "Nace AIのDrex Max v2.5、Artificial Analysis Decision Index v2.1で81点——Salesforce Koaと並び首位",
+   "summary": "Artificial Analysisは12月24日、意思決定特化モデルNace AI「Drex Max v2.5」がDecision Index v2.1で81点を記録し、SalesforceのKoa Decisions（Preview）と並ぶ首位になったと発表した。精密値ではDrex 80.695対Koa 80.644の僅差で、入力価格は100万トークンあたり0.035ドルに下がった。なお同Indexはv2.1で私的データセットの比重が25%から45%に上がっており、前版の77点とは単純比較できない。",
+   "url": "https://cryptobriefing.com/nace-ai-drex-max-v2-5-decision-index/",
+   "source": "Artificial Analysis／Crypto Briefing",
+   "topic": "評価",
+   "unconfirmed": false,
+   "x_url": "https://x.com/ArtificialAnlys/status/2136122299883389378",
+   "via": "x",
+   "breaking": false,
+   "collected_at": "2026-12-25T01:40:25+09:00",
+   "queued_at": "2026-12-25T01:40:25+09:00"
+  },
+  {
+   "headline": "Meta、パーソナルAI「Muse」の国内連携に7社を追加——freee・TimeTreeなど計10社に",
+   "summary": "Metaは12月23日、パーソナルAIエージェント「Muse」の日本国内の連携先にfreee、HIS、NEWT、STORES、TimeTree、アソビュー！、一休.comの7社を新たに追加し、既存の3社と合わせて10社になったと発表した。連携は順次開始で、任せられる範囲と時期は各社で異なる。freee会計は取引登録や帳簿確認から始まり確定申告書の作成は2027年1月中旬以降、TimeTreeのAIエージェント連携は2027年初頭にβ版の予定。",
+   "url": "https://ai.sb-i.jp/articles/muse-japan-connectors/",
+   "source": "Meta",
+   "topic": "ビジネス・人材",
+   "unconfirmed": false,
+   "x_url": "https://x.com/superdoccimo/status/2136081740074463483",
+   "via": "x",
+   "breaking": false,
+   "collected_at": "2026-12-25T01:40:25+09:00",
+   "queued_at": "2026-12-25T01:40:25+09:00"
   }
  ]
 }
