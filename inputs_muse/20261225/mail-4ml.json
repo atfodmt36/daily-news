@@ -6,7 +6,7 @@
     "to": "2026-12-25T08:00:00+09:00"
   },
   "source": "mail-4ml",
-  "itemCount": 5,
+  "itemCount": 9,
   "items": [
     {
       "headline": "Altman氏、OpenAIが安全性を理由に能力向上を自主的に大きく減速させたと表明【続報】",
@@ -57,6 +57,46 @@
       "source": "ML_Bear Times",
       "collected_at": "2026-12-24T19:35:03+09:00",
       "x_url": "https://x.com/jukan05/status/2135901327725334705"
+    },
+    {
+      "headline": "Trump大統領、対中AIチップ輸出規制法案に一転して署名へ【続報】",
+      "summary": "米議会が可決した中国向けAIチップ・製造装置の輸出規制強化法案（2026-12-24夜にメール経由でキュー済み）の続報。トランプ大統領は拒否権の行使を示唆していたが一転し、懸念を示しつつも法案に署名して法律にする方針だとForbesやBloombergが報じた。議会はさらなる対応も計画しているとされ、中国の報復を含め対中規制の動きは年明けも続く見通し。",
+      "url": "https://x.com/Forbes/status/2136205055414136866",
+      "topic": "政府・政策",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-25T07:33:39+09:00",
+      "x_url": "https://x.com/Forbes/status/2136205055414136866"
+    },
+    {
+      "headline": "Google DeepMind、Gemini 4の医療能力レポート「Capabilities of Gemini 4 in Medicine」を公開",
+      "summary": "Google DeepMindがGemini 4の医療分野での能力を評価したレポートを公開した。臨床ベンチマーク12件中10件で首位となり、未解決だった新生児の症例で診断につながりうる遺伝子変異を特定したとしている。ゲノミクス、ウェットラボ腫瘍学、臨床ケアにわたる6つのパートナー研究に加え、コスト・精度のフロンティア改善と残る限界の詳細な監査も含めている。Samuel Schmidgall氏の発表投稿に基づく。",
+      "url": "https://x.com/SRSchmidgall/status/2136167335815975090",
+      "topic": "論文・ベンチマーク",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-25T07:33:39+09:00",
+      "x_url": "https://x.com/SRSchmidgall/status/2136167335815975090"
+    },
+    {
+      "headline": "Async RLのstaleness設計指針を示す論文公開——ノード比で実効stalenessが10倍変動、目標精度到達が最大2.24倍高速に",
+      "summary": "NVIDIAのPhD Research Internの成果として、Async RLのスループットとstalenessに関する論文が公開された。同じstaleness上限でもtrain:rolloutノード比によって学習データのstalenessが10倍変わりうることを定式化し、ノードのバランス調整で同じGPU予算のまま目標AIME精度に最大2.24倍速く到達したとしている。設定の決め方を具体的な手順で示しており、非同期RLの実務者向けの内容。著者Kazuki Fujii氏の投稿に基づく。",
+      "url": "https://x.com/okoge_kaz/status/2136126413225046307",
+      "topic": "論文・ベンチマーク",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-25T07:33:39+09:00",
+      "x_url": "https://x.com/okoge_kaz/status/2136126413225046307"
+    },
+    {
+      "headline": "Clay数学研究所、AIの能力向上でミレニアム懸賞問題3問に解決案が現れたと言及【未確認】",
+      "summary": "Clay数学研究所がミレニアム懸賞問題の案内を2026年12月23日付で更新し、「人工知能の能力の劇的な向上によって突然訪れた数学の新時代」に生きていると述べた。わずか4か月でミレニアム懸賞問題のうち3問について解決案が現れたとしている。懸賞を主催する機関自らがAIの影響を認めた形だが、解決案の検証状況は示されておらず未確認。研究所の更新を伝えるBahram Shakerin氏の投稿に基づく。",
+      "url": "https://x.com/BahramShakerin/status/2136145835432022123",
+      "topic": "論文・ベンチマーク",
+      "unconfirmed": true,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-25T07:33:39+09:00",
+      "x_url": "https://x.com/BahramShakerin/status/2136145835432022123"
     }
   ]
 }
