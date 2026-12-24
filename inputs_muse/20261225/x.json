@@ -6,7 +6,7 @@
   "to": "2026-12-25T08:00:00+09:00"
  },
  "source": "x",
- "itemCount": 23,
+ "itemCount": 25,
  "items": [
   {
    "headline": "Fermion Research、26.4B推論モデルを4.8GBに圧縮した「Neutrino-2」を公開——9ベンチ平均で精度98.8%維持を主張",
@@ -298,6 +298,32 @@
    "breaking": false,
    "collected_at": "2026-12-25T01:40:25+09:00",
    "queued_at": "2026-12-25T01:40:25+09:00"
+  },
+  {
+   "headline": "AI文検出のPangram、バージョン4.2を公開――長編創作の見逃し率が48%から0.3%に改善",
+   "summary": "Pangram Labsは12月23日、AI生成文検出モデル「Pangram 4.2」を公開した。最新フロンティアモデルの生成文で再学習した版で、自社ベンチマークでは長編AI創作の見逃し率が4.1の48%から0.3%に、GPT-6.3 Astraの最難関セットでは7.1%から2.2%に下がり、12モデル・126,846件の検出率は98.23%だった。人間の文章への誤検出率は11分野合算で0.014%から0.009%に低下した一方、AI作成の法律意見では23%を見逃したとモデルカードに記されている。数値はすべて同社の自己報告で、独立検証はまだない。",
+   "url": "https://siliconangle.com/2026/12/24/ai-generated-text-detector-pangram-releases-improved-system-to-catch-newest-frontier-models/",
+   "source": "Pangram Labs／SiliconANGLE",
+   "topic": "AIセキュリティ",
+   "collected_at": "2026-12-25T03:18:04.762401+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/MrClicker_1/status/2136156101947387989",
+   "via": "x",
+   "breaking": false,
+   "queued_at": "2026-12-25T03:18:04.762401+09:00"
+  },
+  {
+   "headline": "米国防総省、2026年サイバー戦略の非機密要約を公表――AIを全サイバーミッションへ加速導入",
+   "summary": "米国防総省は12月24日、2026年サイバー戦略の非機密要約を公表した（ヘグセス長官が11月20日に署名）。AIと機械学習の進展が攻撃側の自動化と攻撃時間の短縮を進めているとして、全サイバーミッションへのAI導入加速、機械速度の自動防御、異常検知・攻撃予測・即時対応システムの迅速な取得を掲げる。フロンティアモデルの保護も重点とし、民間技術の最大限の活用と「Cyber Effects as a Service」構想、Cybercom 2.0の迅速な実施を含む。独立したサイバー軍の新設には触れていない。",
+   "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
+   "source": "米国防総省／DefenseScoop",
+   "topic": "AIセキュリティ",
+   "collected_at": "2026-12-25T03:18:04.762401+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/TheParameterAI/status/2136160663206830249",
+   "via": "x",
+   "breaking": false,
+   "queued_at": "2026-12-25T03:18:04.762401+09:00"
   }
  ]
 }
