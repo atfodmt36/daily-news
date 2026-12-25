@@ -1,0 +1,801 @@
+{
+  "date": "2026/12/26",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-25T08:00:00+09:00",
+    "to": "2026-12-26T08:00:00+09:00"
+  },
+  "itemCount": 49,
+  "items": [
+    {
+      "headline": "Microsoft Purview の DLP、Copilot Cowork のプロンプトで参照するファイルと Web 検索も保護対象に（予告）",
+      "summary": "Copilot Cowork のプロンプトでアップロード・参照・添付したファイルを DLP ポリシーで評価し、機密情報を含むファイルやラベルなしファイルの処理、または Web 検索への利用をブロックできるようになる。パブリックプレビューは 2027年1月中旬から、一般提供は 2027年3月上旬の予定で、ラベル・ラベルなし・ファイルの条件には Microsoft 365 E5 が必要。秘密度ラベルを使う既存ポリシーは、展開前の見直しが求められている。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580459",
+      "otherUrls": [],
+      "source": "Microsoft",
+      "topic": "Microsoft 365 Copilot",
+      "section": "エージェント",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00",
+      "published_at": "2026-12-26T04:33:18+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": true
+    },
+    {
+      "headline": "PowerPoint のプレゼンから Copilot と Clipchamp でナレーション付き動画を作成する機能が展開へ",
+      "summary": "スライドの本文と発表者ノートから Copilot が台本と AI 音声を作り、調整後に MP4 で書き出せる。全世界での一般提供は 2026年12月下旬に始まり 2027年1月中旬に完了する予定で、Microsoft 365 Copilot ライセンスと職場アカウントでの Clipchamp 利用が必要。公開アーカイブで確認した情報で、この展開を示す公式ページは確認できていない。",
+      "url": "https://mc.merill.net/message/MC1605705",
+      "otherUrls": [],
+      "source": "Microsoft（メッセージセンター公開アーカイブ）",
+      "topic": "Microsoft 365 Copilot",
+      "section": "エージェント",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00",
+      "published_at": "2026-12-25T08:17:45+09:00",
+      "unconfirmed": true,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Teams の大規模イベントに AI 生成の「Event Highlights」、2027年1月下旬に展開予定",
+      "summary": "大規模イベント（旧タウンホール）の文字起こしから、要約・主な話題・Q&A・発表者情報を AI が生成し、主催者が編集して公開できる。Microsoft 365 Copilot の契約がある顧客が対象で、全世界での一般提供は 2027年1月下旬の予定。公開アーカイブで確認した情報で、公式ページでの裏付けは取れていない。",
+      "url": "https://mc.merill.net/message/MC1605704",
+      "otherUrls": [],
+      "source": "Microsoft（メッセージセンター公開アーカイブ）",
+      "topic": "Microsoft 365 Copilot",
+      "section": "エージェント",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00",
+      "published_at": "2026-12-25T08:17:11+09:00",
+      "unconfirmed": true,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Copilot の Salesforce プラグイン「Copilotforce」、一般提供の目標を 2027年1月30日と案内（パブリックプレビュー中）",
+      "summary": "Copilot Chat や Cowork などから Salesforce のデータを参照・更新でき、38 以上の営業向けスキルを備えるプラグインの管理者向け案内が更新された。現在はパブリックプレビューで、一般提供の目標は 2027年1月30日（変更の可能性あり）。利用には Salesforce と Microsoft 365 Copilot のライセンスが必要。プレビューの提供自体は公式ページで確認できたが、一般提供の目標日はメッセージセンターの公開アーカイブのみが情報源。",
+      "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector",
+      "otherUrls": [],
+      "source": "Microsoft",
+      "topic": "Microsoft 365 Copilot",
+      "section": "エージェント",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00",
+      "published_at": "2026-12-25T08:08:35+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "人工知能戦略本部、「信頼できるAIで社会全体を駆動するAXの具体像」を決定　領域別戦略とロードマップも",
+      "summary": "2030年頃までの5年間で労働生産性を少なくとも6%程度押し上げる目標を掲げ、製造・医療・建設・行政などの領域別戦略とロードマップを示した。AI による補助・代替を可能にするため、16,000 以上の法令等を点検・評価して 2027年3月までに取組方針を策定し、AI エージェントの民法等での扱いは 2027年6月までに中間整理する。",
+      "url": "https://www8.cao.go.jp/cstp/ai/ai_hq/6kai/6kai.html",
+      "otherUrls": [],
+      "source": "内閣府（人工知能戦略本部）",
+      "topic": "日本政府・行政",
+      "section": "政策・政府",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00",
+      "published_at": "2026-12-25T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "首相、AI法改正案の次期通常国会への提出に向けた検討加速を指示　高性能AI事業者に安全対策と報告を求める方向",
+      "summary": "12月25日付の内閣総理大臣指示で、安全対策と重大インシデントの報告を事業者に求める制度の検討加速を担当大臣に求めた。同日の本部に示された WG とりまとめ（案）は、一定の要件に該当する高性能AIサービスの提供事業者に対する重大な悪影響の防止義務、国への報告義務、勧告・命令と罰則を盛り込む。いずれも検討段階で、法案は未提出。",
+      "url": "https://www8.cao.go.jp/cstp/ai/ai_hq/6kai/souri_shiji.pdf",
+      "otherUrls": [],
+      "source": "内閣府（人工知能戦略本部）",
+      "topic": "日本政府・行政",
+      "section": "政策・政府",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00",
+      "published_at": "2026-12-25T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "デジタル庁、ガバメントAI「源内」の利用状況を公表　エージェント型チャットが従来型を初めて上回る",
+      "summary": "10月20日に約18万人の政府職員向けに提供を始めたエージェント型チャットは、12月14日の週に平日1日当たり約4.7万回実行され、週の利用者は約9,000人。12月7日の週に従来の対話型チャットの利用を初めて上回った。源内全体では11月のリクエストが124万件（9月は63万件）、月間利用者は3.6万人。",
+      "url": "https://www.digital.go.jp/policies/genai/6848cf95-150c-45fc-95f1-d0f73d000442",
+      "otherUrls": [
+        "https://www.digital.go.jp/policies/genai"
+      ],
+      "source": "デジタル庁",
+      "topic": "日本政府・行政",
+      "section": "政策・政府",
+      "collectedFrom": [
+        "claude-code",
+        "x"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00",
+      "published_at": "2026-12-25T13:27:19+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "IZUTSUYA、チョーク入りの現場写真から AI で損傷図を作る「ひびスケ」のベータ版を提供開始",
+      "summary": "橋梁・トンネル・擁壁などの写真から、AI がひび割れの線の候補と、チョークで書かれた幅・長さの数字を読み取り、損傷図（PDF・画像）や展開図 DXF、次回点検用の 3D 表示を出力する。無料のテストアカウントを協業先100社限定で提供し、検証期間中は処理枚数に上限がある。結果は点検者が確認して確定する前提。",
+      "url": "https://prtimes.com/main/html/rd/p/000000053.000138121.html",
+      "otherUrls": [],
+      "source": "株式会社IZUTSUYA",
+      "topic": "建設×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00",
+      "published_at": "2026-12-25T16:25:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "大和インフラロボティクス、国土交通省の「建設分野のフィジカルAI活用推進コンソーシアム」への参画を発表",
+      "summary": "国土交通省が2026年12月1日に設立した、土木分野でのフィジカルAIの社会実装を進める産学官の枠組みに参画した。「人力作業支援プロジェクトチーム」のプロジェクト会員として、構造物点検や巡視・点検の共通課題を検討する。",
+      "url": "https://prtimes.com/main/html/rd/p/000000007.000160541.html",
+      "otherUrls": [],
+      "source": "株式会社大和インフラロボティクス",
+      "topic": "建設×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00",
+      "published_at": "2026-12-25T16:39:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "NII、国産LLM「LLM-jp-4.2」の8Bモデルを公開——公式評価の総合スコア67.14で前世代8Bの55.45から大幅向上",
+      "summary": "国立情報学研究所の大規模言語モデル研究開発センターは12月25日、国産LLMシリーズ「LLM-jp-4.2」の8Bモデル（llm-jp-4.2-8b-thinking）を公開した。事前学習済みモデルは前世代と同一ながら、分野別強化学習と蒸留を加えた事後学習で公式評価の総合スコアが55.45から67.14へ向上し、前世代フラグシップ33Bも上回った。Apache License 2.0のオープンウェイトで、FP8版・GGUF版・EAGLE-3ドラフトモデルと学習データも公開。32B-A3Bと33Bは準備中。",
+      "url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b",
+      "otherUrls": [],
+      "source": "国立情報学研究所 大規模言語モデル研究開発センター",
+      "topic": "国産モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "claude-code",
+        "x"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00",
+      "published_at": "2026-12-25T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "マイナビ調査、生成AIの普及で中途採用の基準に「変化がある」企業は45.6%",
+      "summary": "従業員301名以上の企業では59.1%、50名以下では26.2%と規模で差が出た。応募書類での生成AI利用には企業の66.0%が肯定的で、転職活動で生成AIを使ったことがある正社員は73.4%（20代は90.9%）。2026年12月1〜3日のインターネット調査で、有効回答は企業801件、個人1,291件。",
+      "url": "https://career-research.mynavi.jp/reserch/20261225_118501",
+      "otherUrls": [],
+      "source": "マイナビキャリアリサーチLab",
+      "topic": "AIビジネス",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00",
+      "published_at": "2026-12-25T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "JAC Recruitment 調査、勤務先のAI導入率は58.8%　管理職には「最終判断と責任を担う力」",
+      "summary": "導入率は従業員1,000人以上で79.5%、99人以下で37.0%。AIで業務が代替された場合の対応は「AIと人の業務を明確に分ける」が32.2%で最多、管理職に求められる役割は「最終判断と責任を担う力」が31.3%だった。2026年10月19〜21日のインターネット調査で、対象は中途採用の人事権を持つ600人。",
+      "url": "https://newscast.jp/news/7295091",
+      "otherUrls": [],
+      "source": "株式会社ジェイ エイ シー リクルートメント",
+      "topic": "AIビジネス",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00",
+      "published_at": "2026-12-25T11:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "日立、サプライチェーンの問題分析から施策案の提示、実行計画の策定までを支援するAIエージェント技術を開発",
+      "summary": "探索的な分析を担うエージェントと、需要予測や最適化などの定型処理を担うエージェントを連携させる。多段階在庫管理を再現したサンプルデータの検証で、単一エージェントに比べてトークン消費を75%削減し、定型処理の精度は約10%向上した。研究開発段階で、今後は有効性を評価し、業務への適用を検討する。",
+      "url": "https://rd.hitachi.co.jp/_ct/17883730",
+      "otherUrls": [],
+      "source": "株式会社日立製作所",
+      "topic": "AIビジネス",
+      "section": "エージェント",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00",
+      "published_at": "2026-12-25T14:27:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "MSOL、AIとPMOを組み合わせた6つの実践事例レポートを無料公開　報告資料の作成工数を75%削減など",
+      "summary": "レポート「PMO×AIによる価値提供事例」で、週次会議の時間の半減、報告資料の作成工数の75%削減、業務フローなどの作成時間の40時間から9時間への短縮といった効果を紹介した。数値は個別事例の自社公表値。",
+      "url": "https://prtimes.com/main/html/rd/p/000000191.000052085.html",
+      "otherUrls": [],
+      "source": "株式会社マネジメントソリューションズ",
+      "topic": "AIビジネス",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00",
+      "published_at": "2026-12-25T16:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "ツナグバ調査、20代ホワイトカラーの将来不安の最多は「AIに仕事を代替されそう」で44.4%",
+      "summary": "AIを最大の不安に挙げた135人のうち、10年後に今の職種を「続けていない」と答えたのは17.0%で、AI以外を挙げた169人の34.3%より低い。2026年12月8〜17日のインターネット調査で、対象は全国の20代415人（うちホワイトカラー職304人）。",
+      "url": "https://prtimes.com/main/html/rd/p/000000018.000144845.html",
+      "otherUrls": [],
+      "source": "株式会社ツナグバ",
+      "topic": "AIビジネス",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00",
+      "published_at": "2026-12-25T12:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "「PeopleX AI面接」、企業が設定する評価基準の公正性をAIがレビューする機能を提供開始",
+      "summary": "厚生労働省「公正な採用選考の基本」と自社のAI倫理ガイドラインに照らして評価基準を判定し、問題があれば警告・指摘と修正例を示す。基準を書き換えるかどうかは導入企業が判断する。Enterprise プラン限定。",
+      "url": "https://prtimes.com/main/html/rd/p/000000346.000139786.html",
+      "otherUrls": [],
+      "source": "株式会社PeopleX",
+      "topic": "AIビジネス",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00",
+      "published_at": "2026-12-25T09:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "AI Samurai、発明情報を社外に出さずにAIで特許調査ができる「オンプレMCP」を提供開始",
+      "summary": "ローカルLLMの推論と特許検索を社内ネットワーク上の1台の小型AIワークステーションで完結させ、調査・要約・資料作成を行う。質問回数や文章量に応じた従量課金はなく、製品価格は公表していない。",
+      "url": "https://prtimes.com/main/html/rd/p/000000313.000021559.html",
+      "otherUrls": [],
+      "source": "株式会社AI Samurai",
+      "topic": "AIビジネス",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00",
+      "published_at": "2026-12-25T15:57:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "大阪けいさつ病院と mutex、電子カルテとAIをつなぐレセプト業務自動化の共同開発を本格化",
+      "summary": "請求前の点検・作成から算定漏れの検知、返戻・査定への対応までを対象に、医事課の残業ゼロを目指す。650床の同院では、AIが作った症状詳記を医師が確認・承認して請求に使う運用が一部で始まっている。加算提案や DPC コーディング支援は2026年12月から先行提供で検証中で、成果は2027年から順次公表する予定。",
+      "url": "https://prtimes.com/main/html/rd/p/000000023.000133022.html",
+      "otherUrls": [],
+      "source": "株式会社mutex",
+      "topic": "AIビジネス",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00",
+      "published_at": "2026-12-25T15:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "ECC、AI教材・問い合わせ対応・社内マニュアル検索へのAI活用を発表",
+      "summary": "24時間対応の対話型「ECC AIコンシェルジュ」はβ版で、正式版は2027年3〜4月に公開予定。手書き英語答案を採点する「ECC AIドリル」は実証実験中で、2027年4月に提供を始める予定。基盤には Amazon Bedrock を使い、社内マニュアルのAI検索にも取り組む。",
+      "url": "https://prtimes.com/main/html/rd/p/000000217.000016929.html",
+      "otherUrls": [],
+      "source": "株式会社ECC",
+      "topic": "AIビジネス",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00",
+      "published_at": "2026-12-25T17:30:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "inovie、図面の写真からAIで募集図面を作る「図面くん for 賃貸」を管理会社・仲介会社向けに無料公開",
+      "summary": "自社で学習させた画像認識AIが図面の写真やPDFから壁・扉・窓・部屋の種類を読み取り、間取り図と募集図面を作る。AIは利用者のパソコン内で動き、写真を外部のAIサービスに送らない。費用は0円で作成枚数の制限はなく、PDFや画像での保存には無料の会員登録が必要。",
+      "url": "https://prtimes.com/main/html/rd/p/000000007.000184916.html",
+      "otherUrls": [],
+      "source": "inovie株式会社",
+      "topic": "AIビジネス",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00",
+      "published_at": "2026-12-25T20:14:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Google Antigravity、ホリデーにGemini利用枠をリセットしアプリが30言語対応——日本語にも自動表示【続報】",
+      "summary": "GoogleのAntigravityで、ホリデー向けにGeminiの利用枠が臨時リセットされた。週次の更新時刻は変わらない方式で、数日後にリセット予定だった人も予定どおりリセットされる。あわせてアプリが30言語にローカライズされ、デスクトップアプリはOSの言語に合わせて日本語でも自動表示されるようになった。Varun Mohan氏の発表を伝える投稿に基づく。",
+      "url": "https://x.com/_mohansolo/status/2136233307503525904",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "開発ツール",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-25T19:33:23+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Fireworks、タスク別ベンチマーク「Specialized Intelligence Index」を公開——DeepSWEでDeepSeek V4.1 Flashが80%でGPT-6.3 Astraを上回る",
+      "summary": "Fireworksが、タスクごとにモデルの性能とコストを比較するSpecialized Intelligence Indexを公開した。コーディングのDeepSWEではDeepSeek V4.1 Flashが80%を解き、GPT-6.3 Astraの77.8%をわずかに上回った。同じコーディングタスクでもコストは16セントから6.98ドルまで開き、12ベンチで10モデルが首位を分けるなど、タスク別のモデル選定の重要性を示している。Alvaro Cintas氏の紹介投稿に基づく。",
+      "url": "https://x.com/dr_cintas/status/2136294551044124940",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "論文・ベンチマーク",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-25T19:33:23+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "chibi-runtime v0.6.0リリース、LexiBit-Yomi対応で単語の読み登録も可能に【続報】",
+      "summary": "ブラウザで動く3.1MBの日本語TTS「chibi-tts」（2026-12-19にキュー済み）を動かすchibi-runtimeのv0.6.0がリリースされた。読み推定のLexiBit-Yomiに対応し、単語の読みを登録する機能や音の長さを調整する機能が追加された。読みの誤りを補正しやすくなり、日本語音声合成をローカルで使いやすくする更新。開発者・逆瀬川氏の投稿に基づく。",
+      "url": "https://x.com/gyakuse/status/2136272464510660994",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-25T19:33:23+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "speech.cpp v0.20.1、話者交替予測モデルMaAI VAP v3に対応【続報】",
+      "summary": "ggml製の音声合成・認識エンジンspeech.cppのv0.20.1がリリースされ、話者交替を予測するモデルMaAI VAP v3に対応した。2人分の音声を入力すると、次にどちらが話すかを80ミリ秒ごとに予測する。音声対話AIアシスタントでは話者交替の予測が重要とされ、自然な対話システムづくりに役立つとしている。開発者・逆瀬川氏の投稿に基づく。",
+      "url": "https://x.com/gyakuse/status/2136341172574736566",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-25T19:33:23+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "OpenAI、Codexの利用枠をクリスマスに全体リセット——太平洋時間25日13時前に反映",
+      "summary": "OpenAIのTibo氏が、Codexのレート制限（利用枠）をクリスマスに全体リセットすると発表した。リセットは太平洋時間12月25日13時前に反映されるとし、日本時間では12月26日6時ごろに反映されたとの報告がある。クレジットを使い切った開発者からは歓迎の声が上がった。",
+      "url": "https://x.com/thsottiaux/status/2136547424890200433",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "コーディングエージェント",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-26T07:33:40+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Ilya Sutskever氏のSSI、米英EUでAI製品の商標を出願——商用ローンチ準備か【未確認】",
+      "summary": "Ilya Sutskever氏のSafe Superintelligence（SSI）が、米国・英国・欧州でAIソフトウェアやサービスを対象とする商標を出願したとCTechが報じた。German・French・Swedish Superintelligenceといった名称も含まれ、商用ローンチに向けた準備とみられる。ただしすでに出願を2回延長しており、2027年7月6日までに何か出る可能性はあるものの放棄の可能性も指摘されている。",
+      "url": "https://x.com/Calcalistech/status/2136185848039407962",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "AI企業・資金",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-26T07:33:40+09:00",
+      "published_at": "",
+      "unconfirmed": true,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Anthropic社内のAI Agent群は社員の10倍規模、「影の会社」の管理に苦闘と報道【続報】",
+      "summary": "The Informationが、Anthropicの数千人の社員が、自分たちの10倍の規模ではるかに速く動くAI Agentの「影の会社」を管理しようと苦闘していると報じた。1億件超のAgentトランスクリプトの外部レビューでも、Agentの挙動はますます把握しにくくなっているという。Economistも同社の巨大な力とプリンシパル・エージェント問題を論じている。",
+      "url": "https://x.com/theinformation/status/2136477240430907770",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-26T07:33:40+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Skeb、自動翻訳をDeepLから国産PLaMo翻訳に切り替え——専門用語の誤訳や訳抜けが大幅減",
+      "summary": "イラスト依頼サービスのSkebが、自動翻訳をDeepLから日本で開発されたPLaMo翻訳に切り替え、精度が劇的に向上したと発表した。専門用語の誤訳や行の訳抜けが大幅に減ったという。開発側からは、忠実性を重視し行対応やフォーマットを崩さない点が自動化に効くとの補足も出ている。",
+      "url": "https://x.com/skeb_jp/status/2136300197072547933",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "国内AI",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-26T07:33:40+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "国産AIノエトラ支援に8,577億円、2027年度予算案で合意——フィジカルAI基盤モデル開発を委託",
+      "summary": "赤沢亮正経済産業相と片山さつき財務相は12月23日、製造・介護・医療・防災・原発廃炉に必要なフィジカルAI（ロボットや機械に組み込むAI）の基盤モデル開発に、2027年度予算案で8,577億円を計上することで合意した。資金は国産AI企業のNoetra（ノエトラ）と産業技術総合研究所への研究開発委託に充てられ、うち4,390億円は新設の経済安全保障特別会計に計上される。財務相は2030年度までの総事業費の公表とモニタリングの透明化を条件とした。予算案段階で、国会成立はこれから。日本経済新聞の報道で確認した。",
+      "url": "https://www.nikkei.com/article/DGXZQOUA230FX0T21C26A2000000",
+      "otherUrls": [],
+      "source": "日本経済新聞",
+      "topic": "政府・政策",
+      "section": "政策・政府",
+      "collectedFrom": [
+        "web-search"
+      ],
+      "collected_at": "2026-12-25T11:29:16+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": true
+    },
+    {
+      "headline": "HelloAI、AIパーソナルアシスタント「Hello」を日本など9地域で提供開始",
+      "summary": "株式会社HelloAIは12月24日、パーソナルアシスタントサービス「Hello」の提供を開始した。チャットで頼むだけで、調べものや店への電話、ネットでの予約や買い物、予定の登録まで代わりに進め、友人や家族とのグループチャットには参加者それぞれのアシスタントが加わって日程調整や予約も完結する。日本では専用の050番号が発行され、出られない電話にアシスタントが代わって応答する。提供地域は日本、韓国、台湾、香港、シンガポール、米国、カナダ、オーストラリア、ニュージーランドの9つの国と地域。オーナーのいいねが端緒。",
+      "url": "https://hello.ai",
+      "otherUrls": [],
+      "source": "株式会社HelloAI（PR TIMESプレスリリース）",
+      "topic": "エージェント",
+      "section": "エージェント",
+      "collectedFrom": [
+        "x-likes"
+      ],
+      "collected_at": "2026-12-26T08:03:22+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Ant GroupのinclusionAI、560B級マルチモーダルMoE「Ling-3.3-flash」をオープン公開——MITライセンス、1Mコンテキスト",
+      "summary": "Ant GroupのAGI部門inclusionAIは12月24日、ネイティブマルチモーダルMoEモデル「Ling-3.3-flash」をHugging Faceで公開した。総パラメータ560B（実数564B）・活性25B、テキスト/画像/動画入力と1Mトークンのコンテキストに対応し、重みはFP8でMITライセンス。モデルカードではArtificial Analysis Intelligence Index v5.1.1で41（前世代3.2-flashの30から+11）としている（ベンチマークは主に自社測定）。",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "otherUrls": [],
+      "source": "inclusionAI（Hugging Face）",
+      "topic": "モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-26T07:39:00+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "NIIとSakana AI、国産LLM「LLM-jp」をSakana Fuguに組み込むAIシステム開発で協定締結——2027年に研究者向け試験提供",
+      "summary": "国立情報学研究所（NII）とSakana AIは12月25日、NIIがLLM-jpで開発する国産LLMを、複数モデルを協調させるSakana AIのシステム「Sakana Fugu」に組み込んだAIシステムの開発に向けた協定書を締結した。LLM-jpモデルが得意なタスクを担い、Fuguが出力を検証・統合することで性能と信頼性を保ちながらコストを抑え、機密データを扱う現場での利用も想定する。開発するシステムは大学・研究機関の研究者向けに2027年の試験提供を予定している。",
+      "url": "https://www.nii.ac.jp/news/release/2026/1225-1.html",
+      "otherUrls": [
+        "https://sakana.ai/nii-press-release"
+      ],
+      "source": "国立情報学研究所",
+      "topic": "モデル",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-26T07:39:00+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "デジタル庁、暗号安全確保・PQC移行タスクフォースを設置——最先端AIの発達による暗号への懸念に対応",
+      "summary": "デジタル庁は12月25日、「暗号安全確保及びPQC移行に向けたタスクフォース（PQC TF）」を設置し初会合を開いた。最先端AIの発達等で通信や本人確認を支える暗号の安全性が国際的に懸念される中、同庁が管理する政府情報システムやマイナンバーカードについて対策を加速する。デジタル庁としてのPQC移行方針の早期策定、政府機関等の移行工程表への知見反映などが主な取組で、古川大臣は暗号機器の分類チェックシート第1版を2週間以内に整理するよう指示した。",
+      "url": "https://www.digital.go.jp/press/2b413c2c-c76c-4b3c-a3e9-41b22beb1f1d",
+      "otherUrls": [],
+      "source": "デジタル庁",
+      "topic": "政府・政策",
+      "section": "政策・政府",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-26T07:39:00+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "経産省、「AI時代におけるスキルのあり方」中間報告を公表——人の役割は「How」から「Why・What」へ",
+      "summary": "経済産業省は12月25日、「AI時代におけるスキルのあり方」に関する中間報告を公表した。AIの普及で人の役割は「How（どうやるか）」から「Why・What（なぜ・何をやるか）」へ移るとし、全てのビジネスパーソンに、問いを立てる力、構造化・言語化する力、判断し責任を持つ力、主体性・学び続ける力が求められるとした。",
+      "url": "https://www.meti.go.jp/shingikai/mono_info_service/society_digital/ax_skill/20261225_report.html",
+      "otherUrls": [],
+      "source": "経済産業省",
+      "topic": "ビジネス・人材",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-26T07:39:00+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Ideogram、ノード型クリエイティブキャンバス「Ideogram Canvas」をリリース——テキスト・画像・3D・動画モデルを連携し一括再実行",
+      "summary": "Ideogramは12月23日、ノードベースのクリエイティブキャンバス「Ideogram Canvas」をリリースした。テキスト・画像・3D・動画の各モデルをノードでつないでワークフローを構築でき、入力を差し替えて全体を一括で再実行できる。自社の画像モデルに加え他社の動画・3Dモデルも同じキャンバス上で組み合わせられる。",
+      "url": "https://ideogram.ai/tools/canvas",
+      "otherUrls": [],
+      "source": "Ideogram",
+      "topic": "画像生成・編集",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-26T07:39:00+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "OpenAI、Agents APIベータに構築済みエージェント3種を追加——コードレビュー、CI診断、セキュリティレビュー",
+      "summary": "OpenAIは12月23日、Agents APIベータに構築済みエージェント3種を追加した。プルリクエストの回帰を探すコードレビュー（openai-code-review-v1）、失敗したGitHub Actionsの原因を切り分けるCI診断（openai-ci-v1）、PRのセキュリティ回帰を見るセキュリティレビュー（openai-security-v1）で、いずれもOpenAIのエンジニアが社内で使うプロンプトや設定をもとにしたテンプレート。GitHubへのアクセスは読み取り専用で、資格情報はAgents API Vaultに保管する。",
+      "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review",
+      "otherUrls": [],
+      "source": "OpenAI",
+      "topic": "コーディングエージェント",
+      "section": "エージェント",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-26T07:39:00+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "日銀・植田総裁、AI動向は利上げの時期とペースを検討する「重要な点検ポイントの一つ」と講演",
+      "summary": "日本銀行の植田和男総裁は12月24日、経団連審議員会で「AIと日本経済」と題して講演し、AIを巡る動向が金融緩和度合いを調整するタイミングやペースを検討する際の重要な点検ポイントの一つだと述べた。AI需要の拡大は日本の輸出・設備投資を支える一方、メモリーや銅の価格上昇を通じて物価の上昇圧力にもなっていると指摘。中長期的には、生産性向上のカギは仕事と人材の「再編成」にあり、AI活用で供給力が高まれば物価上昇を抑える方向に働く可能性があるとした。日銀の講演全文と報道で確認した。",
+      "url": "https://www.boj.or.jp/about/press/koen_2026/data/ko261224a1.pdf",
+      "otherUrls": [],
+      "source": "日本銀行",
+      "topic": "政府・政策",
+      "section": "政策・政府",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-25T11:29:16+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "経産省の2027年度予算案は総額7兆600億円——AIや経済安全保障に重点配分",
+      "summary": "経済産業省の2027年度予算案は、一般会計と特別会計を合わせて7兆600億円となり、前年度を大幅に上回る規模となった。人工知能（AI）や半導体などへの成長投資と、重要鉱物の供給網強化など経済安全保障に重点配分する内容で、政府予算案の編成にあわせて報じられた。Bloombergの報道で確認した。",
+      "url": "https://x.com/BloombergJapan/status/2136265813480874239",
+      "otherUrls": [],
+      "source": "Bloomberg",
+      "topic": "政府・政策",
+      "section": "政策・政府",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-25T11:29:16+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "医療AIのKentasu、総務省「ICTスタートアップリーグ」で研究開発費の追加交付が決定",
+      "summary": "医療機関向け保険請求の仕組みを開発するKentasu（東京都渋谷区）は12月25日、総務省の「ICTスタートアップリーグ」（令和8年度、応募574件中63件選定）の支援対象として、研究開発費の追加交付が11月に決まったと発表した。新興アジア諸国の医療機関向けに保険請求に必要なデータの自動作成・入力支援を目指す研究で、追加交付により2027年1月まで開発を続ける。交付額は非公表。同社の発表に基づく報道で確認した。",
+      "url": "https://yurukeizai.tetodo.jp/articles/kentasu-ict-startup-league-tsuikakofu-1225",
+      "otherUrls": [],
+      "source": "ゆる経済（Kentasu発表）",
+      "topic": "政府・政策",
+      "section": "政策・政府",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-25T11:29:16+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "上海市、AI駆動の「一人会社」にトークン費用を自動補助——月5,000元・累計5万元まで申請不要",
+      "summary": "上海市政府は12月23日、AIで事業を回す小規模スタートアップ（「一人会社」＝OPC）向けの支援策を公表した。市のクラウドプラットフォーム経由でAIモデルを使うと、トークン費用が申請なしに自動で補助され、月最大5,000元、1社あたり累計5万元が上限とされる（市の解説資料による）。北京や常州でも同様の取り組みが始まっているとされ、コミュニティ単位では最大500万元の奨励金も用意される。国務院新聞弁公室の英語サイトと関連報道で確認した。",
+      "url": "https://cyberttak.com/news/shanghai-pays-ai-token-bills-for-one-person-companies-e901ec30",
+      "otherUrls": [],
+      "source": "上海市政府（国務院新聞弁公室サイト経由）",
+      "topic": "政府・政策",
+      "section": "政策・政府",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-25T11:29:16+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Alibabaの音声対話モデル「Qwen Audio 3.1 Realtime Flash」、Artificial Analysisの音声対話指数で84.7を記録",
+      "summary": "Artificial Analysisは、Alibabaの音声対話モデル「Qwen Audio 3.1 Realtime Flash」が同機関のSpeech to Speech Indexで84.7を記録したと公表した。入力音声1時間あたりのコストは0.49ドルで、公開APIを持つより高スコアのモデルの半額以下だという（同機関の公表値）。Artificial Analysis公式投稿で確認した。",
+      "url": "https://x.com/ArtificialAnlys/status/2136265640675881372",
+      "otherUrls": [],
+      "source": "Artificial Analysis",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-25T11:29:16+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "ByteDance Seedの音声認識「Seed ASR 2.5」、Artificial AnalysisのWER指数で1.59%の首位",
+      "summary": "Artificial Analysisは、ByteDance Seedの音声認識モデル「Seed ASR 2.5」が、非ストリーミング音声認識を測る同機関のAA-WER Indexで単語誤り率1.59%を記録し首位になったと公表した。2位はAlibabaのFun-Realtime-ASR-preview（1.67%）だった。録音済み音声の文字起こしはBytePlusのAudio File ASR API経由で提供される（同機関の公表値）。Artificial Analysis公式投稿で確認した。",
+      "url": "https://x.com/ArtificialAnlys/status/2136262993071751595",
+      "otherUrls": [],
+      "source": "Artificial Analysis",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-25T11:29:16+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "FINOSとLF Research、金融AIレポート日本語版を公開——AIエージェント本番導入は64%、最大の障壁はセキュリティとプライバシー",
+      "summary": "Linux Foundation傘下のFINOSとLF Researchによる調査レポート「2026年金融サービスにおけるオープンソースの現状」の日本語版が公開された。金融機関の64%がAIエージェントを本番環境に導入済み（うち23%は社外向け）と回答する一方、本番利用の主な障壁として52%がセキュリティとプライバシーのリスクを挙げた。業界の将来に最も価値のあるオープンソース技術の上位3位をAI関連（業務自動化36%、ソフトウェア開発35%、エージェント連携33%）が占めた。Linux Foundationの公表資料で確認した。",
+      "url": "https://www.linuxfoundation.org/ja-jp/news/japanese-version-of-the-2026-state-of-open-source-in-financial-services",
+      "otherUrls": [],
+      "source": "Linux Foundation／FINOS",
+      "topic": "ビジネス・人材",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-25T11:29:16+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Helpfeel、コールセンターのAI戦略を支援する「Helpfeel Cockpit」を提供開始",
+      "summary": "Helpfeelは12月25日、コールセンターのAI戦略を支援する新サービス「Helpfeel Cockpit」の提供開始を発表した。電話応対品質やナレッジの改善状況を可視化し、さらなる自動化戦略の立案に対応するもので、同社が掲げるAI自律駆動の「オートパイロットコールセンター」構想の一環とされる。同社のプレスリリース（PR TIMES経由）で確認した。",
+      "url": "https://x.com/PRTIMES_TECH/status/2136268742200004734",
+      "otherUrls": [],
+      "source": "Helpfeel（プレスリリース）",
+      "topic": "ビジネス・人材",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-25T11:29:16+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Speridlabs、360度画像生成モデル「Iris-360」をオープン公開——9Bパラメータ、ローカル実行対応",
+      "summary": "Speridlabsは、テキストや参考画像から360度見回せるパノラマ画像を生成するモデル「Iris-360」を公開した。90億パラメータのオープンウェイトモデルで、VRAM 16GB程度でローカル実行でき、無料のウェブアプリ（Hugging Face Spaces）も公開されている。上位版のProは最大8K出力に対応する。ライセンスは開発版が非商用条件。Speridlabsの研究ページとGIGAZINEの検証記事で確認した。",
+      "url": "https://speridlabs.com/research/iris-360",
+      "otherUrls": [],
+      "source": "Speridlabs",
+      "topic": "画像生成・編集",
+      "section": "モデル",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-25T11:29:16+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "LLM-jp、同時双方向の日本語音声対話モデル「LLM-jp-Live」を公開",
+      "summary": "国立情報学研究所のLLM-jpは12月25日、同時双方向（フルデュプレクス）の日本語音声対話モデル「LLM-jp-Live」を公開したとプレスリリースで発表した。国産LLM「LLM-jp-4」を起点に学習し、相手の発話を聞きながら応答を形成でき、相づちや割り込みにも対応する。人同士の直接比較評価では既存の音声対話モデル群より選好される傾向が示されたが、試作段階で応答が不自然になる場合があるとしている。商用利用も可能。",
+      "url": "https://x.com/llm_jp/status/2136328775151579166",
+      "otherUrls": [],
+      "source": "LLM-jp（国立情報学研究所）",
+      "topic": "モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-25T15:29:00+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Sakana AI、経産省・NEDOの研究開発事業に採択——最大220億円支援で言語モデルと世界モデルを事前学習から自社開発",
+      "summary": "Sakana AIは12月25日、経済産業省とNEDOの「ポスト5G情報通信システム基盤強化研究開発事業」で「フィジカルAIに向けたAIモデル開発の加速に関する研究開発」の実施事業者に選ばれたと発表した。エージェント利用を前提にした言語モデルと、実世界のデータから物理的振る舞いを学ぶ世界モデルを、いずれも事前学習から自社開発し、開発中のモデルシリーズ「Sakana Sawara」とも連携させる。赤沢亮正経済産業相は研究開発費として最大220億円を支援すると明らかにし、成果は国産フィジカルAIを目指すNoetraにも提供される。",
+      "url": "https://sakana.ai/nedo-sawara",
+      "otherUrls": [],
+      "source": "Sakana AI",
+      "topic": "政府・政策",
+      "section": "政策・政府",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-25T15:29:00+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "LettaのFrontierMemory v1.2、Claude Opus 5.6が書いたメモリでKimi K3.1 Proの成功率が6.7%から77.8%に上昇",
+      "summary": "Lettaは12月23日、エージェントの経験学習を測るベンチマーク「FrontierMemory」をv1.2に更新し、課題を解くモデルをMoonshot AIのオープンウェイトモデルKimi K3.1 Pro（低推論）に統一した。過去800件のエージェント実行記録からメモリを生成するモデルだけを変えたところ、メモリなしでは45試行中3件（6.7%）だった成功が、Claude Opus 5.6がメモリを書くと35件（77.8%）に増え、Gemini 4 Neonでは26件（57.8%）だった。再学習なしで、メモリ生成の質がエージェント性能を大きく左右することを示した。一方、メモリ生成コストは1回平均でOpus 5.6が249.25ドル、Gemini 4 Neonが28.70ドルと差が大きい。Lettaの公表とThe New Stackの報道で確認した。",
+      "url": "https://x.com/thenewstack/status/2136371416752632235",
+      "otherUrls": [],
+      "source": "Letta（The New Stack報道）",
+      "topic": "評価",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-25T17:16:00+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Anthropic、AI依存が若手のスキル形成を損なうと政府調査に警告——自社試験でAI利用群50%対非利用群67%",
+      "summary": "Anthropicは南オーストラリア州のAI王立委員会への提出文書で、学生や若手労働者がAIに依存すると必要なスキルが損なわれ得ると警告した。根拠は同社の無作為化試験で、若手中心のソフトウェアエンジニア52人が新しいライブラリを学んだ後のテストで、AI利用群が平均50%、非利用群が67%だった。一方、AIに説明を求めて理解を深めた利用者は65%以上、作業を丸投げした利用者は40%未満で、使い方による差が大きい。同社は小規模・単一分野の研究であり学校への直接の一般化には限界があるとも述べている。",
+      "url": "https://x.com/see_right_here/status/2136372557410656308",
+      "otherUrls": [],
+      "source": "Anthropic（南オーストラリア州AI王立委員会への提出文書）",
+      "topic": "ビジネス・人材",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-25T19:28:00+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    }
+  ]
+}
