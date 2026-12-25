@@ -1,0 +1,386 @@
+{
+  "date": "2026/12/26",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-25T08:00:00+09:00",
+    "to": "2026-12-26T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 20,
+  "items": [
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Microsoft Purview の DLP、Copilot Cowork のプロンプトで参照するファイルと Web 検索も保護対象に（予告）",
+      "summary": "Copilot Cowork のプロンプトでアップロード・参照・添付したファイルを DLP ポリシーで評価し、機密情報を含むファイルやラベルなしファイルの処理、または Web 検索への利用をブロックできるようになる。パブリックプレビューは 2027年1月中旬から、一般提供は 2027年3月上旬の予定で、ラベル・ラベルなし・ファイルの条件には Microsoft 365 E5 が必要。秘密度ラベルを使う既存ポリシーは、展開前の見直しが求められている。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580459",
+      "source": "Microsoft",
+      "published_at": "2026-12-26T04:33:18+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "MC1606436",
+        "roadmap-580459",
+        "security",
+        "dlp",
+        "admin"
+      ],
+      "related_urls": [
+        "https://mc.merill.net/message/MC1606436",
+        "https://learn.microsoft.com/en-us/purview/dlp-microsoft365-copilot-location-learn-about"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "PowerPoint のプレゼンから Copilot と Clipchamp でナレーション付き動画を作成する機能が展開へ",
+      "summary": "スライドの本文と発表者ノートから Copilot が台本と AI 音声を作り、調整後に MP4 で書き出せる。全世界での一般提供は 2026年12月下旬に始まり 2027年1月中旬に完了する予定で、Microsoft 365 Copilot ライセンスと職場アカウントでの Clipchamp 利用が必要。公開アーカイブで確認した情報で、この展開を示す公式ページは確認できていない。",
+      "url": "https://mc.merill.net/message/MC1605705",
+      "source": "Microsoft（メッセージセンター公開アーカイブ）",
+      "published_at": "2026-12-25T08:17:45+09:00",
+      "unconfirmed": true,
+      "status": "ga",
+      "tags": [
+        "MC1605705",
+        "secondary",
+        "powerpoint",
+        "clipchamp",
+        "rolling-out"
+      ],
+      "related_urls": [
+        "https://support.microsoft.com/en-us/clipchamp/how-to-create-video-with-copilot"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Teams の大規模イベントに AI 生成の「Event Highlights」、2027年1月下旬に展開予定",
+      "summary": "大規模イベント（旧タウンホール）の文字起こしから、要約・主な話題・Q&A・発表者情報を AI が生成し、主催者が編集して公開できる。Microsoft 365 Copilot の契約がある顧客が対象で、全世界での一般提供は 2027年1月下旬の予定。公開アーカイブで確認した情報で、公式ページでの裏付けは取れていない。",
+      "url": "https://mc.merill.net/message/MC1605704",
+      "source": "Microsoft（メッセージセンター公開アーカイブ）",
+      "published_at": "2026-12-25T08:17:11+09:00",
+      "unconfirmed": true,
+      "status": "announced",
+      "tags": [
+        "MC1605704",
+        "secondary",
+        "teams"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot の Salesforce プラグイン「Copilotforce」、一般提供の目標を 2027年1月30日と案内（パブリックプレビュー中）",
+      "summary": "Copilot Chat や Cowork などから Salesforce のデータを参照・更新でき、38 以上の営業向けスキルを備えるプラグインの管理者向け案内が更新された。現在はパブリックプレビューで、一般提供の目標は 2027年1月30日（変更の可能性あり）。利用には Salesforce と Microsoft 365 Copilot のライセンスが必要。プレビューの提供自体は公式ページで確認できたが、一般提供の目標日はメッセージセンターの公開アーカイブのみが情報源。",
+      "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector",
+      "source": "Microsoft",
+      "published_at": "2026-12-25T08:08:35+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "MC1603749",
+        "updated-message",
+        "first-published-2026-12-23",
+        "ga-date-secondary",
+        "salesforce",
+        "connector"
+      ],
+      "related_urls": [
+        "https://mc.merill.net/message/MC1603749"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00"
+    },
+    {
+      "topic": "日本政府・行政",
+      "headline": "人工知能戦略本部、「信頼できるAIで社会全体を駆動するAXの具体像」を決定　領域別戦略とロードマップも",
+      "summary": "2030年頃までの5年間で労働生産性を少なくとも6%程度押し上げる目標を掲げ、製造・医療・建設・行政などの領域別戦略とロードマップを示した。AI による補助・代替を可能にするため、16,000 以上の法令等を点検・評価して 2027年3月までに取組方針を策定し、AI エージェントの民法等での扱いは 2027年6月までに中間整理する。",
+      "url": "https://www8.cao.go.jp/cstp/ai/ai_hq/6kai/6kai.html",
+      "source": "内閣府（人工知能戦略本部）",
+      "published_at": "2026-12-25T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "policy",
+      "tags": [
+        "date-only",
+        "ai-strategy",
+        "regulatory-reform",
+        "ai-agent"
+      ],
+      "related_urls": [
+        "https://www8.cao.go.jp/cstp/ai/ai_hq/6kai/ax_gaiyo.pdf",
+        "https://www8.cao.go.jp/cstp/ai/ai_hq/6kai/ax.pdf",
+        "https://www8.cao.go.jp/cstp/ai/ai_hq/6kai/ax_roadmap.pdf"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00"
+    },
+    {
+      "topic": "日本政府・行政",
+      "headline": "首相、AI法改正案の次期通常国会への提出に向けた検討加速を指示　高性能AI事業者に安全対策と報告を求める方向",
+      "summary": "12月25日付の内閣総理大臣指示で、安全対策と重大インシデントの報告を事業者に求める制度の検討加速を担当大臣に求めた。同日の本部に示された WG とりまとめ（案）は、一定の要件に該当する高性能AIサービスの提供事業者に対する重大な悪影響の防止義務、国への報告義務、勧告・命令と罰則を盛り込む。いずれも検討段階で、法案は未提出。",
+      "url": "https://www8.cao.go.jp/cstp/ai/ai_hq/6kai/souri_shiji.pdf",
+      "source": "内閣府（人工知能戦略本部）",
+      "published_at": "2026-12-25T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "policy",
+      "tags": [
+        "date-only",
+        "ai-act",
+        "legislation",
+        "incident-reporting"
+      ],
+      "related_urls": [
+        "https://www8.cao.go.jp/cstp/ai/ai_hq/6kai/shiryo2_1.pdf",
+        "https://www8.cao.go.jp/cstp/ai/ai_hq/6kai/shiryo2_2.pdf",
+        "https://www8.cao.go.jp/cstp/stmain/20261218ai.html"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00"
+    },
+    {
+      "topic": "日本政府・行政",
+      "headline": "デジタル庁、ガバメントAI「源内」の利用状況を公表　エージェント型チャットが従来型を初めて上回る",
+      "summary": "10月20日に約18万人の政府職員向けに提供を始めたエージェント型チャットは、12月14日の週に平日1日当たり約4.7万回実行され、週の利用者は約9,000人。12月7日の週に従来の対話型チャットの利用を初めて上回った。源内全体では11月のリクエストが124万件（9月は63万件）、月間利用者は3.6万人。",
+      "url": "https://www.digital.go.jp/policies/genai/6848cf95-150c-45fc-95f1-d0f73d000442",
+      "source": "デジタル庁",
+      "published_at": "2026-12-25T13:27:19+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "government-ai",
+        "gennai",
+        "ai-agent",
+        "usage-data"
+      ],
+      "related_urls": [
+        "https://www.digital.go.jp/policies/genai"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "IZUTSUYA、チョーク入りの現場写真から AI で損傷図を作る「ひびスケ」のベータ版を提供開始",
+      "summary": "橋梁・トンネル・擁壁などの写真から、AI がひび割れの線の候補と、チョークで書かれた幅・長さの数字を読み取り、損傷図（PDF・画像）や展開図 DXF、次回点検用の 3D 表示を出力する。無料のテストアカウントを協業先100社限定で提供し、検証期間中は処理枚数に上限がある。結果は点検者が確認して確定する前提。",
+      "url": "https://prtimes.com/main/html/rd/p/000000053.000138121.html",
+      "source": "株式会社IZUTSUYA",
+      "published_at": "2026-12-25T16:25:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "infrastructure-inspection",
+        "3d",
+        "civil-engineering"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "大和インフラロボティクス、国土交通省の「建設分野のフィジカルAI活用推進コンソーシアム」への参画を発表",
+      "summary": "国土交通省が2026年12月1日に設立した、土木分野でのフィジカルAIの社会実装を進める産学官の枠組みに参画した。「人力作業支援プロジェクトチーム」のプロジェクト会員として、構造物点検や巡視・点検の共通課題を検討する。",
+      "url": "https://prtimes.com/main/html/rd/p/000000007.000160541.html",
+      "source": "株式会社大和インフラロボティクス",
+      "published_at": "2026-12-25T16:39:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "physical-ai",
+        "mlit",
+        "consortium",
+        "civil-engineering"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00"
+    },
+    {
+      "topic": "国産モデル",
+      "headline": "国立情報学研究所、国産LLM「LLM-jp-4.2」の8Bモデルを公開　総合スコアは前世代の33Bを上回る",
+      "summary": "約86億パラメータの推論モデル「llm-jp-4.2-8b-thinking」を Apache License 2.0 で公開し、FP8 版と GGUF 版も提供する。同研究所の評価（5分野の単純平均）で総合スコアは 67.14 と、LLM-jp-4.1 8B の 55.45、同 33B の 65.16 を上回り、Qwen3.5-9B の 67.02 とほぼ同等。32B-A3B と 33B のモデルは準備ができ次第、順次公開する予定。",
+      "url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/",
+      "source": "国立情報学研究所 大規模言語モデル研究開発センター",
+      "published_at": "2026-12-25T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "open-weights",
+        "llm-jp",
+        "self-reported-benchmark"
+      ],
+      "related_urls": [
+        "https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/",
+        "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking",
+        "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking-GGUF"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "マイナビ調査、生成AIの普及で中途採用の基準に「変化がある」企業は45.6%",
+      "summary": "従業員301名以上の企業では59.1%、50名以下では26.2%と規模で差が出た。応募書類での生成AI利用には企業の66.0%が肯定的で、転職活動で生成AIを使ったことがある正社員は73.4%（20代は90.9%）。2026年12月1〜3日のインターネット調査で、有効回答は企業801件、個人1,291件。",
+      "url": "https://career-research.mynavi.jp/reserch/20261225_118501/",
+      "source": "マイナビキャリアリサーチLab",
+      "published_at": "2026-12-25T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "survey",
+        "hiring",
+        "hr"
+      ],
+      "related_urls": [
+        "https://news.mynavi.jp/article/20261225-5601045/"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "JAC Recruitment 調査、勤務先のAI導入率は58.8%　管理職には「最終判断と責任を担う力」",
+      "summary": "導入率は従業員1,000人以上で79.5%、99人以下で37.0%。AIで業務が代替された場合の対応は「AIと人の業務を明確に分ける」が32.2%で最多、管理職に求められる役割は「最終判断と責任を担う力」が31.3%だった。2026年10月19〜21日のインターネット調査で、対象は中途採用の人事権を持つ600人。",
+      "url": "https://newscast.jp/news/7295091",
+      "source": "株式会社ジェイ エイ シー リクルートメント",
+      "published_at": "2026-12-25T11:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "survey",
+        "management",
+        "hr",
+        "ai-adoption"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "日立、サプライチェーンの問題分析から施策案の提示、実行計画の策定までを支援するAIエージェント技術を開発",
+      "summary": "探索的な分析を担うエージェントと、需要予測や最適化などの定型処理を担うエージェントを連携させる。多段階在庫管理を再現したサンプルデータの検証で、単一エージェントに比べてトークン消費を75%削減し、定型処理の精度は約10%向上した。研究開発段階で、今後は有効性を評価し、業務への適用を検討する。",
+      "url": "https://rd.hitachi.co.jp/_ct/17883730",
+      "source": "株式会社日立製作所",
+      "published_at": "2026-12-25T14:27:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "ai-agent",
+        "supply-chain",
+        "manufacturing",
+        "research"
+      ],
+      "related_urls": [
+        "https://prtimes.com/main/html/rd/p/000000098.000152541.html"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "MSOL、AIとPMOを組み合わせた6つの実践事例レポートを無料公開　報告資料の作成工数を75%削減など",
+      "summary": "レポート「PMO×AIによる価値提供事例」で、週次会議の時間の半減、報告資料の作成工数の75%削減、業務フローなどの作成時間の40時間から9時間への短縮といった効果を紹介した。数値は個別事例の自社公表値。",
+      "url": "https://prtimes.com/main/html/rd/p/000000191.000052085.html",
+      "source": "株式会社マネジメントソリューションズ",
+      "published_at": "2026-12-25T16:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "case-study",
+        "pmo",
+        "productivity"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "ツナグバ調査、20代ホワイトカラーの将来不安の最多は「AIに仕事を代替されそう」で44.4%",
+      "summary": "AIを最大の不安に挙げた135人のうち、10年後に今の職種を「続けていない」と答えたのは17.0%で、AI以外を挙げた169人の34.3%より低い。2026年12月8〜17日のインターネット調査で、対象は全国の20代415人（うちホワイトカラー職304人）。",
+      "url": "https://prtimes.com/main/html/rd/p/000000018.000144845.html",
+      "source": "株式会社ツナグバ",
+      "published_at": "2026-12-25T12:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "survey",
+        "career",
+        "hr"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "「PeopleX AI面接」、企業が設定する評価基準の公正性をAIがレビューする機能を提供開始",
+      "summary": "厚生労働省「公正な採用選考の基本」と自社のAI倫理ガイドラインに照らして評価基準を判定し、問題があれば警告・指摘と修正例を示す。基準を書き換えるかどうかは導入企業が判断する。Enterprise プラン限定。",
+      "url": "https://prtimes.com/main/html/rd/p/000000346.000139786.html",
+      "source": "株式会社PeopleX",
+      "published_at": "2026-12-25T09:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "hr",
+        "hiring",
+        "ai-interview",
+        "governance"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "AI Samurai、発明情報を社外に出さずにAIで特許調査ができる「オンプレMCP」を提供開始",
+      "summary": "ローカルLLMの推論と特許検索を社内ネットワーク上の1台の小型AIワークステーションで完結させ、調査・要約・資料作成を行う。質問回数や文章量に応じた従量課金はなく、製品価格は公表していない。",
+      "url": "https://prtimes.com/main/html/rd/p/000000313.000021559.html",
+      "source": "株式会社AI Samurai",
+      "published_at": "2026-12-25T15:57:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "legal",
+        "patent",
+        "on-premises",
+        "local-llm",
+        "mcp"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "大阪けいさつ病院と mutex、電子カルテとAIをつなぐレセプト業務自動化の共同開発を本格化",
+      "summary": "請求前の点検・作成から算定漏れの検知、返戻・査定への対応までを対象に、医事課の残業ゼロを目指す。650床の同院では、AIが作った症状詳記を医師が確認・承認して請求に使う運用が一部で始まっている。加算提案や DPC コーディング支援は2026年12月から先行提供で検証中で、成果は2027年から順次公表する予定。",
+      "url": "https://prtimes.com/main/html/rd/p/000000023.000133022.html",
+      "source": "株式会社mutex",
+      "published_at": "2026-12-25T15:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "case-study",
+        "healthcare",
+        "back-office",
+        "joint-development"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "ECC、AI教材・問い合わせ対応・社内マニュアル検索へのAI活用を発表",
+      "summary": "24時間対応の対話型「ECC AIコンシェルジュ」はβ版で、正式版は2027年3〜4月に公開予定。手書き英語答案を採点する「ECC AIドリル」は実証実験中で、2027年4月に提供を始める予定。基盤には Amazon Bedrock を使い、社内マニュアルのAI検索にも取り組む。",
+      "url": "https://prtimes.com/main/html/rd/p/000000217.000016929.html",
+      "source": "株式会社ECC",
+      "published_at": "2026-12-25T17:30:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "case-study",
+        "customer-support",
+        "education",
+        "amazon-bedrock"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "inovie、図面の写真からAIで募集図面を作る「図面くん for 賃貸」を管理会社・仲介会社向けに無料公開",
+      "summary": "自社で学習させた画像認識AIが図面の写真やPDFから壁・扉・窓・部屋の種類を読み取り、間取り図と募集図面を作る。AIは利用者のパソコン内で動き、写真を外部のAIサービスに送らない。費用は0円で作成枚数の制限はなく、PDFや画像での保存には無料の会員登録が必要。",
+      "url": "https://prtimes.com/main/html/rd/p/000000007.000184916.html",
+      "source": "inovie株式会社",
+      "published_at": "2026-12-25T20:14:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "real-estate",
+        "floor-plan",
+        "on-device"
+      ],
+      "collected_at": "2026-12-26T08:28:45+09:00"
+    }
+  ]
+}
