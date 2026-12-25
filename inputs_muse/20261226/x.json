@@ -1,0 +1,129 @@
+{
+  "date": "2026/12/26",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-25T08:00:00+09:00",
+    "to": "2026-12-26T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 9,
+  "items": [
+    {
+      "breaking": false,
+      "collected_at": "2026-12-25T11:29:16+09:00",
+      "headline": "日銀・植田総裁、AI動向は利上げの時期とペースを検討する「重要な点検ポイントの一つ」と講演",
+      "queued_at": "2026-12-25T11:29:16+09:00",
+      "source": "日本銀行",
+      "summary": "日本銀行の植田和男総裁は12月24日、経団連審議員会で「AIと日本経済」と題して講演し、AIを巡る動向が金融緩和度合いを調整するタイミングやペースを検討する際の重要な点検ポイントの一つだと述べた。AI需要の拡大は日本の輸出・設備投資を支える一方、メモリーや銅の価格上昇を通じて物価の上昇圧力にもなっていると指摘。中長期的には、生産性向上のカギは仕事と人材の「再編成」にあり、AI活用で供給力が高まれば物価上昇を抑える方向に働く可能性があるとした。日銀の講演全文と報道で確認した。",
+      "topic": "政府・政策",
+      "unconfirmed": false,
+      "url": "https://www.boj.or.jp/about/press/koen_2026/data/ko261224a1.pdf",
+      "via": "x",
+      "x_url": "https://x.com/kutobill/status/2136233945192878469"
+    },
+    {
+      "breaking": false,
+      "collected_at": "2026-12-25T11:29:16+09:00",
+      "headline": "経産省の2027年度予算案は総額7兆600億円——AIや経済安全保障に重点配分",
+      "queued_at": "2026-12-25T11:29:16+09:00",
+      "source": "Bloomberg",
+      "summary": "経済産業省の2027年度予算案は、一般会計と特別会計を合わせて7兆600億円となり、前年度を大幅に上回る規模となった。人工知能（AI）や半導体などへの成長投資と、重要鉱物の供給網強化など経済安全保障に重点配分する内容で、政府予算案の編成にあわせて報じられた。Bloombergの報道で確認した。",
+      "topic": "政府・政策",
+      "unconfirmed": false,
+      "url": "https://x.com/BloombergJapan/status/2136265813480874239",
+      "via": "x",
+      "x_url": "https://x.com/BloombergJapan/status/2136265813480874239"
+    },
+    {
+      "breaking": false,
+      "collected_at": "2026-12-25T11:29:16+09:00",
+      "headline": "医療AIのKentasu、総務省「ICTスタートアップリーグ」で研究開発費の追加交付が決定",
+      "queued_at": "2026-12-25T11:29:16+09:00",
+      "source": "ゆる経済（Kentasu発表）",
+      "summary": "医療機関向け保険請求の仕組みを開発するKentasu（東京都渋谷区）は12月25日、総務省の「ICTスタートアップリーグ」（令和8年度、応募574件中63件選定）の支援対象として、研究開発費の追加交付が11月に決まったと発表した。新興アジア諸国の医療機関向けに保険請求に必要なデータの自動作成・入力支援を目指す研究で、追加交付により2027年1月まで開発を続ける。交付額は非公表。同社の発表に基づく報道で確認した。",
+      "topic": "政府・政策",
+      "unconfirmed": false,
+      "url": "https://yurukeizai.tetodo.jp/articles/kentasu-ict-startup-league-tsuikakofu-1225/",
+      "via": "x",
+      "x_url": "https://x.com/yurukeizai/status/2136252529172512794"
+    },
+    {
+      "breaking": false,
+      "collected_at": "2026-12-25T11:29:16+09:00",
+      "headline": "上海市、AI駆動の「一人会社」にトークン費用を自動補助——月5,000元・累計5万元まで申請不要",
+      "queued_at": "2026-12-25T11:29:16+09:00",
+      "source": "上海市政府（国務院新聞弁公室サイト経由）",
+      "summary": "上海市政府は12月23日、AIで事業を回す小規模スタートアップ（「一人会社」＝OPC）向けの支援策を公表した。市のクラウドプラットフォーム経由でAIモデルを使うと、トークン費用が申請なしに自動で補助され、月最大5,000元、1社あたり累計5万元が上限とされる（市の解説資料による）。北京や常州でも同様の取り組みが始まっているとされ、コミュニティ単位では最大500万元の奨励金も用意される。国務院新聞弁公室の英語サイトと関連報道で確認した。",
+      "topic": "政府・政策",
+      "unconfirmed": false,
+      "url": "https://cyberttak.com/news/shanghai-pays-ai-token-bills-for-one-person-companies-e901ec30",
+      "via": "x",
+      "x_url": "https://x.com/chinascio/status/2136271940855976006"
+    },
+    {
+      "breaking": false,
+      "collected_at": "2026-12-25T11:29:16+09:00",
+      "headline": "Alibabaの音声対話モデル「Qwen Audio 3.1 Realtime Flash」、Artificial Analysisの音声対話指数で84.7を記録",
+      "queued_at": "2026-12-25T11:29:16+09:00",
+      "source": "Artificial Analysis",
+      "summary": "Artificial Analysisは、Alibabaの音声対話モデル「Qwen Audio 3.1 Realtime Flash」が同機関のSpeech to Speech Indexで84.7を記録したと公表した。入力音声1時間あたりのコストは0.49ドルで、公開APIを持つより高スコアのモデルの半額以下だという（同機関の公表値）。Artificial Analysis公式投稿で確認した。",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "url": "https://x.com/ArtificialAnlys/status/2136265640675881372",
+      "via": "x",
+      "x_url": "https://x.com/ArtificialAnlys/status/2136265640675881372"
+    },
+    {
+      "breaking": false,
+      "collected_at": "2026-12-25T11:29:16+09:00",
+      "headline": "ByteDance Seedの音声認識「Seed ASR 2.5」、Artificial AnalysisのWER指数で1.59%の首位",
+      "queued_at": "2026-12-25T11:29:16+09:00",
+      "source": "Artificial Analysis",
+      "summary": "Artificial Analysisは、ByteDance Seedの音声認識モデル「Seed ASR 2.5」が、非ストリーミング音声認識を測る同機関のAA-WER Indexで単語誤り率1.59%を記録し首位になったと公表した。2位はAlibabaのFun-Realtime-ASR-preview（1.67%）だった。録音済み音声の文字起こしはBytePlusのAudio File ASR API経由で提供される（同機関の公表値）。Artificial Analysis公式投稿で確認した。",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "url": "https://x.com/ArtificialAnlys/status/2136262993071751595",
+      "via": "x",
+      "x_url": "https://x.com/ArtificialAnlys/status/2136262993071751595"
+    },
+    {
+      "breaking": false,
+      "collected_at": "2026-12-25T11:29:16+09:00",
+      "headline": "FINOSとLF Research、金融AIレポート日本語版を公開——AIエージェント本番導入は64%、最大の障壁はセキュリティとプライバシー",
+      "queued_at": "2026-12-25T11:29:16+09:00",
+      "source": "Linux Foundation／FINOS",
+      "summary": "Linux Foundation傘下のFINOSとLF Researchによる調査レポート「2026年金融サービスにおけるオープンソースの現状」の日本語版が公開された。金融機関の64%がAIエージェントを本番環境に導入済み（うち23%は社外向け）と回答する一方、本番利用の主な障壁として52%がセキュリティとプライバシーのリスクを挙げた。業界の将来に最も価値のあるオープンソース技術の上位3位をAI関連（業務自動化36%、ソフトウェア開発35%、エージェント連携33%）が占めた。Linux Foundationの公表資料で確認した。",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "url": "https://www.linuxfoundation.org/ja-jp/news/japanese-version-of-the-2026-state-of-open-source-in-financial-services",
+      "via": "x",
+      "x_url": "https://x.com/Linux_Fdtn_JP/status/2136280559529906547"
+    },
+    {
+      "breaking": false,
+      "collected_at": "2026-12-25T11:29:16+09:00",
+      "headline": "Helpfeel、コールセンターのAI戦略を支援する「Helpfeel Cockpit」を提供開始",
+      "queued_at": "2026-12-25T11:29:16+09:00",
+      "source": "Helpfeel（プレスリリース）",
+      "summary": "Helpfeelは12月25日、コールセンターのAI戦略を支援する新サービス「Helpfeel Cockpit」の提供開始を発表した。電話応対品質やナレッジの改善状況を可視化し、さらなる自動化戦略の立案に対応するもので、同社が掲げるAI自律駆動の「オートパイロットコールセンター」構想の一環とされる。同社のプレスリリース（PR TIMES経由）で確認した。",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "url": "https://x.com/PRTIMES_TECH/status/2136268742200004734",
+      "via": "x",
+      "x_url": "https://x.com/PRTIMES_TECH/status/2136268742200004734"
+    },
+    {
+      "breaking": false,
+      "collected_at": "2026-12-25T11:29:16+09:00",
+      "headline": "Speridlabs、360度画像生成モデル「Iris-360」をオープン公開——9Bパラメータ、ローカル実行対応",
+      "queued_at": "2026-12-25T11:29:16+09:00",
+      "source": "Speridlabs",
+      "summary": "Speridlabsは、テキストや参考画像から360度見回せるパノラマ画像を生成するモデル「Iris-360」を公開した。90億パラメータのオープンウェイトモデルで、VRAM 16GB程度でローカル実行でき、無料のウェブアプリ（Hugging Face Spaces）も公開されている。上位版のProは最大8K出力に対応する。ライセンスは開発版が非商用条件。Speridlabsの研究ページとGIGAZINEの検証記事で確認した。",
+      "topic": "画像生成・編集",
+      "unconfirmed": false,
+      "url": "https://speridlabs.com/research/iris-360",
+      "via": "x",
+      "x_url": "https://x.com/asobiai_games/status/2136278974971977810"
+    }
+  ]
+}
