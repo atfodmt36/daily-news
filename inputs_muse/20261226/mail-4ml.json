@@ -6,7 +6,7 @@
     "to": "2026-12-26T08:00:00+09:00"
   },
   "source": "mail-4ml",
-  "itemCount": 4,
+  "itemCount": 8,
   "items": [
     {
       "headline": "Google Antigravity、ホリデーにGemini利用枠をリセットしアプリが30言語対応——日本語にも自動表示【続報】",
@@ -47,6 +47,46 @@
       "source": "ML_Bear Times",
       "collected_at": "2026-12-25T19:33:23+09:00",
       "x_url": "https://x.com/gyakuse/status/2136341172574736566"
+    },
+    {
+      "headline": "OpenAI、Codexの利用枠をクリスマスに全体リセット——太平洋時間25日13時前に反映",
+      "summary": "OpenAIのTibo氏が、Codexのレート制限（利用枠）をクリスマスに全体リセットすると発表した。リセットは太平洋時間12月25日13時前に反映されるとし、日本時間では12月26日6時ごろに反映されたとの報告がある。クレジットを使い切った開発者からは歓迎の声が上がった。",
+      "url": "https://x.com/thsottiaux/status/2136547424890200433",
+      "topic": "コーディングエージェント",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-26T07:33:40+09:00",
+      "x_url": "https://x.com/thsottiaux/status/2136547424890200433"
+    },
+    {
+      "headline": "Ilya Sutskever氏のSSI、米英EUでAI製品の商標を出願——商用ローンチ準備か【未確認】",
+      "summary": "Ilya Sutskever氏のSafe Superintelligence（SSI）が、米国・英国・欧州でAIソフトウェアやサービスを対象とする商標を出願したとCTechが報じた。German・French・Swedish Superintelligenceといった名称も含まれ、商用ローンチに向けた準備とみられる。ただしすでに出願を2回延長しており、2027年7月6日までに何か出る可能性はあるものの放棄の可能性も指摘されている。",
+      "url": "https://x.com/Calcalistech/status/2136185848039407962",
+      "topic": "AI企業・資金",
+      "unconfirmed": true,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-26T07:33:40+09:00",
+      "x_url": "https://x.com/Calcalistech/status/2136185848039407962"
+    },
+    {
+      "headline": "Anthropic社内のAI Agent群は社員の10倍規模、「影の会社」の管理に苦闘と報道【続報】",
+      "summary": "The Informationが、Anthropicの数千人の社員が、自分たちの10倍の規模ではるかに速く動くAI Agentの「影の会社」を管理しようと苦闘していると報じた。1億件超のAgentトランスクリプトの外部レビューでも、Agentの挙動はますます把握しにくくなっているという。Economistも同社の巨大な力とプリンシパル・エージェント問題を論じている。",
+      "url": "https://x.com/theinformation/status/2136477240430907770",
+      "topic": "エージェント",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-26T07:33:40+09:00",
+      "x_url": "https://x.com/theinformation/status/2136477240430907770"
+    },
+    {
+      "headline": "Skeb、自動翻訳をDeepLから国産PLaMo翻訳に切り替え——専門用語の誤訳や訳抜けが大幅減",
+      "summary": "イラスト依頼サービスのSkebが、自動翻訳をDeepLから日本で開発されたPLaMo翻訳に切り替え、精度が劇的に向上したと発表した。専門用語の誤訳や行の訳抜けが大幅に減ったという。開発側からは、忠実性を重視し行対応やフォーマットを崩さない点が自動化に効くとの補足も出ている。",
+      "url": "https://x.com/skeb_jp/status/2136300197072547933",
+      "topic": "国内AI",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-26T07:33:40+09:00",
+      "x_url": "https://x.com/skeb_jp/status/2136300197072547933"
     }
   ]
 }
