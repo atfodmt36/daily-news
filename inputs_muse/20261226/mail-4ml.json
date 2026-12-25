@@ -1,0 +1,52 @@
+{
+  "date": "2026/12/26",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-25T08:00:00+09:00",
+    "to": "2026-12-26T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 4,
+  "items": [
+    {
+      "headline": "Google Antigravity、ホリデーにGemini利用枠をリセットしアプリが30言語対応——日本語にも自動表示【続報】",
+      "summary": "GoogleのAntigravityで、ホリデー向けにGeminiの利用枠が臨時リセットされた。週次の更新時刻は変わらない方式で、数日後にリセット予定だった人も予定どおりリセットされる。あわせてアプリが30言語にローカライズされ、デスクトップアプリはOSの言語に合わせて日本語でも自動表示されるようになった。Varun Mohan氏の発表を伝える投稿に基づく。",
+      "url": "https://x.com/_mohansolo/status/2136233307503525904",
+      "topic": "開発ツール",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-25T19:33:23+09:00",
+      "x_url": "https://x.com/_mohansolo/status/2136233307503525904"
+    },
+    {
+      "headline": "Fireworks、タスク別ベンチマーク「Specialized Intelligence Index」を公開——DeepSWEでDeepSeek V4.1 Flashが80%でGPT-6.3 Astraを上回る",
+      "summary": "Fireworksが、タスクごとにモデルの性能とコストを比較するSpecialized Intelligence Indexを公開した。コーディングのDeepSWEではDeepSeek V4.1 Flashが80%を解き、GPT-6.3 Astraの77.8%をわずかに上回った。同じコーディングタスクでもコストは16セントから6.98ドルまで開き、12ベンチで10モデルが首位を分けるなど、タスク別のモデル選定の重要性を示している。Alvaro Cintas氏の紹介投稿に基づく。",
+      "url": "https://x.com/dr_cintas/status/2136294551044124940",
+      "topic": "論文・ベンチマーク",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-25T19:33:23+09:00",
+      "x_url": "https://x.com/dr_cintas/status/2136294551044124940"
+    },
+    {
+      "headline": "chibi-runtime v0.6.0リリース、LexiBit-Yomi対応で単語の読み登録も可能に【続報】",
+      "summary": "ブラウザで動く3.1MBの日本語TTS「chibi-tts」（2026-12-19にキュー済み）を動かすchibi-runtimeのv0.6.0がリリースされた。読み推定のLexiBit-Yomiに対応し、単語の読みを登録する機能や音の長さを調整する機能が追加された。読みの誤りを補正しやすくなり、日本語音声合成をローカルで使いやすくする更新。開発者・逆瀬川氏の投稿に基づく。",
+      "url": "https://x.com/gyakuse/status/2136272464510660994",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-25T19:33:23+09:00",
+      "x_url": "https://x.com/gyakuse/status/2136272464510660994"
+    },
+    {
+      "headline": "speech.cpp v0.20.1、話者交替予測モデルMaAI VAP v3に対応【続報】",
+      "summary": "ggml製の音声合成・認識エンジンspeech.cppのv0.20.1がリリースされ、話者交替を予測するモデルMaAI VAP v3に対応した。2人分の音声を入力すると、次にどちらが話すかを80ミリ秒ごとに予測する。音声対話AIアシスタントでは話者交替の予測が重要とされ、自然な対話システムづくりに役立つとしている。開発者・逆瀬川氏の投稿に基づく。",
+      "url": "https://x.com/gyakuse/status/2136341172574736566",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-25T19:33:23+09:00",
+      "x_url": "https://x.com/gyakuse/status/2136341172574736566"
+    }
+  ]
+}
