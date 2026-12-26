@@ -1,0 +1,93 @@
+{
+  "date": "2026/12/27",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-26T08:00:00+09:00",
+    "to": "2026-12-27T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 4,
+  "items": [
+    {
+      "topic": "その他",
+      "headline": "GitHubのシークレットスキャンがAnthropicのOAuthトークンやBasetenのAPIキーの検出に対応",
+      "summary": "AnthropicのOAuthアクセストークン・クライアントシークレット・リフレッシュトークンと、BasetenのAPIキーなどを検出対象に追加した。プッシュ保護を有効にしている場合、AnthropicのOAuthトークンとクライアントシークレットは既定でブロックされる。公開リポジトリは無料で、組織所有の非公開・内部リポジトリではGitHub Secret Protectionが必要。",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "source": "GitHub",
+      "published_at": "2026-12-26T20:43:11+00:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "security",
+        "github",
+        "anthropic"
+      ],
+      "related_urls": [
+        "https://blog.github.com/changelog/feed/"
+      ],
+      "collected_at": "2026-12-27T08:26:14+09:00"
+    },
+    {
+      "topic": "国産モデル",
+      "headline": "HelloCloud、プロンプトを保存しない推論API「ZDR router」で「LLM-jp-4.2 8B Thinking」の提供開始を発表",
+      "summary": "国立情報学研究所が12月25日に公開した約86億パラメータの日本語思考モデルを、同日からAPIで提供している。料金は100万トークンあたり入力55円・キャッシュ読取40円・出力125円(税込)で、コンテキスト長は49,152トークン。「llm-jp-4.1-33b-thinking」宛てのリクエストも新モデルで処理され、コンテキスト長は従来の65,536トークンから短くなる。",
+      "url": "https://prtimes.com/main/html/rd/p/000000062.000098195.html",
+      "source": "株式会社HelloCloud",
+      "published_at": "2026-12-26T09:04:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "llm-jp",
+        "api",
+        "press-release"
+      ],
+      "related_urls": [
+        "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/",
+        "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking",
+        "https://news.toremaga.com/computer/ai/4432598.html"
+      ],
+      "collected_at": "2026-12-27T08:26:14+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "愛知の工務店AREBA(土地善商事)、公式サイトに24時間対応のAIコンシェルジュを導入",
+      "summary": "家づくりの費用や断熱・耐震などの標準仕様に関する質問に、AIコンシェルジュ「有羽 結菜」が24時間365日答える。共働き・子育て世代が営業を受けずに相談できるようにする狙いで、今後は質問内容を分析してFAQや解説記事を拡充する予定。",
+      "url": "https://prtimes.com/main/html/rd/p/000000002.000197072.html",
+      "source": "土地善商事株式会社",
+      "published_at": "2026-12-26T14:54:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "住宅",
+        "工務店",
+        "顧客対応",
+        "press-release"
+      ],
+      "related_urls": [
+        "https://www.areba.jp/",
+        "https://news.toremaga.com/computer/ai/4432739.html"
+      ],
+      "collected_at": "2026-12-27T08:26:14+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "パパゲーノ、福祉現場向け「AI支援さん」に面談記録から家族関係図を自動生成する機能を追加",
+      "summary": "利用者の基本情報や面談・支援記録からAIがジェノグラム(家族関係図)を作り、専用画面で編集してExcelやGoogle スプレッドシートの書類に画像で出力できる。相談支援専門員やケアマネジャーなどが対象で、3世代以上の表記に対応する。発表文に料金や対象プランの記載は無い。",
+      "url": "https://prtimes.com/main/html/rd/p/000000063.000098762.html",
+      "source": "株式会社パパゲーノ",
+      "published_at": "2026-12-26T15:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "福祉",
+        "記録業務",
+        "press-release"
+      ],
+      "related_urls": [
+        "https://papageno.co.jp/ai-shien/",
+        "https://news.toremaga.com/computer/ai/4432737.html"
+      ],
+      "collected_at": "2026-12-27T08:26:14+09:00"
+    }
+  ]
+}
