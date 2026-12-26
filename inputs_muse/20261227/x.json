@@ -1,103 +1,133 @@
 {
- "date": "2026/12/27",
- "timezone": "Asia/Tokyo",
- "window": {
-  "from": "2026-12-26T08:00:00+09:00",
-  "to": "2026-12-27T08:00:00+09:00"
- },
- "source": "x",
- "itemCount": 7,
- "items": [
-  {
-   "headline": "映像から3D再構成と空間への質問応答を1モデルでこなす「Uspace」を公開——VSI-Benchで74.2、コードと重みも公開",
-   "summary": "華中科技大学（HUST）とXiaomiの研究者は12月24日、外部の3Dジオメトリモジュールなしで、ストリーミング映像からフレームごとの深度とカメラ位置を推定しながら空間に関する質問にも答えるネイティブなマルチモーダルLLM「Uspace」をarXivで発表した（arXiv:2612.41456）。視覚エンコーダにフレーム間の時間的つながりを早い段階で組み込むStreamLinkを導入し、4B版は動画深度でCUT3Rを上回り、室内空間の質問応答ベンチマークVSI-Benchで74.2と、比較した空間系MLLMの中で最高を記録した。プロジェクトのコードとモデル重みは公開されている。",
-   "url": "https://arxiv.org/abs/2612.41456v1",
-   "source": "arXiv（華中科技大学／Xiaomi）",
-   "topic": "建設×AI",
-   "collected_at": "2026-12-26T19:27:29+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/yakumo/status/2136767242893500900",
-   "via": "x",
-   "breaking": false,
-   "queued_at": "2026-12-26T19:27:29+09:00"
+  "date": "2026/12/27",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-26T08:00:00+09:00",
+    "to": "2026-12-27T08:00:00+09:00"
   },
-  {
-   "headline": "Qwen Audio 3.1 Realtime Flash、Artificial Analysisの音声対音声指数で84.7——前世代64.9から大幅向上、入力音声コストは指数最安の1時間0.49ドル",
-   "summary": "独立評価機関Artificial Analysisは12月25日、Alibabaのリアルタイム音声モデル「Qwen Audio 3.1 Realtime Flash」の評価結果を公表した。音声対音声指数は84.7（30モデル中12位）で、前世代3.0の64.9から19.8点向上した。カスタマーサポート系のツール利用課題τ-Voice 2.0は28.0%から76.0%へ跳ね上がり、タスク成功率は90.2%だった。入力音声1時間あたりのコストは0.49ドルと指数内で最安だが、最初の音声までの時間は平均2.09秒と30モデル中2番目に遅かった。",
-   "url": "https://artificialanalysis.ai/speech-to-speech",
-   "source": "Artificial Analysis",
-   "topic": "音声AI（合成・認識・翻訳）",
-   "collected_at": "2026-12-26T19:27:29+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/ZaGo0o0/status/2136742090151264684",
-   "via": "x",
-   "breaking": false,
-   "queued_at": "2026-12-26T19:27:29+09:00"
-  },
-  {
-   "headline": "プロのCAD業務をAIエージェントに任せるベンチマーク「CADFlow」——全130課題で首位モデルでも71.93点、8モデルが50点未満",
-   "summary": "香港中文大学MMLabとAlibaba Token Foundryなどの研究者が、機械設計から建築、回路・PCB設計まで5分野・全130件の実務CAD課題でマルチモーダルエージェントを採点するベンチマーク「CADFlow」をarXivで発表した。FreeCADやKiCadをMCPツールとコード実行で操作させる形式で12モデルを評価したところ、首位のGPT-6 Astraでも100点満点中71.93点にとどまり、8モデルが50点に届かなかった。幾何・レイアウトの機能単位合格率は80.7%でも、組立・接続は59.7%、製造・保守要件は50.3%まで落ち、長時間ワークフローの一貫性維持が課題としている。",
-   "url": "https://arxiv.org/html/2612.41332v1",
-   "source": "arXiv（香港中文大学MMLab／Alibaba Token Foundry）",
-   "topic": "建設×AI",
-   "collected_at": "2026-12-26T15:27:58+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/itarutomy/status/2136650708825120801",
-   "via": "x",
-   "breaking": false,
-   "queued_at": "2026-12-26T15:27:58+09:00"
-  },
-  {
-   "headline": "中小企業庁、「中小企業AX実装ガイドライン」意見募集版を公表——建設業含む19業種のAI活用手順を整理、意見募集は1月29日まで",
-   "summary": "中小企業庁は12月25日、中小企業・小規模事業者の生成AI導入・活用（AX）を後押しする「中小企業AX実装ガイドライン」の意見募集版を公表した。活用の進め方やリスク対応策に加え、飲食・製造・運輸・建設・医療・介護など生産性向上の必要性が大きい19業種について、別添「業種別AXスタートガイド」で業種ごとの活用手順を整理している。意見募集期間は2026年12月25日から2027年1月29日まで。",
-   "url": "https://www.meti.go.jp/press/2026/12/20261225005.html",
-   "source": "経済産業省・中小企業庁",
-   "topic": "政府・政策",
-   "collected_at": "2026-12-26T15:27:58+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/earthfreedom/status/2136649619031707804",
-   "via": "x",
-   "breaking": false,
-   "queued_at": "2026-12-26T15:27:58+09:00"
-  },
-  {
-   "headline": "日経225企業のAI活用実態調査——生成AIの本番運用は149社（66%）に及ぶ一方、AIエージェントの本番運用は18社（8%）どまり",
-   "summary": "マーケティングプランナーが運営するAIエージェント専門メディア「AIエージェントナビ」は12月22日、日経平均株価の構成企業225社の公開資料1,493本を調べた「日経225企業のAI活用実態調査 2026」を発表した。生成AIの本番運用を確認できたのは149社（66%）だったが、AIエージェントの本番運用は18社（8%）にとどまり、試験中・計画中を含めても50社だった。エージェントに任せる業務はシステム開発が最も多く、経費精算チェックや電話受付などにも広がっている（ITmedia報道）。",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news038.html",
-   "source": "マーケティングプランナー（AIエージェントナビ）／ITmedia",
-   "topic": "ビジネス・人材",
-   "collected_at": "2026-12-26T15:27:58+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/ailabonnn/status/2136698176442642547",
-   "via": "x",
-   "breaking": false,
-   "queued_at": "2026-12-26T15:27:58+09:00"
-  },
-  {
-   "headline": "川崎汽船、生成AI活用の全社目標「3つの100」を期限前倒しで達成——AIエージェント100名超が稼働し滞船料照合で年約100時間創出",
-   "summary": "川崎汽船は12月22日、生成AI活用の全社目標「3つの100」（週次利用率100%、社員発案のAIエージェント「AIクルー」100名、社員1人あたり年間AI協働時間100時間）を、2027年3月末の期限に先立ち2026年11月までに達成したと発表した。AIクルーは11月末時点で100名超が稼働し、航海記録と契約条件を照合する滞船料算出支援クルーは年間約100時間相当の業務時間創出に貢献。2031年度末までに定型業務時間を2026年比20%削減・再配分する目標も掲げる。",
-   "url": "https://www.kline.co.jp/ja/news/csr/csr-20261222.html",
-   "source": "川崎汽船",
-   "topic": "ビジネス・人材",
-   "collected_at": "2026-12-26T11:24:42+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/codo__ai/status/2136597886800736597",
-   "via": "x",
-   "breaking": false,
-   "queued_at": "2026-12-26T11:24:42+09:00"
-  },
-  {
-   "headline": "Z.ai、GLM-5.4のオープンウェイトをHugging Faceで公開——754BのLoop Transformer、約780GB",
-   "summary": "Z.ai（智譜AI）は12月23日、フラッグシップモデルGLM-5.4の重みをHugging Face（zai-org/GLM-5.4）で公開した。11月23日にAPI等で先行提供していたモデルのオープン化で、総パラメータ754BのMoE、78層のうち28層を2回繰り返す同社初のLoop Transformer構成により実効106層で処理し、1Mトークンコンテキストに対応する。デフォルトのMXFP8版は約780GBで、独自のGLM-5.4 Licenseのもと商用利用等は広く認めるが、売上10億ドル超のMaaS事業者には同社のセキュリティ審査を義務づける。",
-   "url": "https://huggingface.co/zai-org/GLM-5.4",
-   "source": "Z.ai（Hugging Face）",
-   "topic": "モデル",
-   "collected_at": "2026-12-26T17:14:47+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/MartinSzerment/status/2136722817496342715",
-   "via": "x",
-   "breaking": false,
-   "queued_at": "2026-12-26T17:14:47+09:00"
-  }
- ]
+  "source": "x",
+  "itemCount": 10,
+  "items": [
+    {
+      "headline": "映像から3D再構成と空間への質問応答を1モデルでこなす「Uspace」を公開——VSI-Benchで74.2、コードと重みも公開",
+      "summary": "華中科技大学（HUST）とXiaomiの研究者は12月24日、外部の3Dジオメトリモジュールなしで、ストリーミング映像からフレームごとの深度とカメラ位置を推定しながら空間に関する質問にも答えるネイティブなマルチモーダルLLM「Uspace」をarXivで発表した（arXiv:2612.41456）。視覚エンコーダにフレーム間の時間的つながりを早い段階で組み込むStreamLinkを導入し、4B版は動画深度でCUT3Rを上回り、室内空間の質問応答ベンチマークVSI-Benchで74.2と、比較した空間系MLLMの中で最高を記録した。プロジェクトのコードとモデル重みは公開されている。",
+      "url": "https://arxiv.org/abs/2612.41456v1",
+      "source": "arXiv（華中科技大学／Xiaomi）",
+      "topic": "建設×AI",
+      "collected_at": "2026-12-26T19:27:29+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/yakumo/status/2136767242893500900",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-26T19:27:29+09:00"
+    },
+    {
+      "headline": "Qwen Audio 3.1 Realtime Flash、Artificial Analysisの音声対音声指数で84.7——前世代64.9から大幅向上、入力音声コストは指数最安の1時間0.49ドル",
+      "summary": "独立評価機関Artificial Analysisは12月25日、Alibabaのリアルタイム音声モデル「Qwen Audio 3.1 Realtime Flash」の評価結果を公表した。音声対音声指数は84.7（30モデル中12位）で、前世代3.0の64.9から19.8点向上した。カスタマーサポート系のツール利用課題τ-Voice 2.0は28.0%から76.0%へ跳ね上がり、タスク成功率は90.2%だった。入力音声1時間あたりのコストは0.49ドルと指数内で最安だが、最初の音声までの時間は平均2.09秒と30モデル中2番目に遅かった。",
+      "url": "https://artificialanalysis.ai/speech-to-speech",
+      "source": "Artificial Analysis",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "collected_at": "2026-12-26T19:27:29+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ZaGo0o0/status/2136742090151264684",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-26T19:27:29+09:00"
+    },
+    {
+      "headline": "プロのCAD業務をAIエージェントに任せるベンチマーク「CADFlow」——全130課題で首位モデルでも71.93点、8モデルが50点未満",
+      "summary": "香港中文大学MMLabとAlibaba Token Foundryなどの研究者が、機械設計から建築、回路・PCB設計まで5分野・全130件の実務CAD課題でマルチモーダルエージェントを採点するベンチマーク「CADFlow」をarXivで発表した。FreeCADやKiCadをMCPツールとコード実行で操作させる形式で12モデルを評価したところ、首位のGPT-6 Astraでも100点満点中71.93点にとどまり、8モデルが50点に届かなかった。幾何・レイアウトの機能単位合格率は80.7%でも、組立・接続は59.7%、製造・保守要件は50.3%まで落ち、長時間ワークフローの一貫性維持が課題としている。",
+      "url": "https://arxiv.org/html/2612.41332v1",
+      "source": "arXiv（香港中文大学MMLab／Alibaba Token Foundry）",
+      "topic": "建設×AI",
+      "collected_at": "2026-12-26T15:27:58+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/itarutomy/status/2136650708825120801",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-26T15:27:58+09:00"
+    },
+    {
+      "headline": "中小企業庁、「中小企業AX実装ガイドライン」意見募集版を公表——建設業含む19業種のAI活用手順を整理、意見募集は1月29日まで",
+      "summary": "中小企業庁は12月25日、中小企業・小規模事業者の生成AI導入・活用（AX）を後押しする「中小企業AX実装ガイドライン」の意見募集版を公表した。活用の進め方やリスク対応策に加え、飲食・製造・運輸・建設・医療・介護など生産性向上の必要性が大きい19業種について、別添「業種別AXスタートガイド」で業種ごとの活用手順を整理している。意見募集期間は2026年12月25日から2027年1月29日まで。",
+      "url": "https://www.meti.go.jp/press/2026/12/20261225005.html",
+      "source": "経済産業省・中小企業庁",
+      "topic": "政府・政策",
+      "collected_at": "2026-12-26T15:27:58+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/earthfreedom/status/2136649619031707804",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-26T15:27:58+09:00"
+    },
+    {
+      "headline": "日経225企業のAI活用実態調査——生成AIの本番運用は149社（66%）に及ぶ一方、AIエージェントの本番運用は18社（8%）どまり",
+      "summary": "マーケティングプランナーが運営するAIエージェント専門メディア「AIエージェントナビ」は12月22日、日経平均株価の構成企業225社の公開資料1,493本を調べた「日経225企業のAI活用実態調査 2026」を発表した。生成AIの本番運用を確認できたのは149社（66%）だったが、AIエージェントの本番運用は18社（8%）にとどまり、試験中・計画中を含めても50社だった。エージェントに任せる業務はシステム開発が最も多く、経費精算チェックや電話受付などにも広がっている（ITmedia報道）。",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news038.html",
+      "source": "マーケティングプランナー（AIエージェントナビ）／ITmedia",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-26T15:27:58+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ailabonnn/status/2136698176442642547",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-26T15:27:58+09:00"
+    },
+    {
+      "headline": "川崎汽船、生成AI活用の全社目標「3つの100」を期限前倒しで達成——AIエージェント100名超が稼働し滞船料照合で年約100時間創出",
+      "summary": "川崎汽船は12月22日、生成AI活用の全社目標「3つの100」（週次利用率100%、社員発案のAIエージェント「AIクルー」100名、社員1人あたり年間AI協働時間100時間）を、2027年3月末の期限に先立ち2026年11月までに達成したと発表した。AIクルーは11月末時点で100名超が稼働し、航海記録と契約条件を照合する滞船料算出支援クルーは年間約100時間相当の業務時間創出に貢献。2031年度末までに定型業務時間を2026年比20%削減・再配分する目標も掲げる。",
+      "url": "https://www.kline.co.jp/ja/news/csr/csr-20261222.html",
+      "source": "川崎汽船",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-26T11:24:42+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/codo__ai/status/2136597886800736597",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-26T11:24:42+09:00"
+    },
+    {
+      "headline": "Z.ai、GLM-5.4のオープンウェイトをHugging Faceで公開——754BのLoop Transformer、約780GB",
+      "summary": "Z.ai（智譜AI）は12月23日、フラッグシップモデルGLM-5.4の重みをHugging Face（zai-org/GLM-5.4）で公開した。11月23日にAPI等で先行提供していたモデルのオープン化で、総パラメータ754BのMoE、78層のうち28層を2回繰り返す同社初のLoop Transformer構成により実効106層で処理し、1Mトークンコンテキストに対応する。デフォルトのMXFP8版は約780GBで、独自のGLM-5.4 Licenseのもと商用利用等は広く認めるが、売上10億ドル超のMaaS事業者には同社のセキュリティ審査を義務づける。",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "source": "Z.ai（Hugging Face）",
+      "topic": "モデル",
+      "collected_at": "2026-12-26T17:14:47+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/MartinSzerment/status/2136722817496342715",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-26T17:14:47+09:00"
+    },
+    {
+      "headline": "Epoch AI、ラップトップ級オープンモデルはフロンティアに平均11.2か月遅れと分析——コーディングは5〜7か月、事実想起は約28か月",
+      "summary": "Epoch AIが12月22日に公表した分析によると、48GBメモリのMacBook Proで動く40B未満のオープンウェイトモデルは、Epoch Capabilities Indexでフロンティアモデルの水準に平均11.2か月（90%信頼区間9.8〜12.2か月）遅れて到達した。遅れは2024年1月の6.3か月から2026年12月には16.2か月へ拡大。一方、エージェント型コーディングとSTEM推論の遅れは5〜7か月にとどまり、オフラインの事実想起（SimpleQA Verified）では約28か月に広がった。現在の40B未満の首位はMetaのMuse Glimmer 1.5（ECI 156.3）。",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Epoch AI",
+      "topic": "評価",
+      "collected_at": "2026-12-27T03:35:13+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/DavidBorish/status/2136873915020353752"
+    },
+    {
+      "headline": "デジタル庁、政府AIガイドライン改定方針案にAIエージェント管理原則を追加へ——権限の自己拡張を禁止し停止・記録の仕組みを要求",
+      "summary": "デジタル庁は12月25日の第7回先進的AI利活用アドバイザリーボードで、政府の生成AI調達・利活用ガイドラインの改定方針案を示した。AIエージェントについては、任せる業務範囲を事前に定めて権限を自己拡張させないこと、不可逆または影響の大きい操作をエージェント単独の判断で実行させないこと、異常時に速やかに停止できる仕組みと、過程を後から追跡できる記録の保持を求める方向。ガイドラインはまだ確定していない。",
+      "url": "https://www.digital.go.jp/councils/ai-advisory-board/583047cd-baad-4e0d-811c-06f6c8f8f71b",
+      "source": "デジタル庁",
+      "topic": "政府・政策",
+      "collected_at": "2026-12-27T03:35:13+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Cherrish_0/status/2136866263586726208"
+    },
+    {
+      "headline": "ツナグバ調査、20代ホワイトカラーの将来不安の最多は「AIに仕事を代替されそう」44.4%——ただし離職意向は2割未満で決め手は給料",
+      "summary": "ツナグバが全国の20代ホワイトカラー304人を対象に実施した「10年後」調査（2026年12月8〜17日）によると、将来の不安の最多は「AIに仕事を代替されそう」で44.4%（男性58.7%、女性31.7%）。一方、AIを最大の不安に挙げた人のうち10年後に今の職種を続けていないと考える人は17.0%にとどまり、職を離れる意向の層では不安の1位は「給料が上がる見込みがない」（39.5%）だった。AI不安は離職に直結しておらず、ツナグバは様子見層を「転職予備軍」とみる。",
+      "url": "https://news.infoseek.co.jp/article/prtimes_000000018_000144845/",
+      "source": "ツナグバ（PR TIMES）",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-27T03:35:13+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/blue_haichi5149/status/2136791922274652277"
+    }
+  ]
 }
