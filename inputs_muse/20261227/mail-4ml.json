@@ -1,0 +1,52 @@
+{
+  "date": "2026/12/27",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-26T08:00:00+09:00",
+    "to": "2026-12-27T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 4,
+  "items": [
+    {
+      "headline": "OpenAI、Codexの利用枠を数日間は毎日リセットへ——2回目のリセットに続きTibo氏が表明【続報】",
+      "summary": "クリスマスに実施されたCodexのレート制限リセットの続報。OpenAIのTibo氏は、太平洋時間26日16時までの2回目リセットに続き、数日間は毎日リセットすると表明した。Opus 5.6の2倍レートと重なり、年末にトークンを使い切ろうとする開発者の投稿が相次いでいる。",
+      "url": "https://x.com/thsottiaux/status/2136713824992731588",
+      "topic": "コーディングエージェント",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-27T07:33:54+09:00",
+      "x_url": "https://x.com/thsottiaux/status/2136713824992731588"
+    },
+    {
+      "headline": "AI AgentがKaggleの3コンペで上位を席巻、Name That LLMでも1位とされコンペの在り方が話題に",
+      "summary": "参加14日・30サブミットで3つのKaggleコンペ上位に入ったAI Agentが話題となり、最適化系に加えName That LLMでもAgentが1位とされた。評価指標の最適化はAgentの得意分野で、domain shiftのないタスクからKaggleで消えていくとの見方や、GPT-Adaを使う場合は入賞資格を満たさないとの指摘も出ている。",
+      "url": "https://x.com/hengcherkeng/status/2136715953455116586",
+      "topic": "エージェント",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-27T07:33:54+09:00",
+      "x_url": "https://x.com/hengcherkeng/status/2136715953455116586"
+    },
+    {
+      "headline": "Google Antigravity、クラウド上のリモートAgentからアプリを直接デプロイ可能に——全ユーザーが対象",
+      "summary": "GoogleのAntigravityで、Google Cloud上でホストされたリモートAgentからアプリを直接デプロイできるようになった。全ユーザーが対象で、Agentによる開発から公開までが一気通貫になる。告知スレッドで優れたアプリを共有した人にはホリデーのプレゼントも用意されている。Varun Mohan氏の発表に基づく。",
+      "url": "https://x.com/_mohansolo/status/2136898716070227969",
+      "topic": "開発ツール",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-27T07:33:54+09:00",
+      "x_url": "https://x.com/_mohansolo/status/2136898716070227969"
+    },
+    {
+      "headline": "読み推定込み約634KBの軽量日本語TTS「mame-tts」公開——2,000字の長文でも約100msで発話開始",
+      "summary": "読み推定から波形生成まで約634KBに収めた軽量日本語TTSエンジン「mame-tts」が公開された。chibi-ttsをきっかけに小型化を試したもので、推論と並行して音声を出力するため2,000字の長文でも約100msで話し始める。ブラウザでそのまま試すことができる。開発者shunmoridev氏の投稿に基づく。",
+      "url": "https://x.com/shunmoridev/status/2136760276238340149",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "source": "ML_Bear Times",
+      "collected_at": "2026-12-27T07:33:54+09:00",
+      "x_url": "https://x.com/shunmoridev/status/2136760276238340149"
+    }
+  ]
+}
