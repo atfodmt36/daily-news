@@ -6,7 +6,7 @@
     "to": "2026-12-27T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 10,
+  "itemCount": 13,
   "items": [
     {
       "headline": "映像から3D再構成と空間への質問応答を1モデルでこなす「Uspace」を公開——VSI-Benchで74.2、コードと重みも公開",
@@ -128,6 +128,36 @@
       "collected_at": "2026-12-27T03:35:13+09:00",
       "unconfirmed": false,
       "x_url": "https://x.com/blue_haichi5149/status/2136791922274652277"
+    },
+    {
+      "headline": "新ベンチマーク「RSIBench」公開——AIエージェントが自分のハーネスを書き換える自己改善を測定、Claude Opus 5が未見タスクで+8.33ポイント",
+      "summary": "arXivに12月24日投稿されたRSIBenchは、モデル重みを固定したままエージェントがオープンソースのPiハーネス（プロンプトやツール実行系など18モジュール）を自ら改訂し、その改善が未見タスクへ汎化するかを測るベンチマーク。100タスク・7モデルで全モデルが正の改善を示し、Claude Opus 5が全体で+8.33ポイントと最大、GPT-5.5は+0.55ポイントにとどまった。ただし各結果は単一の探索軌跡に基づく点に著者らも注意を促している。",
+      "url": "https://arxiv.org/abs/2612.41450v1",
+      "source": "arXiv",
+      "topic": "評価",
+      "collected_at": "2026-12-27T05:13:15+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/LKLrai/status/2136917531889693153"
+    },
+    {
+      "headline": "本番稼働中システムでAIエージェントを採点する「Production Engineering Benchmark」公開——最良モデルでも完全解決は31%、自己申告の完了の76%が本番継続後に0.5未満",
+      "summary": "Arcfrontの研究者らが12月22日にarXivへ投稿したPEBは、稼働中の本番システムを変更させ、再起動や定期ジョブなど本番が動き続けた後の状態で採点する41タスクのベンチマーク。40モデル・12,999実行で完全解決率はGemini 4 Neonの31%が最高（GPT-6.3 Astra 22%、Fable 5.2 16%）。エージェントが「完了」とした実行の76%は、本番を進めた後のスコアが0.5未満だった。公開タスクは10件で残りは非公開。",
+      "url": "https://arxiv.org/html/2612.37838",
+      "source": "arXiv",
+      "topic": "評価",
+      "collected_at": "2026-12-27T05:13:15+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/youshenlim/status/2136914967467008077"
+    },
+    {
+      "headline": "Google DeepMind、評価ハーネス「gBench」v0.8.0を公開——新規評価4件で全147スイート、読み取り専用MCPサーバーと統計的ペア比較を追加",
+      "summary": "Google DeepMindは12月26日、Gemma等のオープンウェイトLLM向け評価・性能測定ハーネスgBenchのv0.8.0を公開した。BBEHなど新規4スイートで内蔵スイートは147件に拡大し、検索可能なドキュメントサイトも開設。実行結果を書き換えずに参照できる読み取り専用のgbench-mcpサーバー、McNemar検定によるペア比較（--compare）、診断（--doctor）やチェックポイント復旧が加わった。Apache-2.0でGitHub公開。",
+      "url": "https://github.com/google-deepmind/gbench",
+      "source": "Google DeepMind（GitHub）",
+      "topic": "評価",
+      "collected_at": "2026-12-27T05:13:15+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ZaGo0o0/status/2136908215468048508"
     }
   ]
 }
