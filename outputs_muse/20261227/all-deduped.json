@@ -1,0 +1,379 @@
+{
+  "date": "2026/12/27",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-26T08:00:00+09:00",
+    "to": "2026-12-27T08:00:00+09:00"
+  },
+  "itemCount": 23,
+  "items": [
+    {
+      "headline": "GitHubのシークレットスキャンがAnthropicのOAuthトークンやBasetenのAPIキーの検出に対応",
+      "summary": "AnthropicのOAuthアクセストークン・クライアントシークレット・リフレッシュトークンと、BasetenのAPIキーなどを検出対象に追加した。プッシュ保護を有効にしている場合、AnthropicのOAuthトークンとクライアントシークレットは既定でブロックされる。公開リポジトリは無料で、組織所有の非公開・内部リポジトリではGitHub Secret Protectionが必要。",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
+      "otherUrls": [],
+      "source": "GitHub",
+      "topic": "その他",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-27T08:26:14+09:00",
+      "published_at": "2026-12-26T20:43:11+00:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "HelloCloud、プロンプトを保存しない推論API「ZDR router」で「LLM-jp-4.2 8B Thinking」の提供開始を発表",
+      "summary": "国立情報学研究所が12月25日に公開した約86億パラメータの日本語思考モデルを、同日からAPIで提供している。料金は100万トークンあたり入力55円・キャッシュ読取40円・出力125円(税込)で、コンテキスト長は49,152トークン。「llm-jp-4.1-33b-thinking」宛てのリクエストも新モデルで処理され、コンテキスト長は従来の65,536トークンから短くなる。",
+      "url": "https://prtimes.com/main/html/rd/p/000000062.000098195.html",
+      "otherUrls": [],
+      "source": "株式会社HelloCloud",
+      "topic": "国産モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-27T08:26:14+09:00",
+      "published_at": "2026-12-26T09:04:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "愛知の工務店AREBA(土地善商事)、公式サイトに24時間対応のAIコンシェルジュを導入",
+      "summary": "家づくりの費用や断熱・耐震などの標準仕様に関する質問に、AIコンシェルジュ「有羽 結菜」が24時間365日答える。共働き・子育て世代が営業を受けずに相談できるようにする狙いで、今後は質問内容を分析してFAQや解説記事を拡充する予定。",
+      "url": "https://prtimes.com/main/html/rd/p/000000002.000197072.html",
+      "otherUrls": [],
+      "source": "土地善商事株式会社",
+      "topic": "建設×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-27T08:26:14+09:00",
+      "published_at": "2026-12-26T14:54:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "パパゲーノ、福祉現場向け「AI支援さん」に面談記録から家族関係図を自動生成する機能を追加",
+      "summary": "利用者の基本情報や面談・支援記録からAIがジェノグラム(家族関係図)を作り、専用画面で編集してExcelやGoogle スプレッドシートの書類に画像で出力できる。相談支援専門員やケアマネジャーなどが対象で、3世代以上の表記に対応する。発表文に料金や対象プランの記載は無い。",
+      "url": "https://prtimes.com/main/html/rd/p/000000063.000098762.html",
+      "otherUrls": [],
+      "source": "株式会社パパゲーノ",
+      "topic": "AIビジネス",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2026-12-27T08:26:14+09:00",
+      "published_at": "2026-12-26T15:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "OpenAI、Codexの利用枠を数日間は毎日リセットへ——2回目のリセットに続きTibo氏が表明【続報】",
+      "summary": "クリスマスに実施されたCodexのレート制限リセットの続報。OpenAIのTibo氏は、太平洋時間26日16時までの2回目リセットに続き、数日間は毎日リセットすると表明した。Opus 5.6の2倍レートと重なり、年末にトークンを使い切ろうとする開発者の投稿が相次いでいる。",
+      "url": "https://x.com/thsottiaux/status/2136713824992731588",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "コーディングエージェント",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-27T07:33:54+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "AI AgentがKaggleの3コンペで上位を席巻、Name That LLMでも1位とされコンペの在り方が話題に",
+      "summary": "参加14日・30サブミットで3つのKaggleコンペ上位に入ったAI Agentが話題となり、最適化系に加えName That LLMでもAgentが1位とされた。評価指標の最適化はAgentの得意分野で、domain shiftのないタスクからKaggleで消えていくとの見方や、GPT-Adaを使う場合は入賞資格を満たさないとの指摘も出ている。",
+      "url": "https://x.com/hengcherkeng/status/2136715953455116586",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "エージェント",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-27T07:33:54+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Google Antigravity、クラウド上のリモートAgentからアプリを直接デプロイ可能に——全ユーザーが対象",
+      "summary": "GoogleのAntigravityで、Google Cloud上でホストされたリモートAgentからアプリを直接デプロイできるようになった。全ユーザーが対象で、Agentによる開発から公開までが一気通貫になる。告知スレッドで優れたアプリを共有した人にはホリデーのプレゼントも用意されている。Varun Mohan氏の発表に基づく。",
+      "url": "https://x.com/_mohansolo/status/2136898716070227969",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "開発ツール",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-27T07:33:54+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "読み推定込み約634KBの軽量日本語TTS「mame-tts」公開——2,000字の長文でも約100msで発話開始",
+      "summary": "読み推定から波形生成まで約634KBに収めた軽量日本語TTSエンジン「mame-tts」が公開された。chibi-ttsをきっかけに小型化を試したもので、推論と並行して音声を出力するため2,000字の長文でも約100msで話し始める。ブラウザでそのまま試すことができる。開発者shunmoridev氏の投稿に基づく。",
+      "url": "https://x.com/shunmoridev/status/2136760276238340149",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "section": "モデル",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-27T07:33:54+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "映像から3D再構成と空間への質問応答を1モデルでこなす「Uspace」を公開——VSI-Benchで74.2、コードと重みも公開",
+      "summary": "華中科技大学（HUST）とXiaomiの研究者は12月24日、外部の3Dジオメトリモジュールなしで、ストリーミング映像からフレームごとの深度とカメラ位置を推定しながら空間に関する質問にも答えるネイティブなマルチモーダルLLM「Uspace」をarXivで発表した（arXiv:2612.41456）。視覚エンコーダにフレーム間の時間的つながりを早い段階で組み込むStreamLinkを導入し、4B版は動画深度でCUT3Rを上回り、室内空間の質問応答ベンチマークVSI-Benchで74.2と、比較した空間系MLLMの中で最高を記録した。プロジェクトのコードとモデル重みは公開されている。",
+      "url": "https://arxiv.org/abs/2612.41456v1",
+      "otherUrls": [],
+      "source": "arXiv（華中科技大学／Xiaomi）",
+      "topic": "建設×AI",
+      "section": "モデル",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-26T19:27:29+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Qwen Audio 3.1 Realtime Flash、Artificial Analysisの音声対音声指数で84.7——前世代64.9から大幅向上、入力音声コストは指数最安の1時間0.49ドル",
+      "summary": "独立評価機関Artificial Analysisは12月25日、Alibabaのリアルタイム音声モデル「Qwen Audio 3.1 Realtime Flash」の評価結果を公表した。音声対音声指数は84.7（30モデル中12位）で、前世代3.0の64.9から19.8点向上した。カスタマーサポート系のツール利用課題τ-Voice 2.0は28.0%から76.0%へ跳ね上がり、タスク成功率は90.2%だった。入力音声1時間あたりのコストは0.49ドルと指数内で最安だが、最初の音声までの時間は平均2.09秒と30モデル中2番目に遅かった。",
+      "url": "https://artificialanalysis.ai/speech-to-speech",
+      "otherUrls": [],
+      "source": "Artificial Analysis",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-26T19:27:29+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "プロのCAD業務をAIエージェントに任せるベンチマーク「CADFlow」——全130課題で首位モデルでも71.93点、8モデルが50点未満",
+      "summary": "香港中文大学MMLabとAlibaba Token Foundryなどの研究者が、機械設計から建築、回路・PCB設計まで5分野・全130件の実務CAD課題でマルチモーダルエージェントを採点するベンチマーク「CADFlow」をarXivで発表した。FreeCADやKiCadをMCPツールとコード実行で操作させる形式で12モデルを評価したところ、首位のGPT-6 Astraでも100点満点中71.93点にとどまり、8モデルが50点に届かなかった。幾何・レイアウトの機能単位合格率は80.7%でも、組立・接続は59.7%、製造・保守要件は50.3%まで落ち、長時間ワークフローの一貫性維持が課題としている。",
+      "url": "https://arxiv.org/html/2612.41332v1",
+      "otherUrls": [],
+      "source": "arXiv（香港中文大学MMLab／Alibaba Token Foundry）",
+      "topic": "建設×AI",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-26T15:27:58+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "中小企業庁、「中小企業AX実装ガイドライン」意見募集版を公表——建設業含む19業種のAI活用手順を整理、意見募集は1月29日まで",
+      "summary": "中小企業庁は12月25日、中小企業・小規模事業者の生成AI導入・活用（AX）を後押しする「中小企業AX実装ガイドライン」の意見募集版を公表した。活用の進め方やリスク対応策に加え、飲食・製造・運輸・建設・医療・介護など生産性向上の必要性が大きい19業種について、別添「業種別AXスタートガイド」で業種ごとの活用手順を整理している。意見募集期間は2026年12月25日から2027年1月29日まで。",
+      "url": "https://www.meti.go.jp/press/2026/12/20261225005.html",
+      "otherUrls": [],
+      "source": "経済産業省・中小企業庁",
+      "topic": "政府・政策",
+      "section": "政策・政府",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-26T15:27:58+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "日経225企業のAI活用実態調査——生成AIの本番運用は149社（66%）に及ぶ一方、AIエージェントの本番運用は18社（8%）どまり",
+      "summary": "マーケティングプランナーが運営するAIエージェント専門メディア「AIエージェントナビ」は12月22日、日経平均株価の構成企業225社の公開資料1,493本を調べた「日経225企業のAI活用実態調査 2026」を発表した。生成AIの本番運用を確認できたのは149社（66%）だったが、AIエージェントの本番運用は18社（8%）にとどまり、試験中・計画中を含めても50社だった。エージェントに任せる業務はシステム開発が最も多く、経費精算チェックや電話受付などにも広がっている（ITmedia報道）。",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news038.html",
+      "otherUrls": [],
+      "source": "マーケティングプランナー（AIエージェントナビ）／ITmedia",
+      "topic": "ビジネス・人材",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-26T15:27:58+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "川崎汽船、生成AI活用の全社目標「3つの100」を期限前倒しで達成——AIエージェント100名超が稼働し滞船料照合で年約100時間創出",
+      "summary": "川崎汽船は12月22日、生成AI活用の全社目標「3つの100」（週次利用率100%、社員発案のAIエージェント「AIクルー」100名、社員1人あたり年間AI協働時間100時間）を、2027年3月末の期限に先立ち2026年11月までに達成したと発表した。AIクルーは11月末時点で100名超が稼働し、航海記録と契約条件を照合する滞船料算出支援クルーは年間約100時間相当の業務時間創出に貢献。2031年度末までに定型業務時間を2026年比20%削減・再配分する目標も掲げる。",
+      "url": "https://www.kline.co.jp/ja/news/csr/csr-20261222.html",
+      "otherUrls": [],
+      "source": "川崎汽船",
+      "topic": "ビジネス・人材",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-26T11:24:42+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Z.ai、GLM-5.4のオープンウェイトをHugging Faceで公開——754BのLoop Transformer、約780GB",
+      "summary": "Z.ai（智譜AI）は12月23日、フラッグシップモデルGLM-5.4の重みをHugging Face（zai-org/GLM-5.4）で公開した。11月23日にAPI等で先行提供していたモデルのオープン化で、総パラメータ754BのMoE、78層のうち28層を2回繰り返す同社初のLoop Transformer構成により実効106層で処理し、1Mトークンコンテキストに対応する。デフォルトのMXFP8版は約780GBで、独自のGLM-5.4 Licenseのもと商用利用等は広く認めるが、売上10億ドル超のMaaS事業者には同社のセキュリティ審査を義務づける。",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "otherUrls": [],
+      "source": "Z.ai（Hugging Face）",
+      "topic": "モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-26T17:14:47+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Epoch AI、ラップトップ級オープンモデルはフロンティアに平均11.2か月遅れと分析——コーディングは5〜7か月、事実想起は約28か月",
+      "summary": "Epoch AIが12月22日に公表した分析によると、48GBメモリのMacBook Proで動く40B未満のオープンウェイトモデルは、Epoch Capabilities Indexでフロンティアモデルの水準に平均11.2か月（90%信頼区間9.8〜12.2か月）遅れて到達した。遅れは2024年1月の6.3か月から2026年12月には16.2か月へ拡大。一方、エージェント型コーディングとSTEM推論の遅れは5〜7か月にとどまり、オフラインの事実想起（SimpleQA Verified）では約28か月に広がった。現在の40B未満の首位はMetaのMuse Glimmer 1.5（ECI 156.3）。",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "otherUrls": [],
+      "source": "Epoch AI",
+      "topic": "評価",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-27T03:35:13+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "デジタル庁、政府AIガイドライン改定方針案にAIエージェント管理原則を追加へ——権限の自己拡張を禁止し停止・記録の仕組みを要求",
+      "summary": "デジタル庁は12月25日の第7回先進的AI利活用アドバイザリーボードで、政府の生成AI調達・利活用ガイドラインの改定方針案を示した。AIエージェントについては、任せる業務範囲を事前に定めて権限を自己拡張させないこと、不可逆または影響の大きい操作をエージェント単独の判断で実行させないこと、異常時に速やかに停止できる仕組みと、過程を後から追跡できる記録の保持を求める方向。ガイドラインはまだ確定していない。",
+      "url": "https://www.digital.go.jp/councils/ai-advisory-board/583047cd-baad-4e0d-811c-06f6c8f8f71b",
+      "otherUrls": [],
+      "source": "デジタル庁",
+      "topic": "政府・政策",
+      "section": "政策・政府",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-27T03:35:13+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "ツナグバ調査、20代ホワイトカラーの将来不安の最多は「AIに仕事を代替されそう」44.4%——ただし離職意向は2割未満で決め手は給料",
+      "summary": "ツナグバが全国の20代ホワイトカラー304人を対象に実施した「10年後」調査（2026年12月8〜17日）によると、将来の不安の最多は「AIに仕事を代替されそう」で44.4%（男性58.7%、女性31.7%）。一方、AIを最大の不安に挙げた人のうち10年後に今の職種を続けていないと考える人は17.0%にとどまり、職を離れる意向の層では不安の1位は「給料が上がる見込みがない」（39.5%）だった。AI不安は離職に直結しておらず、ツナグバは様子見層を「転職予備軍」とみる。",
+      "url": "https://news.infoseek.co.jp/article/prtimes_000000018_000144845",
+      "otherUrls": [],
+      "source": "ツナグバ（PR TIMES）",
+      "topic": "ビジネス・人材",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-27T03:35:13+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": true
+    },
+    {
+      "headline": "新ベンチマーク「RSIBench」公開——AIエージェントが自分のハーネスを書き換える自己改善を測定、Claude Opus 5が未見タスクで+8.33ポイント",
+      "summary": "arXivに12月24日投稿されたRSIBenchは、モデル重みを固定したままエージェントがオープンソースのPiハーネス（プロンプトやツール実行系など18モジュール）を自ら改訂し、その改善が未見タスクへ汎化するかを測るベンチマーク。100タスク・7モデルで全モデルが正の改善を示し、Claude Opus 5が全体で+8.33ポイントと最大、GPT-5.5は+0.55ポイントにとどまった。ただし各結果は単一の探索軌跡に基づく点に著者らも注意を促している。",
+      "url": "https://arxiv.org/abs/2612.41450v1",
+      "otherUrls": [],
+      "source": "arXiv",
+      "topic": "評価",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-27T05:13:15+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "本番稼働中システムでAIエージェントを採点する「Production Engineering Benchmark」公開——最良モデルでも完全解決は31%、自己申告の完了の76%が本番継続後に0.5未満",
+      "summary": "Arcfrontの研究者らが12月22日にarXivへ投稿したPEBは、稼働中の本番システムを変更させ、再起動や定期ジョブなど本番が動き続けた後の状態で採点する41タスクのベンチマーク。40モデル・12,999実行で完全解決率はGemini 4 Neonの31%が最高（GPT-6.3 Astra 22%、Fable 5.2 16%）。エージェントが「完了」とした実行の76%は、本番を進めた後のスコアが0.5未満だった。公開タスクは10件で残りは非公開。",
+      "url": "https://arxiv.org/html/2612.37838",
+      "otherUrls": [],
+      "source": "arXiv",
+      "topic": "評価",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-27T05:13:15+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Google DeepMind、評価ハーネス「gBench」v0.8.0を公開——新規評価4件で全147スイート、読み取り専用MCPサーバーと統計的ペア比較を追加",
+      "summary": "Google DeepMindは12月26日、Gemma等のオープンウェイトLLM向け評価・性能測定ハーネスgBenchのv0.8.0を公開した。BBEHなど新規4スイートで内蔵スイートは147件に拡大し、検索可能なドキュメントサイトも開設。実行結果を書き換えずに参照できる読み取り専用のgbench-mcpサーバー、McNemar検定によるペア比較（--compare）、診断（--doctor）やチェックポイント復旧が加わった。Apache-2.0でGitHub公開。",
+      "url": "https://github.com/google-deepmind/gbench",
+      "otherUrls": [],
+      "source": "Google DeepMind（GitHub）",
+      "topic": "評価",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-27T05:13:15+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "LAION、合成音楽のみで学習したフルソング生成モデル「Humaneness Jukebox 1.0」をオープン公開——19言語の歌詞に対応、1枚のコンシューマGPUで動作",
+      "summary": "ドイツの非営利団体LAIONは12月26日、フルレングスの楽曲を生成するオープンモデル「Humaneness Jukebox 1.0」をHugging Faceで公開した。4.2Bパラメータの作曲用言語モデルと4.17Bの拡散トランスフォーマー（基盤はACE-Step 1.5 XL）で構成され、歌詞は英語・ドイツ語・日本語・タイ語など19言語に対応する。学習データはAI生成の合成音楽のみ（公開されていたFlow Musicの楽曲約15.4万曲）とされ、16〜24GBのGPU 1枚で動作する。ライセンスはMITにNo Capture License 1.1を加えた条件付きのソース公開形式。",
+      "url": "https://chainaiwire.com/laion-humaneness-jukebox-1-0-open-weight-music-model",
+      "otherUrls": [],
+      "source": "LAION（Chain AI Wire／Hugging Faceモデルカード）",
+      "topic": "モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-27T07:21:14+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "ESET、AIスキル約90万件を分析——2.5万件が不審、3,000件超が明確に悪意ありと判明",
+      "summary": "ESET Researchは12月21日、主要リポジトリのAIスキル約90万件を分析した結果を公表した。約25,000件が不審、3,000件超が明確に悪意あるものと判定され、データ漏えい、マルウェアのダウンロード・実行、ユーザ指示の上書きやエージェント挙動の操作が可能なものが含まれていた。あわせてESETの中小企業調査では40%がシャドーAIを抑えるポリシーを持たないことも示され、スキルをコードと同様に棚卸し・固定・スキャンし最小権限で扱うよう呼びかけている。",
+      "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks",
+      "otherUrls": [],
+      "source": "ESET",
+      "topic": "AIセキュリティ",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-27T07:21:14+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    }
+  ]
+}
