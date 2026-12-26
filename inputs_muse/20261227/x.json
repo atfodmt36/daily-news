@@ -6,8 +6,34 @@
   "to": "2026-12-27T08:00:00+09:00"
  },
  "source": "x",
- "itemCount": 5,
+ "itemCount": 7,
  "items": [
+  {
+   "headline": "映像から3D再構成と空間への質問応答を1モデルでこなす「Uspace」を公開——VSI-Benchで74.2、コードと重みも公開",
+   "summary": "華中科技大学（HUST）とXiaomiの研究者は12月24日、外部の3Dジオメトリモジュールなしで、ストリーミング映像からフレームごとの深度とカメラ位置を推定しながら空間に関する質問にも答えるネイティブなマルチモーダルLLM「Uspace」をarXivで発表した（arXiv:2612.41456）。視覚エンコーダにフレーム間の時間的つながりを早い段階で組み込むStreamLinkを導入し、4B版は動画深度でCUT3Rを上回り、室内空間の質問応答ベンチマークVSI-Benchで74.2と、比較した空間系MLLMの中で最高を記録した。プロジェクトのコードとモデル重みは公開されている。",
+   "url": "https://arxiv.org/abs/2612.41456v1",
+   "source": "arXiv（華中科技大学／Xiaomi）",
+   "topic": "建設×AI",
+   "collected_at": "2026-12-26T19:27:29+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/yakumo/status/2136767242893500900",
+   "via": "x",
+   "breaking": false,
+   "queued_at": "2026-12-26T19:27:29+09:00"
+  },
+  {
+   "headline": "Qwen Audio 3.1 Realtime Flash、Artificial Analysisの音声対音声指数で84.7——前世代64.9から大幅向上、入力音声コストは指数最安の1時間0.49ドル",
+   "summary": "独立評価機関Artificial Analysisは12月25日、Alibabaのリアルタイム音声モデル「Qwen Audio 3.1 Realtime Flash」の評価結果を公表した。音声対音声指数は84.7（30モデル中12位）で、前世代3.0の64.9から19.8点向上した。カスタマーサポート系のツール利用課題τ-Voice 2.0は28.0%から76.0%へ跳ね上がり、タスク成功率は90.2%だった。入力音声1時間あたりのコストは0.49ドルと指数内で最安だが、最初の音声までの時間は平均2.09秒と30モデル中2番目に遅かった。",
+   "url": "https://artificialanalysis.ai/speech-to-speech",
+   "source": "Artificial Analysis",
+   "topic": "音声AI（合成・認識・翻訳）",
+   "collected_at": "2026-12-26T19:27:29+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/ZaGo0o0/status/2136742090151264684",
+   "via": "x",
+   "breaking": false,
+   "queued_at": "2026-12-26T19:27:29+09:00"
+  },
   {
    "headline": "プロのCAD業務をAIエージェントに任せるベンチマーク「CADFlow」——全130課題で首位モデルでも71.93点、8モデルが50点未満",
    "summary": "香港中文大学MMLabとAlibaba Token Foundryなどの研究者が、機械設計から建築、回路・PCB設計まで5分野・全130件の実務CAD課題でマルチモーダルエージェントを採点するベンチマーク「CADFlow」をarXivで発表した。FreeCADやKiCadをMCPツールとコード実行で操作させる形式で12モデルを評価したところ、首位のGPT-6 Astraでも100点満点中71.93点にとどまり、8モデルが50点に届かなかった。幾何・レイアウトの機能単位合格率は80.7%でも、組立・接続は59.7%、製造・保守要件は50.3%まで落ち、長時間ワークフローの一貫性維持が課題としている。",
