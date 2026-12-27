@@ -1,0 +1,22 @@
+{
+  "date": "2026/12/28",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-27T08:00:00+09:00",
+    "to": "2026-12-28T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "Hanzo AIとZoo Labs、Apple Silicon向けオープンウェイトモデル「Zen 4」をHugging Faceで公開——80B MoEで活性化は約3B、Apache 2.0",
+      "summary": "Hanzo AIとZoo Labs Foundationは、推論とコード生成向けのオープンウェイトモデル「Zen 4」（zenlm/zen4）をHugging Faceで公開した。Qwen3-Next-80B-A3B-Instructを基盤に全48層をLoRA適応させた80BパラメータのスパースMoEで、トークンごとに約3Bが活性化する。MLX形式でApple Silicon向けに最適化され、M4 Max（128GB）で82.8トークン/秒とモデルカードで報告している（開発元公表値）。ライセンスはApache 2.0。",
+      "url": "https://huggingface.co/zenlm/zen4",
+      "source": "Hugging Face（zenlm公式モデルカード）",
+      "topic": "モデル",
+      "collected_at": "2026-12-27T09:13:38+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/DeUnaStudio/status/2136960142675771644/photo/1"
+    }
+  ]
+}
