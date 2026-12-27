@@ -6,7 +6,7 @@
     "to": "2026-12-28T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 1,
+  "itemCount": 7,
   "items": [
     {
       "headline": "Hanzo AIとZoo Labs、Apple Silicon向けオープンウェイトモデル「Zen 4」をHugging Faceで公開——80B MoEで活性化は約3B、Apache 2.0",
@@ -17,6 +17,66 @@
       "collected_at": "2026-12-27T09:13:38+09:00",
       "unconfirmed": false,
       "x_url": "https://x.com/DeUnaStudio/status/2136960142675771644/photo/1"
+    },
+    {
+      "collected_at": "2026-12-27T11:32:13+09:00",
+      "headline": "NGK、AI数理最適化で焼成炉の配置計画を約3時間から約10分に短縮——作業時間約95％削減、知多事業所で運用開始",
+      "source": "NGK",
+      "summary": "NGK（旧・日本ガイシ）は12月24日、AI分野の数理最適化技術で焼成炉内の製品配置案を自動作成するシステムを開発し、知多事業所のがいし関連製品の製造工程で10月から運用を開始したと発表した。熟練者の配置条件をシステムに反映し、配置図の作成は約1時間から約10分に、生産計画部門と製造現場の調整（約2時間）は不要となり、配置計画全体で1回あたり約3時間から約10分（約95％削減）に短縮。経験の浅い担当者でも配置図を作成でき、ノウハウ継承と標準化にもつながるとしている。",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "url": "https://www.ngk.co.jp/news/2026/20261224_1.html",
+      "x_url": "https://x.com/codo__ai/status/2136960265791123502/photo/1"
+    },
+    {
+      "collected_at": "2026-12-27T11:32:13+09:00",
+      "headline": "Vercel、AI Gatewayで「Auto Routing」をパブリックベータ提供開始——vercel/autoが難易度判定で最適モデルへ自動振り分け",
+      "source": "Vercel Changelog",
+      "summary": "Vercelは12月26日、AI Gatewayの新機能「Auto Routing」をパブリックベータとして提供開始した。モデル名にvercel/autoを指定すると、判定専用モデルvercel/decisionがリクエストをLight／Standard／Advanced／Frontierの4段階に評価し、ベンチマークで選定されたモデル群から能力順・キャッシュ調整後価格順に最適なモデルへ振り分ける。セッションアフィニティでプロンプトキャッシュを維持し、振り分け手数料はなく提供モデルの標準料金のみ。AI SDK 6以降とOpenAI／Anthropic互換APIに対応し、BYOKは未対応。",
+      "topic": "推論インフラ",
+      "unconfirmed": false,
+      "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+      "x_url": "https://x.com/yooztech/status/2137007148538413414"
+    },
+    {
+      "collected_at": "2026-12-27T11:32:13+09:00",
+      "headline": "内閣府、高性能AI提供者に安全確保措置と報告を義務付ける制度案への意見募集を開始——AI法見直しWGとりまとめ案、締切は2027年1月17日",
+      "source": "内閣府（e-Govパブリック・コメント）",
+      "summary": "内閣府は12月18日、人工知能戦略専門調査会「制度の在り方検討ワーキンググループ」のとりまとめ（案）について意見募集を開始した（e-Govパブリック・コメント、案件番号095261000、締切2027年1月17日11時）。案は、高性能で国内に広く提供されるAIサービスの提供者に、重大な悪影響への安全確保措置と国への報告を法律で義務付け、国の勧告・命令や違反への間接的な罰則、AIセーフティ・インスティテュート（AISI）による技術的調査を設けることが妥当とする内容。まだ案の段階で法案は未提示で、2027年1月頃に方向性をまとめる予定とされる。",
+      "topic": "政府・政策",
+      "unconfirmed": false,
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095261000&Mode=0",
+      "x_url": "https://x.com/AIAGENTEDITORS/status/2136995729587794247/photo/1"
+    },
+    {
+      "collected_at": "2026-12-27T11:32:13+09:00",
+      "headline": "MCP公式Gitサーバー「mcp-server-git」に認証情報がモデルへ漏れる脆弱性——修正版2026.12.25を公開（GHSA-wmqp-mjqx-wrvr）",
+      "source": "GitHub Security Advisory（modelcontextprotocol/servers）",
+      "summary": "Model Context Protocol公式リファレンスサーバー「mcp-server-git」に、Gitのエラーメッセージ経由でリモートURL内のトークンがAIモデルのコンテキストへ渡る脆弱性（GHSA-wmqp-mjqx-wrvr、CWE-200、深刻度High）が公表され、12月25日に修正版2026.12.25（servers v2.10.0）で全エラーメッセージの伏字化が行われた。影響は2026.12.18以前で、部分クローンの遅延取得が失敗した際にユーザー名部分やクエリに含まれるトークンがそのまま返る条件がある。修正版はPython 3.11以上が必要で、3.10環境では更新が silently 進まない点にも注意が要る。",
+      "topic": "AIセキュリティ",
+      "unconfirmed": false,
+      "url": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-wmqp-mjqx-wrvr",
+      "x_url": "https://x.com/sekiya1967/status/2136960070399537224"
+    },
+    {
+      "collected_at": "2026-12-27T11:32:13+09:00",
+      "headline": "Minc、350Mパラメータの小型モデル「Minico M1.1」をオープン公開——ブラウザ内WebGPUで動作、思考オン／オフ切替",
+      "source": "Minc（Hugging Faceモデルカード）",
+      "summary": "Minc（Mincofficial）は12月25日、Liquid AIのLFM2.5-350Mを基盤とする350Mパラメータの小型モデル「Minico M1.1」の重みをHugging Faceで公開した。前版の5段階の推論レベルを廃し、思考のオン／オフを切り替える単一スイッチに変更。GGUF／MLX／ONNX版も併せて公開され、ONNX版はWebGPUでブラウザ内動作するデモが用意され、会話は端末外に出ない。ライセンスはLFM Open License v1.0。ベンチマーク数値は開発者公表値で、英語のみで検証されている。",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "url": "https://huggingface.co/Mincofficial/Minico-M1.1",
+      "x_url": "https://x.com/tomatolabo_x/status/2136969382354149453/photo/1"
+    },
+    {
+      "collected_at": "2026-12-27T11:32:13+09:00",
+      "headline": "チームみらい、AI文字起こしで国会審議を数時間後に公開する「国会超速報」を開始",
+      "source": "日本経済新聞",
+      "summary": "政党チームみらいは、衆参両院がネット中継する本会議・委員会の全審議をAIで文字起こしし、散会から数時間後にホームページで公開する「国会超速報」を2026年の臨時国会の途中から一般公開した。正式な会議録は公開まで数カ月かかることもあり、質疑や討論の内容を迅速に伝える狙い。安野貴博党首は審議内容が早く伝わることが「開かれた国会」につながるとしている。日本経済新聞が報じた。",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "url": "https://www.nikkei.com/article/DGXZQOUA212IT0R21C26A2000000/",
+      "x_url": "https://x.com/nikkei_startup/status/2137004056304586805"
     }
   ]
 }
