@@ -1,0 +1,167 @@
+{
+  "date": "2026/12/28",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-27T08:00:00+09:00",
+    "to": "2026-12-28T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 9,
+  "items": [
+    {
+      "topic": "Claude Code",
+      "headline": "Claude Code on the web と Claude Cowork の一部セッションが応答しなくなる障害、復旧後もファイルの欠落・破損の可能性",
+      "summary": "2026-12-27 20:21（日本時間）に調査開始が公表され、22:14 に解決済みとなった。原因は上流のクラウド事業者側の問題とされる。同日 19:40〜20:30（日本時間）に使ったクラウドセッションではファイルが欠落・破損している可能性があり、Anthropic は内容を確認し、異常があれば元のセッションを削除・アーカイブせずに新しいセッションで続けるよう案内している。",
+      "url": "https://status.claude.com/incidents/vvbkfxvwkx5m",
+      "source": "Anthropic（Claude Status）",
+      "published_at": "2026-12-27T20:21:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "incident",
+        "claude-cowork"
+      ],
+      "related_urls": [
+        "https://status.claude.com/history.atom",
+        "https://www.pcguide.com/news/is-claude-down-anthropic-confirms-problems-with-claude-code/"
+      ],
+      "collected_at": "2026-12-28T08:26:22+09:00"
+    },
+    {
+      "topic": "国産モデル",
+      "headline": "国立情報学研究所の LLM-jp、学術分野向けの日英推論モデル「sci-llm-jp-4-8b-thinking」を公開",
+      "summary": "llm-jp-4-8b-base に学術論文など 1,500 億トークンの継続事前学習と強化学習を加えた 8B モデルで、ライセンスは Apache 2.0。開発元の評価では SciBench v1.1（12 タスク、ゼロショット、reasoning_effort=high）の平均が 65.8 で、llm-jp-4.1-8b-thinking の 54.5 を上回り、Qwen3.5-9B の 73.7 を下回る。研究開発用で、本番サービスでの直接利用は想定していない。",
+      "url": "https://huggingface.co/llm-jp/sci-llm-jp-4-8b-thinking",
+      "source": "国立情報学研究所 大規模言語モデル研究開発センター（LLM-jp）",
+      "published_at": "2026-12-27T16:52:54+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "open-weights",
+        "published-at-from-hf-created-at"
+      ],
+      "related_urls": [
+        "https://huggingface.co/llm-jp"
+      ],
+      "collected_at": "2026-12-28T08:26:22+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "CONOC と LIFEFUND、約 20 ページの見積書を AI が約 1 分で読み取る工務店向けの実演内容を公開",
+      "summary": "2026-11-20 に共催したオンラインセミナーの内容を 12-27 に公表した。3 階層・約 20 ページの見積書（Excel・PDF・スキャン）を約 1 分で取り込み、人が画面で修正・承認する運用を示した。CONOC によると、毎日数時間かかっていた下請け見積書の転記が数分、人の確認・修正が 10〜20 分程度になるという。",
+      "url": "https://prtimes.com/main/html/rd/p/000000138.000160136.html",
+      "source": "株式会社LIFEFUND",
+      "published_at": "2026-12-27T13:33:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "press-release",
+        "vendor-claim",
+        "event-report"
+      ],
+      "collected_at": "2026-12-28T08:26:22+09:00"
+    },
+    {
+      "topic": "3Dモデル×AI",
+      "headline": "RustingStudio、画像 1 枚からテクスチャ付き GLB を出力する「Spark3D v1」を Hugging Face で公開",
+      "summary": "形状生成には VAST-AI の TripoSG をそのまま使い、見えない面の色を予測する 14,068 パラメータの小型ネットワークとテクスチャ生成処理を独自に加えた。テクスチャの重みは Apache 2.0 で、コードと TripoSG には別の条件が適用される。用途はプレビューや試作向けとされ、文字の反転や裏側の部品の欠けといった制限がある。",
+      "url": "https://huggingface.co/rusting-studio/Spark3D-v1",
+      "source": "RustingStudio",
+      "published_at": "2026-12-27T20:53:48+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "open-weights",
+        "small-developer",
+        "published-at-from-hf-created-at"
+      ],
+      "collected_at": "2026-12-28T08:26:22+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "オープンソースの 3D/AR SDK「SceneView」4.84.0、.splat 形式の 3DGS データの読み込みに対応",
+      "summary": "既存の .ply・.spz に加え、Android と Web で .splat ファイルを読み込めるようになった。スプラットを含まないファイルでは、rememberSplatCloud が null を返し、loadSplatCloud が例外を出すよう変わった。ModelFormat を網羅する Kotlin の when 式には SPLAT の分岐を追加する必要がある。",
+      "url": "https://github.com/sceneview/sceneview/releases/tag/v4.84.0",
+      "source": "SceneView",
+      "published_at": "2026-12-27T19:04:09+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "open-source"
+      ],
+      "related_urls": [
+        "https://radiancefields.com/sceneview-4-84-0-adds-splat-gaussian-splat-loading"
+      ],
+      "collected_at": "2026-12-28T08:26:22+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "Blender 用カメラトラッキングアドオン「MotionMaster 3D 2.0」、解析済みの映像から 3DGS を学習する機能を追加",
+      "summary": "動く物体の AI マスクからカメラ解析までを 1 ボタンで行う Auto Solve と、手元の PC またはクラウドでの 3DGS 学習を追加した。Radiance Fields の記事によると、価格は 59.99 ドルの買い切り（1.x 所有者は同じ区分内で無償更新）で、クラウド処理は別売りのクレジット制、対応環境は Windows の Blender 5.1 以降（3DGS の取り込み・描画は 5.3）。機能は公式ドキュメントで確認したが、公開日は公式に記載がなく、記事の日付（12-27）による。",
+      "url": "https://www.motionmaster3d.com/documentation/version-2-0",
+      "source": "MotionMaster 3D",
+      "published_at": "2026-12-27T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "date-from-secondary"
+      ],
+      "related_urls": [
+        "https://radiancefields.com/motionmaster-3d-2-0-trains-splats-from-solved-clips"
+      ],
+      "collected_at": "2026-12-28T08:26:22+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Uravation、国の補助金 3 種の採択 15,934 件を調査、事業計画名に AI の語があるのは 7.6%",
+      "summary": "2025 年 6 月〜2026 年 11 月公表のものづくり補助金・省力化投資補助金（一般型）・新事業進出補助金の採択一覧を集計し、1,213 件（7.6%）が該当した。用途は事務・管理が 217 件（17.9%）で最多、東京都は 24.5% で東京都以外の約 4.9 倍。採択案件の計画名だけによる自主調査で、実際の AI 利用の有無や採択率への影響は示していない。",
+      "url": "https://prtimes.com/main/html/rd/p/000000315.000137731.html",
+      "source": "株式会社Uravation",
+      "published_at": "2026-12-27T11:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "survey",
+        "press-release",
+        "self-conducted"
+      ],
+      "collected_at": "2026-12-28T08:26:22+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "リチェルカの納品消込 AI エージェント、サンメディックスの仕入計上業務の内製化を支援",
+      "summary": "約 1,000 社から仕入れる医療機器商社のサンメディックスが「RECERQA」シリーズの納品消込エージェントを導入し、2017 年頃から外部委託していた仕入計上を内製に切り替えた。導入 4 か月で、消込・登録の処理件数は 1 人 1 時間あたり約 70 件から約 300 件（約 4.3 倍）に増えたとしている。",
+      "url": "https://prtimes.com/main/html/rd/p/000000047.000105773.html",
+      "source": "株式会社リチェルカ",
+      "published_at": "2026-12-28T08:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "borderline",
+        "case-study",
+        "accounting",
+        "press-release",
+        "vendor-claim"
+      ],
+      "collected_at": "2026-12-28T08:26:22+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "キャリアボット、中村学園大学で実証した「ES作成AIサポート」を刷新し本格導入",
+      "summary": "約 1 年間・約 2,000 件の利用記録と職員の意見をもとに刷新し、中村学園大学と同短期大学部の学生・職員向けに本格導入した。学生が書いていない経験や事実を AI が補わず、不足があれば質問する方式に変え、モデルを plamo-3.0-prime に更新した。添削・改善例・想定質問は約 1 分で生成する。価格や他大学への提供は記載がない。",
+      "url": "https://prtimes.com/main/html/rd/p/000000048.000077934.html",
+      "source": "キャリアボット株式会社",
+      "published_at": "2026-12-28T08:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "borderline",
+        "case-study",
+        "recruitment",
+        "press-release"
+      ],
+      "collected_at": "2026-12-28T08:26:22+09:00"
+    }
+  ]
+}
