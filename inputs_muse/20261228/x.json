@@ -52,7 +52,7 @@
       "collected_at": "2026-12-27T11:32:13+09:00",
       "headline": "MCP公式Gitサーバー「mcp-server-git」に認証情報がモデルへ漏れる脆弱性——修正版2026.12.25を公開（GHSA-wmqp-mjqx-wrvr）",
       "source": "GitHub Security Advisory（modelcontextprotocol/servers）",
-      "summary": "Model Context Protocol公式リファレンスサーバー「mcp-server-git」に、Gitのエラーメッセージ経由でリモートURL内のトークンがAIモデルのコンテキストへ渡る脆弱性（GHSA-wmqp-mjqx-wrvr、CWE-200、深刻度High）が公表され、12月25日に修正版2026.12.25（servers v2.10.0）で全エラーメッセージの伏字化が行われた。影響は2026.12.18以前で、部分クローンの遅延取得が失敗した際にユーザー名部分やクエリに含まれるトークンがそのまま返る条件がある。修正版はPython 3.11以上が必要で、3.10環境では更新が silently 進まない点にも注意が要る。",
+      "summary": "Model Context Protocol公式リファレンスサーバー「mcp-server-git」に、Gitのエラーメッセージ経由でリモートURL内のトークンがAIモデルのコンテキストへ渡る脆弱性（GHSA-wmqp-mjqx-wrvr、CWE-200、深刻度High）が公表され、12月25日に修正版2026.12.25（servers v2.10.0）で全エラーメッセージの伏字化が行われた。影響は2026.12.18以前で、部分クローンの遅延取得が失敗した際にユーザー名部分やクエリに含まれるトークンがそのまま返る条件がある。修正版はPython 3.11以上が必要で、3.10環境では更新が進まない点にも注意が要る。",
       "topic": "AIセキュリティ",
       "unconfirmed": false,
       "url": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-wmqp-mjqx-wrvr",
