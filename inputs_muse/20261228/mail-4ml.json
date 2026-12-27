@@ -1,0 +1,62 @@
+{
+ "date": "2026/12/28",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-27T08:00:00+09:00",
+  "to": "2026-12-28T08:00:00+09:00"
+ },
+ "source": "mail-4ml",
+ "itemCount": 5,
+ "items": [
+  {
+   "headline": "OpenAI、数体上の強BSD予想まで完全証明を公開——ランク部分の発表からわずか6日【続報・未確認】",
+   "summary": "OpenAI未公開モデルによるBSD予想のランク部分の証明の続報。OpenAIが数学リポジトリを更新し、ランク部分の発表から6日後に、Q上に限らない数体上の強BSD予想までの完全な証明を公開した。その過程で新たな理論を2つ構築したとされる。数学者からは社内でRSIに近い何かが起きている兆候との声も出ているが、検証はこれからの段階。",
+   "url": "https://x.com/danintheory/status/2137083755848438014",
+   "topic": "論文・ベンチマーク",
+   "unconfirmed": true,
+   "source": "ML_Bear Times",
+   "collected_at": "2026-12-28T07:34:14+09:00",
+   "x_url": "https://x.com/danintheory/status/2137083755848438014"
+  },
+  {
+   "headline": "Google AI Studio、外部Coding Agentから無料デプロイ可能へ——Logan Kilpatrick氏が予告、現在アーリーアクセスでテスト中",
+   "summary": "GoogleのLogan Kilpatrick氏が、好きなCoding Agent（Antigravity、Codex、Claude Code、Open Codeなど）からGoogle AI Studioへ完全無料でデプロイできるようになると予告した。現在はアーリーアクセスでテスト中で、Antigravityのリモートデプロイに続く動き。他社Agentで作ったアプリの公開先としてもAI Studioを使えるようになる。",
+   "url": "https://x.com/OfficialLoganK/status/2137237622418530322",
+   "topic": "開発ツール",
+   "unconfirmed": false,
+   "source": "ML_Bear Times",
+   "collected_at": "2026-12-28T07:34:14+09:00",
+   "x_url": "https://x.com/OfficialLoganK/status/2137237622418530322"
+  },
+  {
+   "headline": "Kaggle運営、Agent時代のコンペ改善案を公募——2027年に向けWalter Reade氏が意見募集【続報】",
+   "summary": "AI AgentがKaggle上位を席巻している問題の続報。KaggleのWalter Reade氏が、Agent時代を踏まえて2027年のコンペで何を改善・変更すべきか意見を募った。提出物だけでは使用したAgentや外部データを運営側が判別できないとの指摘や、Novartisのような実務寄りのコンペが残るとの声が寄せられている。",
+   "url": "https://x.com/WalterReade/status/2137307256395870516",
+   "topic": "エージェント",
+   "unconfirmed": false,
+   "source": "ML_Bear Times",
+   "collected_at": "2026-12-28T07:34:14+09:00",
+   "x_url": "https://x.com/WalterReade/status/2137307256395870516"
+  },
+  {
+   "headline": "SK Hynix、HBM4Eの量産を前倒しで開始——世界初の量産は8-Hi、Bloomberg報道",
+   "summary": "SK Hynixが次世代広帯域メモリHBM4Eの量産を、自社の2027年目標より前倒しで開始したとBloombergが報じた。世界初の量産HBM4Eが12-Hiではなく8-Hiとなったことで、NVIDIA Rubin Ultraの仕様は8-Hiで固まったとの分析も出ている。AIアクセラレータメーカーへの供給競争でSamsung Electronicsとの競争が激化している。",
+   "url": "https://x.com/business/status/2137015376907010312",
+   "topic": "AIインフラ",
+   "unconfirmed": false,
+   "source": "ML_Bear Times",
+   "collected_at": "2026-12-28T07:34:14+09:00",
+   "x_url": "https://x.com/business/status/2137015376907010312"
+  },
+  {
+   "headline": "speech.cpp v0.20.3、ZONOS3-Smallに対応【続報】",
+   "summary": "ggml製の音声合成・認識エンジンspeech.cppのv0.20.3がリリースされ、Zyphraの音声入出力モデルZONOS3-Smallの音声認識と音声合成に対応した。CPU、Metal、Vulkanで動作し、話し方の説明付き書き起こしや言葉での声指定、録音からの声クローンができる。先日公開されたモデルの音声認識と合成をローカルで試せる選択肢になる。開発者・逆瀬川氏の投稿に基づく。",
+   "url": "https://x.com/gyakuse/status/2137113516243062851",
+   "topic": "音声AI（合成・認識・翻訳）",
+   "unconfirmed": false,
+   "source": "ML_Bear Times",
+   "collected_at": "2026-12-28T07:34:14+09:00",
+   "x_url": "https://x.com/gyakuse/status/2137113516243062851"
+  }
+ ]
+}
