@@ -1,0 +1,62 @@
+{
+  "date": "2026/12/29",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-28T08:00:00+09:00",
+    "to": "2026-12-29T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 5,
+  "items": [
+    {
+      "collected_at": "2026-12-28T19:34:07+09:00",
+      "headline": "Claude Desktopに端末検査モジュール「Umber Finch」が発覚——BIOS IDなど136項目を収集、指摘後にAnthropicが無効化か【未確認】",
+      "source": "ML_Bear Times",
+      "summary": "Claude DesktopのWindows版に、暗号化された端末検査モジュール「Umber Finch」が内蔵されていたと解析者が報告した。オフライン検証では153回のシステム照会でBIOS IDやDefender、BitLocker、開放ポートなど136項目を収集していたとされ、ログイン後にリモートキーで有効化される仕組みだったという。Mac版にも無効状態で存在し、指摘後にAnthropicが無効化したとされるが、公式説明はまだなく未確認。",
+      "topic": "AIセキュリティ",
+      "unconfirmed": true,
+      "url": "https://x.com/LuminaBench/status/2137338478006243753",
+      "x_url": "https://x.com/LuminaBench/status/2137338478006243753"
+    },
+    {
+      "collected_at": "2026-12-28T19:34:07+09:00",
+      "headline": "米チップ輸出規制法、Trump氏が署名せずも成立へ——液浸露光装置の販売禁止と保守許可制を含む【続報】",
+      "source": "ML_Bear Times",
+      "summary": "中国向けAIチップや製造装置の輸出規制を強化するExport Controls Modernization Act of 2026について、署名すると報じられていたTrump大統領が署名しないものの、法案は自動的に成立する見通しとなった。液浸露光装置NXT:1980iの販売禁止と保守の許可制化が含まれ、SMICの28nmでのRFチップやDDIC生産への影響が懸念されている。中国の報復や半導体価格への影響が注目される。",
+      "topic": "政府・政策",
+      "unconfirmed": false,
+      "url": "https://x.com/FT/status/2137343263702958534",
+      "x_url": "https://x.com/FT/status/2137343263702958534"
+    },
+    {
+      "collected_at": "2026-12-28T19:34:07+09:00",
+      "headline": "シンガポール、Nvidiaチップ密輸疑惑でMegaspeedを起訴——同社を刑事訴追した初の国に【続報】",
+      "source": "ML_Bear Times",
+      "summary": "シンガポール当局が、先端Nvidiaチップの中国への密輸疑惑の中心にあるMegaspeedを刑事訴追した。同社を起訴した初めての国となり、次回審理までの8週間の延期申請も認められた。米司法省によるSuper Micro共同創業者らの訴追に続く動きで、米国の輸出規制法成立と同時期に報じられている。",
+      "topic": "政府・政策",
+      "unconfirmed": false,
+      "url": "https://x.com/FT/status/2137446656429764871",
+      "x_url": "https://x.com/FT/status/2137446656429764871"
+    },
+    {
+      "collected_at": "2026-12-28T19:34:07+09:00",
+      "headline": "富士通PHOTON 35B A3B、SWE-Bench Pro V2で69.70%——国産LLMとして国内最高水準のコーディング性能、Spatial PHOTONは画像処理を約9.7倍高速化",
+      "source": "ML_Bear Times",
+      "summary": "富士通がフルスクラッチ開発したKozuchi PHOTON 35B A3Bが、事後学習Phase 1の段階でSWE-Bench Pro V2のスコア69.70%を達成し、国産LLMとして国内最高水準のコーディング性能に達したと開発者のYuma Ichikawa氏が報告した。あわせて画像向けのSpatial PHOTONは、既存VLMの視覚エンコーダを再学習せずに4K相当画像の処理を76.8秒から7.89秒へ短縮した。",
+      "topic": "論文・ベンチマーク",
+      "unconfirmed": false,
+      "url": "https://x.com/yuma_1_or/status/2137387928557076486",
+      "x_url": "https://x.com/yuma_1_or/status/2137387928557076486"
+    },
+    {
+      "collected_at": "2026-12-28T19:34:07+09:00",
+      "headline": "重み込み154バイトでMNIST精度95%の分類器が公開——AstraとPySRで発見、1行コードで動作",
+      "source": "ML_Bear Times",
+      "summary": "重み込みで154バイトに収まり、MNISTで95%の精度を出す世界最小級の分類器が公開された。numpyのFFTと勾配演算を組み合わせた1行コードで、GPT-6.3 Astraとシンボリック回帰ツールPySRを使って発見したとMiles Cranmer氏が報告している。ツイート1つに収まるサイズで、AIとシンボリック回帰を組み合わせた探索の事例。",
+      "topic": "論文・研究",
+      "unconfirmed": false,
+      "url": "https://x.com/MilesCranmer/status/2137236204248764563",
+      "x_url": "https://x.com/MilesCranmer/status/2137236204248764563"
+    }
+  ]
+}
