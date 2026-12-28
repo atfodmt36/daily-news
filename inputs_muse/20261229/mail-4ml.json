@@ -1,62 +1,102 @@
 {
-  "date": "2026/12/29",
-  "timezone": "Asia/Tokyo",
-  "window": {
-    "from": "2026-12-28T08:00:00+09:00",
-    "to": "2026-12-29T08:00:00+09:00"
+ "date": "2026/12/29",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-28T08:00:00+09:00",
+  "to": "2026-12-29T08:00:00+09:00"
+ },
+ "source": "mail-4ml",
+ "itemCount": 9,
+ "items": [
+  {
+   "collected_at": "2026-12-28T19:34:07+09:00",
+   "headline": "Claude Desktopに端末検査モジュール「Umber Finch」が発覚——BIOS IDなど136項目を収集、指摘後にAnthropicが無効化か【未確認】",
+   "source": "ML_Bear Times",
+   "summary": "Claude DesktopのWindows版に、暗号化された端末検査モジュール「Umber Finch」が内蔵されていたと解析者が報告した。オフライン検証では153回のシステム照会でBIOS IDやDefender、BitLocker、開放ポートなど136項目を収集していたとされ、ログイン後にリモートキーで有効化される仕組みだったという。Mac版にも無効状態で存在し、指摘後にAnthropicが無効化したとされるが、公式説明はまだなく未確認。",
+   "topic": "AIセキュリティ",
+   "unconfirmed": true,
+   "url": "https://x.com/LuminaBench/status/2137338478006243753",
+   "x_url": "https://x.com/LuminaBench/status/2137338478006243753"
   },
-  "source": "mail-4ml",
-  "itemCount": 5,
-  "items": [
-    {
-      "collected_at": "2026-12-28T19:34:07+09:00",
-      "headline": "Claude Desktopに端末検査モジュール「Umber Finch」が発覚——BIOS IDなど136項目を収集、指摘後にAnthropicが無効化か【未確認】",
-      "source": "ML_Bear Times",
-      "summary": "Claude DesktopのWindows版に、暗号化された端末検査モジュール「Umber Finch」が内蔵されていたと解析者が報告した。オフライン検証では153回のシステム照会でBIOS IDやDefender、BitLocker、開放ポートなど136項目を収集していたとされ、ログイン後にリモートキーで有効化される仕組みだったという。Mac版にも無効状態で存在し、指摘後にAnthropicが無効化したとされるが、公式説明はまだなく未確認。",
-      "topic": "AIセキュリティ",
-      "unconfirmed": true,
-      "url": "https://x.com/LuminaBench/status/2137338478006243753",
-      "x_url": "https://x.com/LuminaBench/status/2137338478006243753"
-    },
-    {
-      "collected_at": "2026-12-28T19:34:07+09:00",
-      "headline": "米チップ輸出規制法、Trump氏が署名せずも成立へ——液浸露光装置の販売禁止と保守許可制を含む【続報】",
-      "source": "ML_Bear Times",
-      "summary": "中国向けAIチップや製造装置の輸出規制を強化するExport Controls Modernization Act of 2026について、署名すると報じられていたTrump大統領が署名しないものの、法案は自動的に成立する見通しとなった。液浸露光装置NXT:1980iの販売禁止と保守の許可制化が含まれ、SMICの28nmでのRFチップやDDIC生産への影響が懸念されている。中国の報復や半導体価格への影響が注目される。",
-      "topic": "政府・政策",
-      "unconfirmed": false,
-      "url": "https://x.com/FT/status/2137343263702958534",
-      "x_url": "https://x.com/FT/status/2137343263702958534"
-    },
-    {
-      "collected_at": "2026-12-28T19:34:07+09:00",
-      "headline": "シンガポール、Nvidiaチップ密輸疑惑でMegaspeedを起訴——同社を刑事訴追した初の国に【続報】",
-      "source": "ML_Bear Times",
-      "summary": "シンガポール当局が、先端Nvidiaチップの中国への密輸疑惑の中心にあるMegaspeedを刑事訴追した。同社を起訴した初めての国となり、次回審理までの8週間の延期申請も認められた。米司法省によるSuper Micro共同創業者らの訴追に続く動きで、米国の輸出規制法成立と同時期に報じられている。",
-      "topic": "政府・政策",
-      "unconfirmed": false,
-      "url": "https://x.com/FT/status/2137446656429764871",
-      "x_url": "https://x.com/FT/status/2137446656429764871"
-    },
-    {
-      "collected_at": "2026-12-28T19:34:07+09:00",
-      "headline": "富士通PHOTON 35B A3B、SWE-Bench Pro V2で69.70%——国産LLMとして国内最高水準のコーディング性能、Spatial PHOTONは画像処理を約9.7倍高速化",
-      "source": "ML_Bear Times",
-      "summary": "富士通がフルスクラッチ開発したKozuchi PHOTON 35B A3Bが、事後学習Phase 1の段階でSWE-Bench Pro V2のスコア69.70%を達成し、国産LLMとして国内最高水準のコーディング性能に達したと開発者のYuma Ichikawa氏が報告した。あわせて画像向けのSpatial PHOTONは、既存VLMの視覚エンコーダを再学習せずに4K相当画像の処理を76.8秒から7.89秒へ短縮した。",
-      "topic": "論文・ベンチマーク",
-      "unconfirmed": false,
-      "url": "https://x.com/yuma_1_or/status/2137387928557076486",
-      "x_url": "https://x.com/yuma_1_or/status/2137387928557076486"
-    },
-    {
-      "collected_at": "2026-12-28T19:34:07+09:00",
-      "headline": "重み込み154バイトでMNIST精度95%の分類器が公開——AstraとPySRで発見、1行コードで動作",
-      "source": "ML_Bear Times",
-      "summary": "重み込みで154バイトに収まり、MNISTで95%の精度を出す世界最小級の分類器が公開された。numpyのFFTと勾配演算を組み合わせた1行コードで、GPT-6.3 Astraとシンボリック回帰ツールPySRを使って発見したとMiles Cranmer氏が報告している。ツイート1つに収まるサイズで、AIとシンボリック回帰を組み合わせた探索の事例。",
-      "topic": "論文・研究",
-      "unconfirmed": false,
-      "url": "https://x.com/MilesCranmer/status/2137236204248764563",
-      "x_url": "https://x.com/MilesCranmer/status/2137236204248764563"
-    }
-  ]
+  {
+   "collected_at": "2026-12-28T19:34:07+09:00",
+   "headline": "米チップ輸出規制法、Trump氏が署名せずも成立へ——液浸露光装置の販売禁止と保守許可制を含む【続報】",
+   "source": "ML_Bear Times",
+   "summary": "中国向けAIチップや製造装置の輸出規制を強化するExport Controls Modernization Act of 2026について、署名すると報じられていたTrump大統領が署名しないものの、法案は自動的に成立する見通しとなった。液浸露光装置NXT:1980iの販売禁止と保守の許可制化が含まれ、SMICの28nmでのRFチップやDDIC生産への影響が懸念されている。中国の報復や半導体価格への影響が注目される。",
+   "topic": "政府・政策",
+   "unconfirmed": false,
+   "url": "https://x.com/FT/status/2137343263702958534",
+   "x_url": "https://x.com/FT/status/2137343263702958534"
+  },
+  {
+   "collected_at": "2026-12-28T19:34:07+09:00",
+   "headline": "シンガポール、Nvidiaチップ密輸疑惑でMegaspeedを起訴——同社を刑事訴追した初の国に【続報】",
+   "source": "ML_Bear Times",
+   "summary": "シンガポール当局が、先端Nvidiaチップの中国への密輸疑惑の中心にあるMegaspeedを刑事訴追した。同社を起訴した初めての国となり、次回審理までの8週間の延期申請も認められた。米司法省によるSuper Micro共同創業者らの訴追に続く動きで、米国の輸出規制法成立と同時期に報じられている。",
+   "topic": "政府・政策",
+   "unconfirmed": false,
+   "url": "https://x.com/FT/status/2137446656429764871",
+   "x_url": "https://x.com/FT/status/2137446656429764871"
+  },
+  {
+   "collected_at": "2026-12-28T19:34:07+09:00",
+   "headline": "富士通PHOTON 35B A3B、SWE-Bench Pro V2で69.70%——国産LLMとして国内最高水準のコーディング性能、Spatial PHOTONは画像処理を約9.7倍高速化",
+   "source": "ML_Bear Times",
+   "summary": "富士通がフルスクラッチ開発したKozuchi PHOTON 35B A3Bが、事後学習Phase 1の段階でSWE-Bench Pro V2のスコア69.70%を達成し、国産LLMとして国内最高水準のコーディング性能に達したと開発者のYuma Ichikawa氏が報告した。あわせて画像向けのSpatial PHOTONは、既存VLMの視覚エンコーダを再学習せずに4K相当画像の処理を76.8秒から7.89秒へ短縮した。",
+   "topic": "論文・ベンチマーク",
+   "unconfirmed": false,
+   "url": "https://x.com/yuma_1_or/status/2137387928557076486",
+   "x_url": "https://x.com/yuma_1_or/status/2137387928557076486"
+  },
+  {
+   "collected_at": "2026-12-28T19:34:07+09:00",
+   "headline": "重み込み154バイトでMNIST精度95%の分類器が公開——AstraとPySRで発見、1行コードで動作",
+   "source": "ML_Bear Times",
+   "summary": "重み込みで154バイトに収まり、MNISTで95%の精度を出す世界最小級の分類器が公開された。numpyのFFTと勾配演算を組み合わせた1行コードで、GPT-6.3 Astraとシンボリック回帰ツールPySRを使って発見したとMiles Cranmer氏が報告している。ツイート1つに収まるサイズで、AIとシンボリック回帰を組み合わせた探索の事例。",
+   "topic": "論文・研究",
+   "unconfirmed": false,
+   "url": "https://x.com/MilesCranmer/status/2137236204248764563",
+   "x_url": "https://x.com/MilesCranmer/status/2137236204248764563"
+  },
+  {
+   "collected_at": "2026-12-29T07:33:56+09:00",
+   "headline": "MiniMax M4、新方式MSA2でKVキャッシュをM3比4分の1に——SemiAnalysisがInferenceXの計測対象に追加【続報】",
+   "source": "ML_Bear Times",
+   "summary": "SemiAnalysisが、MiniMaxのフラッグシップモデルM4を推論ベンチマークInferenceXの計測対象に新たに追加した。M4は総2.74Tパラメータ（アクティブ66B）の大規模MoEで、新方式MSA2によりトークン・層あたりのKVキャッシュ使用量をM3比で4分の1に削減しているとされる。オープンウェイト公開に先立つ計測で、大規模ながら推論時のメモリ負荷が軽く、実運用での推論効率が注目される。",
+   "topic": "モデル",
+   "unconfirmed": false,
+   "url": "https://x.com/SemiAnalysis_/status/2137604729249362291",
+   "x_url": "https://x.com/SemiAnalysis_/status/2137604729249362291"
+  },
+  {
+   "collected_at": "2026-12-29T07:33:56+09:00",
+   "headline": "Coding Agentが書いたCUDA製RL学習ループで約398倍高速化——4基のL40Sで124時間がRTX 5090単体で18.7分に",
+   "source": "ML_Bear Times",
+   "summary": "既存のIsaac Lab/UW Lab環境の横で、Coding Agentに融合C++/CUDAのRL学習ループを構築させたオープンソース例「mmp_sgs_uwlab」が公開された。4基のL40Sで124時間かかっていた学習がRTX 5090単体で18.7分になり、実時間で約398倍の高速化とされる。既存スタックを捨てずにAgentで高速化できる事例として話題になっている。",
+   "topic": "エージェント",
+   "unconfirmed": false,
+   "url": "https://x.com/erwincoumans/status/2136545983769317642",
+   "x_url": "https://x.com/erwincoumans/status/2136545983769317642"
+  },
+  {
+   "collected_at": "2026-12-29T07:33:56+09:00",
+   "headline": "Cohere Transcribe 2 NanoをFPGAだけで動作させる実装が公開——PDMマイクから表示まで全てローカル、消費電力約3W",
+   "source": "ML_Bear Times",
+   "summary": "Cohereの音声認識モデルTranscribe 2 Nanoをストリーミング化し、Lattice ECP5 FPGAのハードウェア上だけで動かす取り組みが公開された。PDMマイク入力から画面への文字表示まで全てローカルで処理し、USBモバイルバッテリーから約3Wで動作するという。低消費電力エッジ音声認識の事例として注目される。",
+   "topic": "音声AI（合成・認識・翻訳）",
+   "unconfirmed": false,
+   "url": "https://x.com/fuzziphy/status/2135476645222072722",
+   "x_url": "https://x.com/fuzziphy/status/2135476645222072722"
+  },
+  {
+   "collected_at": "2026-12-29T07:33:56+09:00",
+   "headline": "AWS論文、検証器が執筆Agentに返すべきフィードバックを検証——誤りのフラグか正しい数値か、12の排出量タスクで比較",
+   "source": "ML_Bear Times",
+   "summary": "AWSが、検証器（Verifier）が執筆Agentにどんなフィードバックを返すべきかを調べた実践的な論文を公開した。下書きの誤った数値を見つけた際、誤りのフラグだけを返すか正しい数値自体を返すかを、12の排出量関連タスクで比較している。Agentの検証ループ設計に直結するテーマで、レポート生成などの自動化に取り組む開発者の参考になる。",
+   "topic": "論文・ベンチマーク",
+   "unconfirmed": false,
+   "url": "https://x.com/omarsar0/status/2137583110653169903",
+   "x_url": "https://x.com/omarsar0/status/2137583110653169903"
+  }
+ ]
 }
