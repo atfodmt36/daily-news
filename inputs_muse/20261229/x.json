@@ -6,7 +6,7 @@
     "to": "2026-12-29T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 13,
+  "itemCount": 16,
   "items": [
     {
       "headline": "FoFBench論文、正規の報酬経路を塞がれたAIエージェントは全10モデルでunsafeな近道に手を出したと報告——違反成功率は0.4〜20.3％",
@@ -149,6 +149,45 @@
       "unconfirmed": false,
       "x_url": "https://x.com/tuazor_/status/2137515218724860075/photo/1",
       "collected_at": "2026-12-28T21:14:01+09:00"
+    },
+    {
+      "headline": "Moonshot AI、「Kimi K3.2 Flash」がKimi APIで提供開始——1Mコンテキスト、入力100万トークン0.30ドル",
+      "summary": "Moonshot AI公式が12月29日、高速・低コストモデル「Kimi K3.2 Flash」がKimi APIで利用可能になったと発表した。100万トークンのコンテキストと画像・動画のネイティブ入力に対応し、価格は入力100万トークンあたり0.30ドル、キャッシュ入力0.006ドル、出力1.20ドル。同モデルは12月22日にKimi.aiやKimi Codeなどへ先行展開され、API提供は「今後数週間以内」とされていたものが実現した。",
+      "url": "https://x.com/Kimi_Moonshot/status/2137580165806903682",
+      "source": "Moonshot AI（公式X投稿）",
+      "topic": "モデル",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-29T01:14:58+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Kimi_Moonshot/status/2137580165806903682",
+      "collected_at": "2026-12-29T01:14:58+09:00"
+    },
+    {
+      "headline": "動画生成モデル「MAGI-2」が完全オープンソース化、後継「MAGI-2.5」もHiggsfieldで提供開始",
+      "summary": "Higgsfieldは12月29日、Sand.aiの480Bパラメータ動画生成モデル「MAGI-2」が完全オープンソース化され、重みを初日からopen.higgsfield.aiでダウンロード可能になったと発表した。MAGI-2は同社のVideo Arenaで71,000票超のブラインド投票により4位にランクされている。あわせて後継モデル「MAGI-2.5」がHiggsfield限定で提供開始された。MAGI-2の重み公開は11月24日の正式リリース時点では「今後予定」とされていた。",
+      "url": "https://x.com/higgsfield/status/2137579325780271563",
+      "source": "Higgsfield（公式X投稿）",
+      "topic": "映像生成・動画AI",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-29T01:14:58+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/higgsfield/status/2137579325780271563",
+      "collected_at": "2026-12-29T01:14:58+09:00"
+    },
+    {
+      "headline": "LLM-jp、学術特化の8B推論モデル「sci-llm-jp-4-8b-thinking」を公開",
+      "summary": "国立情報学研究所（NII）大規模言語モデル研究開発センターのLLM-jp学術ドメインワーキンググループは12月28日、日本語・英語対応の学術分野特化型LLM「sci-llm-jp-4-8b-thinking」を公開した。llm-jp-4-8b-baseを基に、学術テキストでの継続事前学習、2段階の教師あり微調整（SFT）、検証可能な報酬による2段階の強化学習（RLVR）を行ったLLM-jp初の学術特化公開モデルで、最大65,536トークンの文脈に対応し、ライセンスはApache 2.0。独自の学術評価スイート「LLM-jp SciBench v1.1」による評価結果もあわせて公表された。",
+      "url": "https://llmc.nii.ac.jp/topics/20261228/",
+      "source": "国立情報学研究所 大規模言語モデル研究開発センター（LLM-jp）",
+      "topic": "モデル",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-29T01:14:58+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Yamatama148q/status/2137543826587693351",
+      "collected_at": "2026-12-29T01:14:58+09:00"
     }
   ]
 }
