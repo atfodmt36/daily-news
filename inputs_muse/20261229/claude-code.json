@@ -1,0 +1,453 @@
+{
+  "date": "2026/12/29",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-28T08:00:00+09:00",
+    "to": "2026-12-29T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 26,
+  "items": [
+    {
+      "topic": "Codex",
+      "headline": "Codex Cloud、iPhone・iPadアプリをXcodeなしで作ってブラウザで試せるライブプレビューに対応",
+      "summary": "Codex Cloudで作りたいアプリを説明すると、チャットの横にiPhone・iPadアプリのプレビューが表示され、操作を試しながら修正を頼めます。対象はCodex Cloudを使えるChatGPT Plus・Pro・Businessで、AndroidとApple Watchは対象外、実機向けのビルド・署名・インストールにはMacとXcodeが必要です。",
+      "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+      "source": "OpenAI",
+      "published_at": "2026-12-29T03:38:40+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "codex-cloud",
+        "ios"
+      ],
+      "related_urls": [
+        "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
+        "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+        "https://x.com/OpenAIDevs/status/2137619257206976604"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude Desktop、20.3155.2と19.39161.8を公開",
+      "summary": "Anthropicは12月28日付でClaude Desktopの2つの版を公開しました。変更履歴ではそれぞれ20.3155.1と19.39161.7の更新版とされ、同梱のClaude Codeは2.1.358と2.1.354です。個別の修正内容は書かれていません。",
+      "url": "https://claude.com/docs/cowork/claude-desktop-changelog.md",
+      "source": "Anthropic",
+      "published_at": "2026-12-28T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "claude-desktop"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude Desktopの端末検査モジュール「Umber Finch」、20.3155.2で削除と報道",
+      "summary": "Gizmodoによると、Windows版とmacOS版のClaude Desktopから、端末情報を調べる非公開モジュールが20.3155.2で削除されました。オフラインのWindows環境での解析では153件のシステム照会と136項目の収集が確認され、AnthropicのAddy Osmani氏は、アカウントの大量運用や再販の検知を目的とした一部アカウントでのテストで、チャットは読んでおらず停止済みだとXで説明したとされます。公式の変更履歴に削除の記載は見つからず、未確認です。",
+      "url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
+      "source": "Gizmodo",
+      "published_at": "2026-12-29T03:45:00+09:00",
+      "unconfirmed": true,
+      "status": "other",
+      "tags": [
+        "secondary",
+        "security",
+        "privacy"
+      ],
+      "related_urls": [
+        "https://claude.com/docs/cowork/claude-desktop-changelog.md",
+        "https://x.com/addyosmani/status/2137276318526148657"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "日本政府・行政",
+      "headline": "デジタル庁、ガバメントAI「源内」で2027年度に使う基盤モデルの使用権購入の公募を開始",
+      "summary": "件名は「ガバメントAI 源内におけるAIソブリンティ確保のための基盤モデルの使用権の購入」で、公募期間は2026年12月28日から2027年1月27日17時までです。契約期間は契約締結日から2028年3月31日までで、5月29日の予告から件名と応募要件の一部が変わっています。",
+      "url": "https://www.digital.go.jp/policies/genai/cf9e35b6-77e5-4379-ba20-adcdba5bbb5b",
+      "source": "デジタル庁",
+      "published_at": "2026-12-28T09:59:27+09:00",
+      "unconfirmed": false,
+      "status": "policy",
+      "tags": [
+        "政府調達",
+        "ガバメントAI",
+        "国産基盤モデル"
+      ],
+      "related_urls": [
+        "https://www.digital.go.jp/procurement/2f3eeaf7-51cf-4f80-923d-94a87536385e"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "サファリテック、建設コンサルタント・設計事務所向けのAI導入支援「KENCON AI」を提供開始",
+      "summary": "社内ルール整備やAI製品の選定、個別開発などを支える経営・DX向けと、Claude・ChatGPT・Gemini・Copilotの使い方を月額で伴走支援する現場技術者向けの2本立てです。初回相談は無料で、月額料金は公表されていません。",
+      "url": "https://prtimes.com/main/html/rd/p/000000003.000191601.html",
+      "source": "株式会社サファリテック",
+      "published_at": "2026-12-28T10:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "建設コンサルタント",
+        "設計"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "ウェーブコア、既存の業務ソフトをAIにつなぐ「ZIZAI」を開発、土木・建設から展開",
+      "summary": "APIや設計書がない業務ソフトでも、画面操作を読み取ってAIから使えるようにする技術で、閉域網の社内サーバーでも動きます。交通安全施設の会社1社での実証では、最大約400行の週次転記作業が2人で約4時間から最終確認の約10分になったとしています。価格は公表されていません。",
+      "url": "https://prtimes.com/main/html/rd/p/000000003.000192720.html",
+      "source": "株式会社ウェーブコア",
+      "published_at": "2026-12-28T10:10:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "土木",
+        "業務自動化"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "澤村、元現場監督の社員がAIで土木施工管理の学習アプリ「現場スキル道場」を内製",
+      "summary": "滋賀県高島市の建設会社の澤村が、若手の土木技術者向けに、施工管理の基礎をゲーム形式のクイズで学ぶWebアプリを自社で開発しました。現在は土木部門で試験運用中で、今後内容を広げる予定です。",
+      "url": "https://prtimes.com/main/html/rd/p/000000093.000054116.html",
+      "source": "株式会社澤村",
+      "published_at": "2026-12-28T09:50:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "土木",
+        "人材育成",
+        "試験運用"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "ソニーXYN、Gaussian Splatsの編集と動画化を行うブラウザアプリ2種をLabアプリとして公開",
+      "summary": "Spatial Scan Editor Labは水平・縮尺の調整、不要部分の削除、穴埋めなどに対応し、Spatial Virtual Videographer LabはAI生成などのカメラワークを付けてMP4とUSDで書き出せます。利用にはXYNアカウントが必要で、開発中のため予告なく変更・終了する場合があります。",
+      "url": "https://xyn.sony.net/en/news/new-lab-apps-released-spatial-scan-editor-and-spatial-virtual-videographer",
+      "source": "ソニー（XYN）",
+      "published_at": "2026-12-28T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "date-only",
+        "gaussian-splatting"
+      ],
+      "related_urls": [
+        "https://radiancefields.com/sony-xyn-adds-two-browser-lab-apps-for-gaussian-splats"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "XGRIDSのUnreal Engine向け3DGSプラグイン「LCC4Unreal」v3.7.0、Apple Silicon Macに対応と報道",
+      "summary": "Radiance Fieldsによると、macOS対応はUE 5.9に限られ、Pro版の認証はAppKeyからアカウントのサインインに変わりました。旧版のPro利用は2026年12月31日で切れるとされます。公式ダウンロードページで3.7.0の記載を確認できず、未確認です。",
+      "url": "https://radiancefields.com/xgrids-lcc4unreal-v3-7-0-adds-macos-support",
+      "source": "Radiance Fields",
+      "published_at": "2026-12-29T05:57:00+09:00",
+      "unconfirmed": true,
+      "status": "ga",
+      "tags": [
+        "secondary",
+        "gaussian-splatting",
+        "unreal-engine"
+      ],
+      "related_urls": [
+        "https://www.xgrids.com/intl/support/download/lcc-for-ue"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "デスクトップビューア「QuickZeck」1.3.5、4D Gaussian Splatの再生に対応と報道",
+      "summary": "Radiance Fieldsによると、4DGSクリップとPLY連番の再生に加え、LAS・LAZ・E57などの点群表示に対応しました。点群の表示上限はWebGPUありで1,000万点、なしで300万点、価格は23.50ドルからです。公式の配布ページで版の情報を確認できず、未確認です。",
+      "url": "https://radiancefields.com/quickzeck-1-3-5-adds-4d-gaussian-splat-playback",
+      "source": "Radiance Fields",
+      "published_at": "2026-12-29T05:57:00+09:00",
+      "unconfirmed": true,
+      "status": "ga",
+      "tags": [
+        "secondary",
+        "4dgs",
+        "点群"
+      ],
+      "related_urls": [
+        "https://toppinappi.gumroad.com/l/quickzeck3dgs"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "国産モデル",
+      "headline": "LLM-jp、初の学術特化モデル「sci-llm-jp-4-8b-thinking」を公開",
+      "summary": "国立情報学研究所のLLMCが中心となるLLM-jpが、日英対応の8B推論モデルをApache 2.0で公開しました。文脈長は65,536トークンです。自前の評価LLM-jp SciBench v1.1の11タスク平均は64.9で、Qwen3-8B（59.9）を上回り、Qwen3.5-9B（73.6）を下回ります。",
+      "url": "https://llmc.nii.ac.jp/topics/20261228/",
+      "source": "国立情報学研究所 大規模言語モデル研究開発センター",
+      "published_at": "2026-12-28T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "open-weights",
+        "apache-2.0"
+      ],
+      "related_urls": [
+        "https://llmc.nii.ac.jp/en/llm-jp/blog/sci-llm-jp-4-8b-thinking/",
+        "https://huggingface.co/llm-jp/sci-llm-jp-4-8b-thinking"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "バイタリフィ調査、営業での生成AI活用で「大きな成果」は19.9%、38.9%は成果が限定的またはなし",
+      "summary": "営業業務で生成AIを使う、または使ったことがある会社員・経営者ら357名への調査です（2026年11月12〜18日、インターネット調査）。期待どおりにならない理由はAIに渡す情報の不足が45.4%で最多、取引履歴や契約情報を渡している人は21.8%でした。",
+      "url": "https://prtimes.com/main/html/rd/p/000000095.000153836.html",
+      "source": "株式会社バイタリフィ",
+      "published_at": "2026-12-28T11:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "営業",
+        "調査",
+        "効果測定"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Uravation調査、日経225のうち121社の有報で「事業等のリスク」に生成AIを記載したのは30.6%",
+      "summary": "リスク欄を読み取れた121社のうち37社が生成AIに触れていました。2年分を比べられた109社では、25社（22.9%）から33社（30.3%）に増えています。225社全体の割合ではなく、リスクの分類は同社の判断によるものです。",
+      "url": "https://prtimes.com/main/html/rd/p/000000323.000137731.html",
+      "source": "株式会社Uravation",
+      "published_at": "2026-12-28T11:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "ガバナンス",
+        "調査"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "GVA TECH、裁判実務向けAI「ベンパル書面作成」に和解条項案の作成機能を追加",
+      "summary": "弁護士向けの書面作成AIが、訴訟上の和解条項案に加え、想定される判決の幅と交渉方針も出力するようになりました。既存機能と同じ164の事件類型に対応し、原告側・被告側を選べます。料金の記載はありません。",
+      "url": "https://prtimes.com/main/html/rd/p/000000521.000033386.html",
+      "source": "GVA TECH株式会社",
+      "published_at": "2026-12-28T11:30:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "法務"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "アカツキAIテクノロジーズ、茨城県大洗町のふるさと納税データ分析と施策立案をAIで支援",
+      "summary": "データを取り込むと自動で解析し、他自治体やポータルサイトの順位と比べて優先度付きの改善策を示すダッシュボードを開発しました。導入前は年間実績の資料作成に丸1週間かかっていたとし、導入後は大幅に減ったとしていますが、具体的な削減率は示していません。",
+      "url": "https://prtimes.com/main/html/rd/p/000000022.000153999.html",
+      "source": "株式会社アカツキAIテクノロジーズ",
+      "published_at": "2026-12-28T15:59:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "導入事例",
+        "自治体"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "ClinicHub、クリニック向けAI電話にOpenAIのGPT-Liveを使った全二重の音声対話を導入",
+      "summary": "美容・自由診療クリニック向けCRMのAI電話で、会話するAIと、登録済みの院内情報を調べるAIが並行して動く方式です。12月23日に本番稼働し、設定画面で新旧の方式を切り替えられます。料金の記載はありません。",
+      "url": "https://prtimes.com/main/html/rd/p/000000027.000158176.html",
+      "source": "株式会社zapath",
+      "published_at": "2026-12-28T17:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "カスタマーサポート",
+        "音声AI"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "シーサイド、法人向けマーケティングAI「Codes Studio」のα版を招待制で提供開始",
+      "summary": "最初の機能は、商品情報やブランドのルールをもとにしたHTMLメールの生成です。α版は個別審査を通った招待ユーザーに限られ、料金は問い合わせ制、メール配信機能は含まれません。",
+      "url": "https://prtimes.com/main/html/rd/p/000000003.000055558.html",
+      "source": "株式会社シーサイド",
+      "published_at": "2026-12-28T14:30:00+09:00",
+      "unconfirmed": false,
+      "status": "preview",
+      "tags": [
+        "マーケティング",
+        "alpha",
+        "限定提供"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Hmcomm、子会社コラボテクノの全エンジニア32名にAI駆動開発の研修を実施、2027年1月に新体制へ",
+      "summary": "9月に始めた技術移転と研修で、設計・実装・テストに生成AIを使う手法を標準化し、一部の顧客案件に適用済みです。2027年1月から本格展開し、2027年12月期以降の粗利率改善と営業利益の拡大を目指すとしています。",
+      "url": "https://prtimes.com/main/html/rd/p/000000252.000033941.html",
+      "source": "Hmcomm株式会社",
+      "published_at": "2026-12-28T16:30:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "組織導入",
+        "人材育成"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "ライトアップ、AIアバター社員10名が年末年始の問い合わせと応募前の採用面接に24時間対応",
+      "summary": "期間は2026年12月29日から2027年1月3日までの6日間です。応募前の「0.5次面接」は氏名や電話番号なしで受けられ、合否は人が判断します。1月4日から中小企業への提案を本格化する予定です。",
+      "url": "https://prtimes.com/main/html/rd/p/000000405.000042366.html",
+      "source": "株式会社ライトアップ",
+      "published_at": "2026-12-28T18:30:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "採用",
+        "カスタマーサポート"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "フリーランスボード調査、AIエンジニア案件の平均月額単価は88.6万円、リモート可は83.4%",
+      "summary": "同サイトに掲載されたAIエンジニア案件13,996件を2026年12月26日時点で集計したものです。年収換算の1,064万円は案件単価からの推計で、実際の年収ではありません。フルリモートは35.6%で、前年より1.8ポイント下がりました。",
+      "url": "https://prtimes.com/main/html/rd/p/000000179.000116595.html",
+      "source": "INSTANTROOM株式会社",
+      "published_at": "2026-12-28T16:30:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "採用",
+        "AI人材",
+        "調査"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "インスタベース調査、AIで学んだことをAIなしの場面で「うまく使えなかった」経験ありが53%",
+      "summary": "レンタルスペース予約サービスの利用者255名への調査です（2026年12月3〜23日、うち直近1年に勉強で生成AIを使った人は168名）。60%が学んだ内容を後で思い出せないと感じることがあると答えました。割合の母数は明記されておらず、一般の学習者全体を代表する結果ではありません。",
+      "url": "https://prtimes.com/main/html/rd/p/000000181.000021828.html",
+      "source": "株式会社Rebase",
+      "published_at": "2026-12-28T13:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "スキル",
+        "調査"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "その他",
+      "headline": "Moonshot AI、低価格モデル「Kimi K3.2 Flash」をKimi APIで提供開始",
+      "summary": "100万トークンの文脈長と画像・動画の入力に対応します。料金は100万トークンあたり入力0.30ドル、キャッシュ入力0.006ドル、出力1.20ドルです。先にKimiのアプリやKimi Codeで提供されていたモデルのAPI開放で、利用には最低1ドルの入金が必要です。",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "source": "Moonshot AI",
+      "published_at": "2026-12-29T01:03:20+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "モデル",
+        "api",
+        "料金"
+      ],
+      "related_urls": [
+        "https://x.com/Kimi_Moonshot/status/2137580165806903682",
+        "https://runtimewire.com/article/moonshot-kimi-k3-2-flash-api"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "その他",
+      "headline": "Sand.aiの動画生成モデル「MAGI-2」の重みが公開、無償利用は非商用に限定",
+      "summary": "総482Bパラメータ（稼働時は約27B）のMoEモデルで、540pまたは720pの動画と音声を同時に生成します。Higgsfieldは完全なオープンソース化と発表しましたが、独自ライセンスのため、企業の社内評価を含む商用利用には別途書面の許諾が必要です。推論には約240GBメモリのGPUが8基要ります。",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "source": "Sand.ai",
+      "published_at": "2026-12-29T01:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "動画生成",
+        "open-weights",
+        "非商用"
+      ],
+      "related_urls": [
+        "https://github.com/SandAI-org/MAGI-2",
+        "https://x.com/higgsfield/status/2137579325780271563"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "その他",
+      "headline": "vLLM Semantic Routerチーム、判定専用のオープンモデル「MOBIUS-1 Flash」を公開",
+      "summary": "テキスト・画像・PDF・動画について、選択や可否、採点などの答えを確率付きで返すモデルで、ライセンスはApache 2.0です。Decision Benchで93.1%としていますが自社測定です。INT4版は12GBのGPUで動きます。公開日はHugging Faceのリポジトリ作成日によります。",
+      "url": "https://huggingface.co/vllm-sr/mobius-1-flash",
+      "source": "vLLM Semantic Router",
+      "published_at": "2026-12-28T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "open-weights",
+        "apache-2.0"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "その他",
+      "headline": "inclusionAI、0.8Bの文書OCRモデル「DT-OCR-1.0」を公開",
+      "summary": "Qwen3.5をもとにした小型モデルで、ライセンスはApache 2.0です。OmniDocBench v1.6で97.83としていますが、モデルカード上の自己申告です。対象言語は英語と中国語で、日本語対応の記載はありません。公開日はHugging Faceのリポジトリ作成日によります。",
+      "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+      "source": "inclusionAI",
+      "published_at": "2026-12-28T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "ocr",
+        "open-weights",
+        "apache-2.0"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    },
+    {
+      "topic": "その他",
+      "headline": "inclusionAI、対話型の映像・音声生成モデル「Duo」v1.2の重みを12月28日公開と案内",
+      "summary": "画質の向上、長時間生成での劣化の抑制、画面の内容に関する質疑の改善などが示されています。GitHubでは12月28日公開予定と書かれ、Hugging Faceでは蒸留版と量子化版のリポジトリが12月27日に作成されています。ライセンスはApache 2.0で、標準構成にはNVIDIA GPUが8基必要です。",
+      "url": "https://github.com/inclusionAI/Duo",
+      "source": "inclusionAI",
+      "published_at": "2026-12-28T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "date-only",
+        "borderline",
+        "動画生成",
+        "open-weights"
+      ],
+      "related_urls": [
+        "https://huggingface.co/inclusionAI/Duo-1.2-distill"
+      ],
+      "collected_at": "2026-12-29T08:27:09+09:00"
+    }
+  ]
+}
