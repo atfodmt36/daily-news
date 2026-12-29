@@ -1,0 +1,375 @@
+{
+  "date": "2026/12/30",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-29T08:00:00+09:00",
+    "to": "2026-12-30T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 21,
+  "items": [
+    {
+      "topic": "Gemini",
+      "headline": "Google、Gemini 4 HydrogenとGemini 4 Carbonのコードが不正アクセスで流出したと公表",
+      "summary": "12月24〜25日に、従業員の認証情報に関わる脆弱性を突かれて独立したクラウドのテスト環境に侵入され、2モデルのコードを複製されたと、公式ブログとSECへの提出書類で公表した。モデルの改ざんや、顧客・ユーザー・学習データへの不正アクセスの形跡はなく、製品は通常どおり稼働しているという。報道によると、重みが含まれるかどうかは明らかにしていない。",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "Google",
+      "published_at": "2026-12-29T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "security"
+      ],
+      "related_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+        "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+        "https://www.itmedia.co.jp/news/article/2612/30/2000004477/"
+      ],
+      "collected_at": "2026-12-30T08:29:12+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Anthropic、Claude Desktopの端末情報を収集する不正対策テストを停止し、コードを削除",
+      "summary": "12月15〜27日にFree・Pro・Max・Ultraの10%未満のアカウントで実施したテストを全員分停止し、収集データを法的に保持が必要なものを除いて削除すると説明した。Team・Enterprise・APIと端末版のClaude Codeは対象外で、チャットや入力内容は収集していないという。修正版は安定チャネルで20.3155.2以降、モバイル版の同種コードも停止済みで今後の更新で削除する。",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "Anthropic",
+      "published_at": "2026-12-29T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "privacy",
+        "security"
+      ],
+      "related_urls": [
+        "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+        "https://www.itmedia.co.jp/news/article/2612/29/2000004472/"
+      ],
+      "collected_at": "2026-12-30T08:29:12+09:00"
+    },
+    {
+      "topic": "Claude",
+      "headline": "Claude Desktop v20.10192.0を公開、モデル単位の利用禁止など管理者設定を追加",
+      "summary": "モデルや系列を個別に無効化するdeniedModels、履歴に残さないチャットを許可するincognitoChatsEnabled（既定はオフ）などの管理者設定を追加した。allowedWorkspaceFoldersとallowedPluginMcpServersは、最後の項目を消すと「すべて不許可」になるよう動作が変わった。同梱のClaude Codeは2.1.358。",
+      "url": "https://claude.com/docs/cowork/changelog#v20-10192-0",
+      "source": "Anthropic",
+      "published_at": "2026-12-29T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "admin"
+      ],
+      "related_urls": [
+        "https://claude.com/docs/cowork/changelog"
+      ],
+      "collected_at": "2026-12-30T08:29:12+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Power Automate for desktop、AIコーディング支援ツールからフローを作れるMCPサーバーを予告",
+      "summary": "GitHub Copilot CLI、Claude Code、Codex、Cursorなどからデスクトップフローを作成・修正・保守できるMCPサーバーをロードマップに追加した。プレビューは2027年2月、GAは2027年3月の予定で、対象は一般商用環境とGCC・GCC High・DoD。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582581",
+      "source": "Microsoft",
+      "published_at": "2026-12-29T09:04:11+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "roadmap",
+        "mcp"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/releasecommunications/api/v2/m365/rss"
+      ],
+      "collected_at": "2026-12-30T08:29:12+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot Studio、ワークフローを共同所有者と編集できる機能を米政府向け環境に提供予定",
+      "summary": "作成者がワークフローを共同所有者と共有し、相手が表示・編集・管理・実行できるようにする。GAの予定はGCCが2027年1月、GCC Highが2027年2月。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583880",
+      "source": "Microsoft",
+      "published_at": "2026-12-29T09:15:13+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "roadmap",
+        "gcc"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/microsoft-365/roadmap?id=583881"
+      ],
+      "collected_at": "2026-12-30T08:29:12+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot Studio、ワークフローの所有者にサービスプリンシパルを設定する機能を米政府向け環境に提供予定",
+      "summary": "個人のユーザーアカウントの代わりに、Microsoft Entraのアプリ登録（サービスプリンシパル）をワークフローの所有者にできる。GAの予定はGCCが2027年1月、GCC Highが2027年2月。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583878",
+      "source": "Microsoft",
+      "published_at": "2026-12-29T09:15:13+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "roadmap",
+        "gcc",
+        "admin"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/microsoft-365/roadmap?id=583879"
+      ],
+      "collected_at": "2026-12-30T08:29:12+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot Studioの音声エージェント向けカスタム発音、2027年1月29日にGA予定",
+      "summary": "社名・製品名・業界用語などの読み方を指定する機能のGA予定が、メッセージセンター（MC1609301）で告知された。公式ドキュメントでは現在プレビューで、言語ごとに最大2,500項目を登録できる。GA日は非公式の公開アーカイブでのみ確認した。",
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/voice-custom-pronunciation",
+      "source": "Microsoft",
+      "published_at": "2026-12-29T08:21:02+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "secondary",
+        "message-center"
+      ],
+      "related_urls": [
+        "https://mc.merill.net/message/MC1609301"
+      ],
+      "collected_at": "2026-12-30T08:29:12+09:00"
+    },
+    {
+      "topic": "Microsoft Foundry",
+      "headline": "Microsoft、Foundryのアプリとエージェント向けPurviewインラインDLPの提供計画を中止",
+      "summary": "Foundryで作ったアプリやエージェントへのプロンプトに、Purviewの管理者がインラインのDLPポリシーを設定できるようにする計画だったが、ロードマップの状態が「Cancelled」に変わり、現時点では進めないと記載された。従来の予定はプレビューが2026年5月、GAが2026年10月だった。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=558565",
+      "source": "Microsoft",
+      "published_at": "2026-12-29T09:08:18+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "roadmap",
+        "cancelled",
+        "security"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/releasecommunications/api/v2/m365/rss"
+      ],
+      "collected_at": "2026-12-30T08:29:12+09:00"
+    },
+    {
+      "topic": "3Dモデル×AI",
+      "headline": "Preferred Networksと東京大学、画像から意味付きローポリメッシュを直接生成する「T3ssera」を発表",
+      "summary": "撮影位置が分かっている複数の画像から、ローポリメッシュの頂点・辺・面の意味情報を直接生成する手法。論文では、メッシュ抽出が場（フィールド）ベースの手法より1桁速いとしている。コードは「近日公開」で、未公開。",
+      "url": "https://arxiv.org/abs/2612.45052",
+      "source": "Preferred Networks／東京大学",
+      "published_at": "2026-12-29T10:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "borderline",
+        "paper"
+      ],
+      "related_urls": [
+        "https://pfnet-research.github.io/t3ssera/"
+      ],
+      "collected_at": "2026-12-30T08:29:12+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "写真から約1秒で3DGSを学習する「FlashSfM」の論文とコードが公開",
+      "summary": "RTX 4090で、カメラ姿勢の推定がMip-NeRF 360の9シーン平均0.42秒、InstantGSと組み合わせた写真から学習済みモデルまでが標準13シーン平均0.95秒と報告した。学習済み部品やCOLMAPを使わず、コードはApache 2.0で公開されている。",
+      "url": "https://arxiv.org/abs/2612.45186",
+      "source": "arXiv（Hao Xuan Zhang、Zhengbo Zou）",
+      "published_at": "2026-12-29T10:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "borderline",
+        "paper",
+        "open-source"
+      ],
+      "related_urls": [
+        "https://github.com/harryzhangzhx/FlashSfM"
+      ],
+      "collected_at": "2026-12-30T08:29:12+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "普通の動画から平均4.3MBの4DGSを作る「VAMANA4D」の論文が公開",
+      "summary": "カメラ姿勢が不明な動画から、フィードフォワードで小さな4D Gaussian Splattingを生成する手法。表現は平均4.3MB（16Mbps）で、最も強い比較手法の113分の1以下のサイズと報告した。論文ページにコードの掲載はない。",
+      "url": "https://arxiv.org/abs/2612.45341",
+      "source": "arXiv（Vinayak Guptaほか）",
+      "published_at": "2026-12-29T10:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "borderline",
+        "paper",
+        "4dgs"
+      ],
+      "collected_at": "2026-12-30T08:29:12+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "ミュンヘン工科大学、再学習なしで3DGSを軽量化する「SPARSE」を発表",
+      "summary": "学習済みの3DGSシーンを、画像や再学習を使わずに枝刈りと統合で指定の数まで減らす手法。3DGS-MCMCのシーンを元の10%に減らした条件で、再学習なしの最良の比較手法よりPSNRが1.1〜1.6dB高いと報告した。",
+      "url": "https://arxiv.org/abs/2612.45159",
+      "source": "ミュンヘン工科大学",
+      "published_at": "2026-12-29T10:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "borderline",
+        "paper"
+      ],
+      "related_urls": [
+        "https://ldenninger.github.io/sparse-gs/"
+      ],
+      "collected_at": "2026-12-30T08:29:12+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "合同会社ASSETのA Lab、AIエージェントの実行を統制する「J Claw」と業務運営基盤「J Claw Studio」を提供開始",
+      "summary": "送信・更新・契約などの操作を人が承認するまで実行せず、承認者と理由を監査記録に残す。業務知識をまとめた「Pack」は準備中を含め31種類。オンプレミス版のJ Claw Localは2027年2月上旬の予定。",
+      "url": "https://prtimes.com/main/html/rd/p/000000002.000197160.html",
+      "source": "合同会社ASSET",
+      "published_at": "2026-12-29T21:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "ai-agent",
+        "governance"
+      ],
+      "collected_at": "2026-12-30T08:29:12+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Emposy、領収書をLINEで送るAI立替精算の約3か月の運用結果と読み間違いを公開",
+      "summary": "2026年9月25日〜12月28日に従業員9人で107件（取り消し9件を含む）を処理した。1,938円を11,938円と読む誤りや二重登録があり、読み取った金額を返信して本人が直せるようにした。支払いの最終確認は人が行う。",
+      "url": "https://prtimes.com/main/html/rd/p/000000129.000121749.html",
+      "source": "株式会社Emposy",
+      "published_at": "2026-12-29T14:38:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "経理",
+        "効果測定",
+        "自社調べ"
+      ],
+      "related_urls": [
+        "https://prtimes.com/main/html/rd/p/000000115.000121749.html"
+      ],
+      "collected_at": "2026-12-30T08:29:12+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Emposy、国内企業のAI導入事例64件を業務別に分類、最多は需要予測・発注の14件",
+      "summary": "2026年3月29日〜12月28日に自社媒体で紹介した64件を分類した。問い合わせ対応が11件で続き、効果は業務効率化が55件、作業時間の短縮が42件（重複あり）。自社掲載分の集計で、国内企業全体の割合を示すものではない。",
+      "url": "https://prtimes.com/main/html/rd/p/000000134.000121749.html",
+      "source": "株式会社Emposy",
+      "published_at": "2026-12-29T14:36:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "調査",
+        "自社調べ"
+      ],
+      "collected_at": "2026-12-30T08:29:12+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Emposy、広告の申し込みから営業への電話までをAIで自動化した仕組みと所要時間を公開",
+      "summary": "申し込みメールをAIが判別し、見込み客の登録と営業担当者への自動発信を行う。12月25〜28日の6回のテストで、受信から発信直前までの時間は最長1,281秒だったが、処理順の修正後は33〜62秒になった。実際の電話は鳴らしていない計測。",
+      "url": "https://prtimes.com/main/html/rd/p/000000131.000121749.html",
+      "source": "株式会社Emposy",
+      "published_at": "2026-12-29T15:01:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "営業",
+        "効果測定",
+        "自社調べ"
+      ],
+      "collected_at": "2026-12-30T08:29:12+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "ナレッジセンス、スライド生成AI「ChatSense」でPowerPoint内のEMF図表の再利用に対応",
+      "summary": "既存のPowerPointに含まれるEMF形式の図表を自動でPNGに変換し、スライド生成の素材に使えるようにした。読み込めない画像は、生成の完了時に通知する。",
+      "url": "https://prtimes.com/main/html/rd/p/000000475.000073671.html",
+      "source": "株式会社ナレッジセンス",
+      "published_at": "2026-12-29T16:18:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "資料作成"
+      ],
+      "collected_at": "2026-12-30T08:29:12+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "BOTANICO調査、Web関連企業30社の80%が「AI時代のキャリアに不安」と回答",
+      "summary": "既存顧客のWeb関連企業に2026年11月15日〜12月15日に実施したアンケートで、有効回答30社のうち24社が、AIの普及で将来のキャリアに不安を感じると答えた。対象は同社の顧客に限られ、国内のWeb関連企業全体を代表するものではない。",
+      "url": "https://prtimes.com/main/html/rd/p/000000351.000110808.html",
+      "source": "株式会社BOTANICO",
+      "published_at": "2026-12-29T15:45:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "調査",
+        "小規模サンプル"
+      ],
+      "collected_at": "2026-12-30T08:29:12+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "アムール、ハウスバードのAI検索対策でAI推奨率が3.0%から10.5%に上昇したと公表",
+      "summary": "2026年8月4日〜10月6日に、ChatGPTとGeminiへ各100件の質問をして測定した。Geminiの推奨率は6.0%から21.0%に上がった一方、ChatGPTは0%だった。前後で質問や競合の一部が異なるため参考値で、第三者の検証は受けていない。",
+      "url": "https://prtimes.com/main/html/rd/p/000000344.000052391.html",
+      "source": "ワクセル株式会社／アムール株式会社",
+      "published_at": "2026-12-29T10:10:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "マーケティング",
+        "効果測定",
+        "自社調べ"
+      ],
+      "collected_at": "2026-12-30T08:29:12+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Robo Co-op、韓国AIWORKXとAI人材育成・雇用創出などで3年間の協力覚書を締結",
+      "summary": "難民やシングルマザー、障害のある人向けのAI教育・就労支援や、AIエージェントなどの日本展開で協力する。締結日は2026年12月10日で、12月29日に公表した。",
+      "url": "https://prtimes.com/main/html/rd/p/000000029.000108210.html",
+      "source": "一般社団法人 Robo Co-op",
+      "published_at": "2026-12-29T10:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "人材育成"
+      ],
+      "collected_at": "2026-12-30T08:29:12+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "パパゲーノ、障害福祉向け「AI支援さん」に過去の支援記録を検索して答えるAI機能を追加へ",
+      "summary": "利用者の基本情報と過去の支援記録を横断検索し、出典付きで回答する機能を2027年1月に提供する。氏名は外部のAIに送る前に仮名化し、事業所が有効にした場合だけ動作する。",
+      "url": "https://prtimes.com/main/html/rd/p/000000053.000098762.html",
+      "source": "株式会社パパゲーノ",
+      "published_at": "2026-12-29T22:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "福祉",
+        "記録業務"
+      ],
+      "related_urls": [
+        "https://papageno.co.jp/ai-shien/"
+      ],
+      "collected_at": "2026-12-30T08:29:12+09:00"
+    }
+  ]
+}
