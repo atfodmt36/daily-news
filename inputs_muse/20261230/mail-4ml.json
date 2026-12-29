@@ -1,0 +1,62 @@
+{
+  "date": "2026/12/30",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-29T08:00:00+09:00",
+    "to": "2026-12-30T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 5,
+  "items": [
+    {
+      "collected_at": "2026-12-29T19:33:33+09:00",
+      "headline": "Anthropic、Claudeの端末検査テストを停止し説明を公開——不正防止目的だったと認め、必要以上のデータにアクセスし得たと表明【続報】",
+      "source": "ML_Bear Times",
+      "summary": "Claude Desktopに端末検査モジュールが内蔵されていた問題で、Anthropicが不正防止目的のテストだったとする説明を公開し、テストの停止を発表した。同社はコードが必要以上のデータにアクセスし得たことを認め、VPN利用状況なども収集対象だったとされる。iOSやAndroid版にも同様の仕組みがあったとの指摘も出ている。2026年12月28日夜に報じられた「Umber Finch」発覚の続報。",
+      "topic": "AIセキュリティ",
+      "unconfirmed": false,
+      "url": "https://x.com/addyosmani/status/2137717905844519226",
+      "x_url": "https://x.com/addyosmani/status/2137717905844519226"
+    },
+    {
+      "collected_at": "2026-12-29T19:33:33+09:00",
+      "headline": "光トランシーバー値上げ、800Gモジュールは10％・1.6Tは25〜30％高——高速DSPの品薄が背景と報道",
+      "source": "ML_Bear Times",
+      "summary": "部品不足を理由に一部ベンダーが光トランシーバーを値上げしたと中国メディアが報じた。800Gモジュールは10％、1.6Tモジュールは25〜30％の値上げで、MarvellとBroadcomが大半のシェアを握る高速DSPが年間を通して品薄とされる。光学DSPには5nm/3nmの先端プロセスが必要なため、中国企業による代替は容易でないとの解説も出ている。",
+      "topic": "ビジネス・インフラ",
+      "unconfirmed": false,
+      "url": "https://x.com/jukan05/status/2137712165557793231",
+      "x_url": "https://x.com/jukan05/status/2137712165557793231"
+    },
+    {
+      "collected_at": "2026-12-29T19:33:33+09:00",
+      "headline": "日本語埋め込みモデルRuri v2/v3の論文がarXiv公開——合成データの大規模スケールで強い埋め込みモデルを構築",
+      "source": "ML_Bear Times",
+      "summary": "日本語埋め込みモデルRuri v2とRuri v3のarXiv論文が公開された。合成データを大規模にスケールさせて強い埋め込みモデルを作る手法を扱っており、日本語RAGや検索で使われるモデルの学習方法を詳しく知れる資料として注目されている。",
+      "topic": "論文・研究",
+      "unconfirmed": false,
+      "url": "https://x.com/hpp_ricecake/status/2137848379321540854",
+      "x_url": "https://x.com/hpp_ricecake/status/2137848379321540854"
+    },
+    {
+      "collected_at": "2026-12-29T19:33:33+09:00",
+      "headline": "NVIDIA、2T規模・10Bアクティブの旗艦Nemotronモデルを来年公開へ——研究者が明かす",
+      "source": "ML_Bear Times",
+      "summary": "NVIDIAの研究者George Grigorev氏が、フラッグシップとなるNemotronモデルを来年公開する予定だと明かした。総パラメータ2兆規模に対してアクティブパラメータは100億に抑えた疎なMoE構成とされ、アクティブ数は他の大型オープンモデルより小さめ。性能と推論効率の両立がどこまで実現するか注目される。",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "url": "https://x.com/paurooteri/status/2137802212856549693",
+      "x_url": "https://x.com/paurooteri/status/2137802212856549693"
+    },
+    {
+      "collected_at": "2026-12-29T19:33:33+09:00",
+      "headline": "Moore Threads、Kimi 3.1 Pro学習で自社GPUがGB200 NVL72を6％上回ると主張【未確認】",
+      "source": "ML_Bear Times",
+      "summary": "中国のMoore Threadsが発表会で、自社GPUの学習性能がNVIDIAのGB200 NVL72を上回ると主張した。Kimi 3.1 Proの学習で6％高い性能としているが、第三者検証はなく「にわかに信じがたい」との反応も出ている。あわせて96GB VRAMやFP4で920TFLOPSを掲げる中国製ゲームGPUも話題となった。",
+      "topic": "半導体・GPU",
+      "unconfirmed": true,
+      "url": "https://x.com/jukan05/status/2137779397197521021",
+      "x_url": "https://x.com/jukan05/status/2137779397197521021"
+    }
+  ]
+}
