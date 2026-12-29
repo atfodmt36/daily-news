@@ -1,0 +1,38 @@
+{
+  "date": "2026/12/30",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-29T08:00:00+09:00",
+    "to": "2026-12-30T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 2,
+  "items": [
+    {
+      "headline": "Unsloth、新量子化「Dynamic v3.5」を公開——Qwen4-35B-A3BのGGUFでTerminal Bench 4.1最高水準、推論は10〜20%短く",
+      "summary": "Unslothが新しい動的量子化アルゴリズム「Dynamic v3.5（UD3.5）」を公開し、Qwen4-35B-A3BのGGUF 11種を差し替えた。公式ドキュメントによれば、UD3.5はTerminal Bench 4.1（100万文脈）などエージェント系ベンチマークで量子化版として最高水準の成績で、BF16のタスク性能を最も多く回復し、他社量子化より推論が10〜20%短い。UD-Q5_K_Sなど一部は未更新で、順次対応予定としている。",
+      "url": "https://unsloth.ai/docs/basics/dynamic-3.0-ggufs/unsloth-dynamic-3.5-ggufs",
+      "source": "Unsloth（公式ドキュメント）",
+      "topic": "モデル",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-29T11:10:33+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/jzarkcn_sg/status/2137721229599809627/photo/4",
+      "collected_at": "2026-12-29T11:10:33+09:00"
+    },
+    {
+      "headline": "MOSS-TTS-2.0-Pro-Preview、Artificial Analysisの音声アリーナで中国語1位・英語2位に",
+      "summary": "Artificial AnalysisのControlled Voice Arenaで、MOSS AIの「MOSS-TTS-2.0-Pro-Preview」が、米国で公開APIのあるモデルの中で中国語（Mandarin）1位となった（米国でAPI未提供のByteDance Seed TTS 3.0と同水準）。英語では2位。価格は100万文字あたり2.99ドルとされ、Eleven v4の80ドルと対比されている。",
+      "url": "https://x.com/ArtificialAnlys/status/2137710810671755584",
+      "source": "Artificial Analysis",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-29T11:10:33+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ArtificialAnlys/status/2137710810671755584",
+      "collected_at": "2026-12-29T11:10:33+09:00"
+    }
+  ]
+}
