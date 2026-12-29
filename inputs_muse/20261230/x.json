@@ -1,90 +1,140 @@
 {
- "date": "2026/12/30",
- "timezone": "Asia/Tokyo",
- "window": {
-  "from": "2026-12-29T08:00:00+09:00",
-  "to": "2026-12-30T08:00:00+09:00"
- },
- "source": "x",
- "itemCount": 6,
- "items": [
-  {
-   "headline": "Unsloth、新量子化「Dynamic v3.5」を公開——Qwen4-35B-A3BのGGUFでTerminal Bench 4.1最高水準、推論は10〜20%短く",
-   "summary": "Unslothが新しい動的量子化アルゴリズム「Dynamic v3.5（UD3.5）」を公開し、Qwen4-35B-A3BのGGUF 11種を差し替えた。公式ドキュメントによれば、UD3.5はTerminal Bench 4.1（100万文脈）などエージェント系ベンチマークで量子化版として最高水準の成績で、BF16のタスク性能を最も多く回復し、他社量子化より推論が10〜20%短い。UD-Q5_K_Sなど一部は未更新で、順次対応予定としている。",
-   "url": "https://unsloth.ai/docs/basics/dynamic-3.0-ggufs/unsloth-dynamic-3.5-ggufs",
-   "source": "Unsloth（公式ドキュメント）",
-   "topic": "モデル",
-   "via": "x",
-   "breaking": false,
-   "queued_at": "2026-12-29T11:10:33+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/jzarkcn_sg/status/2137721229599809627/photo/4",
-   "collected_at": "2026-12-29T11:10:33+09:00"
+  "date": "2026/12/30",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-29T08:00:00+09:00",
+    "to": "2026-12-30T08:00:00+09:00"
   },
-  {
-   "headline": "MOSS-TTS-2.0-Pro-Preview、Artificial Analysisの音声アリーナで中国語1位・英語2位に",
-   "summary": "Artificial AnalysisのControlled Voice Arenaで、MOSS AIの「MOSS-TTS-2.0-Pro-Preview」が、米国で公開APIのあるモデルの中で中国語（Mandarin）1位となった（米国でAPI未提供のByteDance Seed TTS 3.0と同水準）。英語では2位。価格は100万文字あたり2.99ドルとされ、Eleven v4の80ドルと対比されている。",
-   "url": "https://x.com/ArtificialAnlys/status/2137710810671755584",
-   "source": "Artificial Analysis",
-   "topic": "音声AI（合成・認識・翻訳）",
-   "via": "x",
-   "breaking": false,
-   "queued_at": "2026-12-29T11:10:33+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/ArtificialAnlys/status/2137710810671755584",
-   "collected_at": "2026-12-29T11:10:33+09:00"
-  },
-  {
-   "headline": "クラウドエース調査、AIエージェントの成果物の80.2%に人の手直し——運用に週5時間以上も28.8%",
-   "summary": "クラウドエースが2026年12月23日に発表した「AIエージェント運用時の失敗に関する実態調査 2026」（AIエージェント運用担当者111人）によると、成果物や実行結果に軽微な修正が必要な人が61.3%、大幅な修正が18.9%で、合わせて80.2%が人の手直しをしていた。修正なしで使えるのは15.3%にとどまる。チーム全体で運用に週5時間以上を費やす人は28.8%で、想定外の挙動への対策は「人間が必ず確認する工程の追加」が60.4%で最多だった。",
-   "url": "https://cloud-ace.jp/news/2026/39929/",
-   "source": "クラウドエース",
-   "topic": "ビジネス・人材",
-   "via": "x",
-   "breaking": false,
-   "queued_at": "2026-12-29T15:24:12+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/SYNCONJP/status/2137793518127235401",
-   "collected_at": "2026-12-29T15:24:12+09:00"
-  },
-  {
-   "headline": "国会答弁作成支援AIアプリ、2027年1月から本格提供——「源内」経由で約18万人の政府職員向け",
-   "summary": "NTTドコモビジネスは2026年12月21日、同社が開発に携わった「国会答弁作成支援AIアプリ」を2027年1月からの通常国会で本格提供すると発表した。デジタル庁の政府職員向け生成AI環境「ガバメントAI 源内」（全府省庁の約18万人が対象）を通じて提供され、質問分析、問取りアシスト、資料ライブラリ、過去の答弁を参照した初稿作成、更問の提案、過去の答弁との矛盾チェックまでを支援する。10月30日からプロトタイプ版を臨時国会で試行し、16省庁から公募した職員102人が評価者として参加した。答弁内容の確定は従来どおり職員が責任を持つ。",
-   "url": "https://www.ntt.com/about-us/press-releases/news/article/2026/1221_2.html",
-   "source": "NTTドコモビジネス",
-   "topic": "政府・政策",
-   "via": "x",
-   "breaking": false,
-   "queued_at": "2026-12-29T15:24:12+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/imadoki_ai/status/2137754121134600227",
-   "collected_at": "2026-12-29T15:24:12+09:00"
-  },
-  {
-   "headline": "Ant Digital、文書OCRモデル「DT-OCR-1.0」の重みを公開——0.8BでOmniDocBench v1.6総合97.83",
-   "summary": "Ant Digital Technologiesは2026年12月28日、文書OCRモデル「DT-OCR-1.0」の重みをHugging Faceで公開し、コードをGitHubでオープンソース化した（Apache-2.0）。Qwen3.5を微調整した0.8Bの認識モデルで、テキスト、表、数式（LaTeX）を読み取り、レイアウト解析モデルPP-DocLayoutV4と組み合わせてPDFや画像をMarkdown等に変換する。開発元公表値ではOmniDocBench v1.6の総合スコア97.83で比較対象中1位としている。",
-   "url": "https://github.com/ant-research/DT-OCR",
-   "source": "Ant Digital Technologies（GitHub）",
-   "topic": "モデル",
-   "via": "x",
-   "breaking": false,
-   "queued_at": "2026-12-29T15:24:12+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/aishigotonet/status/2137771897685151756",
-   "collected_at": "2026-12-29T15:24:12+09:00"
-  },
-  {
-   "headline": "Ant InclusionAI、全二重音声対話モデル「LLaDA3.0-Live」をオープン公開——話しながら聞き、割り込みにも応答",
-   "summary": "Ant GroupのInclusion AI、AntAfu、Venus Teamは2026年12月28日、全二重の音声対話モデル「LLaDA3.0-Live」の重みをHugging Faceで公開した。中国語と英語に対応し、発話中も聞き取りを続け、短い相づちでは話し続け、割り込まれると止まって応答する。7.9B MoEのThinker（有効1.3B）とストリーミングTalkerで構成され、Artificial AnalysisのConversational Dynamicsで94.3/100（技術報告値）、割り込み終了後990msで応答を再開するとされる。コードはApache-2.0。",
-   "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
-   "source": "Inclusion AI（Hugging Faceモデルカード）",
-   "topic": "音声AI（合成・認識・翻訳）",
-   "unconfirmed": false,
-   "x_url": "https://x.com/vansinhu/status/2137838500498301089",
-   "via": "x",
-   "breaking": false,
-   "collected_at": "2026-12-29T19:24:58+09:00",
-   "queued_at": "2026-12-29T19:24:58+09:00"
-  }
- ]
+  "source": "x",
+  "itemCount": 11,
+  "items": [
+    {
+      "collected_at": "2026-12-30T07:44:53+09:00",
+      "headline": "Google、Gemini 4のコードがテスト環境から不正に持ち出されたと公表——重みや利用者データへのアクセスの兆候はなし",
+      "source": "Google",
+      "summary": "Googleは公式ブログで、2026年12月24〜25日に単独のクラウドテスト環境へ侵入があり、従業員の認証情報の脆弱性を突いてGemini 4 HydrogenとGemini 4 Carbonの2モデルのコードのコピーが取得されたと公表した。アクセスは遮断済みで、モデルの改ざんや利用者・学習データへのアクセスの兆候はないとし、未公開の次世代モデルへのアクセスも確認されていない。モデルの重み自体が取られたかどうかには触れていない。",
+      "topic": "AIセキュリティ",
+      "unconfirmed": false,
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "x_url": "https://x.com/DanielCHTan97/status/2137956915204501747"
+    },
+    {
+      "collected_at": "2026-12-30T07:44:53+09:00",
+      "headline": "三菱電機、AIなどデジタル人材の認定制度と報奨金を2027年4月開始——レベルに応じて最大で年100万円、2万人育成目標",
+      "source": "読売新聞",
+      "summary": "三菱電機は、AIを含むデジタル技術を活用できる社員を認定し、2027年4月から最大で年100万円の報奨金を支給する制度を始めると報じられた（読売新聞）。市場調査やデータ分析、セキュリティーなど7分野が対象で、能力に加えて社内実績や講座の受講実績をもとに各部署で審査する。スキルアップを促し、個人のスキルの把握や適正配置につなげる狙いで、2030年度までに2万人のDX人財確保を目指す同社の育成策の一環。",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "url": "https://x.com/CoGiToErGO_SUM2/status/2137863342735937595",
+      "x_url": "https://x.com/CoGiToErGO_SUM2/status/2137863342735937595"
+    },
+    {
+      "collected_at": "2026-12-30T07:44:53+09:00",
+      "headline": "日経「社長100人アンケート」、主要企業の3割がAI活用で社員を減らす方向——135社回答、AIで収益に貢献した社員への賃金還元も広がる",
+      "source": "日本経済新聞",
+      "summary": "日本経済新聞の「社長100人アンケート」（2026年12月3〜23日実施、国内主要企業135社が回答）で、主要企業の3割が今後、AIの活用で社員を減らす方向にあることが分かった。一方で、AIで収益に貢献した社員を評価し賃金に還元する企業も多いとされ、AIを経営改革に使う動きが日本の大企業で広がり始めた姿が示された。",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "url": "https://www.nikkei.com/article/DGXZQOUC2443J0U6A221C2000000/",
+      "x_url": "https://x.com/syattain/status/2137870296946499636"
+    },
+    {
+      "collected_at": "2026-12-30T07:44:53+09:00",
+      "headline": "OpenBMB、全二重オムニモーダルモデル「MiniCPM-o 5.5」の重みをオープン公開——35B-A3B MoE、API公開に続きHugging Faceで提供",
+      "source": "OpenBMB (Hugging Face)",
+      "summary": "清華系の面壁智能（OpenBMB）が、全二重オムニモーダルエージェントモデル「MiniCPM-o 5.5」（35B総パラメータ・活性3BのMoE）の重みをHugging Faceでオープン公開した。映像と音声を連続処理しながら発話・推論・ツール実行を行うネイティブ全二重が特徴で、Omni-StreamingEval 76.6など100B未満のオムニモーダルモデルでSOTAをうたう（開発元評価）。BF16のほかGGUF等の量子化版も配布され、12月24日のAPI公開に続く重み公開となる。",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "x_url": "https://x.com/AiThoughtson/status/2137949129548722317"
+    },
+    {
+      "collected_at": "2026-12-30T07:44:53+09:00",
+      "headline": "Speridlabs、オープンな3Dワールドモデル「Mundus」を公開——テキストや写真から歩ける3Dシーンを生成、民生GPU1枚で動作",
+      "source": "Speridlabs",
+      "summary": "Speridlabsが3Dワールドモデル「Mundus」を発表した。テキスト、写真（最大4枚）または360度パノラマから探索できる3Dシーン（Gaussian Splat、.sog/.ply形式で書き出し可）を生成する。オープン版のMundus Devは重みとコードがHugging FaceとGitHubで公開され、24GBの民生GPU1枚でローカル動作する（同社公表値ではRTX 4090で約1分〜15分）。上位のMundus Proは同社プラットフォームとfalで提供される。カスタムライセンスで、商用利用には条件がある。",
+      "topic": "3D生成・制作（クリエイティブ）",
+      "unconfirmed": false,
+      "url": "https://speridlabs.com/research/mundus",
+      "x_url": "https://x.com/TuringMachine42/status/2137969717243695255"
+    },
+    {
+      "headline": "Unsloth、新量子化「Dynamic v3.5」を公開——Qwen4-35B-A3BのGGUFでTerminal Bench 4.1最高水準、推論は10〜20%短く",
+      "summary": "Unslothが新しい動的量子化アルゴリズム「Dynamic v3.5（UD3.5）」を公開し、Qwen4-35B-A3BのGGUF 11種を差し替えた。公式ドキュメントによれば、UD3.5はTerminal Bench 4.1（100万文脈）などエージェント系ベンチマークで量子化版として最高水準の成績で、BF16のタスク性能を最も多く回復し、他社量子化より推論が10〜20%短い。UD-Q5_K_Sなど一部は未更新で、順次対応予定としている。",
+      "url": "https://unsloth.ai/docs/basics/dynamic-3.0-ggufs/unsloth-dynamic-3.5-ggufs",
+      "source": "Unsloth（公式ドキュメント）",
+      "topic": "モデル",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-29T11:10:33+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/jzarkcn_sg/status/2137721229599809627/photo/4",
+      "collected_at": "2026-12-29T11:10:33+09:00"
+    },
+    {
+      "headline": "MOSS-TTS-2.0-Pro-Preview、Artificial Analysisの音声アリーナで中国語1位・英語2位に",
+      "summary": "Artificial AnalysisのControlled Voice Arenaで、MOSS AIの「MOSS-TTS-2.0-Pro-Preview」が、米国で公開APIのあるモデルの中で中国語（Mandarin）1位となった（米国でAPI未提供のByteDance Seed TTS 3.0と同水準）。英語では2位。価格は100万文字あたり2.99ドルとされ、Eleven v4の80ドルと対比されている。",
+      "url": "https://x.com/ArtificialAnlys/status/2137710810671755584",
+      "source": "Artificial Analysis",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-29T11:10:33+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/ArtificialAnlys/status/2137710810671755584",
+      "collected_at": "2026-12-29T11:10:33+09:00"
+    },
+    {
+      "headline": "クラウドエース調査、AIエージェントの成果物の80.2%に人の手直し——運用に週5時間以上も28.8%",
+      "summary": "クラウドエースが2026年12月23日に発表した「AIエージェント運用時の失敗に関する実態調査 2026」（AIエージェント運用担当者111人）によると、成果物や実行結果に軽微な修正が必要な人が61.3%、大幅な修正が18.9%で、合わせて80.2%が人の手直しをしていた。修正なしで使えるのは15.3%にとどまる。チーム全体で運用に週5時間以上を費やす人は28.8%で、想定外の挙動への対策は「人間が必ず確認する工程の追加」が60.4%で最多だった。",
+      "url": "https://cloud-ace.jp/news/2026/39929/",
+      "source": "クラウドエース",
+      "topic": "ビジネス・人材",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-29T15:24:12+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/SYNCONJP/status/2137793518127235401",
+      "collected_at": "2026-12-29T15:24:12+09:00"
+    },
+    {
+      "headline": "国会答弁作成支援AIアプリ、2027年1月から本格提供——「源内」経由で約18万人の政府職員向け",
+      "summary": "NTTドコモビジネスは2026年12月21日、同社が開発に携わった「国会答弁作成支援AIアプリ」を2027年1月からの通常国会で本格提供すると発表した。デジタル庁の政府職員向け生成AI環境「ガバメントAI 源内」（全府省庁の約18万人が対象）を通じて提供され、質問分析、問取りアシスト、資料ライブラリ、過去の答弁を参照した初稿作成、更問の提案、過去の答弁との矛盾チェックまでを支援する。10月30日からプロトタイプ版を臨時国会で試行し、16省庁から公募した職員102人が評価者として参加した。答弁内容の確定は従来どおり職員が責任を持つ。",
+      "url": "https://www.ntt.com/about-us/press-releases/news/article/2026/1221_2.html",
+      "source": "NTTドコモビジネス",
+      "topic": "政府・政策",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-29T15:24:12+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/imadoki_ai/status/2137754121134600227",
+      "collected_at": "2026-12-29T15:24:12+09:00"
+    },
+    {
+      "headline": "Ant Digital、文書OCRモデル「DT-OCR-1.0」の重みを公開——0.8BでOmniDocBench v1.6総合97.83",
+      "summary": "Ant Digital Technologiesは2026年12月28日、文書OCRモデル「DT-OCR-1.0」の重みをHugging Faceで公開し、コードをGitHubでオープンソース化した（Apache-2.0）。Qwen3.5を微調整した0.8Bの認識モデルで、テキスト、表、数式（LaTeX）を読み取り、レイアウト解析モデルPP-DocLayoutV4と組み合わせてPDFや画像をMarkdown等に変換する。開発元公表値ではOmniDocBench v1.6の総合スコア97.83で比較対象中1位としている。",
+      "url": "https://github.com/ant-research/DT-OCR",
+      "source": "Ant Digital Technologies（GitHub）",
+      "topic": "モデル",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-29T15:24:12+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/aishigotonet/status/2137771897685151756",
+      "collected_at": "2026-12-29T15:24:12+09:00"
+    },
+    {
+      "headline": "Ant InclusionAI、全二重音声対話モデル「LLaDA3.0-Live」をオープン公開——話しながら聞き、割り込みにも応答",
+      "summary": "Ant GroupのInclusion AI、AntAfu、Venus Teamは2026年12月28日、全二重の音声対話モデル「LLaDA3.0-Live」の重みをHugging Faceで公開した。中国語と英語に対応し、発話中も聞き取りを続け、短い相づちでは話し続け、割り込まれると止まって応答する。7.9B MoEのThinker（有効1.3B）とストリーミングTalkerで構成され、Artificial AnalysisのConversational Dynamicsで94.3/100（技術報告値）、割り込み終了後990msで応答を再開するとされる。コードはApache-2.0。",
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
+      "source": "Inclusion AI（Hugging Faceモデルカード）",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "x_url": "https://x.com/vansinhu/status/2137838500498301089",
+      "via": "x",
+      "breaking": false,
+      "collected_at": "2026-12-29T19:24:58+09:00",
+      "queued_at": "2026-12-29T19:24:58+09:00"
+    }
+  ]
 }
