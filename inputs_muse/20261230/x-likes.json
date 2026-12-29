@@ -1,0 +1,32 @@
+{
+  "date": "20261230",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "start": "2026-12-29T08:00:00+09:00",
+    "end": "2026-12-30T08:00:00+09:00"
+  },
+  "source": "x-likes",
+  "itemCount": 2,
+  "items": [
+    {
+      "headline": "LibreYOLO、完全オープンな視覚モデル群「LibreYOLO26」を公開——検出など5タスク×5サイズ、重みはApache 2.0でHugging Faceに公開",
+      "summary": "LibreYOLOは12月29日、物体検出・セグメンテーション・姿勢推定・回転ボックス・分類の5タスクに対応する視覚モデル群「LibreYOLO26」を公開した。各タスクにn／s／m／l／xlの5サイズがあり、検出モデルは3.4M〜55Mパラメータ。コードと重みはApache 2.0で、重みはHugging Faceで公開された。開発元公表では最上位の検出モデルがCOCOで57.7 mAP（T4で14ms）、100の実データセットでファインチューニングするRF100-VLでもYOLO26を全サイズで上回るとしている。AGPL系ライセンスの制約を受けずに商用利用しやすいYOLO系モデルとして位置づけられる。オーナーのいいねが端緒。",
+      "url": "https://github.com/LibreYOLO/libreyolo26",
+      "source": "LibreYOLO（GitHub）",
+      "topic": "モデル",
+      "collected_at": "2026-12-30T08:01:42+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/EHxuban11/status/2137954449670713640"
+    },
+    {
+      "headline": "AIコーディングエージェントの実行軌跡を横断閲覧できるRust製アプリ「Stratum」がオープンソース公開——6ツールのログを推論中心に分析",
+      "summary": "開発者のほーりーふぉっくす氏は12月29日、Claude CodeやCodexなど6つのAIコーディングツールの実行ログ（軌跡）を推論過程中心に横断閲覧・分析できるデスクトップアプリ「Stratum」をオープンソースで公開した。Rust＋Tauri v2製でMac／Windows／Linuxに対応し、完全ローカルで動作する。1万件超の履歴もミリ秒単位で高速検索でき、ツール間を含むサブエージェントの系譜追跡や、Hugging Face形式のデータセット分析・エクスポートに対応する。一次情報はGitHubリポジトリ。オーナーのいいねが端緒。",
+      "url": "https://github.com/foxn2000/stratum",
+      "source": "Stratum（GitHub）",
+      "topic": "Codex・コーディングエージェント",
+      "collected_at": "2026-12-30T08:01:42+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Holy_fox_LLM/status/2137826359749812263"
+    }
+  ]
+}
