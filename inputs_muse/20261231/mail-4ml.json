@@ -6,7 +6,7 @@
     "to": "2026-12-31T08:00:00+09:00"
   },
   "source": "mail-4ml",
-  "itemCount": 4,
+  "itemCount": 10,
   "items": [
     {
       "collected_at": "2026-12-30T19:34:17+09:00",
@@ -47,6 +47,66 @@
       "unconfirmed": false,
       "url": "https://x.com/kimmonismus/status/2138187152961703945",
       "x_url": "https://x.com/kimmonismus/status/2138187152961703945"
+    },
+    {
+      "collected_at": "2026-12-31T07:33:37+09:00",
+      "headline": "SpaceX社員がClaudeを蒸留してGrokを学習させていたと報道、Musk氏は反論【未確認】",
+      "source": "ML_Bear Times",
+      "summary": "NYTが、SpaceXの社員が1年以上にわたり数百人規模でAnthropicのClaudeを蒸留し、競合モデルGrokの学習に使っていたと報じた。Anthropicが先月気付いて抗議し、SpaceXとTeslaのClaude利用が停止されたとされる。一方Elon Musk氏は「汚染されたデータ」を巡る対立で自ら利用を止めたもので対立は解決済みだと反論している。双方の主張が食い違うため未確認。",
+      "topic": "AIビジネス",
+      "unconfirmed": true,
+      "url": "https://x.com/business/status/2138306386362609966",
+      "x_url": "https://x.com/business/status/2138306386362609966"
+    },
+    {
+      "collected_at": "2026-12-31T07:33:37+09:00",
+      "headline": "Sabi、髪越しに脳活動を測る非接触EEGチップ「Nimbus-1」を発表",
+      "source": "ML_Bear Times",
+      "summary": "ニット帽型の非侵襲BCI「Sabi Cap」を開発するSabiが、世界初の非接触EEGチップとする「Nimbus-1」の研究ブログを公開した。頭皮に触れず髪越しに脳活動を読み取れるとされ、通常の野球帽にセンサーを組み込んだ形態も紹介されている。チップ設計にAIを活用して開発を加速した点も注目されている。",
+      "topic": "BCI・デバイス",
+      "unconfirmed": false,
+      "url": "https://x.com/rahulchhabra07/status/2138334363813364153",
+      "x_url": "https://x.com/rahulchhabra07/status/2138334363813364153"
+    },
+    {
+      "collected_at": "2026-12-31T07:33:37+09:00",
+      "headline": "Claude Opus 5.6でゼロデータ保持（ZDR）保証が廃止され30日ログ保存が必須になったと指摘【未確認】",
+      "source": "ML_Bear Times",
+      "summary": "AnthropicがClaude Opus 5.6でゼロデータ保持の保証を取りやめ、プロンプトと出力の30日間のログ保存を必須にしたと指摘されている。非保存契約を結んだ企業も、例外が認められなければAPIで400エラーになるとされ、データを外部に残せない企業ユーザーから不満の声が上がっている。単一の指摘ベースのため未確認。",
+      "topic": "Claudeニュース",
+      "unconfirmed": true,
+      "url": "https://x.com/DataChaz/status/2138321066644902287",
+      "x_url": "https://x.com/DataChaz/status/2138321066644902287"
+    },
+    {
+      "collected_at": "2026-12-31T07:33:37+09:00",
+      "headline": "Unsloth、画像・動画・音声を100%ローカル生成できる「Creative Studio」を公開",
+      "source": "ML_Bear Times",
+      "summary": "Unslothが、画像・音声・動画を100%ローカルで生成できるオープンソースの「Unsloth Creative Studio」を公開した。Mac・Windows・Linuxに対応し、FLUX 3、Qwen-Image、MiniMax-H3、Kokoroなどのモデルを扱える。独自カーネルで推論と学習を高速化し、画像・動画モデルのLoRA学習も手元で速く回せるようになっている。",
+      "topic": "マルチモーダル生成",
+      "unconfirmed": false,
+      "url": "https://x.com/UnslothAI/status/2138283930663149622",
+      "x_url": "https://x.com/UnslothAI/status/2138283930663149622"
+    },
+    {
+      "collected_at": "2026-12-31T07:33:37+09:00",
+      "headline": "論文「Solo or Spawn」、Coding Agentのサブエージェント委任は本当に得かを測定",
+      "source": "ML_Bear Times",
+      "summary": "Coding Agentがサブエージェントへの委任で実際に時間や費用を節約できているかを測定した論文「Solo or Spawn」が紹介された。15件のCI修復タスクを用い、Claude Code、Codex CLI、Qoder CLI上の8システムを比較している。Claude CodeやCodexでサブエージェントを使う開発者には読む価値があると評されている。",
+      "topic": "論文・研究",
+      "unconfirmed": false,
+      "url": "https://x.com/omarsar0/status/2138300837776826514",
+      "x_url": "https://x.com/omarsar0/status/2138300837776826514"
+    },
+    {
+      "collected_at": "2026-12-31T07:33:37+09:00",
+      "headline": "LangChain、LangSmith CLIをCoding Agent向けに再設計——エラーが次のコマンドを示す設計に",
+      "source": "ML_Bear Times",
+      "summary": "LangChainが、LangSmith CLIをCoding Agent向けに作り直した経緯をまとめた記事を公開した。当初はエンジニア向けだったが、今ではトラフィックの大半がCoding Agentからになったことが理由。エラーが次に実行すべきコマンドを示し、Agentが1回の呼び出しで失敗を調査できる設計で、デバッグ効率が改善したとしている。",
+      "topic": "AI開発ツール",
+      "unconfirmed": false,
+      "url": "https://x.com/LangChain/status/2138339525151572396",
+      "x_url": "https://x.com/LangChain/status/2138339525151572396"
     }
   ]
 }
