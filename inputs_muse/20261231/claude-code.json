@@ -1,0 +1,300 @@
+{
+  "date": "2026/12/31",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-30T08:00:00+09:00",
+    "to": "2026-12-31T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 16,
+  "items": [
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot Studioのエージェントトリガー、米政府向けGCC Highに2027年2月提供予定",
+      "summary": "Microsoft 365ロードマップに、Copilot Studioのエージェントをイベントやスケジュールで自動起動する機能のGCC High対応が追加された。状態は開発中で、GAは2027年2月の予定（Web、GCC High環境のみ）。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583883",
+      "source": "Microsoft",
+      "published_at": "2026-12-30T09:00:14+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "roadmap",
+        "copilot-studio",
+        "gcc-high"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/releasecommunications/api/v2/m365/rss"
+      ],
+      "collected_at": "2026-12-31T08:34:09+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "SharePointに「Knowledge Base」、AIで情報をトピック別ページに整理。2027年2月からプレビュー予定",
+      "summary": "散在する情報をAIの支援でトピック別ページに整理・更新するFrontierプレビュー機能で、パブリックプレビューは2027年2月開始、GAは同年5月の予定。閲覧と手動編集にCopilotライセンスは不要だが、エージェントによる作成・更新にはMicrosoft 365 CopilotライセンスとCopilot Creditsの従量課金が必要。確認できたのは非公式の公開アーカイブのみ。",
+      "url": "https://mc.merill.net/message/MC1610559",
+      "source": "Microsoft 365 メッセージセンター（公開アーカイブ）",
+      "published_at": "2026-12-30T10:52:19+09:00",
+      "unconfirmed": true,
+      "status": "announced",
+      "tags": [
+        "secondary",
+        "sharepoint",
+        "frontier",
+        "MC1610559"
+      ],
+      "related_urls": [
+        "https://mc.merill.net/rss.xml"
+      ],
+      "collected_at": "2026-12-31T08:34:09+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Power Appsの生成ページ、GitHub連携で使えるモデルを拡大へ。GAは2027年2月予定",
+      "summary": "Maker Studioの生成ページ用コーディングエージェントで、GitHubアカウントを接続すると追加のモデルを選べるようにする計画のロードマップ項目が更新された。プレビューは2026年12月、GAは2027年2月の予定で、この接続経由のリクエストは作成者のGitHubクレジットを消費する。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=576285",
+      "source": "Microsoft",
+      "published_at": "2026-12-30T08:57:46+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "roadmap",
+        "roadmap-update",
+        "power-apps",
+        "github"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/releasecommunications/api/v2/m365/rss"
+      ],
+      "collected_at": "2026-12-31T08:34:09+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Power AppsのAI行サマリー、米政府向けクラウドに2027年1月提供予定",
+      "summary": "モデル駆動型アプリのレコードの要点をAIで示す行サマリーを、GCCとGCC Highに広げるロードマップ項目が更新された。状態は開発中で、GAは2027年1月の予定。",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=576279",
+      "source": "Microsoft",
+      "published_at": "2026-12-30T08:57:56+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "roadmap",
+        "roadmap-update",
+        "power-apps",
+        "gcc",
+        "gcc-high"
+      ],
+      "related_urls": [
+        "https://www.microsoft.com/releasecommunications/api/v2/m365/rss"
+      ],
+      "collected_at": "2026-12-31T08:34:09+09:00"
+    },
+    {
+      "topic": "3Dモデル×AI",
+      "headline": "PASAR-3D：1枚の街路画像から信号機や標識を部品単位で3D復元する手法",
+      "summary": "幾何ソルバーで部品の初期姿勢を推定し、LLMエージェントが画像とレンダリングを比べて補正する。部品の平均Fスコアは55.67%で、同じ初期部品を直接配置した場合より21.14ポイント高いと報告（可視部分の手動マスクと初期カメラパラメータが前提）。投稿は12月29日、arXivの新着掲載は12月30日付。",
+      "url": "https://arxiv.org/abs/2612.46247",
+      "source": "arXiv",
+      "published_at": "2026-12-30T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "borderline",
+        "paper"
+      ],
+      "collected_at": "2026-12-31T08:34:09+09:00"
+    },
+    {
+      "topic": "3Dモデル×AI",
+      "headline": "GenFusion360：更新され続けるパノラマ記憶で、探索できる3Dシーンを生成する手法",
+      "summary": "カメラ姿勢の無い写真から初期シーンを復元し、拡散モデルでパノラマ群を生成・修正しながら、1回の順伝播で3Dガウシアンのシーンに変換する。著者は新規視点の品質とシーンの網羅範囲の改善を報告しているが、要旨に数値は無い。投稿は12月29日（UTC）、arXivの新着掲載は12月30日付。",
+      "url": "https://arxiv.org/abs/2612.47188",
+      "source": "arXiv",
+      "published_at": "2026-12-30T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "borderline",
+        "paper",
+        "3dgs"
+      ],
+      "related_urls": [
+        "https://sibo2rr.github.io/GenFusion360/"
+      ],
+      "collected_at": "2026-12-31T08:34:09+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "SurfInst-GS：物体単位の認識と編集に対応したRGB-D 3DGS SLAM",
+      "summary": "自由語彙での3Dインスタンス理解と複数平面の対話的な編集に対応し、Replicaデータセットでの比較で、マッピングが比較手法より約30倍速いと著者が報告している。投稿は12月29日、arXivの新着掲載は12月30日付。",
+      "url": "https://arxiv.org/abs/2612.45777",
+      "source": "arXiv",
+      "published_at": "2026-12-30T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "borderline",
+        "paper",
+        "slam"
+      ],
+      "related_urls": [
+        "https://github.com/zhenzhongcao/SurfInst-GS"
+      ],
+      "collected_at": "2026-12-31T08:34:09+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "VDASplat：視点ごとの適応処理を共有し、フィードフォワード型の3DGS描画を高速化",
+      "summary": "シーン内の全目標視点で適応処理を1回にまとめ、ガウシアンを一度だけ復号して視点ごとに属性を調整する。DL3DVの16視点シーンの描画は4.12秒で、視点ごとに適応する方式の22.28秒より短いと報告。投稿は12月29日、arXivの新着掲載は12月30日付。",
+      "url": "https://arxiv.org/abs/2612.45778",
+      "source": "arXiv",
+      "published_at": "2026-12-30T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "borderline",
+        "paper"
+      ],
+      "collected_at": "2026-12-31T08:34:09+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "INTSIG、AI-OCRとAI審査で帳票処理を自動化する「DocFlow」の無料検証プログラムを1月1日開始",
+      "summary": "経費精算、物流・通関、製造などの帳票を対象に、情報の抽出から照合・確認までを支援する。法人向けの無料枠は最大50ページ、利用開始日から1か月間で、申込みの承認が必要。作業工数の70%削減は目標値で、実績ではない。",
+      "url": "https://prtimes.com/main/html/rd/p/000000020.000190361.html",
+      "source": "INTSIG",
+      "published_at": "2026-12-30T10:10:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "経理",
+        "ai-ocr",
+        "press-release"
+      ],
+      "collected_at": "2026-12-31T08:34:09+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "エンドレス、店舗の売場戦略や社内問い合わせを担う自社AIエージェント「エンディ」を公表",
+      "summary": "取締役COOが1人で開発し、店舗ごとの日次の販売戦略、商品番号の照会、Microsoft Teamsでの従業員への自動返信、売上・在庫の分析などに使う。従業員約100人分の業務量に相当するというのは同社の説明で、算定方法と稼働開始日は確認できなかった。",
+      "url": "https://prtimes.com/main/html/rd/p/000000935.000061261.html",
+      "source": "株式会社エンドレス",
+      "published_at": "2026-12-30T11:22:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "導入事例",
+        "小売",
+        "ai-agent",
+        "press-release"
+      ],
+      "collected_at": "2026-12-31T08:34:09+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "ナレッジセンスの社内資料AI検索「CodeSense」、回答の一文を選んで追加質問する機能を提供予定",
+      "summary": "社内ファイルサーバーや共有フォルダを調べるAIツールで、回答の一部を選んでチャットに追加し、箇所ごとに別の質問を付けて送れるようにする。提供時期は示されていない。",
+      "url": "https://prtimes.com/main/html/rd/p/000000476.000073671.html",
+      "source": "株式会社ナレッジセンス",
+      "published_at": "2026-12-30T10:00:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "社内検索",
+        "press-release"
+      ],
+      "collected_at": "2026-12-31T08:34:09+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "Luna Tech、AIの回答に自社が出るかを毎週計測する「Luna AIO」を1月5日に提供開始",
+      "summary": "ChatGPT、Gemini、Google AI Overviewの回答での言及率、順位、引用元を毎週記録し、競合とも比べる。計測ツールは税別月額3万円（6か月契約）、記事制作などを含むプランは税別月額10万円から。AIの回答への掲載や売上の増加は保証していない。",
+      "url": "https://prtimes.com/main/html/rd/p/000000004.000191364.html",
+      "source": "株式会社Luna Tech",
+      "published_at": "2026-12-30T20:50:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "マーケティング",
+        "aio",
+        "press-release"
+      ],
+      "related_urls": [
+        "https://aio.lunatech-inc.com/"
+      ],
+      "collected_at": "2026-12-31T08:34:09+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "BOTANICO調査、取引先30社・者の60%が「AIでマーケターが制作業務も担うようになった」と回答",
+      "summary": "2026年11月15日〜12月15日に既存クライアントへ行ったアンケートで、有効回答30件のうち18件が「そう思う」「ややそう思う」と答えた。同社は、結果は既存クライアントに限られ、国内のWeb関連企業全体を代表しないと明記している。",
+      "url": "https://prtimes.com/main/html/rd/p/000000352.000110808.html",
+      "source": "株式会社BOTANICO",
+      "published_at": "2026-12-30T18:06:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "調査",
+        "スキル",
+        "小規模サンプル",
+        "press-release"
+      ],
+      "collected_at": "2026-12-31T08:34:09+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "仕事でAIツールを使う人の48.6%が、AIに苛立ちをぶつけた経験あり。R&G調査",
+      "summary": "2026年10月13〜18日に、仕事でAIツールを使う496人から任意回答を得たネット調査。「よくある」が7.9%、「たまにある」が40.7%で、理由の最多は「人間ではないから」の26.4%だった。無作為抽出ではないため、AI利用者全体の傾向とは限らない。",
+      "url": "https://prtimes.com/main/html/rd/p/000000083.000144554.html",
+      "source": "株式会社R&G",
+      "published_at": "2026-12-30T10:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "調査",
+        "press-release"
+      ],
+      "collected_at": "2026-12-31T08:34:09+09:00"
+    },
+    {
+      "topic": "その他",
+      "headline": "Alibaba、画像の生成と編集を統合した「Qwen-Image-3.5」を公開。東京リージョンにも対応",
+      "summary": "1リクエストで最大10枚の参照画像を扱え、100回を超える繰り返し編集でも一貫性を保つとしている。Alibaba Cloud Model Studioでの料金は、シンガポール（International）で入力1枚0.008ドル、出力は1Kが0.012ドル、2Kが0.024ドル。東京を含むGlobalは1K出力0.011307ドル。第三者の集計によると重みは非公開で、公開時刻も同じ集計に基づく。",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5",
+      "source": "Alibaba Cloud",
+      "published_at": "2026-12-30T17:05:30+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "qwen",
+        "image-generation",
+        "time-from-secondary"
+      ],
+      "related_urls": [
+        "https://qwen.ai/blog?id=qwen-image-3.5",
+        "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+        "https://newaimodels.org/releases/2026-12"
+      ],
+      "collected_at": "2026-12-31T08:34:09+09:00"
+    },
+    {
+      "topic": "その他",
+      "headline": "Alibaba Cloud、音声モデル「Qwen-Audio-4」系4種をModel Studioに追加",
+      "summary": "録音の文字起こし（asr）、リアルタイム文字起こし（asr-streaming）、音声合成（tts）、話しながら裏で推論できる全二重の音声対話（live）の4モデルが、シンガポールリージョンの12月30日付の新着に掲載された。多言語対応とされるが、新着一覧には対応言語数や日本語対応の記載が無い。",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "source": "Alibaba Cloud",
+      "published_at": "2026-12-30T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "qwen",
+        "speech"
+      ],
+      "collected_at": "2026-12-31T08:34:09+09:00"
+    }
+  ]
+}
