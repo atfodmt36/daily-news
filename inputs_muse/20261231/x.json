@@ -1,0 +1,22 @@
+{
+  "date": "2026/12/31",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-30T08:00:00+09:00",
+    "to": "2026-12-31T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 1,
+  "items": [
+    {
+      "collected_at": "2026-12-30T11:29:12+09:00",
+      "headline": "NVIDIA、視覚基盤モデル「C-RADIOv5」を公開——4つの教師モデルを1つのバックボーンに蒸留、Hugging Faceで提供",
+      "source": "NVIDIA (Hugging Face)",
+      "summary": "NVIDIAが12月28日、視覚基盤モデル「C-RADIOv5」をHugging Faceで公開した。SigLIP2、DINOv3、SAM、Depth Anything 3の4つの教師モデルを1つのバックボーンに蒸留したもので、H（バックボーン652M）とB（同86M）の2サイズがある。キャプション生成、セグメンテーション、深度推定などを単一バックボーンで扱え、NVIDIA Open Model Licenseで商用利用も可能。なおHugging Face版のSigLIP2アダプタにはテキストタワーが含まれない。",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "url": "https://huggingface.co/nvidia/C-RADIOv5-H",
+      "x_url": "https://x.com/superdoccimo/status/2138073870301385122"
+    }
+  ]
+}
