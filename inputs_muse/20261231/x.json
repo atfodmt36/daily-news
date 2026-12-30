@@ -1,68 +1,80 @@
 {
-  "date": "2026/12/31",
-  "timezone": "Asia/Tokyo",
-  "window": {
-    "from": "2026-12-30T08:00:00+09:00",
-    "to": "2026-12-31T08:00:00+09:00"
+ "date": "2026/12/31",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-30T08:00:00+09:00",
+  "to": "2026-12-31T08:00:00+09:00"
+ },
+ "source": "x",
+ "itemCount": 6,
+ "items": [
+  {
+   "collected_at": "2026-12-30T17:12:59+09:00",
+   "headline": "Alibaba Qwen、画像生成・編集モデル「Qwen-Image-3.5」を公開——マルチターン編集に対応",
+   "source": "Alibaba Qwen",
+   "summary": "AlibabaのQwenチームは12月30日、画像生成・編集モデル「Qwen-Image-3.5」を公開したと公式Xで発表した。テキストからの画像生成、画像編集、マルチターン編集に対応し、視覚的理解・推論・指示実行の精度が大きく向上したとしている。",
+   "topic": "モデル",
+   "unconfirmed": false,
+   "url": "https://x.com/Alibaba_Qwen/status/2138184689110405281",
+   "x_url": "https://x.com/Alibaba_Qwen/status/2138184689110405281",
+   "via": "x",
+   "tier": "digest"
   },
-  "source": "x",
-  "itemCount": 5,
-  "items": [
-    {
-      "collected_at": "2026-12-30T11:29:12+09:00",
-      "headline": "NVIDIA、視覚基盤モデル「C-RADIOv5」を公開——4つの教師モデルを1つのバックボーンに蒸留、Hugging Faceで提供",
-      "source": "NVIDIA (Hugging Face)",
-      "summary": "NVIDIAが12月28日、視覚基盤モデル「C-RADIOv5」をHugging Faceで公開した。SigLIP2、DINOv3、SAM、Depth Anything 3の4つの教師モデルを1つのバックボーンに蒸留したもので、H（バックボーン652M）とB（同86M）の2サイズがある。キャプション生成、セグメンテーション、深度推定などを単一バックボーンで扱え、NVIDIA Open Model Licenseで商用利用も可能。なおHugging Face版のSigLIP2アダプタにはテキストタワーが含まれない。",
-      "topic": "モデル",
-      "unconfirmed": false,
-      "url": "https://huggingface.co/nvidia/C-RADIOv5-H",
-      "x_url": "https://x.com/superdoccimo/status/2138073870301385122"
-    },
-    {
-      "collected_at": "2026-12-30T13:12:24+09:00",
-      "headline": "Moonshot AI、研究者向け「Kimi Life Science Plugin」を公開——20の科学スキルと10超のデータベース連携、Kimi WorkとKimi.aiで提供開始",
-      "source": "Kimi (Moonshot AI)",
-      "summary": "Moonshot AIが12月30日、ライフサイエンス研究向けプラグイン「Kimi Life Science Plugin」をKimi WorkとKimi.aiで公開した（早期リリース）。1回のインストールで20の専門科学スキルと、PubMed、Open Targets、ClinicalTrials.gov、UniProt、AlphaFold DBなど10を超える生物医学データベースへの連携が使え、標的評価、マルチオミクス解析、新規タンパク質設計、論文向け図表作成、原稿作成までをカバーする。公式ブログで一次情報を確認した。",
-      "topic": "モデル",
-      "unconfirmed": false,
-      "url": "https://www.kimi.ai/news/open-model-for-science",
-      "x_url": "https://x.com/Kimi_Moonshot/status/2138113841242529881"
-    },
-    {
-      "collected_at": "2026-12-30T15:23:43+09:00",
-      "headline": "Tencent、リアルタイム数字人モデル「Joi C1-Avatar Turbo」の重みと推論コードを公開——RTX 4090単体で29fps、ライセンスは米・EU・英・韓を除外",
-      "source": "Tencent (Hugging Face)",
-      "summary": "Tencentがリアルタイム因果ストリーミング数字人モデル「Joi C1-Avatar Turbo」の推論コードと重みをGitHubとHugging Faceで公開した。MiniMax H3を基盤に、1枚のポートレートと音声ストリームから口の動きを同期した映像を生成し、RTX 4090単体で29fpsで動作する。コードはApache 2.0だが、主幹ウェイトはMiniMax H3 Community Licenseで、適用地域からEU・英国・韓国・米国が除外される。",
-      "topic": "映像生成・動画AI",
-      "unconfirmed": false,
-      "url": "https://huggingface.co/tencent/Joi-C1-Avatar",
-      "x_url": "https://x.com/vansinhu/status/2138106212277444870",
-      "via": "x",
-      "tier": "digest"
-    },
-    {
-      "collected_at": "2026-12-30T15:23:43+09:00",
-      "headline": "デジタル庁、生成AI調達・利活用ガイドラインの改定方針案を示す——AIエージェント対策を6観点で整理、府省庁の生成AI利用は305件に",
-      "source": "デジタル庁",
-      "summary": "デジタル庁は12月25日の第7回先進的AI利活用アドバイザリーボードで、生成AIの調達・利活用に係るガイドラインの改定方針案を示した。AIエージェントについて、実行範囲の制御、主体と権限の最小化、外部ツールの管理、攻撃への防御、追跡可能な記録、人の監督と停止の6観点で対策を整理し、取り消せない処理は人の承認などで制限する。あわせて府省庁の生成AIシステム利用は305件（前回252件）、自律型AIエージェント類型の案件は22件と報告された。現時点では方針案の段階で、改定時期は示されていない。",
-      "topic": "政府・政策",
-      "unconfirmed": false,
-      "url": "https://www.digital.go.jp/councils/ai-advisory-board/583047cd-baad-4e0d-811c-06f6c8f8f71b",
-      "x_url": "https://x.com/azally0001/status/2138110325186855053",
-      "via": "x",
-      "tier": "digest"
-    },
-    {
-      "collected_at": "2026-12-30T15:23:43+09:00",
-      "headline": "AlibabaのQwen-Audio-4-TTS、Artificial Analysisの音声アリーナ英語部門で首位——APIはAliyun経由のみ",
-      "source": "Artificial Analysis",
-      "summary": "Artificial Analysisは12月30日、Alibabaの音声合成モデル「Qwen-Audio-4-TTS」がSpeech Arenaの英語リーダーボード2部門（Provider VoiceとControlled Voice）で首位になったと発表した。Eloは1370とされる。現時点のAPI提供はAliyun経由のみで、Alibaba Cloudを通じたグローバル提供はまだ始まっていない。",
-      "topic": "評価",
-      "unconfirmed": false,
-      "url": "https://artificialanalysis.ai/text-to-speech/leaderboard",
-      "x_url": "https://x.com/ArtificialAnlys/status/2138152552936124831",
-      "via": "x",
-      "tier": "digest"
-    }
-  ]
+  {
+   "collected_at": "2026-12-30T11:29:12+09:00",
+   "headline": "NVIDIA、視覚基盤モデル「C-RADIOv5」を公開——4つの教師モデルを1つのバックボーンに蒸留、Hugging Faceで提供",
+   "source": "NVIDIA (Hugging Face)",
+   "summary": "NVIDIAが12月28日、視覚基盤モデル「C-RADIOv5」をHugging Faceで公開した。SigLIP2、DINOv3、SAM、Depth Anything 3の4つの教師モデルを1つのバックボーンに蒸留したもので、H（バックボーン652M）とB（同86M）の2サイズがある。キャプション生成、セグメンテーション、深度推定などを単一バックボーンで扱え、NVIDIA Open Model Licenseで商用利用も可能。なおHugging Face版のSigLIP2アダプタにはテキストタワーが含まれない。",
+   "topic": "モデル",
+   "unconfirmed": false,
+   "url": "https://huggingface.co/nvidia/C-RADIOv5-H",
+   "x_url": "https://x.com/superdoccimo/status/2138073870301385122"
+  },
+  {
+   "collected_at": "2026-12-30T13:12:24+09:00",
+   "headline": "Moonshot AI、研究者向け「Kimi Life Science Plugin」を公開——20の科学スキルと10超のデータベース連携、Kimi WorkとKimi.aiで提供開始",
+   "source": "Kimi (Moonshot AI)",
+   "summary": "Moonshot AIが12月30日、ライフサイエンス研究向けプラグイン「Kimi Life Science Plugin」をKimi WorkとKimi.aiで公開した（早期リリース）。1回のインストールで20の専門科学スキルと、PubMed、Open Targets、ClinicalTrials.gov、UniProt、AlphaFold DBなど10を超える生物医学データベースへの連携が使え、標的評価、マルチオミクス解析、新規タンパク質設計、論文向け図表作成、原稿作成までをカバーする。公式ブログで一次情報を確認した。",
+   "topic": "モデル",
+   "unconfirmed": false,
+   "url": "https://www.kimi.ai/news/open-model-for-science",
+   "x_url": "https://x.com/Kimi_Moonshot/status/2138113841242529881"
+  },
+  {
+   "collected_at": "2026-12-30T15:23:43+09:00",
+   "headline": "Tencent、リアルタイム数字人モデル「Joi C1-Avatar Turbo」の重みと推論コードを公開——RTX 4090単体で29fps、ライセンスは米・EU・英・韓を除外",
+   "source": "Tencent (Hugging Face)",
+   "summary": "Tencentがリアルタイム因果ストリーミング数字人モデル「Joi C1-Avatar Turbo」の推論コードと重みをGitHubとHugging Faceで公開した。MiniMax H3を基盤に、1枚のポートレートと音声ストリームから口の動きを同期した映像を生成し、RTX 4090単体で29fpsで動作する。コードはApache 2.0だが、主幹ウェイトはMiniMax H3 Community Licenseで、適用地域からEU・英国・韓国・米国が除外される。",
+   "topic": "映像生成・動画AI",
+   "unconfirmed": false,
+   "url": "https://huggingface.co/tencent/Joi-C1-Avatar",
+   "x_url": "https://x.com/vansinhu/status/2138106212277444870",
+   "via": "x",
+   "tier": "digest"
+  },
+  {
+   "collected_at": "2026-12-30T15:23:43+09:00",
+   "headline": "デジタル庁、生成AI調達・利活用ガイドラインの改定方針案を示す——AIエージェント対策を6観点で整理、府省庁の生成AI利用は305件に",
+   "source": "デジタル庁",
+   "summary": "デジタル庁は12月25日の第7回先進的AI利活用アドバイザリーボードで、生成AIの調達・利活用に係るガイドラインの改定方針案を示した。AIエージェントについて、実行範囲の制御、主体と権限の最小化、外部ツールの管理、攻撃への防御、追跡可能な記録、人の監督と停止の6観点で対策を整理し、取り消せない処理は人の承認などで制限する。あわせて府省庁の生成AIシステム利用は305件（前回252件）、自律型AIエージェント類型の案件は22件と報告された。現時点では方針案の段階で、改定時期は示されていない。",
+   "topic": "政府・政策",
+   "unconfirmed": false,
+   "url": "https://www.digital.go.jp/councils/ai-advisory-board/583047cd-baad-4e0d-811c-06f6c8f8f71b",
+   "x_url": "https://x.com/azally0001/status/2138110325186855053",
+   "via": "x",
+   "tier": "digest"
+  },
+  {
+   "collected_at": "2026-12-30T15:23:43+09:00",
+   "headline": "AlibabaのQwen-Audio-4-TTS、Artificial Analysisの音声アリーナ英語部門で首位——APIはAliyun経由のみ",
+   "source": "Artificial Analysis",
+   "summary": "Artificial Analysisは12月30日、Alibabaの音声合成モデル「Qwen-Audio-4-TTS」がSpeech Arenaの英語リーダーボード2部門（Provider VoiceとControlled Voice）で首位になったと発表した。Eloは1370とされる。現時点のAPI提供はAliyun経由のみで、Alibaba Cloudを通じたグローバル提供はまだ始まっていない。",
+   "topic": "評価",
+   "unconfirmed": false,
+   "url": "https://artificialanalysis.ai/text-to-speech/leaderboard",
+   "x_url": "https://x.com/ArtificialAnlys/status/2138152552936124831",
+   "via": "x",
+   "tier": "digest"
+  }
+ ]
 }
