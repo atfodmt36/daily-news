@@ -6,7 +6,7 @@
     "to": "2026-12-31T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 1,
+  "itemCount": 2,
   "items": [
     {
       "collected_at": "2026-12-30T11:29:12+09:00",
@@ -17,6 +17,16 @@
       "unconfirmed": false,
       "url": "https://huggingface.co/nvidia/C-RADIOv5-H",
       "x_url": "https://x.com/superdoccimo/status/2138073870301385122"
+    },
+    {
+      "collected_at": "2026-12-30T13:12:24+09:00",
+      "headline": "Moonshot AI、研究者向け「Kimi Life Science Plugin」を公開——20の科学スキルと10超のデータベース連携、Kimi WorkとKimi.aiで提供開始",
+      "source": "Kimi (Moonshot AI)",
+      "summary": "Moonshot AIが12月30日、ライフサイエンス研究向けプラグイン「Kimi Life Science Plugin」をKimi WorkとKimi.aiで公開した（早期リリース）。1回のインストールで20の専門科学スキルと、PubMed、Open Targets、ClinicalTrials.gov、UniProt、AlphaFold DBなど10を超える生物医学データベースへの連携が使え、標的評価、マルチオミクス解析、新規タンパク質設計、論文向け図表作成、原稿作成までをカバーする。公式ブログで一次情報を確認した。",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "url": "https://www.kimi.ai/news/open-model-for-science",
+      "x_url": "https://x.com/Kimi_Moonshot/status/2138113841242529881"
     }
   ]
 }
