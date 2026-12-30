@@ -6,20 +6,8 @@
   "to": "2026-12-31T08:00:00+09:00"
  },
  "source": "x",
- "itemCount": 6,
+ "itemCount": 9,
  "items": [
-  {
-   "collected_at": "2026-12-30T17:12:59+09:00",
-   "headline": "Alibaba Qwen、画像生成・編集モデル「Qwen-Image-3.5」を公開——マルチターン編集に対応",
-   "source": "Alibaba Qwen",
-   "summary": "AlibabaのQwenチームは12月30日、画像生成・編集モデル「Qwen-Image-3.5」を公開したと公式Xで発表した。テキストからの画像生成、画像編集、マルチターン編集に対応し、視覚的理解・推論・指示実行の精度が大きく向上したとしている。",
-   "topic": "モデル",
-   "unconfirmed": false,
-   "url": "https://x.com/Alibaba_Qwen/status/2138184689110405281",
-   "x_url": "https://x.com/Alibaba_Qwen/status/2138184689110405281",
-   "via": "x",
-   "tier": "digest"
-  },
   {
    "collected_at": "2026-12-30T11:29:12+09:00",
    "headline": "NVIDIA、視覚基盤モデル「C-RADIOv5」を公開——4つの教師モデルを1つのバックボーンに蒸留、Hugging Faceで提供",
@@ -73,6 +61,54 @@
    "unconfirmed": false,
    "url": "https://artificialanalysis.ai/text-to-speech/leaderboard",
    "x_url": "https://x.com/ArtificialAnlys/status/2138152552936124831",
+   "via": "x",
+   "tier": "digest"
+  },
+  {
+   "collected_at": "2026-12-30T17:12:59+09:00",
+   "headline": "Alibaba Qwen、画像生成・編集モデル「Qwen-Image-3.5」を公開——マルチターン編集に対応",
+   "source": "Alibaba Qwen",
+   "summary": "AlibabaのQwenチームは12月30日、画像生成・編集モデル「Qwen-Image-3.5」を公開したと公式Xで発表した。テキストからの画像生成、画像編集、マルチターン編集に対応し、視覚的理解・推論・指示実行の精度が大きく向上したとしている。",
+   "topic": "モデル",
+   "unconfirmed": false,
+   "url": "https://x.com/Alibaba_Qwen/status/2138184689110405281",
+   "x_url": "https://x.com/Alibaba_Qwen/status/2138184689110405281",
+   "via": "x",
+   "tier": "digest"
+  },
+  {
+   "collected_at": "2026-12-30T19:24:12+09:00",
+   "headline": "Sand AI、動画モデル「MAGI-2.5」をHiggsfield独占で公開——参照素材は最大70点に",
+   "source": "Higgsfield",
+   "summary": "Sand AIの動画生成・編集モデル「MAGI-2.5」が12月28日、Higgsfield独占で公開された（Higgsfield公式ブログ）。1080p・4〜30秒の音声付き生成に対応し、参照素材は画像50点・動画10点・音声10点の最大70点（MAGI-2は20点）。既存動画の編集や前後への延長モードも備え、Higgsfield APIやMCP経由でも利用できる。重みは非公開。",
+   "topic": "映像生成・動画AI",
+   "unconfirmed": false,
+   "url": "https://higgsfield.ai/blog/magi-2-5-on-higgsfield",
+   "x_url": "https://x.com/duckai_lab/status/2138199481661202808",
+   "via": "x",
+   "tier": "digest"
+  },
+  {
+   "collected_at": "2026-12-30T19:24:12+09:00",
+   "headline": "Ant Group、全二重音声モデル「LLaDA3.0-Live」をオープン公開——割り込み対応でエージェント委譲も",
+   "source": "arXiv（Ant Group）",
+   "summary": "Ant GroupのInclusion AI、AntAfu、Venusの各チームは12月28〜29日、全二重の音声対話モデル「LLaDA3.0-Live」をオープン公開した（arXiv:2612.44721、コードはApache 2.0、重みはHugging Face）。話しながら聞き取り、割り込みで止まって応答し、作業を外部エージェントへ委譲できる。Thinkerは7.9BのMoE（活性1.3B）で、著者測定ではConversational Dynamics 94.3点、Full-Duplex-Bench v3で53.0%。",
+   "topic": "音声AI（合成・認識・翻訳）",
+   "unconfirmed": false,
+   "url": "https://arxiv.org/abs/2612.44721v1",
+   "x_url": "https://x.com/superdoccimo/status/2138210029102919724",
+   "via": "x",
+   "tier": "digest"
+  },
+  {
+   "collected_at": "2026-12-30T19:24:12+09:00",
+   "headline": "サムスン電子、自社開発の業務AIエージェント「SPICA」をDX部門に導入",
+   "source": "CHOSUNBIZ",
+   "summary": "サムスン電子が自社開発の業務用AIエージェント「SPICA」を12月1日からDX部門の従業員に配布したと、韓国メディアが12月29日に報じた。デスクトップ版とブラウザ拡張の2形態で、会議室の予約や経費精算などの反復業務を自然言語の指示で実行する。半導体を担うDS部門や主要系列会社への拡大も検討されているという（業界関係者の話として報道）。",
+   "topic": "ビジネス・人材",
+   "unconfirmed": false,
+   "url": "https://biz.chosun.com/en/en-it/2026/12/29/N6L47AMWM5A6VMHJ336YS3Y5EA/",
+   "x_url": "https://x.com/dasearth666/status/2138203106940969330",
    "via": "x",
    "tier": "digest"
   }
