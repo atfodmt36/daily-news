@@ -1,0 +1,52 @@
+{
+  "date": "2026/12/31",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-30T08:00:00+09:00",
+    "to": "2026-12-31T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 4,
+  "items": [
+    {
+      "collected_at": "2026-12-30T19:34:17+09:00",
+      "headline": "Telegram、オンデバイス音声認識「TinyASR」を無償公開——75言語対応、言語パック34MBで完全オフライン動作",
+      "source": "ML_Bear Times",
+      "summary": "Telegramが自社アプリ向けに学習したオンデバイス音声認識モデル「TinyASR」を公開した。Hugging Faceの全カテゴリで1位になったとされ、75言語に対応し、言語パックは1つ34MBで完全オフライン動作する。誰でも無料で自分のプロジェクトに使え、軽量な音声認識を組み込みたい開発者に注目されている。",
+      "topic": "音声AI（合成・認識・翻訳）",
+      "unconfirmed": false,
+      "url": "https://x.com/durov/status/2137949554876313742",
+      "x_url": "https://x.com/durov/status/2137949554876313742"
+    },
+    {
+      "collected_at": "2026-12-30T19:34:17+09:00",
+      "headline": "Oracle、OpenAIのJalapeñoチップ購入のためBroadcomから160億ドル借入へ【未確認】",
+      "source": "ML_Bear Times",
+      "summary": "The Informationによると、OracleがOpenAIとBroadcomが共同開発するカスタムAIチップ「Jalapeño」を購入するため、Broadcomから160億ドルを借り入れる計画だという。Oracleがチップを直接保有しOpenAIがリースする形で、NVIDIAとも別途資金調達を協議しているとされる。報道ベースのため未確認。",
+      "topic": "半導体・GPU",
+      "unconfirmed": true,
+      "url": "https://x.com/jukan05/status/2138105654510547385",
+      "x_url": "https://x.com/jukan05/status/2138105654510547385"
+    },
+    {
+      "collected_at": "2026-12-30T19:34:17+09:00",
+      "headline": "Google論文、Coding Agentが10MBファイルを584バイトに圧縮——再構築プログラムを書く手法で既存圧縮器を上回る",
+      "source": "ML_Bear Times",
+      "summary": "Googleの新論文で、Coding Agentが既存の最良のファイル圧縮器を上回れることが示された。10.09MBのデータベースファイルを、各ファイルを再構築する小さな専用プログラムを書くことで584バイトまで縮小している。ファイルを調べて隠れた規則を見つけコードに落とす、圧縮をコーディング課題として扱う発想が注目されている。",
+      "topic": "論文・研究",
+      "unconfirmed": false,
+      "url": "https://x.com/rohanpaul_ai/status/2138079312222015821",
+      "x_url": "https://x.com/rohanpaul_ai/status/2138079312222015821"
+    },
+    {
+      "collected_at": "2026-12-30T19:34:17+09:00",
+      "headline": "Claude Desktopに別の指紋取得ソフト「Sift」と指摘——Anthropicは端末検査テストの実施期間を説明【続報】",
+      "source": "ML_Bear Times",
+      "summary": "Claude Desktopの端末検査問題の続報。最新版で、プロンプト送信の6秒前にSiftを使って78個のパラメータが送られていたとの検証が共有された。Anthropicはヘルプ記事を更新し、端末検査テストを12月15〜27日に実施したと説明。対象はFree・Pro・Max・Ultra利用者の10％未満とされる。2026年12月28日夜にキューしたUmber Finch問題の続報で、公式説明が出た点が新しい。",
+      "topic": "AIセキュリティ",
+      "unconfirmed": false,
+      "url": "https://x.com/kimmonismus/status/2138187152961703945",
+      "x_url": "https://x.com/kimmonismus/status/2138187152961703945"
+    }
+  ]
+}
