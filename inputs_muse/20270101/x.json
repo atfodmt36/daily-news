@@ -6,7 +6,7 @@
   "to": "2027-01-01T08:00:00+09:00"
  },
  "source": "x",
- "itemCount": 2,
+ "itemCount": 3,
  "items": [
   {
    "headline": "xAI、次期モデルを「Grok 5」と命名し限定ベータを開始——Tesla／SpaceXの実務ベンチマークで公開済みフロンティアモデルを上回ると主張",
@@ -33,6 +33,19 @@
    "via": "x",
    "breaking": false,
    "queued_at": "2026-12-31T11:39:35+09:00"
+  },
+  {
+   "headline": "Alibaba Qwen、音声モデル「Qwen-Audio-4」シリーズを公開——全二重のLive、TTS、ASRの3モデルでグローバル提供開始",
+   "summary": "AlibabaのQwenチームが12月31日、音声モデルシリーズ「Qwen-Audio-4」を公開したと公式Xで発表した。リアルタイム音声対話向けのLive（聞くと話すを同時に行うネイティブ全二重モデル）、音声合成のTTS、音声認識のASRの3つの専用モデルで構成される。あわせて公式は、Qwen-Audio-4-TTSがArtificial AnalysisのSpeech Arena英語リーダーボード2部門で首位となり、グローバル提供を開始したと投稿した（TTS首位自体は12月30日に評価項目として記録済みで、今回はシリーズ公開と提供開始が新規）。",
+   "url": "https://x.com/Alibaba_Qwen/status/2138470285439598687/photo/1",
+   "source": "Alibaba Qwen（公式X）",
+   "topic": "モデル",
+   "collected_at": "2026-12-31T13:13:35+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/Alibaba_Qwen/status/2138470285439598687/photo/1",
+   "via": "x",
+   "breaking": false,
+   "queued_at": "2026-12-31T13:13:35+09:00"
   }
  ]
 }
