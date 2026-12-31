@@ -1,52 +1,102 @@
 {
-  "date": "2027/01/01",
-  "timezone": "Asia/Tokyo",
-  "window": {
-    "from": "2026-12-31T08:00:00+09:00",
-    "to": "2027-01-01T08:00:00+09:00"
+ "date": "2027/01/01",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-31T08:00:00+09:00",
+  "to": "2027-01-01T08:00:00+09:00"
+ },
+ "source": "mail-4ml",
+ "itemCount": 9,
+ "items": [
+  {
+   "collected_at": "2026-12-31T19:34:17+09:00",
+   "headline": "Anthropic、2027年はセキュリティを最優先課題に——優秀な能力研究者をセキュリティへ再配置、1月に拡大へ",
+   "source": "ML_Bear Times",
+   "summary": "AnthropicのDario Amodei CEOが、新年はセキュリティを最優先事項にすると表明した。ここ数か月で最も優秀な能力研究スタッフの一部をセキュリティに再配置して大きな進展があったとし、1月にはこの動きをさらに拡大するという。モデルが盗まれれば技術的優位は無意味だとの主張の一方、Claude Desktopの端末検査（Sift）問題への謝罪がないことへの反発も出ている。",
+   "topic": "AIセキュリティ",
+   "unconfirmed": false,
+   "url": "https://x.com/DarioAmodei/status/2138418069097906601",
+   "x_url": "https://x.com/DarioAmodei/status/2138418069097906601"
   },
-  "source": "mail-4ml",
-  "itemCount": 4,
-  "items": [
-    {
-      "collected_at": "2026-12-31T19:34:17+09:00",
-      "headline": "Anthropic、2027年はセキュリティを最優先課題に——優秀な能力研究者をセキュリティへ再配置、1月に拡大へ",
-      "source": "ML_Bear Times",
-      "summary": "AnthropicのDario Amodei CEOが、新年はセキュリティを最優先事項にすると表明した。ここ数か月で最も優秀な能力研究スタッフの一部をセキュリティに再配置して大きな進展があったとし、1月にはこの動きをさらに拡大するという。モデルが盗まれれば技術的優位は無意味だとの主張の一方、Claude Desktopの端末検査（Sift）問題への謝罪がないことへの反発も出ている。",
-      "topic": "AIセキュリティ",
-      "unconfirmed": false,
-      "url": "https://x.com/DarioAmodei/status/2138418069097906601",
-      "x_url": "https://x.com/DarioAmodei/status/2138418069097906601"
-    },
-    {
-      "collected_at": "2026-12-31T19:34:17+09:00",
-      "headline": "Artificial Analysis、知能×速度のフロンティアは直近1か月のモデルがほぼ独占——ラボはAnthropic・OpenAI・Googleの3社のみ",
-      "source": "ML_Bear Times",
-      "summary": "Artificial Analysisが、Intelligence Indexと1タスクあたりの所要時間の関係をプロットした。知能と速度のフロンティア上に載るモデルはほぼすべて直近1か月以内にリリースされたもので、フロンティアに載るラボはAnthropic、OpenAI、Googleの3社のみだという。性能と速度の両立が急速に進んでいることが示された。",
-      "topic": "論文・ベンチマーク",
-      "unconfirmed": false,
-      "url": "https://x.com/ArtificialAnlys/status/2138440325429616781",
-      "x_url": "https://x.com/ArtificialAnlys/status/2138440325429616781"
-    },
-    {
-      "collected_at": "2026-12-31T19:34:17+09:00",
-      "headline": "米5機関、耐量子暗号への移行でDSA・非推奨DH群・楕円曲線ペアリング暗号を最優先対象に指定【続報】",
-      "source": "ML_Bear Times",
-      "summary": "NISTなど米政府の5機関が12月30日、耐量子暗号への移行の優先順位を示す共同声明を出した。最も脆弱で真っ先に対策が必要な対象として、DSAと非推奨のDiffie-Hellmanグループ、楕円曲線のペアリング暗号を挙げ、企業に暗号のアップグレード加速を求めている。AIによる暗号解析への懸念が高まる中での声明で、SSHで広く使われるed25519の移行先を気にする声も出ている。",
-      "topic": "政府・政策",
-      "unconfirmed": false,
-      "url": "https://x.com/ai_database/status/2138449805504659713",
-      "x_url": "https://x.com/ai_database/status/2138449805504659713"
-    },
-    {
-      "collected_at": "2026-12-31T19:34:17+09:00",
-      "headline": "NVIDIA、サムスン電機のFC-BGA基板増産に約67億ドル投資へ——2029年稼働分まで確保と韓国メディア報道【未確認】",
-      "source": "ML_Bear Times",
-      "summary": "韓国メディアによると、NVIDIAがサムスン電機（SEMCO）の基板生産能力の拡張に約67.45億ドルを投資する計画だという。世宗に約7兆ウォン、釜山に約2兆ウォンを投じ、2029年稼働分まで押さえるとされる。Rubinの歩留まりを受けた判断か、将来のパッケージ大型化・多層化への先手かとの見方が出ている。報道ベースのため未確認。",
-      "topic": "半導体・GPU",
-      "unconfirmed": true,
-      "url": "https://x.com/paurooteri/status/2138570232843448457",
-      "x_url": "https://x.com/paurooteri/status/2138570232843448457"
-    }
-  ]
+  {
+   "collected_at": "2026-12-31T19:34:17+09:00",
+   "headline": "Artificial Analysis、知能×速度のフロンティアは直近1か月のモデルがほぼ独占——ラボはAnthropic・OpenAI・Googleの3社のみ",
+   "source": "ML_Bear Times",
+   "summary": "Artificial Analysisが、Intelligence Indexと1タスクあたりの所要時間の関係をプロットした。知能と速度のフロンティア上に載るモデルはほぼすべて直近1か月以内にリリースされたもので、フロンティアに載るラボはAnthropic、OpenAI、Googleの3社のみだという。性能と速度の両立が急速に進んでいることが示された。",
+   "topic": "論文・ベンチマーク",
+   "unconfirmed": false,
+   "url": "https://x.com/ArtificialAnlys/status/2138440325429616781",
+   "x_url": "https://x.com/ArtificialAnlys/status/2138440325429616781"
+  },
+  {
+   "collected_at": "2026-12-31T19:34:17+09:00",
+   "headline": "米5機関、耐量子暗号への移行でDSA・非推奨DH群・楕円曲線ペアリング暗号を最優先対象に指定【続報】",
+   "source": "ML_Bear Times",
+   "summary": "NISTなど米政府の5機関が12月30日、耐量子暗号への移行の優先順位を示す共同声明を出した。最も脆弱で真っ先に対策が必要な対象として、DSAと非推奨のDiffie-Hellmanグループ、楕円曲線のペアリング暗号を挙げ、企業に暗号のアップグレード加速を求めている。AIによる暗号解析への懸念が高まる中での声明で、SSHで広く使われるed25519の移行先を気にする声も出ている。",
+   "topic": "政府・政策",
+   "unconfirmed": false,
+   "url": "https://x.com/ai_database/status/2138449805504659713",
+   "x_url": "https://x.com/ai_database/status/2138449805504659713"
+  },
+  {
+   "collected_at": "2026-12-31T19:34:17+09:00",
+   "headline": "NVIDIA、サムスン電機のFC-BGA基板増産に約67億ドル投資へ——2029年稼働分まで確保と韓国メディア報道【未確認】",
+   "source": "ML_Bear Times",
+   "summary": "韓国メディアによると、NVIDIAがサムスン電機（SEMCO）の基板生産能力の拡張に約67.45億ドルを投資する計画だという。世宗に約7兆ウォン、釜山に約2兆ウォンを投じ、2029年稼働分まで押さえるとされる。Rubinの歩留まりを受けた判断か、将来のパッケージ大型化・多層化への先手かとの見方が出ている。報道ベースのため未確認。",
+   "topic": "半導体・GPU",
+   "unconfirmed": true,
+   "url": "https://x.com/paurooteri/status/2138570232843448457",
+   "x_url": "https://x.com/paurooteri/status/2138570232843448457"
+  },
+  {
+   "collected_at": "2027-01-01T07:34:17+09:00",
+   "headline": "OpenAI、Codexアプリが分析を無効にしてもGit差分をサーバーへ送信していたバグを認め修正——学習オフ時の不使用はサーバー側で強制と説明",
+   "source": "ML_Bear Times",
+   "summary": "OpenAIのTibo氏（Codex責任者）が、Codexアプリで6月以降、分析機能を明示的に無効にしていてもローカルのGit差分がOpenAIのサーバーへ送信されていたバグを認め、修正済みだと明らかにした。学習をオフにしたユーザーのデータは、クライアントが何を送ってもサーバー側で学習に使わないよう強制しており、今回もそれが守られていたと説明している。埋め合わせとして利用枠リセットを求める声も出ている。",
+   "topic": "AIセキュリティ",
+   "unconfirmed": false,
+   "url": "https://x.com/thsottiaux/status/2138705110570336332",
+   "x_url": "https://x.com/thsottiaux/status/2138705110570336332"
+  },
+  {
+   "collected_at": "2027-01-01T07:34:17+09:00",
+   "headline": "Claude DesktopのSift追跡で集団訴訟——告知期間外の9月からUUIDや音声・GPU指紋を送信していたとの検証も【続報】",
+   "source": "ML_Bear Times",
+   "summary": "Claude Desktopに組み込まれた第三者の不正検知スクリプトSiftをめぐり、無断でPCを検査したとして集団訴訟が提起された。検証したユーザーによると、SiftがAnthropicのドメインを装ってデバイス情報を送信しており、告知されたテスト期間外の2026年9月27日から12月30日までに14件の送信が成功し、12月分には自分のClaudeアカウントUUIDや音声・GPUの指紋が含まれていたという。自分の環境を守る実践的な指針を求める声も出ている。",
+   "topic": "AIセキュリティ",
+   "unconfirmed": false,
+   "url": "https://x.com/DavidRBellamy/status/2138458339247833340",
+   "x_url": "https://x.com/DavidRBellamy/status/2138458339247833340"
+  },
+  {
+   "collected_at": "2027-01-01T07:34:17+09:00",
+   "headline": "Tesla、ヒューマノイドロボット「Optimus Gen 3」を初公開——遠隔操作なしの完全自律動作と主張",
+   "source": "ML_Bear Times",
+   "summary": "TeslaがヒューマノイドロボットOptimus Gen 3を初めて公開した。映像はすべて遠隔操作なしの自律動作で、カメラとロボット本体のAI計算のみで動いているとしている。Optimus同士のサッカー試合の映像も共有され、2027年のロボティクスへの期待が高まっている。",
+   "topic": "ロボティクス",
+   "unconfirmed": false,
+   "url": "https://x.com/Tesla/status/2138675713834365309",
+   "x_url": "https://x.com/Tesla/status/2138675713834365309"
+  },
+  {
+   "collected_at": "2027-01-01T07:34:17+09:00",
+   "headline": "Claudeで乱数シード由来の捏造データを検出、数百本の論文が該当しNature掲載論文も——研究不正のAI監査が拡大【未確認】",
+   "source": "ML_Bear Times",
+   "summary": "一般的な乱数シードから生成した数列と完全一致する実験データをClaudeに文献から探させる手法で、研究不正調査者2名が約2か月で数百本の該当論文を見つけ、一部はNature掲載論文だったとされる。252分野の上位論文をAIで監査する別プロジェクトも進んでおり、AIによる研究不正検出が広がりつつある。二次情報源の投稿に基づくため未確認。",
+   "topic": "論文・ベンチマーク",
+   "unconfirmed": true,
+   "url": "https://x.com/cyrilXBT/status/2138568353715487174",
+   "x_url": "https://x.com/cyrilXBT/status/2138568353715487174"
+  },
+  {
+   "collected_at": "2027-01-01T07:34:17+09:00",
+   "headline": "NVIDIA、4BのLooped言語モデル「Dory2.0」を公開——共有ブロックの4回実行で13ベンチ平均が43.3から58.6に向上",
+   "source": "ML_Bear Times",
+   "summary": "NVIDIAが4BパラメータのLooped言語モデルDory2.0を公開した。共有ブロックを1回ではなく4回実行すると、13ベンチマークの平均スコアが43.3から58.6に向上するという。Grok 5もLooped Transformerとされ、パラメータを増やさずに深さを稼ぐ手法の進展に注目が集まっている。",
+   "topic": "モデル",
+   "unconfirmed": false,
+   "url": "https://x.com/omarsar0/status/2138653662260146354",
+   "x_url": "https://x.com/omarsar0/status/2138653662260146354"
+  }
+ ]
 }
