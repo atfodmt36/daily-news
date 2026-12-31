@@ -1,0 +1,22 @@
+{
+  "date": "20270101",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "start": "2026-12-31T08:00:00+09:00",
+    "end": "2027-01-01T08:00:00+09:00"
+  },
+  "source": "x-likes",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "River AI、2.66兆パラメータのオープンモデル「River-1-Base」を公開——52.8B活性・1M文脈、重みをHugging Faceで公開",
+      "summary": "xAI共同創業者のIgor Babuschkin氏が率いるRiver AIは12月31日、総パラメータ2.66兆・トークンあたり52.8B活性のMoE基盤モデル「River-1-Base」を公開し、重み（254シャード、約4.96TiB）をHugging Faceで公開した。ネイティブ文脈は1,048,576トークンで、15.42兆トークンを2,304基のGB300で学習。開発元公表では4人のチームが約60日・計算コスト約750万ドルで構築し、自社ハーネスのSWE-bench Verified Funcで59.91%などオープン系最良水準の数値をうたう（いずれも開発元公表値、独立検証は未実施）。ライセンスは商用利用等を認めるRiver Open Model License。ベースモデルでありチャット用ではない。オーナーのいいねが端緒。",
+      "url": "https://huggingface.co/riverai-org/River-1-Base",
+      "source": "River AI（Hugging Face公式モデルカード）",
+      "topic": "モデル",
+      "collected_at": "2027-01-01T08:00:39+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/river_ai_inc/status/2138699333369495631"
+    }
+  ]
+}
