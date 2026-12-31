@@ -1,0 +1,295 @@
+{
+  "date": "2027/01/01",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-31T08:00:00+09:00",
+    "to": "2027-01-01T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 16,
+  "items": [
+    {
+      "topic": "その他",
+      "headline": "SpaceXSI（旧 xAI）が Grok 5 をベータ公開、API は選ばれた企業に限定",
+      "summary": "1.8兆パラメータの Grok 5 をベータとして発表した。個人は申請制、API はベータ中は選ばれた企業チームのみが使える。標準 API 価格は 100万トークンあたり入力 2ドル・出力 6ドルで、ベータ中は 50% 引き。Artificial Analysis Intelligence Index v5.1.1 は同社の発表で 60（Claude Opus 5.6 は 65、GPT-6.3 Astra は 61）。",
+      "url": "https://spacexsi.com/news/grok-5",
+      "source": "SpaceXSI",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "beta",
+      "tags": [
+        "date-only",
+        "limited-access"
+      ],
+      "related_urls": [
+        "https://docs.grok.com/docs/models",
+        "https://www.benchleader.com/models/grok-5"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00"
+    },
+    {
+      "topic": "その他",
+      "headline": "River AI が 2.66兆パラメータのオープンウェイト基盤モデル River-1-Base を公開",
+      "summary": "1トークンあたりの有効パラメータは 528億、文脈長は 100万トークン。重みは Hugging Face で公開され、商用利用もできるが、派生モデルの名称に「River」を含める必要がある。対話用に調整していない事前学習モデルで、SWE-bench Verified Func は自社測定で 59.91%（DeepSeek-V4-Pro-Base は 44.40%）。",
+      "url": "https://river.ai/river-1-base",
+      "source": "River AI",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "date-only",
+        "open-weight"
+      ],
+      "related_urls": [
+        "https://huggingface.co/riverai-org/River-1-Base"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00"
+    },
+    {
+      "topic": "Codex",
+      "headline": "OpenAI の Codex 責任者が、ChatGPT・Codex の利用上限を追加でリセットすると予告",
+      "summary": "Tibo Sottiaux 氏が X で「Tomorrow = Reset.」と返信し、利用上限の追加リセットを予告したと第三者のトラッカーが記録している。報道では 12月31日のリセットとされ、対象プランと回復量は公表されていない。X の投稿は開けず、OpenAI の公式ページでも確認できていない。",
+      "url": "https://x.com/thsottiaux/status/2138509638547222619",
+      "source": "Tibo Sottiaux（OpenAI、X 投稿）",
+      "published_at": "2026-12-31T14:36:00+09:00",
+      "unconfirmed": true,
+      "status": "announced",
+      "tags": [
+        "secondary",
+        "usage-limits"
+      ],
+      "related_urls": [
+        "https://opentherank.com/codex-reset/",
+        "https://www.analyticsinsight.net/news/openai-announces-fresh-rate-limit-reset-for-december-31"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "国土交通大臣が年頭所感で、建設現場へのフィジカルAI 導入の加速と「ジオAI構想」の推進を表明",
+      "summary": "直轄事務所等の現場で受発注者双方が AI を徹底活用し、自動施工・遠隔施工、点検、災害復旧などへのフィジカルAI の導入を加速するとした。i-Construction 2.0 は 2040年までに建設現場の少なくとも 3割の省人化を目指し、建築BIM・PLATEAU 等の地理空間情報を AI が使えるようにするジオAI構想も進める。国土交通省サイトでの掲載は確認できず、業界サイト掲載の全文 PDF による。",
+      "url": "https://car-l.co.jp/wp-content/uploads/2026/12/%E4%BB%A4%E5%92%8C9%E5%B9%B4-%E4%BA%95%E6%9E%97%E8%BE%B0%E6%86%B2%E5%9B%BD%E5%9C%9F%E4%BA%A4%E9%80%9A%E5%A4%A7%E8%87%A3-%E5%B9%B4%E9%A0%AD%E6%89%80%E6%84%9F-%E5%85%A8%E6%96%87.pdf",
+      "source": "国土交通省（car-l.co.jp 掲載の全文）",
+      "published_at": "2027-01-01T00:00:00+09:00",
+      "unconfirmed": true,
+      "status": "policy",
+      "tags": [
+        "date-only",
+        "secondary",
+        "BIM",
+        "PLATEAU",
+        "i-Construction"
+      ],
+      "related_urls": [
+        "https://car-l.co.jp/?p=105056"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00"
+    },
+    {
+      "topic": "3Dモデル×AI",
+      "headline": "Microsoft の TRELLIS.3 論文と推論コードが公開、生成・補完・編集を 1 つの 3D 生成モデルに統合",
+      "summary": "3D の生成、細部の精緻化、欠損補完、局所編集などを 1 つのモデルで扱う 38.8億パラメータの 3D 生成基盤モデルで、最大 2048³ の解像度に対応する。形状生成の推論コードは MIT ライセンスで公開済みだが、学習済みの重みは承認待ちで未公開、学習コードも未公開。",
+      "url": "https://arxiv.org/abs/2612.49085",
+      "source": "Microsoft（arXiv）",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "borderline",
+        "paper"
+      ],
+      "related_urls": [
+        "https://github.com/microsoft/TRELLIS.3",
+        "https://microsoft.github.io/TRELLIS.3"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00"
+    },
+    {
+      "topic": "3Dモデル×AI",
+      "headline": "都市規模の 3D メッシュ再構成手法 City-Mesh3R-v2 の論文が公開",
+      "summary": "疎な SfM から都市規模のメッシュを再構成する手法で、3段階のメッシュ最適化と境界を考慮した分割最適化を使う。著者らは、メッシュ精緻化が前版の City-Mesh3R より最大 3倍速いと報告している。",
+      "url": "https://arxiv.org/abs/2612.48892",
+      "source": "arXiv",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "borderline",
+        "paper"
+      ],
+      "related_urls": [
+        "https://citymesh3r.github.io/v2/"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00"
+    },
+    {
+      "topic": "3Dモデル×AI",
+      "headline": "テキストから動く 3D メッシュを生成する Horizon4D の論文が公開",
+      "summary": "位置とメッシュの接続関係に動きを結び付ける「Trajectory Voxels」を圧縮した潜在表現を使い、テキストから 4D メッシュを生成する。新しいデータセット Horizon-1600h も紹介しているが、要旨に評価の数値はなく、arXiv のページにコードへのリンクもない。",
+      "url": "https://arxiv.org/abs/2612.47492",
+      "source": "arXiv",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "borderline",
+        "paper"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "影の整合性で 3DGS の浮遊ノイズを減らす Patronus の論文とコードが公開",
+      "summary": "光が当たる画素への光路を遮るガウシアンを抑える損失を導入した。学習画像 20枚、屋内の 6ベンチマークで、3DGS の浮遊ノイズを平均で約半分に、深度誤差を 21% 減らし、PSNR は変わらないと報告している。",
+      "url": "https://arxiv.org/abs/2612.47729",
+      "source": "arXiv",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "borderline",
+        "paper"
+      ],
+      "related_urls": [
+        "https://github.com/liuyifan22/shadow"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "少数視点の Gaussian Splatting は、評価方法で性能が高く見えているとする検証論文が公開",
+      "summary": "4,244件の実験で、テスト画像も含めてカメラ姿勢を推定する通常の評価と、学習画像だけで推定する評価を比べた。順伝播型の姿勢推定器を使うと、画質の低下は LLFF 9視点で 0.93dB、Mip-NeRF 360 の 48視点で 3.07dB だった。",
+      "url": "https://arxiv.org/abs/2612.47553",
+      "source": "arXiv",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "borderline",
+        "paper"
+      ],
+      "related_urls": [
+        "https://github.com/KunalChavan245/3D-scene-reconstruction-from-few-images"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "2枚の画像からシーンを復元する順伝播型 Gaussian Splatting の ChartSplat 論文が公開",
+      "summary": "視点間で検証した対応点から局所的な面を作り、周囲のガウシアンの形状を補正する。RE10K で SurfSplat を平均 PSNR で 0.46dB 上回ったと報告している。",
+      "url": "https://arxiv.org/abs/2612.48076",
+      "source": "arXiv",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "borderline",
+        "paper"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "屋外の写真群から照明を変えられる 3D シーンを復元する MR-GS の論文が公開",
+      "summary": "環境マップの代わりに複数の光源と Phong 反射モデルで照明を表す。NeRF-OSR ベンチマークで既存手法を上回り、描画も大幅に速いと報告しているが、要旨に具体的な数値はない。",
+      "url": "https://arxiv.org/abs/2612.47945",
+      "source": "arXiv",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "borderline",
+        "paper"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "単眼映像から物体の動きと内部応力を推定する MoSt-GS の論文が公開",
+      "summary": "微分可能な物理計算とガウシアンを結び付け、初期形状・速度・見た目を同時に最適化する。復元結果を Isaac Sim で対話型のデジタルツインとして動かす例も示しているが、要旨に評価の数値はない。",
+      "url": "https://arxiv.org/abs/2612.47768",
+      "source": "arXiv",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "borderline",
+        "paper"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "蜂蜜や生地など粘度の高い物体を 3DGS で再現する HighVisc-GS の論文が公開",
+      "summary": "陰的な物質点法（MPM）による変形計算と、描画用の適応的な粒子分割を組み合わせる。実測した流体の広がりに近い結果を得たと報告しているが、要旨に具体的な数値はない。",
+      "url": "https://arxiv.org/abs/2612.47900",
+      "source": "arXiv",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "borderline",
+        "paper"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "順伝播型 3DGS の入力画像に見えない透かしを埋め込む攻撃手法 TWGS-Attack の論文が公開",
+      "summary": "公開済みのモデルを変更せず、入力画像だけに透かしを埋め込む。RealEstate10K と ACID で、画質を保ちながら 90% を超えるビット精度を得たと報告している。",
+      "url": "https://arxiv.org/abs/2612.48688",
+      "source": "arXiv",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "borderline",
+        "paper",
+        "security"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "Wi-Fi 電波の観測で材質推定を補う Gaussian Splatting 手法 WiGS の論文が公開",
+      "summary": "見た目では区別しにくい導体と誘電体を電波の応答で見分け、照明を変えたときの再現を改善する。3つのデータセットで実験しているが、要旨に具体的な数値はない。",
+      "url": "https://arxiv.org/abs/2612.47329",
+      "source": "arXiv",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "borderline",
+        "paper"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "5G 上での 3DGS シーン配信に適した圧縮方式を比較した論文が公開",
+      "summary": "free5GC ベースの 5G/B5G 環境で配信を比較し、配信形式が全体の挙動を左右する主な要因だと報告した。圧縮した形式は通信量・ダウンロード時間・再生の中断を減らし、多数の PLY ファイルに展開する形式は広い帯域でも拡張性が低いとしている。",
+      "url": "https://arxiv.org/abs/2612.49141",
+      "source": "arXiv",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "date-only",
+        "borderline",
+        "paper"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00"
+    }
+  ]
+}
