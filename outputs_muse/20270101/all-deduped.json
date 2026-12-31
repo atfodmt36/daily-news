@@ -1,0 +1,529 @@
+{
+  "date": "2027/01/01",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-31T08:00:00+09:00",
+    "to": "2027-01-01T08:00:00+09:00"
+  },
+  "itemCount": 32,
+  "items": [
+    {
+      "headline": "SpaceXSI（旧 xAI）が Grok 5 をベータ公開、API は選ばれた企業に限定",
+      "summary": "1.8兆パラメータの Grok 5 をベータとして発表した。個人は申請制、API はベータ中は選ばれた企業チームのみが使える。標準 API 価格は 100万トークンあたり入力 2ドル・出力 6ドルで、ベータ中は 50% 引き。Artificial Analysis Intelligence Index v5.1.1 は同社の発表で 60（Claude Opus 5.6 は 65、GPT-6.3 Astra は 61）。",
+      "url": "https://spacexsi.com/news/grok-5",
+      "otherUrls": [
+        "https://x.com/elonmusk/status/2138440381725319215"
+      ],
+      "source": "SpaceXSI",
+      "topic": "その他",
+      "section": "モデル",
+      "collectedFrom": [
+        "claude-code",
+        "x"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "River AI、2.66兆パラメータのオープンモデル「River-1-Base」を公開——52.8B活性・1M文脈、重みをHugging Faceで公開",
+      "summary": "xAI共同創業者のIgor Babuschkin氏が率いるRiver AIは12月31日、総パラメータ2.66兆・トークンあたり52.8B活性のMoE基盤モデル「River-1-Base」を公開し、重み（254シャード、約4.96TiB）をHugging Faceで公開した。ネイティブ文脈は1,048,576トークンで、15.42兆トークンを2,304基のGB300で学習。開発元公表では4人のチームが約60日・計算コスト約750万ドルで構築し、自社ハーネスのSWE-bench Verified Funcで59.91%などオープン系最良水準の数値をうたう（いずれも開発元公表値、独立検証は未実施）。ライセンスは商用利用等を認めるRiver Open Model License。ベースモデルでありチャット用ではない。オーナーのいいねが端緒。",
+      "url": "https://river.ai/river-1-base",
+      "otherUrls": [
+        "https://huggingface.co/riverai-org/River-1-Base"
+      ],
+      "source": "River AI（Hugging Face公式モデルカード）",
+      "topic": "その他",
+      "section": "モデル",
+      "collectedFrom": [
+        "claude-code",
+        "x-likes"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "OpenAI の Codex 責任者が、ChatGPT・Codex の利用上限を追加でリセットすると予告",
+      "summary": "Tibo Sottiaux 氏が X で「Tomorrow = Reset.」と返信し、利用上限の追加リセットを予告したと第三者のトラッカーが記録している。報道では 12月31日のリセットとされ、対象プランと回復量は公表されていない。X の投稿は開けず、OpenAI の公式ページでも確認できていない。",
+      "url": "https://x.com/thsottiaux/status/2138509638547222619",
+      "otherUrls": [],
+      "source": "Tibo Sottiaux（OpenAI、X 投稿）",
+      "topic": "Codex",
+      "section": "エージェント",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00",
+      "published_at": "2026-12-31T14:36:00+09:00",
+      "unconfirmed": true,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "国土交通大臣が年頭所感で、建設現場へのフィジカルAI 導入の加速と「ジオAI構想」の推進を表明",
+      "summary": "直轄事務所等の現場で受発注者双方が AI を徹底活用し、自動施工・遠隔施工、点検、災害復旧などへのフィジカルAI の導入を加速するとした。i-Construction 2.0 は 2040年までに建設現場の少なくとも 3割の省人化を目指し、建築BIM・PLATEAU 等の地理空間情報を AI が使えるようにするジオAI構想も進める。国土交通省サイトでの掲載は確認できず、業界サイト掲載の全文 PDF による。",
+      "url": "https://car-l.co.jp/wp-content/uploads/2026/12/%E4%BB%A4%E5%92%8C9%E5%B9%B4-%E4%BA%95%E6%9E%97%E8%BE%B0%E6%86%B2%E5%9B%BD%E5%9C%9F%E4%BA%A4%E9%80%9A%E5%A4%A7%E8%87%A3-%E5%B9%B4%E9%A0%AD%E6%89%80%E6%84%9F-%E5%85%A8%E6%96%87.pdf",
+      "otherUrls": [],
+      "source": "国土交通省（car-l.co.jp 掲載の全文）",
+      "topic": "建設×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00",
+      "published_at": "2027-01-01T00:00:00+09:00",
+      "unconfirmed": true,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Microsoft の TRELLIS.3 論文と推論コードが公開、生成・補完・編集を 1 つの 3D 生成モデルに統合",
+      "summary": "3D の生成、細部の精緻化、欠損補完、局所編集などを 1 つのモデルで扱う 38.8億パラメータの 3D 生成基盤モデルで、最大 2048³ の解像度に対応する。形状生成の推論コードは MIT ライセンスで公開済みだが、学習済みの重みは承認待ちで未公開、学習コードも未公開。",
+      "url": "https://arxiv.org/abs/2612.49085",
+      "otherUrls": [],
+      "source": "Microsoft（arXiv）",
+      "topic": "3Dモデル×AI",
+      "section": "モデル",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "都市規模の 3D メッシュ再構成手法 City-Mesh3R-v2 の論文が公開",
+      "summary": "疎な SfM から都市規模のメッシュを再構成する手法で、3段階のメッシュ最適化と境界を考慮した分割最適化を使う。著者らは、メッシュ精緻化が前版の City-Mesh3R より最大 3倍速いと報告している。",
+      "url": "https://arxiv.org/abs/2612.48892",
+      "otherUrls": [],
+      "source": "arXiv",
+      "topic": "3Dモデル×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "テキストから動く 3D メッシュを生成する Horizon4D の論文が公開",
+      "summary": "位置とメッシュの接続関係に動きを結び付ける「Trajectory Voxels」を圧縮した潜在表現を使い、テキストから 4D メッシュを生成する。新しいデータセット Horizon-1600h も紹介しているが、要旨に評価の数値はなく、arXiv のページにコードへのリンクもない。",
+      "url": "https://arxiv.org/abs/2612.47492",
+      "otherUrls": [],
+      "source": "arXiv",
+      "topic": "3Dモデル×AI",
+      "section": "モデル",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "影の整合性で 3DGS の浮遊ノイズを減らす Patronus の論文とコードが公開",
+      "summary": "光が当たる画素への光路を遮るガウシアンを抑える損失を導入した。学習画像 20枚、屋内の 6ベンチマークで、3DGS の浮遊ノイズを平均で約半分に、深度誤差を 21% 減らし、PSNR は変わらないと報告している。",
+      "url": "https://arxiv.org/abs/2612.47729",
+      "otherUrls": [],
+      "source": "arXiv",
+      "topic": "3DGS×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "少数視点の Gaussian Splatting は、評価方法で性能が高く見えているとする検証論文が公開",
+      "summary": "4,244件の実験で、テスト画像も含めてカメラ姿勢を推定する通常の評価と、学習画像だけで推定する評価を比べた。順伝播型の姿勢推定器を使うと、画質の低下は LLFF 9視点で 0.93dB、Mip-NeRF 360 の 48視点で 3.07dB だった。",
+      "url": "https://arxiv.org/abs/2612.47553",
+      "otherUrls": [],
+      "source": "arXiv",
+      "topic": "3DGS×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "2枚の画像からシーンを復元する順伝播型 Gaussian Splatting の ChartSplat 論文が公開",
+      "summary": "視点間で検証した対応点から局所的な面を作り、周囲のガウシアンの形状を補正する。RE10K で SurfSplat を平均 PSNR で 0.46dB 上回ったと報告している。",
+      "url": "https://arxiv.org/abs/2612.48076",
+      "otherUrls": [],
+      "source": "arXiv",
+      "topic": "3DGS×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "屋外の写真群から照明を変えられる 3D シーンを復元する MR-GS の論文が公開",
+      "summary": "環境マップの代わりに複数の光源と Phong 反射モデルで照明を表す。NeRF-OSR ベンチマークで既存手法を上回り、描画も大幅に速いと報告しているが、要旨に具体的な数値はない。",
+      "url": "https://arxiv.org/abs/2612.47945",
+      "otherUrls": [],
+      "source": "arXiv",
+      "topic": "3DGS×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "単眼映像から物体の動きと内部応力を推定する MoSt-GS の論文が公開",
+      "summary": "微分可能な物理計算とガウシアンを結び付け、初期形状・速度・見た目を同時に最適化する。復元結果を Isaac Sim で対話型のデジタルツインとして動かす例も示しているが、要旨に評価の数値はない。",
+      "url": "https://arxiv.org/abs/2612.47768",
+      "otherUrls": [],
+      "source": "arXiv",
+      "topic": "3DGS×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "蜂蜜や生地など粘度の高い物体を 3DGS で再現する HighVisc-GS の論文が公開",
+      "summary": "陰的な物質点法（MPM）による変形計算と、描画用の適応的な粒子分割を組み合わせる。実測した流体の広がりに近い結果を得たと報告しているが、要旨に具体的な数値はない。",
+      "url": "https://arxiv.org/abs/2612.47900",
+      "otherUrls": [],
+      "source": "arXiv",
+      "topic": "3DGS×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "順伝播型 3DGS の入力画像に見えない透かしを埋め込む攻撃手法 TWGS-Attack の論文が公開",
+      "summary": "公開済みのモデルを変更せず、入力画像だけに透かしを埋め込む。RealEstate10K と ACID で、画質を保ちながら 90% を超えるビット精度を得たと報告している。",
+      "url": "https://arxiv.org/abs/2612.48688",
+      "otherUrls": [],
+      "source": "arXiv",
+      "topic": "3DGS×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Wi-Fi 電波の観測で材質推定を補う Gaussian Splatting 手法 WiGS の論文が公開",
+      "summary": "見た目では区別しにくい導体と誘電体を電波の応答で見分け、照明を変えたときの再現を改善する。3つのデータセットで実験しているが、要旨に具体的な数値はない。",
+      "url": "https://arxiv.org/abs/2612.47329",
+      "otherUrls": [],
+      "source": "arXiv",
+      "topic": "3DGS×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "5G 上での 3DGS シーン配信に適した圧縮方式を比較した論文が公開",
+      "summary": "free5GC ベースの 5G/B5G 環境で配信を比較し、配信形式が全体の挙動を左右する主な要因だと報告した。圧縮した形式は通信量・ダウンロード時間・再生の中断を減らし、多数の PLY ファイルに展開する形式は広い帯域でも拡張性が低いとしている。",
+      "url": "https://arxiv.org/abs/2612.49141",
+      "otherUrls": [],
+      "source": "arXiv",
+      "topic": "3DGS×AI",
+      "section": "建設×AI",
+      "collectedFrom": [
+        "claude-code"
+      ],
+      "collected_at": "2027-01-01T08:27:06+09:00",
+      "published_at": "2026-12-31T00:00:00+09:00",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Anthropic、2027年はセキュリティを最優先課題に——優秀な能力研究者をセキュリティへ再配置、1月に拡大へ",
+      "summary": "AnthropicのDario Amodei CEOが、新年はセキュリティを最優先事項にすると表明した。ここ数か月で最も優秀な能力研究スタッフの一部をセキュリティに再配置して大きな進展があったとし、1月にはこの動きをさらに拡大するという。モデルが盗まれれば技術的優位は無意味だとの主張の一方、Claude Desktopの端末検査（Sift）問題への謝罪がないことへの反発も出ている。",
+      "url": "https://x.com/DarioAmodei/status/2138418069097906601",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "AIセキュリティ",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-31T19:34:17+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Artificial Analysis、知能×速度のフロンティアは直近1か月のモデルがほぼ独占——ラボはAnthropic・OpenAI・Googleの3社のみ",
+      "summary": "Artificial Analysisが、Intelligence Indexと1タスクあたりの所要時間の関係をプロットした。知能と速度のフロンティア上に載るモデルはほぼすべて直近1か月以内にリリースされたもので、フロンティアに載るラボはAnthropic、OpenAI、Googleの3社のみだという。性能と速度の両立が急速に進んでいることが示された。",
+      "url": "https://x.com/ArtificialAnlys/status/2138440325429616781",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "論文・ベンチマーク",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-31T19:34:17+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "米5機関、耐量子暗号への移行でDSA・非推奨DH群・楕円曲線ペアリング暗号を最優先対象に指定【続報】",
+      "summary": "NISTなど米政府の5機関が12月30日、耐量子暗号への移行の優先順位を示す共同声明を出した。最も脆弱で真っ先に対策が必要な対象として、DSAと非推奨のDiffie-Hellmanグループ、楕円曲線のペアリング暗号を挙げ、企業に暗号のアップグレード加速を求めている。AIによる暗号解析への懸念が高まる中での声明で、SSHで広く使われるed25519の移行先を気にする声も出ている。",
+      "url": "https://x.com/ai_database/status/2138449805504659713",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "政府・政策",
+      "section": "政策・政府",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-31T19:34:17+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "NVIDIA、サムスン電機のFC-BGA基板増産に約67億ドル投資へ——2029年稼働分まで確保と韓国メディア報道【未確認】",
+      "summary": "韓国メディアによると、NVIDIAがサムスン電機（SEMCO）の基板生産能力の拡張に約67.45億ドルを投資する計画だという。世宗に約7兆ウォン、釜山に約2兆ウォンを投じ、2029年稼働分まで押さえるとされる。Rubinの歩留まりを受けた判断か、将来のパッケージ大型化・多層化への先手かとの見方が出ている。報道ベースのため未確認。",
+      "url": "https://x.com/paurooteri/status/2138570232843448457",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "半導体・GPU",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2026-12-31T19:34:17+09:00",
+      "published_at": "",
+      "unconfirmed": true,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "OpenAI、Codexアプリが分析を無効にしてもGit差分をサーバーへ送信していたバグを認め修正——学習オフ時の不使用はサーバー側で強制と説明",
+      "summary": "OpenAIのTibo氏（Codex責任者）が、Codexアプリで6月以降、分析機能を明示的に無効にしていてもローカルのGit差分がOpenAIのサーバーへ送信されていたバグを認め、修正済みだと明らかにした。学習をオフにしたユーザーのデータは、クライアントが何を送ってもサーバー側で学習に使わないよう強制しており、今回もそれが守られていたと説明している。埋め合わせとして利用枠リセットを求める声も出ている。",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "AIセキュリティ",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2027-01-01T07:34:17+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Claude DesktopのSift追跡で集団訴訟——告知期間外の9月からUUIDや音声・GPU指紋を送信していたとの検証も【続報】",
+      "summary": "Claude Desktopに組み込まれた第三者の不正検知スクリプトSiftをめぐり、無断でPCを検査したとして集団訴訟が提起された。検証したユーザーによると、SiftがAnthropicのドメインを装ってデバイス情報を送信しており、告知されたテスト期間外の2026年9月27日から12月30日までに14件の送信が成功し、12月分には自分のClaudeアカウントUUIDや音声・GPUの指紋が含まれていたという。自分の環境を守る実践的な指針を求める声も出ている。",
+      "url": "https://x.com/DavidRBellamy/status/2138458339247833340",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "AIセキュリティ",
+      "section": "エージェント",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2027-01-01T07:34:17+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Tesla、ヒューマノイドロボット「Optimus Gen 3」を初公開——遠隔操作なしの完全自律動作と主張",
+      "summary": "TeslaがヒューマノイドロボットOptimus Gen 3を初めて公開した。映像はすべて遠隔操作なしの自律動作で、カメラとロボット本体のAI計算のみで動いているとしている。Optimus同士のサッカー試合の映像も共有され、2027年のロボティクスへの期待が高まっている。",
+      "url": "https://x.com/Tesla/status/2138675713834365309",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "ロボティクス",
+      "section": "生成AI・その他",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2027-01-01T07:34:17+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Claudeで乱数シード由来の捏造データを検出、数百本の論文が該当しNature掲載論文も——研究不正のAI監査が拡大【未確認】",
+      "summary": "一般的な乱数シードから生成した数列と完全一致する実験データをClaudeに文献から探させる手法で、研究不正調査者2名が約2か月で数百本の該当論文を見つけ、一部はNature掲載論文だったとされる。252分野の上位論文をAIで監査する別プロジェクトも進んでおり、AIによる研究不正検出が広がりつつある。二次情報源の投稿に基づくため未確認。",
+      "url": "https://x.com/cyrilXBT/status/2138568353715487174",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "論文・ベンチマーク",
+      "section": "論文・ベンチマーク",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2027-01-01T07:34:17+09:00",
+      "published_at": "",
+      "unconfirmed": true,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "NVIDIA、4BのLooped言語モデル「Dory2.0」を公開——共有ブロックの4回実行で13ベンチ平均が43.3から58.6に向上",
+      "summary": "NVIDIAが4BパラメータのLooped言語モデルDory2.0を公開した。共有ブロックを1回ではなく4回実行すると、13ベンチマークの平均スコアが43.3から58.6に向上するという。Grok 5もLooped Transformerとされ、パラメータを増やさずに深さを稼ぐ手法の進展に注目が集まっている。",
+      "url": "https://x.com/omarsar0/status/2138653662260146354",
+      "otherUrls": [],
+      "source": "ML_Bear Times",
+      "topic": "モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "mail-4ml"
+      ],
+      "collected_at": "2027-01-01T07:34:17+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "SberのKandinskyチーム、画像から3Dオブジェクトを生成する「Kandinsky 3D」をオープンソース公開——PBRマテリアル対応、重みはApache 2.0",
+      "summary": "SberのKandinskyチーム（ai-forever）が、テキストや画像から3Dオブジェクトを生成するモデル「Kandinsky 3D」の新版をオープンソースで公開した。形状生成のKandinsky3D-geoとテクスチャ生成のKandinsky3D-texの2モデル構成で、形状は2段階生成、テクスチャは金属・プラスチック等のPBRマテリアルに対応する。コードはGitHub／GitVerse、重みはHugging FaceでApache 2.0ライセンスで公開され、形状生成はVRAM 16GBのGPUでもローカル実行できる。",
+      "url": "https://hf-cdn.sufy.com/ai-forever/Kandinsky3D-geo",
+      "otherUrls": [],
+      "source": "ai-forever（Sber Kandinsky）",
+      "topic": "3D生成・制作（クリエイティブ）",
+      "section": "モデル",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-31T11:39:35+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Alibaba Qwen、音声モデル「Qwen-Audio-4」シリーズを公開——全二重のLive、TTS、ASRの3モデルでグローバル提供開始",
+      "summary": "AlibabaのQwenチームが12月31日、音声モデルシリーズ「Qwen-Audio-4」を公開したと公式Xで発表した。リアルタイム音声対話向けのLive（聞くと話すを同時に行うネイティブ全二重モデル）、音声合成のTTS、音声認識のASRの3つの専用モデルで構成される。あわせて公式は、Qwen-Audio-4-TTSがArtificial AnalysisのSpeech Arena英語リーダーボード2部門で首位となり、グローバル提供を開始したと投稿した（TTS首位自体は12月30日に評価項目として記録済みで、今回はシリーズ公開と提供開始が新規）。",
+      "url": "https://x.com/Alibaba_Qwen/status/2138470285439598687/photo/1",
+      "otherUrls": [],
+      "source": "Alibaba Qwen（公式X）",
+      "topic": "モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-31T13:13:35+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "リーガルアクセス、個社専用の法務AIエージェント「AI法務部員」の提供を開始——既存のチャット・メール・ストレージと連携",
+      "summary": "リーガルアクセス株式会社は12月31日、企業の法務部門向けに、各社の業務環境や判断基準に合わせて個別構築する法務AIエージェントの提供開始を発表した。新たなSaaSではなく、Teams／Slack、Outlook／Gmail、SharePoint／Googleドライブ／Box等とAPIやMCPで連携し、契約審査や法律相談の調査・分析・文書作成を担う。今後は法務以外のバックオフィス領域や士業事務所への展開も視野に入れる。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000003.000161697.html",
+      "otherUrls": [],
+      "source": "リーガルアクセス（PR TIMESプレスリリース）",
+      "topic": "ビジネス・人材",
+      "section": "ビジネス・人材",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-31T15:26:39+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "ByteDance、オンデバイス画像生成・編集モデル「DreamLite2」の推論コードとモデル重みを公式公開——iPhone 17 Proで1024×1024生成1.926秒",
+      "summary": "ByteDanceは、0.39Bパラメータの小型Diffusion Transformer「DreamLite2」の公式実装リポジトリをGitHubに公開し（2026年12月30日作成）、推論コードとモデル重み（Hugging Face、重みはCC BY-NC 4.0、コードはApache 2.0）の公式リリースをREADMEのNewsで告知した。テキストからの画像生成と指示による単一・複数画像編集を端末上で統一し、4ステップ推論でiPhone 17 Pro上の1024×1024生成が1.926秒、単一画像編集が2.782秒（いずれも開発元測定、初回読み込み等は除外）。論文自体は12月上旬に紹介済みで、今回はコードと重みの公開が新規。",
+      "url": "https://github.com/bytedance/DreamLite2",
+      "otherUrls": [],
+      "source": "ByteDance（GitHub公式リポジトリ）",
+      "topic": "画像生成・編集",
+      "section": "モデル",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-31T15:26:39+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Xiaomi、汎用ロボット基盤モデル「Xiaomi-Robotics-2」を発表——未学習環境で200超のタスクに対応、EV工場で20時間に3,294箱を折り畳み",
+      "summary": "Xiaomi Roboticsは12月30日、汎用ロボット基盤モデル「Xiaomi-Robotics-2（XR-2）」の技術ブログと公式GitHubリポジトリ（Apache 2.0）を公開した。単一の重みで追加学習なしに未学習環境の200超のタスクを実行でき、新規タスクへの適応では平均2時間未満のデータで前世代XR-1等の2倍超の成功率、Xiaomi EVスーパーファクトリーでは2台のロボットが20時間連続で3,294箱を折り畳んだ（いずれも開発元公表値）。モデルのオープンソース化とAPI提供は近日予定で、重み・論文はまだ公開されていない。",
+      "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+      "otherUrls": [],
+      "source": "Xiaomi Robotics（GitHub公式リポジトリ）",
+      "topic": "モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-31T17:14:04+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Ant Group inclusionAI、拡散型視覚言語モデル「LLaDA3.0-Air-Preview」をオープン公開——124B MoEを自己投機的デコーディングで3.27倍高速化",
+      "summary": "Ant GroupのinclusionAIは12月30日、視覚言語モデル「LLaDA3.0-Air-Preview」の重みをHugging FaceでMITライセンス公開した。ベースのLing-3.2-Air（総124B・活性5.5BのMoE）から継続学習し、ブロック拡散でトークンを並列に下書きして単一の自己回帰パスで検証する自己投機的デコーディング（Self-Spec）により、同一モデルの通常デコーディング比で一般タスク3.27倍・視覚言語2.58倍の高速化をうたう（いずれも開発元公表値）。ベンチマークはAIME 2026で93.33、GPQA Diamondで86.11、Terminal-Bench 2.1で73.03など19件を公表。ネイティブ文脈は262,144トークンで、重みは約233GiB。",
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "otherUrls": [],
+      "source": "Hugging Face（inclusionAI公式モデルカード）",
+      "topic": "モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "x"
+      ],
+      "collected_at": "2026-12-31T21:09:00+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    },
+    {
+      "headline": "Agnes AI、マルチモーダルMoE「Agnes 3.1 Pro／Flash」の重みをオープン公開——1M文脈・画像/動画入力対応",
+      "summary": "シンガポールのAgnes AI（Sapiens AI）は12月31日、Agnes 3.1シリーズの重みをHugging Faceで公開した。Proは言語モデル約147B（活性8.3B、n-gram表込み総計約198B）でQwen Community License、Flashは約42B（活性4.4B）でApache 2.0。両モデルとも画像・動画入力、ツールコール、約100万トークンの文脈に対応する。自社公表値ではProのDeepSWE 1.1が79.6、GPQA Diamondが94.42（いずれも開発元公表値で独立検証は未実施）。Proは3Dシーン生成や創作コーディングをうたう。",
+      "url": "https://x.com/agnesai_sapiens/status/2138698646824862025",
+      "otherUrls": [],
+      "source": "Agnes AI（公式X発表）",
+      "topic": "モデル",
+      "section": "モデル",
+      "collectedFrom": [
+        "queue"
+      ],
+      "collected_at": "2027-01-01T07:09:00+09:00",
+      "published_at": "",
+      "unconfirmed": false,
+      "alreadySentInEarlierEmail": false
+    }
+  ]
+}
