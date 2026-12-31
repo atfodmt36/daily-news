@@ -1,51 +1,77 @@
 {
- "date": "2027/01/01",
- "timezone": "Asia/Tokyo",
- "window": {
-  "from": "2026-12-31T08:00:00+09:00",
-  "to": "2027-01-01T08:00:00+09:00"
- },
- "source": "x",
- "itemCount": 3,
- "items": [
-  {
-   "headline": "xAI、次期モデルを「Grok 5」と命名し限定ベータを開始——Tesla／SpaceXの実務ベンチマークで公開済みフロンティアモデルを上回ると主張",
-   "summary": "Elon Musk氏が、開発中の新Grokモデルについて、TeslaとSpaceXの実世界のエンジニアリング・ベンチマークの一部で、公開済みの全フロンティアモデルを上回り続けているため「Grok 5」と呼ぶのが妥当だと投稿した。あわせて、改善点へのフィードバックを得るため、一部のユーザー向けにGrok 5ベータの利用を開始したことを明らかにした。ベンチマークは社内測定で、外部検証はまだない。",
-   "url": "https://x.com/elonmusk/status/2138440381725319215",
-   "source": "Elon Musk（xAI）",
-   "topic": "モデル",
-   "collected_at": "2026-12-31T11:39:35+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/elonmusk/status/2138440381725319215",
-   "via": "x",
-   "breaking": false,
-   "queued_at": "2026-12-31T11:39:35+09:00"
+  "date": "2027/01/01",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2026-12-31T08:00:00+09:00",
+    "to": "2027-01-01T08:00:00+09:00"
   },
-  {
-   "headline": "SberのKandinskyチーム、画像から3Dオブジェクトを生成する「Kandinsky 3D」をオープンソース公開——PBRマテリアル対応、重みはApache 2.0",
-   "summary": "SberのKandinskyチーム（ai-forever）が、テキストや画像から3Dオブジェクトを生成するモデル「Kandinsky 3D」の新版をオープンソースで公開した。形状生成のKandinsky3D-geoとテクスチャ生成のKandinsky3D-texの2モデル構成で、形状は2段階生成、テクスチャは金属・プラスチック等のPBRマテリアルに対応する。コードはGitHub／GitVerse、重みはHugging FaceでApache 2.0ライセンスで公開され、形状生成はVRAM 16GBのGPUでもローカル実行できる。",
-   "url": "https://hf-cdn.sufy.com/ai-forever/Kandinsky3D-geo",
-   "source": "ai-forever（Sber Kandinsky）",
-   "topic": "3D生成・制作（クリエイティブ）",
-   "collected_at": "2026-12-31T11:39:35+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/AiThoughtson/status/2138279012904337560/photo/3",
-   "via": "x",
-   "breaking": false,
-   "queued_at": "2026-12-31T11:39:35+09:00"
-  },
-  {
-   "headline": "Alibaba Qwen、音声モデル「Qwen-Audio-4」シリーズを公開——全二重のLive、TTS、ASRの3モデルでグローバル提供開始",
-   "summary": "AlibabaのQwenチームが12月31日、音声モデルシリーズ「Qwen-Audio-4」を公開したと公式Xで発表した。リアルタイム音声対話向けのLive（聞くと話すを同時に行うネイティブ全二重モデル）、音声合成のTTS、音声認識のASRの3つの専用モデルで構成される。あわせて公式は、Qwen-Audio-4-TTSがArtificial AnalysisのSpeech Arena英語リーダーボード2部門で首位となり、グローバル提供を開始したと投稿した（TTS首位自体は12月30日に評価項目として記録済みで、今回はシリーズ公開と提供開始が新規）。",
-   "url": "https://x.com/Alibaba_Qwen/status/2138470285439598687/photo/1",
-   "source": "Alibaba Qwen（公式X）",
-   "topic": "モデル",
-   "collected_at": "2026-12-31T13:13:35+09:00",
-   "unconfirmed": false,
-   "x_url": "https://x.com/Alibaba_Qwen/status/2138470285439598687/photo/1",
-   "via": "x",
-   "breaking": false,
-   "queued_at": "2026-12-31T13:13:35+09:00"
-  }
- ]
+  "source": "x",
+  "itemCount": 5,
+  "items": [
+    {
+      "headline": "xAI、次期モデルを「Grok 5」と命名し限定ベータを開始——Tesla／SpaceXの実務ベンチマークで公開済みフロンティアモデルを上回ると主張",
+      "summary": "Elon Musk氏が、開発中の新Grokモデルについて、TeslaとSpaceXの実世界のエンジニアリング・ベンチマークの一部で、公開済みの全フロンティアモデルを上回り続けているため「Grok 5」と呼ぶのが妥当だと投稿した。あわせて、改善点へのフィードバックを得るため、一部のユーザー向けにGrok 5ベータの利用を開始したことを明らかにした。ベンチマークは社内測定で、外部検証はまだない。",
+      "url": "https://x.com/elonmusk/status/2138440381725319215",
+      "source": "Elon Musk（xAI）",
+      "topic": "モデル",
+      "collected_at": "2026-12-31T11:39:35+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/elonmusk/status/2138440381725319215",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-31T11:39:35+09:00"
+    },
+    {
+      "headline": "SberのKandinskyチーム、画像から3Dオブジェクトを生成する「Kandinsky 3D」をオープンソース公開——PBRマテリアル対応、重みはApache 2.0",
+      "summary": "SberのKandinskyチーム（ai-forever）が、テキストや画像から3Dオブジェクトを生成するモデル「Kandinsky 3D」の新版をオープンソースで公開した。形状生成のKandinsky3D-geoとテクスチャ生成のKandinsky3D-texの2モデル構成で、形状は2段階生成、テクスチャは金属・プラスチック等のPBRマテリアルに対応する。コードはGitHub／GitVerse、重みはHugging FaceでApache 2.0ライセンスで公開され、形状生成はVRAM 16GBのGPUでもローカル実行できる。",
+      "url": "https://hf-cdn.sufy.com/ai-forever/Kandinsky3D-geo",
+      "source": "ai-forever（Sber Kandinsky）",
+      "topic": "3D生成・制作（クリエイティブ）",
+      "collected_at": "2026-12-31T11:39:35+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/AiThoughtson/status/2138279012904337560/photo/3",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-31T11:39:35+09:00"
+    },
+    {
+      "headline": "Alibaba Qwen、音声モデル「Qwen-Audio-4」シリーズを公開——全二重のLive、TTS、ASRの3モデルでグローバル提供開始",
+      "summary": "AlibabaのQwenチームが12月31日、音声モデルシリーズ「Qwen-Audio-4」を公開したと公式Xで発表した。リアルタイム音声対話向けのLive（聞くと話すを同時に行うネイティブ全二重モデル）、音声合成のTTS、音声認識のASRの3つの専用モデルで構成される。あわせて公式は、Qwen-Audio-4-TTSがArtificial AnalysisのSpeech Arena英語リーダーボード2部門で首位となり、グローバル提供を開始したと投稿した（TTS首位自体は12月30日に評価項目として記録済みで、今回はシリーズ公開と提供開始が新規）。",
+      "url": "https://x.com/Alibaba_Qwen/status/2138470285439598687/photo/1",
+      "source": "Alibaba Qwen（公式X）",
+      "topic": "モデル",
+      "collected_at": "2026-12-31T13:13:35+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Alibaba_Qwen/status/2138470285439598687/photo/1",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-31T13:13:35+09:00"
+    },
+    {
+      "headline": "リーガルアクセス、個社専用の法務AIエージェント「AI法務部員」の提供を開始——既存のチャット・メール・ストレージと連携",
+      "summary": "リーガルアクセス株式会社は12月31日、企業の法務部門向けに、各社の業務環境や判断基準に合わせて個別構築する法務AIエージェントの提供開始を発表した。新たなSaaSではなく、Teams／Slack、Outlook／Gmail、SharePoint／Googleドライブ／Box等とAPIやMCPで連携し、契約審査や法律相談の調査・分析・文書作成を担う。今後は法務以外のバックオフィス領域や士業事務所への展開も視野に入れる。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000003.000161697.html",
+      "source": "リーガルアクセス（PR TIMESプレスリリース）",
+      "topic": "ビジネス・人材",
+      "collected_at": "2026-12-31T15:26:39+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/PRTIMES_TECH/status/2138494868267938130",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-31T15:26:39+09:00"
+    },
+    {
+      "headline": "ByteDance、オンデバイス画像生成・編集モデル「DreamLite2」の推論コードとモデル重みを公式公開——iPhone 17 Proで1024×1024生成1.926秒",
+      "summary": "ByteDanceは、0.39Bパラメータの小型Diffusion Transformer「DreamLite2」の公式実装リポジトリをGitHubに公開し（2026年12月30日作成）、推論コードとモデル重み（Hugging Face、重みはCC BY-NC 4.0、コードはApache 2.0）の公式リリースをREADMEのNewsで告知した。テキストからの画像生成と指示による単一・複数画像編集を端末上で統一し、4ステップ推論でiPhone 17 Pro上の1024×1024生成が1.926秒、単一画像編集が2.782秒（いずれも開発元測定、初回読み込み等は除外）。論文自体は12月上旬に紹介済みで、今回はコードと重みの公開が新規。",
+      "url": "https://github.com/bytedance/DreamLite2",
+      "source": "ByteDance（GitHub公式リポジトリ）",
+      "topic": "画像生成・編集",
+      "collected_at": "2026-12-31T15:26:39+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/SHAQ_SORE/status/2138493103338291637",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-31T15:26:39+09:00"
+    }
+  ]
 }
