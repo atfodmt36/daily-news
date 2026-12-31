@@ -6,7 +6,7 @@
     "to": "2027-01-01T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 6,
+  "itemCount": 7,
   "items": [
     {
       "headline": "xAI、次期モデルを「Grok 5」と命名し限定ベータを開始——Tesla／SpaceXの実務ベンチマークで公開済みフロンティアモデルを上回ると主張",
@@ -85,6 +85,19 @@
       "via": "x",
       "breaking": false,
       "queued_at": "2026-12-31T17:14:04+09:00"
+    },
+    {
+      "headline": "Ant Group inclusionAI、拡散型視覚言語モデル「LLaDA3.0-Air-Preview」をオープン公開——124B MoEを自己投機的デコーディングで3.27倍高速化",
+      "summary": "Ant GroupのinclusionAIは12月30日、視覚言語モデル「LLaDA3.0-Air-Preview」の重みをHugging FaceでMITライセンス公開した。ベースのLing-3.2-Air（総124B・活性5.5BのMoE）から継続学習し、ブロック拡散でトークンを並列に下書きして単一の自己回帰パスで検証する自己投機的デコーディング（Self-Spec）により、同一モデルの通常デコーディング比で一般タスク3.27倍・視覚言語2.58倍の高速化をうたう（いずれも開発元公表値）。ベンチマークはAIME 2026で93.33、GPQA Diamondで86.11、Terminal-Bench 2.1で73.03など19件を公表。ネイティブ文脈は262,144トークンで、重みは約233GiB。",
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "source": "Hugging Face（inclusionAI公式モデルカード）",
+      "topic": "モデル",
+      "collected_at": "2026-12-31T21:09:00+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/AIAgentUpdate/status/2138596235716014198",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-31T21:09:00+09:00"
     }
   ]
 }
