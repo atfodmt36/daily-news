@@ -1,0 +1,22 @@
+{
+  "date": "2027/01/02",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2027-01-01T08:00:00+09:00",
+    "to": "2027-01-02T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "Agnes AI、マルチモーダルMoE「Agnes 3.1 Pro／Flash」の重みをオープン公開——1M文脈・画像/動画入力対応",
+      "summary": "シンガポールのAgnes AI（Sapiens AI）は12月31日、Agnes 3.1シリーズの重みをHugging Faceで公開した。Proは言語モデル約147B（活性8.3B、n-gram表込み総計約198B）でQwen Community License、Flashは約42B（活性4.4B）でApache 2.0。両モデルとも画像・動画入力、ツールコール、約100万トークンの文脈に対応する。自社公表値ではProのDeepSWE 1.1が79.6、GPQA Diamondが94.42（いずれも開発元公表値で独立検証は未実施）。Proは3Dシーン生成や創作コーディングをうたう。",
+      "url": "https://x.com/agnesai_sapiens/status/2138698646824862025",
+      "source": "Agnes AI（公式X発表）",
+      "topic": "モデル",
+      "collected_at": "2027-01-01T07:09:00+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/agnesai_sapiens/status/2138698646824862025"
+    }
+  ]
+}
