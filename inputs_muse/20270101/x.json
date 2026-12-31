@@ -1,0 +1,38 @@
+{
+ "date": "2027/01/01",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2026-12-31T08:00:00+09:00",
+  "to": "2027-01-01T08:00:00+09:00"
+ },
+ "source": "x",
+ "itemCount": 2,
+ "items": [
+  {
+   "headline": "xAI、次期モデルを「Grok 5」と命名し限定ベータを開始——Tesla／SpaceXの実務ベンチマークで公開済みフロンティアモデルを上回ると主張",
+   "summary": "Elon Musk氏が、開発中の新Grokモデルについて、TeslaとSpaceXの実世界のエンジニアリング・ベンチマークの一部で、公開済みの全フロンティアモデルを上回り続けているため「Grok 5」と呼ぶのが妥当だと投稿した。あわせて、改善点へのフィードバックを得るため、一部のユーザー向けにGrok 5ベータの利用を開始したことを明らかにした。ベンチマークは社内測定で、外部検証はまだない。",
+   "url": "https://x.com/elonmusk/status/2138440381725319215",
+   "source": "Elon Musk（xAI）",
+   "topic": "モデル",
+   "collected_at": "2026-12-31T11:39:35+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/elonmusk/status/2138440381725319215",
+   "via": "x",
+   "breaking": false,
+   "queued_at": "2026-12-31T11:39:35+09:00"
+  },
+  {
+   "headline": "SberのKandinskyチーム、画像から3Dオブジェクトを生成する「Kandinsky 3D」をオープンソース公開——PBRマテリアル対応、重みはApache 2.0",
+   "summary": "SberのKandinskyチーム（ai-forever）が、テキストや画像から3Dオブジェクトを生成するモデル「Kandinsky 3D」の新版をオープンソースで公開した。形状生成のKandinsky3D-geoとテクスチャ生成のKandinsky3D-texの2モデル構成で、形状は2段階生成、テクスチャは金属・プラスチック等のPBRマテリアルに対応する。コードはGitHub／GitVerse、重みはHugging FaceでApache 2.0ライセンスで公開され、形状生成はVRAM 16GBのGPUでもローカル実行できる。",
+   "url": "https://hf-cdn.sufy.com/ai-forever/Kandinsky3D-geo",
+   "source": "ai-forever（Sber Kandinsky）",
+   "topic": "3D生成・制作（クリエイティブ）",
+   "collected_at": "2026-12-31T11:39:35+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/AiThoughtson/status/2138279012904337560/photo/3",
+   "via": "x",
+   "breaking": false,
+   "queued_at": "2026-12-31T11:39:35+09:00"
+  }
+ ]
+}
