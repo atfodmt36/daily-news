@@ -6,7 +6,7 @@
     "to": "2027-01-01T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 5,
+  "itemCount": 6,
   "items": [
     {
       "headline": "xAI、次期モデルを「Grok 5」と命名し限定ベータを開始——Tesla／SpaceXの実務ベンチマークで公開済みフロンティアモデルを上回ると主張",
@@ -72,6 +72,19 @@
       "via": "x",
       "breaking": false,
       "queued_at": "2026-12-31T15:26:39+09:00"
+    },
+    {
+      "headline": "Xiaomi、汎用ロボット基盤モデル「Xiaomi-Robotics-2」を発表——未学習環境で200超のタスクに対応、EV工場で20時間に3,294箱を折り畳み",
+      "summary": "Xiaomi Roboticsは12月30日、汎用ロボット基盤モデル「Xiaomi-Robotics-2（XR-2）」の技術ブログと公式GitHubリポジトリ（Apache 2.0）を公開した。単一の重みで追加学習なしに未学習環境の200超のタスクを実行でき、新規タスクへの適応では平均2時間未満のデータで前世代XR-1等の2倍超の成功率、Xiaomi EVスーパーファクトリーでは2台のロボットが20時間連続で3,294箱を折り畳んだ（いずれも開発元公表値）。モデルのオープンソース化とAPI提供は近日予定で、重み・論文はまだ公開されていない。",
+      "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+      "source": "Xiaomi Robotics（GitHub公式リポジトリ）",
+      "topic": "モデル",
+      "collected_at": "2026-12-31T17:14:04+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/CNBizInsider/status/2138526819657916778",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2026-12-31T17:14:04+09:00"
     }
   ]
 }
