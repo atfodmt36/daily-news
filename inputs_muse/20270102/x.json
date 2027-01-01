@@ -6,7 +6,7 @@
     "to": "2027-01-02T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 5,
+  "itemCount": 6,
   "items": [
     {
       "headline": "Agnes AI、マルチモーダルMoE「Agnes 3.1 Pro／Flash」の重みをオープン公開——1M文脈・画像/動画入力対応",
@@ -63,6 +63,19 @@
       "via": "x",
       "breaking": false,
       "queued_at": "2027-01-01T15:25:10+09:00"
+    },
+    {
+      "headline": "Google、Gemini 4のコード窃取を公表——Anthropicも同時期の侵入試行を阻止と報道",
+      "summary": "Googleは12月29日、12月24〜25日に攻撃者が従業員認証情報に関わる脆弱性を突いてGeminiモデルを置く単独のクラウドテスト環境へ侵入し、Gemini 4 HydrogenとGemini 4 Carbonのコードのコピーを取得したと公式ブログで公表した。モデルの改変や内部関係者の関与、顧客・利用者・学習データへのアクセスの兆候はなく、攻撃者のアクセスは遮断済みで、法執行機関と協力して調査中という。続報として12月31日、Anthropicも同時期に同様の侵入試行を検知して阻止し、ソースコードやモデル重み等の窃取の兆候はなかったとReutersが関係者の話として報じ、CEOのAmodei氏がセキュリティを最優先に強化する方針を示したと伝えられる。",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "Google公式ブログ（Anthropic続報はReuters）",
+      "topic": "AIセキュリティ",
+      "collected_at": "2027-01-01T17:13:47+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/IndianExpress/status/2138893712700956696",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2027-01-01T17:13:47+09:00"
     }
   ]
 }
