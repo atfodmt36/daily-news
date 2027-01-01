@@ -1,36 +1,48 @@
 {
- "date": "2027/01/02",
- "timezone": "Asia/Tokyo",
- "window": {
-  "from": "2027-01-01T08:00:00+09:00",
-  "to": "2027-01-02T08:00:00+09:00"
- },
- "source": "web-search",
- "itemCount": 2,
- "items": [
-  {
-   "headline": "Progress Software、「State of AI Engineering 2026」を公表——AI導入がガバナンスを上回り、エージェントの意図せぬ動作は自律度で7%→25%に増加",
-   "summary": "Progress Softwareは12月30日、SlashDataと共同でソフトウェア専門家約900人を調査した「State of AI Engineering 2026」を公表し、AIエンジニアリング成熟度指数を提示した。組織の56%は「Builder」段階で「Operator」は16%、「AI-Native」は1%未満にとどまる。エージェントの意図せぬ動作の発生率は、提案のみの組織で7%、限定実行で18%、計画・実行まで任せる組織で25%に上昇した。回答者の72%はAIで開発速度が向上、71%は開発者生産性が向上したと答えたが、技術的負債の管理改善は35%だった。",
-   "url": "https://rss.globenewswire.com/news-release/2026/12/30/3428527/0/en/ai-adoption-is-outpacing-governance-as-organizations-scale-ai-engineering-according-to-new-progress-software-report.html",
-   "source": "Progress Software（GlobeNewswire発表）",
-   "topic": "ビジネス・人材",
-   "collected_at": "2027-01-01T19:26:10+09:00",
-   "unconfirmed": false,
-   "via": "web-search",
-   "breaking": false,
-   "queued_at": "2027-01-01T19:26:10+09:00"
+  "date": "2027/01/02",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2027-01-01T08:00:00+09:00",
+    "to": "2027-01-02T08:00:00+09:00"
   },
-  {
-   "headline": "Unframe調査、経営層の92%が2027年のAI投資回収目標の達成を見込む一方、61%の企業でAIパイロットの半分未満しか本番化せず",
-   "summary": "Unframe（Applied AI Lab）は12月30日、従業員500人以上の企業のVP・Cレベル幹部（約半数がGlobal 2000企業）を対象とした調査「Enterprise AI 2027 Trends: Budgets & Priorities」を公表した。経営層の92%が2027年のAIリターン目標の達成を見込む一方、43%が運用コストが計画を10%以上超過していると回答。主要なAI施策では84%が事業目標を達成し77%が投資を回収したが、ポートフォリオ全体では61%の企業でAIパイロットの半分未満しか本番稼働に至っていない。AI予算の大半をエージェントに投じる企業の55%が共有基盤を優先するのに対し、それ以外は3%にとどまった。",
-   "url": "https://www.prnewswire.com/news-releases/92-of-executives-expect-to-hit-2027-ai-return-targets-but-61-of-enterprises-report-that-fewer-than-half-of-their-ai-pilots-reach-production-302975955.html",
-   "source": "Unframe（PR Newswire発表）",
-   "topic": "ビジネス・人材",
-   "collected_at": "2027-01-01T23:09:00+09:00",
-   "unconfirmed": false,
-   "via": "web-search",
-   "breaking": false,
-   "queued_at": "2027-01-01T23:09:00+09:00"
-  }
- ]
+  "source": "web-search",
+  "itemCount": 3,
+  "items": [
+    {
+      "headline": "Progress Software、「State of AI Engineering 2026」を公表——AI導入がガバナンスを上回り、エージェントの意図せぬ動作は自律度で7%→25%に増加",
+      "summary": "Progress Softwareは12月30日、SlashDataと共同でソフトウェア専門家約900人を調査した「State of AI Engineering 2026」を公表し、AIエンジニアリング成熟度指数を提示した。組織の56%は「Builder」段階で「Operator」は16%、「AI-Native」は1%未満にとどまる。エージェントの意図せぬ動作の発生率は、提案のみの組織で7%、限定実行で18%、計画・実行まで任せる組織で25%に上昇した。回答者の72%はAIで開発速度が向上、71%は開発者生産性が向上したと答えたが、技術的負債の管理改善は35%だった。",
+      "url": "https://rss.globenewswire.com/news-release/2026/12/30/3428527/0/en/ai-adoption-is-outpacing-governance-as-organizations-scale-ai-engineering-according-to-new-progress-software-report.html",
+      "source": "Progress Software（GlobeNewswire発表）",
+      "topic": "ビジネス・人材",
+      "collected_at": "2027-01-01T19:26:10+09:00",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "queued_at": "2027-01-01T19:26:10+09:00"
+    },
+    {
+      "headline": "Unframe調査、経営層の92%が2027年のAI投資回収目標の達成を見込む一方、61%の企業でAIパイロットの半分未満しか本番化せず",
+      "summary": "Unframe（Applied AI Lab）は12月30日、従業員500人以上の企業のVP・Cレベル幹部（約半数がGlobal 2000企業）を対象とした調査「Enterprise AI 2027 Trends: Budgets & Priorities」を公表した。経営層の92%が2027年のAIリターン目標の達成を見込む一方、43%が運用コストが計画を10%以上超過していると回答。主要なAI施策では84%が事業目標を達成し77%が投資を回収したが、ポートフォリオ全体では61%の企業でAIパイロットの半分未満しか本番稼働に至っていない。AI予算の大半をエージェントに投じる企業の55%が共有基盤を優先するのに対し、それ以外は3%にとどまった。",
+      "url": "https://www.prnewswire.com/news-releases/92-of-executives-expect-to-hit-2027-ai-return-targets-but-61-of-enterprises-report-that-fewer-than-half-of-their-ai-pilots-reach-production-302975955.html",
+      "source": "Unframe（PR Newswire発表）",
+      "topic": "ビジネス・人材",
+      "collected_at": "2027-01-01T23:09:00+09:00",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "queued_at": "2027-01-01T23:09:00+09:00"
+    },
+    {
+      "headline": "世界経済フォーラム「Future of Jobs Report 2027」——2032年までに雇用は8,900万件の純増見通し、働き手100人中64人に研修が必要",
+      "summary": "世界経済フォーラム（WEF）は12月3日、大手企業1,500社超（従業員2,400万人超、55経済圏・28業界）への調査に基づく「Future of Jobs Report 2027」を公表した。2032年までに2億1,700万件の雇用が生まれ1億2,800万件が失われ、差し引き8,900万件（現雇用の約6%）の純増が見込まれる。変革を促す最大の要因は生成AIとAIエージェント（企業の60%）で、働き手のコアスキルは40%が変わり、100人中64人に研修が必要になる一方、14人は受けられない見込みとされる。AIリテラシー（53%）が現在の最重要コアスキルとなった。",
+      "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027/",
+      "source": "世界経済フォーラム（WEF）",
+      "topic": "ビジネス・人材",
+      "collected_at": "2027-01-02T03:09:00+09:00",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "queued_at": "2027-01-02T03:09:00+09:00"
+    }
+  ]
 }
