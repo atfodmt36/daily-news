@@ -6,7 +6,7 @@
   "to": "2027-01-02T08:00:00+09:00"
  },
  "source": "x",
- "itemCount": 7,
+ "itemCount": 8,
  "items": [
   {
    "headline": "Agnes AI、マルチモーダルMoE「Agnes 3.1 Pro／Flash」の重みをオープン公開——1M文脈・画像/動画入力対応",
@@ -89,6 +89,16 @@
    "via": "x",
    "breaking": false,
    "queued_at": "2027-01-01T19:26:10+09:00"
+  },
+  {
+   "headline": "Anthropic、Claudeのチャットタイトル等を不正対策ベンダーへ誤共有したと公表",
+   "summary": "Anthropicは1月1日、Claudeのチャット・プロジェクト・アーティファクトのタイトルを不正アカウント検知ベンダーのSiftへ意図せず送信していたこと、一部の限られたケースではモバイル位置データも共有していたことを公式ヘルプセンターで公表した。Sift側と協力して該当データの速やかな削除を進めており、全ベンダーへのデータ共有も監査中という。あわせて、12月に実施した不正防止テスト（無料／Pro／Max／Ultraアカウントの10%未満が対象、収集データは削除しコードも除去）の詳細も公表した。",
+   "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+   "source": "Anthropic（Claude公式ヘルプセンター）",
+   "topic": "Claude",
+   "collected_at": "2027-01-02T07:09:00+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/AnthropicAI/status/2138823726552809906"
   }
  ]
 }
