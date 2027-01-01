@@ -1,81 +1,94 @@
 {
-  "date": "2027/01/02",
-  "timezone": "Asia/Tokyo",
-  "window": {
-    "from": "2027-01-01T08:00:00+09:00",
-    "to": "2027-01-02T08:00:00+09:00"
+ "date": "2027/01/02",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2027-01-01T08:00:00+09:00",
+  "to": "2027-01-02T08:00:00+09:00"
+ },
+ "source": "x",
+ "itemCount": 7,
+ "items": [
+  {
+   "headline": "Agnes AI、マルチモーダルMoE「Agnes 3.1 Pro／Flash」の重みをオープン公開——1M文脈・画像/動画入力対応",
+   "summary": "シンガポールのAgnes AI（Sapiens AI）は12月31日、Agnes 3.1シリーズの重みをHugging Faceで公開した。Proは言語モデル約147B（活性8.3B、n-gram表込み総計約198B）でQwen Community License、Flashは約42B（活性4.4B）でApache 2.0。両モデルとも画像・動画入力、ツールコール、約100万トークンの文脈に対応する。自社公表値ではProのDeepSWE 1.1が79.6、GPQA Diamondが94.42（いずれも開発元公表値で独立検証は未実施）。Proは3Dシーン生成や創作コーディングをうたう。",
+   "url": "https://x.com/agnesai_sapiens/status/2138698646824862025",
+   "source": "Agnes AI（公式X発表）",
+   "topic": "モデル",
+   "collected_at": "2027-01-01T07:09:00+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/agnesai_sapiens/status/2138698646824862025"
   },
-  "source": "x",
-  "itemCount": 6,
-  "items": [
-    {
-      "headline": "Agnes AI、マルチモーダルMoE「Agnes 3.1 Pro／Flash」の重みをオープン公開——1M文脈・画像/動画入力対応",
-      "summary": "シンガポールのAgnes AI（Sapiens AI）は12月31日、Agnes 3.1シリーズの重みをHugging Faceで公開した。Proは言語モデル約147B（活性8.3B、n-gram表込み総計約198B）でQwen Community License、Flashは約42B（活性4.4B）でApache 2.0。両モデルとも画像・動画入力、ツールコール、約100万トークンの文脈に対応する。自社公表値ではProのDeepSWE 1.1が79.6、GPQA Diamondが94.42（いずれも開発元公表値で独立検証は未実施）。Proは3Dシーン生成や創作コーディングをうたう。",
-      "url": "https://x.com/agnesai_sapiens/status/2138698646824862025",
-      "source": "Agnes AI（公式X発表）",
-      "topic": "モデル",
-      "collected_at": "2027-01-01T07:09:00+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/agnesai_sapiens/status/2138698646824862025"
-    },
-    {
-      "headline": "NVIDIA、動画1本から編集可能な3Dシーンを作る「SceneAnything」を紹介——Blender用メッシュをエージェントが生成、100シーンを公開",
-      "summary": "NVIDIAは公式Xで、1本の動画から意味ラベル付きの個別3Dメッシュで構成される編集可能なBlenderシーンを構築する研究システム「SceneAnything」を紹介した（論文は2026年11月公開）。ビジョンモデルでカメラ位置や深度・領域を計測し、エージェントがBlenderプログラムを書いて物体ごとにシーンを組み立てる構成で、物体の移動やリライティング、新視点描画に対応する。プロジェクトページでは100シーンの再構成結果（.blendファイル）を公開。40シーンの計測では出力トークン費用の中央値が1シーンあたり47ドルだった（開発元の公表値）。コードやハーネスは今後公開予定で、システム自体はまだ一般利用できない。",
-      "url": "https://www.moguravr.com/nvidia-sceneanything-video-to-3d-blender/",
-      "source": "Mogura VR News（NVIDIA公式X発表）",
-      "topic": "3D生成・制作（クリエイティブ）",
-      "collected_at": "2027-01-01T11:09:00+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/ashineko/status/2138637294915518485"
-    },
-    {
-      "headline": "逆瀬川氏、ブラウザで動く小型日本語音声認識モデル「chibi-asr-v2」を公開——約29MBでストリーミング認識に対応",
-      "summary": "Simulacraの逆瀬川氏は1月1日、ブラウザ内で動作する小型の日本語音声認識モデル「chibi-asr-v2」を公開した。話している途中に0.32秒ごとに表示テキストを返すストリーミング認識に対応し、chibi-runtimeのカタログではint8版が29.3MB、Apple M5のChromeで実時間の56.6倍速（relaxed SIMD時）とされる。音声を外部に送らず端末内で処理でき、デモページで試せる。2026年12月に公開されたchibi-asrの後継版。",
-      "url": "https://x.com/gyakuse/status/2138802637273469287",
-      "source": "逆瀬川（Simulacra）公式X",
-      "topic": "音声AI（合成・認識・翻訳）",
-      "collected_at": "2027-01-01T11:09:00+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/gyakuse/status/2138802637273469287"
-    },
-    {
-      "headline": "Plaud、録音・文字起こし・AI要約への不正アクセスを確認——12月31日に影響を確定し顧客へ通知開始",
-      "summary": "AIボイスレコーダーのPlaudは12月31日、12月15日に検知したAWSクラウドストレージへの不正アクセスについて、一部顧客のワークスペースに属する録音データ・文字起こしデータ・AI要約が権限を持たない者にアクセスされたことを確認したと公式に通知した。影響を受けた顧客にはメールで個別に連絡中で、現時点でデータ悪用の証拠は確認されていないという。デバイスとサービスは継続利用可能で、影響を受けた顧客には90日間の無料メンバーシップが提供される。",
-      "url": "https://security.plaud.ai/notice/ja",
-      "source": "Plaud公式セキュリティ通知",
-      "topic": "AIセキュリティ",
-      "collected_at": "2027-01-01T15:25:10+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/Plaud_Japan/status/2137383041420988695",
-      "via": "x",
-      "breaking": false,
-      "queued_at": "2027-01-01T15:25:10+09:00"
-    },
-    {
-      "headline": "ByteDance、端末で動く画像生成・編集モデル「DreamLite2」の重みを公開——0.39Bパラメータ、iPhone 17 Proで生成約1.9秒",
-      "summary": "ByteDanceは12月30日、モバイル端末向けの画像生成・編集モデル「DreamLite2」の推論コードと重み（Base／Mobile）をHugging Faceで公開した。0.39BパラメータのDiffusion Transformerで、テキストからの画像生成と指示ベースの画像編集（最大4枚の参照画像）を1モデルで扱う。4ステップに蒸留したMobile版はiPhone 17 Proで1024×1024の生成1.926秒・単一画像の編集2.782秒（いずれも開発者測定）。コードはApache 2.0だが、重みはCC BY-NC 4.0で商用利用はできない。",
-      "url": "https://huggingface.co/ByteDance/DreamLite2",
-      "source": "Hugging Face（ByteDance公式モデルカード）",
-      "topic": "画像生成・編集",
-      "collected_at": "2027-01-01T15:25:10+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/takaplot/status/2138859884405981552",
-      "via": "x",
-      "breaking": false,
-      "queued_at": "2027-01-01T15:25:10+09:00"
-    },
-    {
-      "headline": "Google、Gemini 4のコード窃取を公表——Anthropicも同時期の侵入試行を阻止と報道",
-      "summary": "Googleは12月29日、12月24〜25日に攻撃者が従業員認証情報に関わる脆弱性を突いてGeminiモデルを置く単独のクラウドテスト環境へ侵入し、Gemini 4 HydrogenとGemini 4 Carbonのコードのコピーを取得したと公式ブログで公表した。モデルの改変や内部関係者の関与、顧客・利用者・学習データへのアクセスの兆候はなく、攻撃者のアクセスは遮断済みで、法執行機関と協力して調査中という。続報として12月31日、Anthropicも同時期に同様の侵入試行を検知して阻止し、ソースコードやモデル重み等の窃取の兆候はなかったとReutersが関係者の話として報じ、CEOのAmodei氏がセキュリティを最優先に強化する方針を示したと伝えられる。",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "source": "Google公式ブログ（Anthropic続報はReuters）",
-      "topic": "AIセキュリティ",
-      "collected_at": "2027-01-01T17:13:47+09:00",
-      "unconfirmed": false,
-      "x_url": "https://x.com/IndianExpress/status/2138893712700956696",
-      "via": "x",
-      "breaking": false,
-      "queued_at": "2027-01-01T17:13:47+09:00"
-    }
-  ]
+  {
+   "headline": "NVIDIA、動画1本から編集可能な3Dシーンを作る「SceneAnything」を紹介——Blender用メッシュをエージェントが生成、100シーンを公開",
+   "summary": "NVIDIAは公式Xで、1本の動画から意味ラベル付きの個別3Dメッシュで構成される編集可能なBlenderシーンを構築する研究システム「SceneAnything」を紹介した（論文は2026年11月公開）。ビジョンモデルでカメラ位置や深度・領域を計測し、エージェントがBlenderプログラムを書いて物体ごとにシーンを組み立てる構成で、物体の移動やリライティング、新視点描画に対応する。プロジェクトページでは100シーンの再構成結果（.blendファイル）を公開。40シーンの計測では出力トークン費用の中央値が1シーンあたり47ドルだった（開発元の公表値）。コードやハーネスは今後公開予定で、システム自体はまだ一般利用できない。",
+   "url": "https://www.moguravr.com/nvidia-sceneanything-video-to-3d-blender/",
+   "source": "Mogura VR News（NVIDIA公式X発表）",
+   "topic": "3D生成・制作（クリエイティブ）",
+   "collected_at": "2027-01-01T11:09:00+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/ashineko/status/2138637294915518485"
+  },
+  {
+   "headline": "逆瀬川氏、ブラウザで動く小型日本語音声認識モデル「chibi-asr-v2」を公開——約29MBでストリーミング認識に対応",
+   "summary": "Simulacraの逆瀬川氏は1月1日、ブラウザ内で動作する小型の日本語音声認識モデル「chibi-asr-v2」を公開した。話している途中に0.32秒ごとに表示テキストを返すストリーミング認識に対応し、chibi-runtimeのカタログではint8版が29.3MB、Apple M5のChromeで実時間の56.6倍速（relaxed SIMD時）とされる。音声を外部に送らず端末内で処理でき、デモページで試せる。2026年12月に公開されたchibi-asrの後継版。",
+   "url": "https://x.com/gyakuse/status/2138802637273469287",
+   "source": "逆瀬川（Simulacra）公式X",
+   "topic": "音声AI（合成・認識・翻訳）",
+   "collected_at": "2027-01-01T11:09:00+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/gyakuse/status/2138802637273469287"
+  },
+  {
+   "headline": "Plaud、録音・文字起こし・AI要約への不正アクセスを確認——12月31日に影響を確定し顧客へ通知開始",
+   "summary": "AIボイスレコーダーのPlaudは12月31日、12月15日に検知したAWSクラウドストレージへの不正アクセスについて、一部顧客のワークスペースに属する録音データ・文字起こしデータ・AI要約が権限を持たない者にアクセスされたことを確認したと公式に通知した。影響を受けた顧客にはメールで個別に連絡中で、現時点でデータ悪用の証拠は確認されていないという。デバイスとサービスは継続利用可能で、影響を受けた顧客には90日間の無料メンバーシップが提供される。",
+   "url": "https://security.plaud.ai/notice/ja",
+   "source": "Plaud公式セキュリティ通知",
+   "topic": "AIセキュリティ",
+   "collected_at": "2027-01-01T15:25:10+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/Plaud_Japan/status/2137383041420988695",
+   "via": "x",
+   "breaking": false,
+   "queued_at": "2027-01-01T15:25:10+09:00"
+  },
+  {
+   "headline": "ByteDance、端末で動く画像生成・編集モデル「DreamLite2」の重みを公開——0.39Bパラメータ、iPhone 17 Proで生成約1.9秒",
+   "summary": "ByteDanceは12月30日、モバイル端末向けの画像生成・編集モデル「DreamLite2」の推論コードと重み（Base／Mobile）をHugging Faceで公開した。0.39BパラメータのDiffusion Transformerで、テキストからの画像生成と指示ベースの画像編集（最大4枚の参照画像）を1モデルで扱う。4ステップに蒸留したMobile版はiPhone 17 Proで1024×1024の生成1.926秒・単一画像の編集2.782秒（いずれも開発者測定）。コードはApache 2.0だが、重みはCC BY-NC 4.0で商用利用はできない。",
+   "url": "https://huggingface.co/ByteDance/DreamLite2",
+   "source": "Hugging Face（ByteDance公式モデルカード）",
+   "topic": "画像生成・編集",
+   "collected_at": "2027-01-01T15:25:10+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/takaplot/status/2138859884405981552",
+   "via": "x",
+   "breaking": false,
+   "queued_at": "2027-01-01T15:25:10+09:00"
+  },
+  {
+   "headline": "Google、Gemini 4のコード窃取を公表——Anthropicも同時期の侵入試行を阻止と報道",
+   "summary": "Googleは12月29日、12月24〜25日に攻撃者が従業員認証情報に関わる脆弱性を突いてGeminiモデルを置く単独のクラウドテスト環境へ侵入し、Gemini 4 HydrogenとGemini 4 Carbonのコードのコピーを取得したと公式ブログで公表した。モデルの改変や内部関係者の関与、顧客・利用者・学習データへのアクセスの兆候はなく、攻撃者のアクセスは遮断済みで、法執行機関と協力して調査中という。続報として12月31日、Anthropicも同時期に同様の侵入試行を検知して阻止し、ソースコードやモデル重み等の窃取の兆候はなかったとReutersが関係者の話として報じ、CEOのAmodei氏がセキュリティを最優先に強化する方針を示したと伝えられる。",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "source": "Google公式ブログ（Anthropic続報はReuters）",
+   "topic": "AIセキュリティ",
+   "collected_at": "2027-01-01T17:13:47+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/IndianExpress/status/2138893712700956696",
+   "via": "x",
+   "breaking": false,
+   "queued_at": "2027-01-01T17:13:47+09:00"
+  },
+  {
+   "headline": "GlobalData、製薬業界調査2027年版——回答者の44%がAIによる研究開発生産性の20%超向上を予想、実験段階から実運用への移行が進む",
+   "summary": "調査会社GlobalDataは「The State of the Biopharmaceutical Industry 2027 Edition」で、製薬業界の専門家144人（2026年9月15日〜10月24日実施）の調査結果を公表した。回答者の44%が今後12か月でAIによる研究開発生産性の20%超向上を予想する一方、54%は研究開発コストの削減幅を10%未満とみる。AIの活用は試験導入から機能単位の実運用へ移りつつあるとされる。",
+   "url": "https://www.globaldata.com/store/report/state-of-biopharmaceutical-industry-analysis/",
+   "source": "GlobalData（調査レポート）",
+   "topic": "ビジネス・人材",
+   "collected_at": "2027-01-01T19:26:10+09:00",
+   "unconfirmed": false,
+   "x_url": "https://x.com/jobrx/status/2138923523808588266",
+   "via": "x",
+   "breaking": false,
+   "queued_at": "2027-01-01T19:26:10+09:00"
+  }
+ ]
 }

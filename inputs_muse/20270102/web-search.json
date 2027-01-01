@@ -1,0 +1,24 @@
+{
+ "date": "2027/01/02",
+ "timezone": "Asia/Tokyo",
+ "window": {
+  "from": "2027-01-01T08:00:00+09:00",
+  "to": "2027-01-02T08:00:00+09:00"
+ },
+ "source": "web-search",
+ "itemCount": 1,
+ "items": [
+  {
+   "headline": "Progress Software、「State of AI Engineering 2026」を公表——AI導入がガバナンスを上回り、エージェントの意図せぬ動作は自律度で7%→25%に増加",
+   "summary": "Progress Softwareは12月30日、SlashDataと共同でソフトウェア専門家約900人を調査した「State of AI Engineering 2026」を公表し、AIエンジニアリング成熟度指数を提示した。組織の56%は「Builder」段階で「Operator」は16%、「AI-Native」は1%未満にとどまる。エージェントの意図せぬ動作の発生率は、提案のみの組織で7%、限定実行で18%、計画・実行まで任せる組織で25%に上昇した。回答者の72%はAIで開発速度が向上、71%は開発者生産性が向上したと答えたが、技術的負債の管理改善は35%だった。",
+   "url": "https://rss.globenewswire.com/news-release/2026/12/30/3428527/0/en/ai-adoption-is-outpacing-governance-as-organizations-scale-ai-engineering-according-to-new-progress-software-report.html",
+   "source": "Progress Software（GlobeNewswire発表）",
+   "topic": "ビジネス・人材",
+   "collected_at": "2027-01-01T19:26:10+09:00",
+   "unconfirmed": false,
+   "via": "web-search",
+   "breaking": false,
+   "queued_at": "2027-01-01T19:26:10+09:00"
+  }
+ ]
+}
