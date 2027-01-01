@@ -6,7 +6,7 @@
     "to": "2027-01-02T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 3,
+  "itemCount": 5,
   "items": [
     {
       "headline": "Agnes AI、マルチモーダルMoE「Agnes 3.1 Pro／Flash」の重みをオープン公開——1M文脈・画像/動画入力対応",
@@ -37,6 +37,32 @@
       "collected_at": "2027-01-01T11:09:00+09:00",
       "unconfirmed": false,
       "x_url": "https://x.com/gyakuse/status/2138802637273469287"
+    },
+    {
+      "headline": "Plaud、録音・文字起こし・AI要約への不正アクセスを確認——12月31日に影響を確定し顧客へ通知開始",
+      "summary": "AIボイスレコーダーのPlaudは12月31日、12月15日に検知したAWSクラウドストレージへの不正アクセスについて、一部顧客のワークスペースに属する録音データ・文字起こしデータ・AI要約が権限を持たない者にアクセスされたことを確認したと公式に通知した。影響を受けた顧客にはメールで個別に連絡中で、現時点でデータ悪用の証拠は確認されていないという。デバイスとサービスは継続利用可能で、影響を受けた顧客には90日間の無料メンバーシップが提供される。",
+      "url": "https://security.plaud.ai/notice/ja",
+      "source": "Plaud公式セキュリティ通知",
+      "topic": "AIセキュリティ",
+      "collected_at": "2027-01-01T15:25:10+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Plaud_Japan/status/2137383041420988695",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2027-01-01T15:25:10+09:00"
+    },
+    {
+      "headline": "ByteDance、端末で動く画像生成・編集モデル「DreamLite2」の重みを公開——0.39Bパラメータ、iPhone 17 Proで生成約1.9秒",
+      "summary": "ByteDanceは12月30日、モバイル端末向けの画像生成・編集モデル「DreamLite2」の推論コードと重み（Base／Mobile）をHugging Faceで公開した。0.39BパラメータのDiffusion Transformerで、テキストからの画像生成と指示ベースの画像編集（最大4枚の参照画像）を1モデルで扱う。4ステップに蒸留したMobile版はiPhone 17 Proで1024×1024の生成1.926秒・単一画像の編集2.782秒（いずれも開発者測定）。コードはApache 2.0だが、重みはCC BY-NC 4.0で商用利用はできない。",
+      "url": "https://huggingface.co/ByteDance/DreamLite2",
+      "source": "Hugging Face（ByteDance公式モデルカード）",
+      "topic": "画像生成・編集",
+      "collected_at": "2027-01-01T15:25:10+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/takaplot/status/2138859884405981552",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2027-01-01T15:25:10+09:00"
     }
   ]
 }
