@@ -6,7 +6,7 @@
   "to": "2027-01-02T08:00:00+09:00"
  },
  "source": "web-search",
- "itemCount": 1,
+ "itemCount": 2,
  "items": [
   {
    "headline": "Progress Software、「State of AI Engineering 2026」を公表——AI導入がガバナンスを上回り、エージェントの意図せぬ動作は自律度で7%→25%に増加",
@@ -19,6 +19,18 @@
    "via": "web-search",
    "breaking": false,
    "queued_at": "2027-01-01T19:26:10+09:00"
+  },
+  {
+   "headline": "Unframe調査、経営層の92%が2027年のAI投資回収目標の達成を見込む一方、61%の企業でAIパイロットの半分未満しか本番化せず",
+   "summary": "Unframe（Applied AI Lab）は12月30日、従業員500人以上の企業のVP・Cレベル幹部（約半数がGlobal 2000企業）を対象とした調査「Enterprise AI 2027 Trends: Budgets & Priorities」を公表した。経営層の92%が2027年のAIリターン目標の達成を見込む一方、43%が運用コストが計画を10%以上超過していると回答。主要なAI施策では84%が事業目標を達成し77%が投資を回収したが、ポートフォリオ全体では61%の企業でAIパイロットの半分未満しか本番稼働に至っていない。AI予算の大半をエージェントに投じる企業の55%が共有基盤を優先するのに対し、それ以外は3%にとどまった。",
+   "url": "https://www.prnewswire.com/news-releases/92-of-executives-expect-to-hit-2027-ai-return-targets-but-61-of-enterprises-report-that-fewer-than-half-of-their-ai-pilots-reach-production-302975955.html",
+   "source": "Unframe（PR Newswire発表）",
+   "topic": "ビジネス・人材",
+   "collected_at": "2027-01-01T23:09:00+09:00",
+   "unconfirmed": false,
+   "via": "web-search",
+   "breaking": false,
+   "queued_at": "2027-01-01T23:09:00+09:00"
   }
  ]
 }
