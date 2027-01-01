@@ -1,0 +1,239 @@
+{
+  "date": "2027/01/02",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2027-01-01T08:00:00+09:00",
+    "to": "2027-01-02T08:00:00+09:00"
+  },
+  "source": "claude-code",
+  "itemCount": 13,
+  "items": [
+    {
+      "topic": "Claude",
+      "headline": "Anthropic、Claudeのチャットタイトルなどを不正検知ベンダーSiftへ誤って共有していたと公表",
+      "summary": "Web版ClaudeとClaude Desktopの全プランで、2024年6月〜2026年12月にチャット・プロジェクト・アーティファクトのタイトルがSiftへ意図せず送られていた（会話全文は含まないが、ページのアドレスに入力文や検索語が含まれた可能性があり、一部でモバイルの位置情報も共有）。Claude API、Amazon Bedrock、Vertex AI、Microsoft Foundry、CLI版Claude Codeなどは対象外で、Sift側でデータの削除を進め、他ベンダーへの共有データも監査中。",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "source": "Anthropic",
+      "published_at": "2027-01-01T11:21:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "privacy",
+        "security",
+        "time-estimated"
+      ],
+      "related_urls": [
+        "https://gizmodo.com/anthropic-apologizes-for-another-privacy-mishap-while-everyones-celebrating-the-new-year-2000859371",
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+      ],
+      "collected_at": "2027-01-02T08:28:10+09:00"
+    },
+    {
+      "topic": "Gemini",
+      "headline": "Gemini 3.8 Flash・3.6 FlashのAPI料金、2027年1月1日から2倍に",
+      "summary": "Gemini APIの有料枠の標準料金が、100万トークンあたり入力0.75ドル→1.50ドル、出力3.75ドル→7.50ドルに上がった（Gemini 3.8 Flashと3.6 Flash）。バッチとコンテキストキャッシュも2倍、Gemini 3.8 Flash TTSの音声出力は9ドル→18ドルで、改定は以前から料金ページに記載されていたと報じられている。",
+      "url": "https://aistudio.google.com/docs/pricing",
+      "source": "Google",
+      "published_at": "2027-01-01T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "pricing",
+        "date-only",
+        "effective-date"
+      ],
+      "related_urls": [
+        "https://ai.google.dev/gemini-api/docs/pricing"
+      ],
+      "collected_at": "2027-01-02T08:28:10+09:00"
+    },
+    {
+      "topic": "Microsoft 365 Copilot",
+      "headline": "Copilot Creditsの容量パック、2027年1月1日から月200ドル→250ドルに値上げ",
+      "summary": "2万5,000クレジットの容量パックの定価がテナントあたり月200ドルから250ドルになり、新規購入と更新では教育・非営利向け割引も廃止される（既存契約の保護条項あり）。公式の価格ページで現行250（通貨記号の表示なし）は確認したが、適用日と旧価格は公式パートナーブログの本文を開けず、検索結果の抜粋による。",
+      "url": "https://www.microsoft.com/en/copilot/pricing/copilot-studio",
+      "source": "Microsoft",
+      "published_at": "2027-01-01T00:00:00+09:00",
+      "unconfirmed": true,
+      "status": "ga",
+      "tags": [
+        "pricing",
+        "licensing",
+        "copilot-studio",
+        "date-only",
+        "effective-date"
+      ],
+      "related_urls": [
+        "https://microsoftpartners.microsoft.com/abs/Blog/?title=Upcoming+changes+to+Microsoft+AI+purchasing+options"
+      ],
+      "collected_at": "2027-01-02T08:28:10+09:00"
+    },
+    {
+      "topic": "Codex",
+      "headline": "OpenAI、新年に合わせてCodexとChatGPTの利用上限をリセットと発表",
+      "summary": "Codex責任者のTibo Sottiaux氏が、太平洋時間12月31日17時10分に利用上限の全面リセットをXで発表したと報じられた。対象プランは投稿で明示されておらず、投稿本体も直接確認できていない。",
+      "url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "source": "OpenAI（Tibo Sottiaux氏のX投稿）",
+      "published_at": "2027-01-01T10:10:00+09:00",
+      "unconfirmed": true,
+      "status": "other",
+      "tags": [
+        "usage-limits",
+        "secondary"
+      ],
+      "related_urls": [
+        "https://www.notebookcheck.net/ChatGPT-limits-set-to-reset-again-Don-t-waste-a-saved-one.1490896.0.html"
+      ],
+      "collected_at": "2027-01-02T08:28:10+09:00"
+    },
+    {
+      "topic": "日本政府・行政",
+      "headline": "デジタル大臣が年頭所感、AI法の見直しなどAIガバナンス強化策の具体化を表明",
+      "summary": "古川デジタル大臣が令和9年の年頭所感で、AI法の見直しを含むAIガバナンス強化策を具体化する方針を示した。全府省庁約18万人を対象とするガバメントAI「源内」の大規模実証を進め、AIアプリを開発できる「源内工房」の各府省庁への導入も目指す。",
+      "url": "https://www.digital.go.jp/press/6c805abb-81b4-46e6-bdb6-cf3216dd28e1",
+      "source": "デジタル庁",
+      "published_at": "2027-01-01T10:53:00+09:00",
+      "unconfirmed": false,
+      "status": "policy",
+      "tags": [
+        "ai-governance",
+        "government-ai"
+      ],
+      "collected_at": "2027-01-02T08:28:10+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "住宅相談「イエタッタカウンター」、家族と工務店をつなぐAIマッチング機能を追加",
+      "summary": "MiraieCompanyが、家族の希望と住宅会社の登録情報（50項目以上）をAIが照合し、コンシェルジュの確認を経て3社を理由付きで紹介する機能を追加した。診断・相談・紹介は無料で、オンラインを中心に相談エリアも広げる（機能の提供開始日は記載なし）。",
+      "url": "https://prtimes.com/main/html/rd/p/000000001.000196135.html",
+      "source": "株式会社MiraieCompany",
+      "published_at": "2027-01-01T12:28:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "housing",
+        "matching"
+      ],
+      "related_urls": [
+        "https://news.toremaga.com/computer/ai/4436226.html"
+      ],
+      "collected_at": "2027-01-02T08:28:10+09:00"
+    },
+    {
+      "topic": "建設×AI",
+      "headline": "CAD図面の記号を図面全体の文脈から読み取るAI「DraftFormer」の論文公開",
+      "summary": "図面全体に注意機構を働かせてCAD図面中の記号を検出・分類する手法で、レイヤー・色・文字の情報を使わずにFloorPlanCADでパノプティック品質（PQ）89.1を報告した。同条件の従来最高を0.7ポイント上回るとしている（著者報告、コードのリンクなし）。",
+      "url": "https://arxiv.org/abs/2612.49911",
+      "source": "arXiv",
+      "published_at": "2027-01-01T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "paper",
+        "cad",
+        "date-only"
+      ],
+      "collected_at": "2027-01-02T08:28:10+09:00"
+    },
+    {
+      "topic": "3Dモデル×AI",
+      "headline": "3D生成モデルの事後学習手法「Next3DGen」の論文公開",
+      "summary": "テキストや画像からの3D生成モデルを事後学習で改善する手法で、見た目の品質、条件との一致、3Dとしての自然さが事前学習モデルより向上したと報告している（ICLR 2027採択）。要旨に具体的な数値はなく、コードのリンクもない。",
+      "url": "https://arxiv.org/abs/2612.50153",
+      "source": "arXiv",
+      "published_at": "2027-01-01T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "paper",
+        "date-only"
+      ],
+      "collected_at": "2027-01-02T08:28:10+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "複数カメラで詳細度を共有するGaussian Splatting手法「PrefixSplat」の論文公開",
+      "summary": "1つの共有シーンから複数カメラへ詳細度を割り当てて描画する手法で、同期した4Kカメラ11台を中央値51〜52FPSで描画したと報告している。NVIDIA L40Sでの複数カメラ6構成では、同じGPU時間で前景の誤差が画面密度方式より平均10.1%低い（著者報告、コードのリンクなし）。",
+      "url": "https://arxiv.org/abs/2612.51054",
+      "source": "arXiv",
+      "published_at": "2027-01-01T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "paper",
+        "date-only"
+      ],
+      "collected_at": "2027-01-02T08:28:10+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "非線形カメラの3DGS描画で欠落を防ぐタイル判定手法「CATCH」の論文公開",
+      "summary": "ローリングシャッターなどの非線形な投影でも、スプラットが覆うタイルを漏れなく判定する手法で、間引きなしの参照画像と画素単位で一致したと報告している。間引きとタイル出力の処理は、著者が実装した比較手法UTの最速版より3〜12%速い（コードのリンクなし）。",
+      "url": "https://arxiv.org/abs/2612.51075",
+      "source": "arXiv",
+      "published_at": "2027-01-01T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "paper",
+        "date-only"
+      ],
+      "collected_at": "2027-01-02T08:28:10+09:00"
+    },
+    {
+      "topic": "3DGS×AI",
+      "headline": "2D Gaussian Splattingで表面を高速に逐次地図化する「Online-Instant2DGS」の論文公開",
+      "summary": "Replicaの8シーンで、既存の2DGS-SLAMのマッピング処理に対し標準モードで23.59倍（1フレーム18.14ミリ秒）、高速モードで41.83倍（同10.23ミリ秒）の高速化を報告した。直後の深度誤差は約2ミリ増えるが、最終的な深度精度は改善するとしている（コードのリンクなし）。",
+      "url": "https://arxiv.org/abs/2612.49609",
+      "source": "arXiv",
+      "published_at": "2027-01-01T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "other",
+      "tags": [
+        "paper",
+        "2dgs",
+        "slam",
+        "date-only"
+      ],
+      "collected_at": "2027-01-02T08:28:10+09:00"
+    },
+    {
+      "topic": "AIビジネス",
+      "headline": "日本システム技術、AI駆動型の開発プロセスを2027年に全社へ展開する方針",
+      "summary": "日本システム技術（JAST）が年頭所感で、実案件に先行適用しているAI駆動型の開発プロセスを今年は全社へ広げ、品質と生産性の向上につなげる方針を示した。効果の数値や対象人数は示されていない。",
+      "url": "https://prtimes.com/main/html/rd/p/000000191.000092153.html",
+      "source": "日本システム技術株式会社",
+      "published_at": "2027-01-01T09:46:00+09:00",
+      "unconfirmed": false,
+      "status": "announced",
+      "tags": [
+        "enterprise-rollout",
+        "software-development"
+      ],
+      "related_urls": [
+        "https://news.toremaga.com/economy/bussiness/4436044.html"
+      ],
+      "collected_at": "2027-01-02T08:28:10+09:00"
+    },
+    {
+      "topic": "その他",
+      "headline": "Arcee AI、オープンウェイトの基盤モデル「Neo-Flash-Base」「Neo-Lite-Base」を公開",
+      "summary": "どちらもMoE型の基盤モデルで、Neo-Flashは総4,260億パラメータ（1回の処理で有効なのは70.4億）・文脈長512K、Neo-Liteは総2,060億パラメータで65兆トークンを学習した。Hugging Faceで公開され、Neo-FlashのライセンスはOpenMDW-1.1。",
+      "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "source": "Arcee AI",
+      "published_at": "2027-01-01T00:00:00+09:00",
+      "unconfirmed": false,
+      "status": "ga",
+      "tags": [
+        "open-weights",
+        "moe",
+        "date-only"
+      ],
+      "related_urls": [
+        "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+        "https://huggingface.co/arcee-ai/Neo-Lite-Base"
+      ],
+      "collected_at": "2027-01-02T08:28:10+09:00"
+    }
+  ]
+}
