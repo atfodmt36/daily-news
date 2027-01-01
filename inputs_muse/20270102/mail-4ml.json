@@ -1,0 +1,72 @@
+{
+  "date": "2027/01/02",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2027-01-01T08:00:00+09:00",
+    "to": "2027-01-02T08:00:00+09:00"
+  },
+  "source": "mail-4ml",
+  "itemCount": 6,
+  "items": [
+    {
+      "collected_at": "2027-01-01T19:34:17+09:00",
+      "headline": "Grok 5、22万基のGPUでわずか11日で学習——上位の3.6T版は学習の35%が完了とMusk氏【続報】",
+      "source": "ML_Bear Times",
+      "summary": "Elon Musk氏が、限定ベータ中のGrok 5の学習詳細を明かした。1.8TのLooped基盤モデルを22万基のNVIDIA GPUでわずか11日で学習したもので、12月12日に学習を始めたばかりだという。全面的に上回る3.6TのLooped版は総学習期間18日のうち35%まで進んでおり、継続的な追加学習とRLで大幅に改善するとしている。high設定がGPT-6.3 Astraより低コストかつ短時間で動く点も効率の良さとして話題になっている。",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "url": "https://x.com/elonmusk/status/2138747821062861268",
+      "x_url": "https://x.com/elonmusk/status/2138747821062861268"
+    },
+    {
+      "collected_at": "2027-01-01T19:34:17+09:00",
+      "headline": "Anthropic、Siftへの約30か月にわたるデータ送信を認め謝罪——全プランでチャットのタイトルや位置情報などが送信【続報】",
+      "source": "ML_Bear Times",
+      "summary": "Claude Desktopに組み込まれた不正検知Siftの問題で、Anthropicのエンジニアリング責任者Rahul Patil氏が公式アカウントで調査結果を報告し、ミスがあったと謝罪した。2024年6月から2026年12月まで全プランで、プロンプトを含むチャットやプロジェクト、Artifactのタイトル、モバイルの位置情報、ページURLなどがSiftに送られていたと報じられている。CEOや共同創業者ではなく社員個人名での謝罪への違和感や、ユーザーデータの扱いへの批判が強まっている。",
+      "topic": "AIセキュリティ",
+      "unconfirmed": false,
+      "url": "https://x.com/AnthropicAI/status/2138823724597948788",
+      "x_url": "https://x.com/AnthropicAI/status/2138823724597948788"
+    },
+    {
+      "collected_at": "2027-01-01T19:34:17+09:00",
+      "headline": "OpenAI、数学論文55本を追加公開——アインシュタイン方程式が常に未来を予測できるわけではないとの結果も【未確認】【続報】",
+      "source": "ML_Bear Times",
+      "summary": "OpenAIの研究者Dan Roberts氏が数学リポジトリを更新し、新たに55本の数学論文を公開した。うち1本は、アインシュタイン方程式が常に未来を予測できるわけではないことを示したとされ、Penroseが1969年に提唱した特異点は隠されるという予想（宇宙検閲官予想）に関わる内容だという。二次情報源の投稿に基づくため未確認。",
+      "topic": "論文・ベンチマーク",
+      "unconfirmed": true,
+      "url": "https://x.com/danintheory/status/2138766014485864878",
+      "x_url": "https://x.com/danintheory/status/2138766014485864878"
+    },
+    {
+      "collected_at": "2027-01-01T19:34:17+09:00",
+      "headline": "NVIDIA Vera Rubin、GPUパッケージの部材コストの約6割がHBMとの試算——出荷再延期の報道も【未確認】",
+      "source": "ML_Bear Times",
+      "summary": "NVIDIAのVera Rubin NVL72では1ラックあたりメモリだけで50万ドル超かかるとの試算が共有され、Rubin GPUパッケージの部材コストの約60.8%をHBMが占めるとされる（SK Hynix製の場合との見方）。台湾メディアはVera Rubinの出荷が再び遅れる可能性を報じ、Delta Electronicsの在庫評価損も懸念されている。試算とメディア報道に基づくため未確認。",
+      "topic": "半導体・GPU",
+      "unconfirmed": true,
+      "url": "https://x.com/MelvinInvests/status/2138781754693709879",
+      "x_url": "https://x.com/MelvinInvests/status/2138781754693709879"
+    },
+    {
+      "collected_at": "2027-01-01T19:34:17+09:00",
+      "headline": "Microsoft、サイバー防御モデル「MAI Cyber 2 Flash」をMDASHで提供開始",
+      "source": "ML_Bear Times",
+      "summary": "Satya Nadella CEOが、サイバー防御向けモデルMAI Cyber 2 FlashをMDASHで提供開始したと発表した。2027年に向けて、防御側がコスト対成果のフロンティアで先行し続けられるよう、モデルとモデルシステムを継続的に届けることに注力するという。AIを使ったサイバー作戦には経済的な非対称性が生まれつつあるとして、CyberWarBenchで検証した研究者も評価している。",
+      "topic": "AIセキュリティ",
+      "unconfirmed": false,
+      "url": "https://x.com/satyanadella/status/2138738489374245137",
+      "x_url": "https://x.com/satyanadella/status/2138738489374245137"
+    },
+    {
+      "collected_at": "2027-01-01T19:34:17+09:00",
+      "headline": "モデル「Kiri」の最適化版が公開——公式int4 GGUFより15.8%小さくFP32同等以上のCERを維持",
+      "source": "ML_Bear Times",
+      "summary": "モデルKiriを独自に最適化したバージョンが、デモとともに公開された。公式のint4 GGUFより15.8%小さいサイズながら、FP32と同等以上のCER（文字誤り率）を保っているとしている。軽量化と精度を両立した事例として、ローカル実行を考える開発者から注目されている。",
+      "topic": "モデル",
+      "unconfirmed": false,
+      "url": "https://x.com/sizumita/status/2138930442573328801",
+      "x_url": "https://x.com/sizumita/status/2138930442573328801"
+    }
+  ]
+}
