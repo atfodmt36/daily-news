@@ -6,7 +6,7 @@
     "to": "2027-01-03T08:00:00+09:00"
   },
   "source": "x",
-  "itemCount": 1,
+  "itemCount": 3,
   "items": [
     {
       "headline": "南京大学・SenseTime、新ベンチマーク「webProgramBench」を発表——実在Webアプリ40件をソースなしで再構築させる評価で最良モデルでも平均41%",
@@ -20,6 +20,32 @@
       "via": "x",
       "breaking": false,
       "queued_at": "2027-01-02T17:09:00+09:00"
+    },
+    {
+      "headline": "Microsoft Research、3D生成モデル「TRELLIS.3」を公開——生成・部分編集・精緻化・パーツ分離を単一モデルに統合",
+      "summary": "Microsoft Researchが、3Dオブジェクトの全体生成・局所編集・細部の精緻化・独立パーツ生成を「指定領域内の形状生成」に統一した3.88Bパラメータの3D生成モデル「TRELLIS.3」をプロジェクトページで公開した。VAEを介さず変位場を直接扱うため既存形状を保ったままエージェントが結果を見て次の編集を選ぶ反復ワークフローを組める。形状コードはMITライセンスで公開済み、モデル重みは公開承認待ち。一次資料の公式プロジェクトページで確認した。",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "source": "Microsoft Research（公式プロジェクトページ）",
+      "topic": "3D生成・制作（クリエイティブ）",
+      "collected_at": "2027-01-02T19:09:00+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/kodam/status/2139276549149122598",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2027-01-02T19:09:00+09:00"
+    },
+    {
+      "headline": "カーネギーメロン大、LLMが生成モデルの潜在空間を直接プログラムする「Latent Space Programming」を発表——動画の物理整合性が39.8%から64.9%に",
+      "summary": "カーネギーメロン大学の研究チームが、追加学習なしにフロンティアLLMが生成モデルの内部状態（潜在空間）をコードで直接操作する手法「Latent Space Programming」をプロジェクトページで発表した。凍結した動画モデルMiniMax-H3に対しGPT-6.3 Astraが潜在プログラムを書くと、Physics-IQ Verifiedの画像→動画スコアが39.8%から64.9%に向上し従来最良を上回った。同手法は音声・画像・タンパク質・ロボット方策にも拡張できるとする。一次資料の公式プロジェクトページで確認した。",
+      "url": "https://latent-space-programming.github.io/",
+      "source": "Carnegie Mellon University（公式プロジェクトページ）",
+      "topic": "映像生成・動画AI",
+      "collected_at": "2027-01-02T19:09:00+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/Leivonen_chai/status/2139301169025761619",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2027-01-02T19:09:00+09:00"
     }
   ]
 }

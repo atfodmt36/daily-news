@@ -6,7 +6,7 @@
     "to": "2027-01-03T08:00:00+09:00"
   },
   "source": "web-search",
-  "itemCount": 1,
+  "itemCount": 3,
   "items": [
     {
       "breaking": false,
@@ -19,6 +19,30 @@
       "unconfirmed": false,
       "url": "https://emeritus.org/blog/lnd-as-organizations-look-to-turn-ai-investment-into-business-impact-clo-strategy-report/",
       "via": "web-search"
+    },
+    {
+      "headline": "SDAIAとHFS Researchの調査、サウジの専門職の96%が業務でAIを利用——定型業務の高速化78%の一方で組織の成果実感は38%",
+      "summary": "サウジアラビアのデータ・AI庁（SDAIA）とHFS Researchが、官民両部門の専門職240人を対象とした調査（2026年4〜6月実施、幹部インタビュー併用）を公表した（サウジ通信社が2026-12-31に報道）。業務でAIを使う人は96%に達し、定型業務が速くなった人は78%、週あたりの処理量が増えた人は73%だった。一方、組織としてプラスのリターンが得られたと答えたのは38%にとどまり、27%は「まだ不明」とした。一次資料のSDAIA公式レポートで確認した。",
+      "url": "https://sdaia.gov.sa/en/MediaCenter/KnowledgeCenter/ResearchLibrary/HFS-SDAIA-ai-amplified-workforce.pdf",
+      "source": "SDAIA / HFS Research",
+      "topic": "ビジネス・人材",
+      "collected_at": "2027-01-02T19:09:00+09:00",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "queued_at": "2027-01-02T19:09:00+09:00"
+    },
+    {
+      "headline": "AlixPartners調査、ソフトウェア幹部の約半数がAIをソフト開発に活用——ただし本格採用は一部の強いチームに偏る",
+      "summary": "AlixPartnersが2027年版テクノロジー予測レポートで、2027年1月のDisruption Index調査の結果を示した。ソフトウェアリーダーの約半数（インフラ幹部52%、アプリケーション幹部44%）が効率化やロードマップ加速のためにAIをソフトウェア開発へ既に組み込んでおり、AI投資が期待したリターンに届かなかったと答えたのは3〜4%にとどまる。一方で同社は、成果が出ているのは一部の強いチームや突出した個人に偏り、全社規模の採用とは別だと指摘する。一次資料の同社レポートページで確認した。",
+      "url": "https://www.alixpartners.com/insights/enterprise-software-technology-predictions-report-2027/the-rd-adoption-gap/",
+      "source": "AlixPartners",
+      "topic": "ビジネス・人材",
+      "collected_at": "2027-01-02T19:09:00+09:00",
+      "unconfirmed": false,
+      "via": "web-search",
+      "breaking": false,
+      "queued_at": "2027-01-02T19:09:00+09:00"
     }
   ]
 }
