@@ -1,0 +1,24 @@
+{
+  "date": "2027/01/03",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2027-01-02T08:00:00+09:00",
+    "to": "2027-01-03T08:00:00+09:00"
+  },
+  "source": "web-search",
+  "itemCount": 1,
+  "items": [
+    {
+      "breaking": false,
+      "collected_at": "2027-01-02T15:09:00+09:00",
+      "headline": "Emeritus調査、AI研修を事業成果に結びつけられる組織は5社に1社のみ——求めるスキルはツール操作より批判的思考が60%",
+      "queued_at": "2027-01-02T15:09:00+09:00",
+      "source": "Emeritus（公式ブログ／CLO Strategy Report 2027）",
+      "summary": "Emeritus Enterpriseが「CLO Strategy Report 2027: From AI Intent to AI Impact」を公表した。10業種・12か国の人材・HR・事業リーダー30人へのインタビューに基づく。AI学習を事業成果に結びつけている組織は20%（5社に1社）にとどまり、半数は修了・利用状況の追跡のみか正式な測定手法を持たない。一方、53%がAIを複数機能へ拡大中、33%が中核ワークフローに組み込み済みと導入は進む。求めるスキルでは批判的思考・判断力・AI出力の評価が60%で、プロンプトやツール習熟の40%を上回った。AIスキル向上の最優先対象は中間管理職（30人中19人）。Emeritus公式ブログで確認した。",
+      "topic": "ビジネス・人材",
+      "unconfirmed": false,
+      "url": "https://emeritus.org/blog/lnd-as-organizations-look-to-turn-ai-investment-into-business-impact-clo-strategy-report/",
+      "via": "web-search"
+    }
+  ]
+}
