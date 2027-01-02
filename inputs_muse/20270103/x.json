@@ -1,0 +1,25 @@
+{
+  "date": "2027/01/03",
+  "timezone": "Asia/Tokyo",
+  "window": {
+    "from": "2027-01-02T08:00:00+09:00",
+    "to": "2027-01-03T08:00:00+09:00"
+  },
+  "source": "x",
+  "itemCount": 1,
+  "items": [
+    {
+      "headline": "南京大学・SenseTime、新ベンチマーク「webProgramBench」を発表——実在Webアプリ40件をソースなしで再構築させる評価で最良モデルでも平均41%",
+      "summary": "南京大学とSenseTimeのチームが、コーディングAIに実在のWebアプリをソースコードなしでブラックボックス探索から再構築させる初の実行ベースベンチマーク「webProgramBench」を発表した（arXiv:2612.44359、2026-12-28公開、ICLR 2027採択）。対象は6分野・40件の実アプリ（計約1,851万行）で、自動生成した14,302件のテスト（526,229アサーション）が画面・サービス・永続化の3層を同時に検証する。先端5モデルを試した結果、最良のGPT-6.3 Astraでも平均テスト通過率は41.02%で、どのモデルも単一アプリで「ほぼ完成」の基準95%に届かなかった。一次資料のarXiv論文で確認した。",
+      "url": "https://arxiv.org/html/2612.44359v1",
+      "source": "南京大学・SenseTime（arXiv論文）",
+      "topic": "論文・ベンチマーク",
+      "collected_at": "2027-01-02T17:09:00+09:00",
+      "unconfirmed": false,
+      "x_url": "https://x.com/itarutomy/status/2139134576660554155/photo/1",
+      "via": "x",
+      "breaking": false,
+      "queued_at": "2027-01-02T17:09:00+09:00"
+    }
+  ]
+}
